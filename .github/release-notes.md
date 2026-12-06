@@ -1,9 +1,26 @@
 CBLAST (Compact BLAST) is a small, dependency-free build of the NCBI BLAST+
 2.17.0 search programs: `makeblastdb`, `blastdbcmd`, `blastn`, `blastp`,
 `blastx`, `tblastn` and `tblastx` in one 1-2 MB executable. It runs the NCBI
-BLAST+ 2.17.0 search engine, and its output (pairwise, tabular and JSON) is
-byte-for-byte identical to NCBI BLAST+'s on the test data, with any number of
-threads.
+BLAST+ 2.17.0 search engine, and its output (pairwise, XML, tabular and JSON)
+is byte-for-byte identical to NCBI BLAST+'s on the test data, with any number
+of threads.
+
+## Features
+
+- Output formats `-outfmt 0` (pairwise, the default), `5` (XML), `6`, `7` and
+  `10` (tabular, all fields) and `15` (JSON).
+- FASTA subjects (`-subject`, `-subject_loc`) as well as databases; reads
+  version 4 and 5 databases, multi-volume databases and alias files.
+- Hit filters: `-culling_limit`, `-best_hit_overhang`, `-best_hit_score_edge`,
+  `-subject_besthit`.
+- Taxonomy names (`ssciname`, `scomname`, ... and `blastdbcmd`'s `%S %L ...`)
+  from NCBI's `taxdb`.
+- Restricting a search: `-gilist`, `-seqidlist`, `-taxids`, `-taxidlist`, their
+  `-negative_` forms, and alias files with `GILIST`, `SEQIDLIST`, `TAXIDLIST`,
+  `OIDLIST` and `FIRST_OID`/`LAST_OID`.
+- `blastdbcmd`: `-info`, `-entry`, `-entry_batch`, `-tax_info`,
+  `-taxids`/`-taxidlist`, FASTA and `-outfmt` output.
+- Threads (`-num_threads`, `-mt_mode`) without OpenMP or any other dependency.
 
 CBLAST is an independent project, not affiliated with or endorsed by the NCBI
 or the NLM. BLAST® is a registered trademark of the National Library of
@@ -28,6 +45,8 @@ it runs (it is not signed).
 
 ## Not supported
 
-Output formats other than 0, 6, 7, 10 and 15; `-subject`; `-remote`;
-PSI-BLAST and RPS-BLAST; taxonomy names. `makeblastdb` writes version 4
-databases, which every BLAST+ version reads. See README.md.
+Output formats other than 0, 5, 6, 7, 10 and 15 (XML2, SAM, ASN.1, HTML,
+query-anchored); `-remote`; PSI-BLAST and RPS-BLAST; `-query_loc`,
+`-entrez_query`, `-parse_deflines`. `makeblastdb` writes version 4 databases,
+which every BLAST+ version reads; taxid filtering therefore needs a version 5
+database built by NCBI's `makeblastdb`. See README.md.
