@@ -1,0 +1,1108 @@
+{
+"BlastOutput2": [
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_1",
+            "query_title": "pq0 query protein 0",
+            "query_len": 590,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "rnd135",
+                    "title": "rnd135 random protein 135"
+                  }
+                ],
+                "len": 701,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 24.6386,
+                    "score": 52,
+                    "evalue": 0.189955,
+                    "identity": 20,
+                    "positive": 31,
+                    "query_from": 482,
+                    "query_to": 557,
+                    "hit_from": 331,
+                    "hit_to": 395,
+                    "align_len": 76,
+                    "gaps": 11,
+                    "qseq": "YGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFID",
+                    "hseq": "YGIQKGSILEDAFINQDVTALGSVTSQTHE-----GQSSKALTLPWLPYLRVCNKLTTLCF------YLAAERFID",
+                    "midline": "YG++  S  ED  ++ D T   +   +T        ++  AL  PW  +LR  N   +           A+ RFID"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "rnd94",
+                    "title": "rnd94 random protein 94"
+                  }
+                ],
+                "len": 490,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 20.7866,
+                    "score": 42,
+                    "evalue": 2.68279,
+                    "identity": 12,
+                    "positive": 24,
+                    "query_from": 32,
+                    "query_to": 77,
+                    "hit_from": 298,
+                    "hit_to": 337,
+                    "align_len": 46,
+                    "gaps": 6,
+                    "qseq": "MVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPWGGITRLC",
+                    "hseq": "VIRETAGTSLDTASGDGGQFSNLV------FPVTCALPIGMQTDEC",
+                    "midline": "+++E+  + + T +G+G +FS+ V        V+  +P G  T  C"
+                  }
+                ]
+              },
+              {
+                "num": 3,
+                "description": [
+                  {
+                    "id": "rnd181",
+                    "title": "rnd181 random protein 181"
+                  }
+                ],
+                "len": 633,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 19.631,
+                    "score": 39,
+                    "evalue": 7.05706,
+                    "identity": 8,
+                    "positive": 14,
+                    "query_from": 447,
+                    "query_to": 471,
+                    "hit_from": 175,
+                    "hit_to": 199,
+                    "align_len": 25,
+                    "gaps": 0,
+                    "qseq": "GDMLSVMAIAQRDGAGTKDQRKVRM",
+                    "hseq": "GDMSVKGGIAERTAAATRNSVTIKV",
+                    "midline": "GDM     IA+R  A T++   +++"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 57,
+              "eff_space": 5239390,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_2",
+            "query_title": "pq1 query protein 1",
+            "query_len": 81,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "fam37_m2",
+                    "title": "fam37_m2 protein family 37 member 2"
+                  }
+                ],
+                "len": 449,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 16.9346,
+                    "score": 32,
+                    "evalue": 4.20162,
+                    "identity": 5,
+                    "positive": 6,
+                    "query_from": 71,
+                    "query_to": 79,
+                    "hit_from": 415,
+                    "hit_to": 423,
+                    "align_len": 9,
+                    "gaps": 0,
+                    "qseq": "YVENATCSQ",
+                    "hseq": "YVEQSACDQ",
+                    "midline": "YVE + C Q"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "rnd170",
+                    "title": "rnd170 random protein 170"
+                  }
+                ],
+                "len": 461,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 16.5494,
+                    "score": 31,
+                    "evalue": 5.19741,
+                    "identity": 7,
+                    "positive": 13,
+                    "query_from": 30,
+                    "query_to": 50,
+                    "hit_from": 38,
+                    "hit_to": 58,
+                    "align_len": 21,
+                    "gaps": 0,
+                    "qseq": "LEVGLLVQRQMVNVMDGSFEE",
+                    "hseq": "VETGSVLPLILVNVGADTFDE",
+                    "midline": "+E G ++   +VNV   +F+E"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 39,
+              "eff_space": 431004,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_3",
+            "query_title": "pq2 query protein 2",
+            "query_len": 242,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "rnd181",
+                    "title": "rnd181 random protein 181"
+                  }
+                ],
+                "len": 633,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 22.7126,
+                    "score": 47,
+                    "evalue": 0.266067,
+                    "identity": 7,
+                    "positive": 11,
+                    "query_from": 65,
+                    "query_to": 83,
+                    "hit_from": 15,
+                    "hit_to": 33,
+                    "align_len": 19,
+                    "gaps": 0,
+                    "qseq": "EWLEVLKTDYEYVYNYFNV",
+                    "hseq": "DWLQIFVTVYTYFVNLFQI",
+                    "midline": "+WL++  T Y Y  N F +"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "rnd118",
+                    "title": "rnd118 random protein 118"
+                  }
+                ],
+                "len": 678,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 17.705,
+                    "score": 34,
+                    "evalue": 9.28913,
+                    "identity": 12,
+                    "positive": 20,
+                    "query_from": 41,
+                    "query_to": 88,
+                    "hit_from": 346,
+                    "hit_to": 386,
+                    "align_len": 48,
+                    "gaps": 7,
+                    "qseq": "KSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSAL",
+                    "hseq": "RSMFNDHKKEFNDALSQALPVSHLRALGV-------TYDQLTVQQGAL",
+                    "midline": "+S+F D+    ND L++    +    L V        Y+   V + AL"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 50,
+              "eff_space": 1919616,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_4",
+            "query_title": "pq3 query protein 3",
+            "query_len": 86,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "rnd135",
+                    "title": "rnd135 random protein 135"
+                  }
+                ],
+                "len": 701,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 18.8606,
+                    "score": 37,
+                    "evalue": 1.12819,
+                    "identity": 9,
+                    "positive": 16,
+                    "query_from": 41,
+                    "query_to": 75,
+                    "hit_from": 594,
+                    "hit_to": 621,
+                    "align_len": 35,
+                    "gaps": 7,
+                    "qseq": "GTRWLAMISVKPGGVWMYEKYVMIHVVNVVSVLLP",
+                    "hseq": "GTNWSAIFAAXP-------KLLTLLMSDVIGSLTP",
+                    "midline": "GT W A+ +  P       K + + + +V+  L P"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "rnd316",
+                    "title": "rnd316 random protein 316"
+                  }
+                ],
+                "len": 777,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 17.705,
+                    "score": 34,
+                    "evalue": 2.4147,
+                    "identity": 6,
+                    "positive": 9,
+                    "query_from": 38,
+                    "query_to": 49,
+                    "hit_from": 411,
+                    "hit_to": 422,
+                    "align_len": 12,
+                    "gaps": 0,
+                    "qseq": "NMDGTRWLAMIS",
+                    "hseq": "NMDGTKLTVVIT",
+                    "midline": "NMDGT+   +I+"
+                  }
+                ]
+              },
+              {
+                "num": 3,
+                "description": [
+                  {
+                    "id": "rnd65",
+                    "title": "rnd65 random protein 65"
+                  }
+                ],
+                "len": 292,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 16.1642,
+                    "score": 30,
+                    "evalue": 7.79586,
+                    "identity": 6,
+                    "positive": 6,
+                    "query_from": 43,
+                    "query_to": 52,
+                    "hit_from": 143,
+                    "hit_to": 152,
+                    "align_len": 10,
+                    "gaps": 0,
+                    "qseq": "RWLAMISVKP",
+                    "hseq": "RWGACIQYKP",
+                    "midline": "RW A I  KP"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 40,
+              "eff_space": 470948,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_5",
+            "query_title": "pq4 query protein 4",
+            "query_len": 553,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "lcl|abc_3",
+                    "title": "lcl|abc_3 some title words"
+                  }
+                ],
+                "len": 341,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 23.0978,
+                    "score": 48,
+                    "evalue": 0.55268,
+                    "identity": 11,
+                    "positive": 13,
+                    "query_from": 415,
+                    "query_to": 435,
+                    "hit_from": 145,
+                    "hit_to": 165,
+                    "align_len": 21,
+                    "gaps": 0,
+                    "qseq": "GCRVEKTDAYELAKSAALYSD",
+                    "hseq": "GMFVPENDAYMCANSCALFSD",
+                    "midline": "G  V + DAY  A S AL+SD"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 56,
+              "eff_space": 4897438,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_6",
+            "query_title": "pq5 query protein 5",
+            "query_len": 445,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "fam37_m2",
+                    "title": "fam37_m2 protein family 37 member 2"
+                  }
+                ],
+                "len": 449,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 379.793,
+                    "score": 974,
+                    "evalue": 9.43673e-132,
+                    "identity": 208,
+                    "positive": 296,
+                    "query_from": 2,
+                    "query_to": 445,
+                    "hit_from": 2,
+                    "hit_to": 449,
+                    "align_len": 452,
+                    "gaps": 12,
+                    "qseq": "LHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGPE--GKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGT-LQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAA-PTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKF---NVFNANVEPMEYLEQSACQQNLA-WSRGLKSELQNSKESLQRVFAY",
+                    "hseq": "VHMQTDVGQQDQQ-FMGDQYAFNVGLNPV-RHRDDSDADDIIHHFRHGGMPKDDMKDSCDVLQFTQHHYDGIRDTASKSLPWGSLLELRIVITDAQIPTGNDEFAGAMEENMDRMQEEIILIYSFVLIGPRRRGRASPIPNSHLVFHGYNWSRTLQKSFLHTNNVSDMLIENHQNAKPIYYVNVIGDEHLAEMCVHPHGEKEDSMLWSYTGQHEGTVDISTFSSPKSLDKYIMRWRAQVGMEGMKRTNLRLCSWAVD--NSKHAHSIGEE*EFLSINIKSPDNSYVSMAAIEYGQRKIQNAAGPRISQFDRKHYAMQDPERMAIFPTQENLQVNQQNKAAPWAAIDRIGVNAQDAHLHLAVECRGSFGYVTQEQLFGHAGDNEGEMQLIVYTLEAFGQKTGKFKPIGTYTALIQEIDYVEQSACDQNLAGYYLGLKSIVQDSREHLYRVAAY",
+                    "midline": "+HM +++  QDQQ + G+ +A NV L P  + +DD+  +DI+ H   G + ++D K+SC V+QF Q HYD I + AS S    +LL +R+V+ +AQ+    +  AG ++E M  +Q  +I IYS ++IGP   G+ASP+P S L F G ++S TL KSFLHTN+VSDM+IEN Q AK ++YV VI +     + + P G++ED M+ +Y+G    T+ IS FS+ + LDKYI+ +R+   ++  K TNLRLC  AVD  N   A SIG+  E L +N+KS + SYV+ A IE+G +K+Q A GPRI QFDR  YA++ P R A  PTQ+N Q+ Q NKA  +AA+ ++GV  + A L L  +C GS+G V++E    HAG+NEG +QLIVY LEAFG    KF     + A ++ ++Y+EQSAC QNLA +  GLKS +Q+S+E L RV AY"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "rnd181",
+                    "title": "rnd181 random protein 181"
+                  }
+                ],
+                "len": 633,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 20.0162,
+                    "score": 40,
+                    "evalue": 3.51668,
+                    "identity": 9,
+                    "positive": 10,
+                    "query_from": 297,
+                    "query_to": 316,
+                    "hit_from": 78,
+                    "hit_to": 97,
+                    "align_len": 20,
+                    "gaps": 0,
+                    "qseq": "QEAGGPRIFQFDRHAYALET",
+                    "hseq": "KAAEGAVIFQMIEHFYIFET",
+                    "midline": "+ A G  IFQ   H Y  ET"
+                  }
+                ]
+              },
+              {
+                "num": 3,
+                "description": [
+                  {
+                    "id": "rnd316",
+                    "title": "rnd316 random protein 316"
+                  }
+                ],
+                "len": 777,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 19.631,
+                    "score": 39,
+                    "evalue": 4.94435,
+                    "identity": 10,
+                    "positive": 16,
+                    "query_from": 20,
+                    "query_to": 47,
+                    "hit_from": 103,
+                    "hit_to": 127,
+                    "align_len": 28,
+                    "gaps": 3,
+                    "qseq": "DFARNVALEPPQKKKDDARGNDIVCHVP",
+                    "hseq": "NFGRS---EPSRKKHDNERYNSLDRRLP",
+                    "midline": "+F R+   EP +KK D+ R N +   +P"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 55,
+              "eff_space": 3852420,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_7",
+            "query_title": "pq6 query protein 6",
+            "query_len": 182,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "rnd170",
+                    "title": "rnd170 random protein 170"
+                  }
+                ],
+                "len": 461,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 20.4014,
+                    "score": 41,
+                    "evalue": 0.971438,
+                    "identity": 12,
+                    "positive": 15,
+                    "query_from": 33,
+                    "query_to": 64,
+                    "hit_from": 98,
+                    "hit_to": 121,
+                    "align_len": 32,
+                    "gaps": 8,
+                    "qseq": "RVSRLLANKTEDQLVFTTMESFHSPNDNDAGE",
+                    "hseq": "RPSRLLRNAWEKE--------FQSPKEYDQGK",
+                    "midline": "R SRLL N  E +        F SP + D G+"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "fam13_m3",
+                    "title": "fam13_m3 protein family 13 member 3"
+                  }
+                ],
+                "len": 584,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 19.631,
+                    "score": 39,
+                    "evalue": 1.86554,
+                    "identity": 8,
+                    "positive": 20,
+                    "query_from": 135,
+                    "query_to": 175,
+                    "hit_from": 113,
+                    "hit_to": 153,
+                    "align_len": 41,
+                    "gaps": 0,
+                    "qseq": "CYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQAST",
+                    "hseq": "CWLSPIQRSVSATIWKKDHSTPKSTWLKEQDEHYHCGWDQT",
+                    "midline": "C++ P+Q+ +   +     +T  + +  ++ +H H G   T"
+                  }
+                ]
+              },
+              {
+                "num": 3,
+                "description": [
+                  {
+                    "id": "fam37_m2",
+                    "title": "fam37_m2 protein family 37 member 2"
+                  }
+                ],
+                "len": 449,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 19.2458,
+                    "score": 38,
+                    "evalue": 2.51082,
+                    "identity": 7,
+                    "positive": 11,
+                    "query_from": 40,
+                    "query_to": 54,
+                    "hit_from": 379,
+                    "hit_to": 393,
+                    "align_len": 15,
+                    "gaps": 0,
+                    "qseq": "NKTEDQLVFTTMESF",
+                    "hseq": "NEGEMQLIVYTLEAF",
+                    "midline": "N+ E QL+  T+E+F"
+                  }
+                ]
+              },
+              {
+                "num": 4,
+                "description": [
+                  {
+                    "id": "fam13_m5",
+                    "title": "fam13_m5 protein family 13 member 5"
+                  }
+                ],
+                "len": 586,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 17.705,
+                    "score": 34,
+                    "evalue": 6.79974,
+                    "identity": 9,
+                    "positive": 13,
+                    "query_from": 121,
+                    "query_to": 145,
+                    "hit_from": 507,
+                    "hit_to": 531,
+                    "align_len": 25,
+                    "gaps": 0,
+                    "qseq": "GMNWPILKLDLKVACYIGPLQQYIL",
+                    "hseq": "GLAVPTGLLDLQEEAEKGKLQNYVV",
+                    "midline": "G+  P   LDL+     G LQ Y++"
+                  }
+                ]
+              },
+              {
+                "num": 5,
+                "description": [
+                  {
+                    "id": "fam59_m2",
+                    "title": "fam59_m2 protein family 59 member 2"
+                  }
+                ],
+                "len": 496,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 17.705,
+                    "score": 34,
+                    "evalue": 6.84305,
+                    "identity": 6,
+                    "positive": 8,
+                    "query_from": 129,
+                    "query_to": 140,
+                    "hit_from": 482,
+                    "hit_to": 493,
+                    "align_len": 12,
+                    "gaps": 0,
+                    "qseq": "LDLKVACYIGPL",
+                    "hseq": "LKARVKKYLGPL",
+                    "midline": "L  +V  Y+GPL"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 47,
+              "eff_space": 1359450,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "subjects": [
+          "Subject_1",
+          "Subject_2",
+          "Subject_3",
+          "Subject_4",
+          "Subject_5",
+          "Subject_6",
+          "Subject_7",
+          "Subject_8",
+          "Subject_9",
+          "Subject_10",
+          "Subject_11",
+          "Subject_12",
+          "Subject_13",
+          "Subject_14",
+          "Subject_15",
+          "Subject_16",
+          "Subject_17",
+          "Subject_18",
+          "Subject_19",
+          "Subject_20",
+          "Subject_21",
+          "Subject_22",
+          "Subject_23",
+          "Subject_24"
+        ]
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "bl2seq": [
+          {
+            "query_id": "Query_8",
+            "query_title": "pq7 query protein 7",
+            "query_len": 76,
+            "hits": [
+              {
+                "num": 1,
+                "description": [
+                  {
+                    "id": "fam37_m2",
+                    "title": "fam37_m2 protein family 37 member 2"
+                  }
+                ],
+                "len": 449,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 16.1642,
+                    "score": 30,
+                    "evalue": 7.15124,
+                    "identity": 8,
+                    "positive": 13,
+                    "query_from": 36,
+                    "query_to": 61,
+                    "hit_from": 222,
+                    "hit_to": 247,
+                    "align_len": 26,
+                    "gaps": 0,
+                    "qseq": "SSPHYEFREIVELTAAAWLESRERSN",
+                    "hseq": "SSPKSLDKYIMRWRAQVGMEGMKRTN",
+                    "midline": "SSP    + I+   A   +E  +R+N"
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "description": [
+                  {
+                    "id": "fam59_m2",
+                    "title": "fam59_m2 protein family 59 member 2"
+                  }
+                ],
+                "len": 496,
+                "hsps": [
+                  {
+                    "num": 1,
+                    "bit_score": 15.779,
+                    "score": 29,
+                    "evalue": 9.97207,
+                    "identity": 5,
+                    "positive": 8,
+                    "query_from": 39,
+                    "query_to": 56,
+                    "hit_from": 415,
+                    "hit_to": 432,
+                    "align_len": 18,
+                    "gaps": 0,
+                    "qseq": "HYEFREIVELTAAAWLES",
+                    "hseq": "HYDHARFEEQAESDWLRN",
+                    "midline": "HY+     E   + WL +"
+                  }
+                ]
+              }
+            ],
+            "stat": {
+              "hsp_len": 38,
+              "eff_space": 390868,
+              "kappa": 0.041,
+              "lambda": 0.267,
+              "entropy": 0.14
+            }
+          }
+        ]
+      }
+    }
+  }
+]
+}

@@ -1,0 +1,202 @@
+BLASTP 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: mix.fa
+           48 sequences; 18,054 total letters
+
+
+
+Query= rnd170 random protein 170
+
+Length=350
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+XP_000000.1 gi ref 0                                                  736     0.0  
+CAA00003.3 embl 3                                                     15.8    4.1  
+
+
+>XP_000000.1 gi ref 0
+Length=461
+
+ Score = 736 bits (1901),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 350/350 (100%), Positives = 350/350 (100%), Gaps = 0/350 (0%)
+
+Query  1    NEVKVRESIQPFWKTISRGLMRFSMQRCQLCKAALTGVETGSVLPLILVNVGADTFDEPI  60
+            NEVKVRESIQPFWKTISRGLMRFSMQRCQLCKAALTGVETGSVLPLILVNVGADTFDEPI
+Sbjct  1    NEVKVRESIQPFWKTISRGLMRFSMQRCQLCKAALTGVETGSVLPLILVNVGADTFDEPI  60
+
+Query  61   GLKGCSGDYMSVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLRNAWEKEFQSPKEYDQG  120
+            GLKGCSGDYMSVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLRNAWEKEFQSPKEYDQG
+Sbjct  61   GLKGCSGDYMSVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLRNAWEKEFQSPKEYDQG  120
+
+Query  121  KFPQIQGRMCVFDPKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPREECAYVVKP  180
+            KFPQIQGRMCVFDPKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPREECAYVVKP
+Sbjct  121  KFPQIQGRMCVFDPKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPREECAYVVKP  180
+
+Query  181  PKVCTSDVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVTENPFCGFGFFQGVVN  240
+            PKVCTSDVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVTENPFCGFGFFQGVVN
+Sbjct  181  PKVCTSDVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVTENPFCGFGFFQGVVN  240
+
+Query  241  ERGRECYCTQRKAEKFTEESRQSHPDSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGP  300
+            ERGRECYCTQRKAEKFTEESRQSHPDSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGP
+Sbjct  241  ERGRECYCTQRKAEKFTEESRQSHPDSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGP  300
+
+Query  301  NRVRTGSEIIDSRDKREQSDDNKPHHATNHEGVTTIEDIIKSVKAVEFPT  350
+            NRVRTGSEIIDSRDKREQSDDNKPHHATNHEGVTTIEDIIKSVKAVEFPT
+Sbjct  301  NRVRTGSEIIDSRDKREQSDDNKPHHATNHEGVTTIEDIIKSVKAVEFPT  350
+
+
+ Score = 13.5 bits (23),  Expect = 22, Method: Compositional matrix adjust.
+ Identities = 5/12 (42%), Positives = 8/12 (67%), Gaps = 0/12 (0%)
+
+Query  333  VTTIEDIIKSVK  344
+            +TT  DI+ S +
+Sbjct  408  ITTHGDILISAQ  419
+
+
+ Score = 11.9 bits (19),  Expect = 72, Method: Compositional matrix adjust.
+ Identities = 6/29 (21%), Positives = 10/29 (34%), Gaps = 10/29 (34%)
+
+Query  99   PSRLLR----------NAWEKEFQSPKEY  117
+            P+R+            + W   +Q P  Y
+Sbjct  349  PTRITTEDLIKKLNQLSFWTNGYQPPTSY  377
+
+
+ Score = 10.8 bits (16),  Expect = 140, Method: Compositional matrix adjust.
+ Identities = 3/5 (60%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  269  WVLYA  273
+            WV  A
+Sbjct  402  WVQAA  406
+
+
+ Score = 10.0 bits (14),  Expect = 256, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  303  VRT  305
+            VRT
+Sbjct  436  VRT  438
+
+
+ Score =  9.6 bits (13),  Expect = 365, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  243  GRE  245
+            GR+
+Sbjct  444  GRD  446
+
+
+ Score =  9.2 bits (12),  Expect = 529, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  189  KMN  191
+            K+N
+Sbjct  421  KVN  423
+
+
+ Score =  8.8 bits (11),  Expect = 635, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 7/10 (70%), Gaps = 2/10 (20%)
+
+Query  197  ETFKGCKAAE  206
+            ET+   +AAE
+Sbjct  400  ETW--VQAAE  407
+
+
+>CAA00003.3 embl 3
+ NP_000003.2 second 3
+Length=341
+
+ Score = 15.8 bits (29),  Expect = 4.1, Method: Compositional matrix adjust.
+ Identities = 7/16 (44%), Positives = 10/16 (63%), Gaps = 0/16 (0%)
+
+Query  134  PKWKMIKKYKTEKAAV  149
+            P   +  K +TE+AAV
+Sbjct  290  PHRSLDSKSRTEEAAV  305
+
+
+ Score = 13.5 bits (23),  Expect = 21, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 6/8 (75%), Gaps = 0/8 (0%)
+
+Query  311  DSRDKREQ  318
+            + RD R+Q
+Sbjct  49   EQRDDRQQ  56
+
+
+ Score = 13.1 bits (22),  Expect = 34, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  311  DSRDKR  316
+            D RDK 
+Sbjct  114  DGRDKH  119
+
+
+ Score = 12.3 bits (20),  Expect = 50, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  59  PIGL  62
+           P+GL
+Sbjct  76  PMGL  79
+
+
+ Score = 11.9 bits (19),  Expect = 67, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  178  VKPP  181
+            ++PP
+Sbjct  198  IQPP  201
+
+
+ Score =  9.2 bits (12),  Expect = 545, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  119  QG  120
+            QG
+Sbjct  56   QG  57
+
+
+ Score =  9.2 bits (12),  Expect = 545, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  164  SCR  166
+            +C+
+Sbjct  65   ACK  67
+
+
+
+Lambda      K        H        a         alpha
+   0.316    0.131    0.399    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 230580
+
+
+  Database: mix.fa
+    Posted date:  (date)
+  Number of letters in database: 18,054
+  Number of sequences in database:  48
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

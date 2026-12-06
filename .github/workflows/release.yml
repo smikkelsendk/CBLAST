@@ -1,0 +1,110 @@
+name: release
+
+# Push a tag v<NCBI BLAST+ version>-<n> (e.g. v2.17.0-1): build the binaries,
+# run the tests with each of them, and publish a GitHub release with the
+# archives, SHA-256 sums and .github/release-notes.md.
+# Run it by hand (Actions > release > Run workflow) for a dry run: it builds
+# and tests everything but publishes nothing.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unix:
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            target: linux-x86_64
+            ldflags: -static
+          - os: ubuntu-24.04-arm
+            target: linux-arm64
+            ldflags: -static
+          - os: macos-15
+            target: macos-arm64
+            ldflags: ''
+          - os: macos-15-intel
+            target: macos-x86_64
+            ldflags: ''
+    runs-on: ${{ matrix.os }}
+    env:
+      MACOSX_DEPLOYMENT_TARGET: '11.0'
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check that the tag is the Makefile's version
+        if: startsWith(github.ref, 'refs/tags/')
+        run: test "v$(make -s print-version)" = "$GITHUB_REF_NAME"
+      - name: Build
+        run: |
+          cc --version
+          make -j4 CC=cc LDFLAGS="${{ matrix.ldflags }}"
+          ./cblast -version
+      - name: Test
+        run: make check
+      - name: Package
+        run: |
+          d=cblast-$(make -s print-version)-${{ matrix.target }}
+          mkdir "$d"
+          make install PREFIX="$PWD/$d"
+          cp LICENSE NOTICE README.md "$d"/
+          tar czf "$d.tar.gz" "$d"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ${{ matrix.target }}
+          path: cblast-*.tar.gz
+
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          install: make diffutils zip mingw-w64-ucrt-x86_64-gcc
+      - name: Build
+        run: |
+          gcc --version
+          make -j4 CC=gcc
+          ./cblast.exe -version
+      - name: Test
+        run: make check
+      - name: Package
+        run: |
+          d=cblast-$(make -s print-version)-windows-x86_64
+          mkdir "$d"
+          make install PREFIX="$PWD/$d"
+          cp LICENSE NOTICE README.md "$d"/
+          zip -r "$d.zip" "$d"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: windows-x86_64
+          path: cblast-*.zip
+
+  release:
+    needs: [unix, windows]
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v7
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Checksums
+        run: cd dist && sha256sum cblast-* > SHA256SUMS && cat SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=${GITHUB_REF_NAME#v}
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --title "CBLAST $GITHUB_REF_NAME (NCBI BLAST+ ${v%%-*})" \
+            --notes-file .github/release-notes.md

@@ -1,0 +1,124 @@
+# Test cases for tests/check.sh. One per line: NAME  TOOL ARGUMENTS...
+# Each runs in a scratch directory holding tests/data and the databases
+# built by the "db" lines (run first, in order, output not compared).
+# tests/expected/NAME is the output of NCBI BLAST+ 2.17.0 for the same
+# command (tests/make_expected.sh); "Posted date" lines are not compared.
+
+db  makeblastdb -in prot_db.fa -dbtype prot -out prot -title "test proteins"
+db  makeblastdb -in nucl_db.fa -dbtype nucl -out nucl -title "test nucleotides"
+db  makeblastdb -in nucl_db.fa -dbtype nucl -out nuclvol -title "test volumes" -max_file_sz 60kb
+db  makeblastdb -in ids_prot.fa -dbtype prot -out idprot -parse_seqids -blastdb_version 4
+db  makeblastdb -in ids_nucl.fa -dbtype nucl -out idnucl -parse_seqids -blastdb_version 4
+
+# blastp
+blastp.txt          blastp -query prot_q.fa -db prot
+blastp.json         blastp -query prot_q.fa -db prot -outfmt 15
+blastp.tsv          blastp -query prot_q.fa -db prot -outfmt "6 std qlen slen score nident positive gaps ppos qcovs qcovhsp btop"
+blastp_cbs1.txt     blastp -query prot_q.fa -db prot -comp_based_stats 1 -num_descriptions 5 -num_alignments 3
+blastp_seg.tsv      blastp -query prot_q.fa -db prot -comp_based_stats 0 -seg yes -outfmt "7 qseqid sseqid evalue bitscore qseq sseq"
+blastp_fast.csv     blastp -query prot_q.fa -db prot -task blastp-fast -matrix BLOSUM80 -outfmt 10
+blastp_ungapped.txt blastp -query prot_q.fa -db prot -ungapped -comp_based_stats 0 -line_length 50
+blastp_ids.txt      blastp -query ids_prot.fa -db idprot -evalue 1e-5
+blastp_ids.tsv      blastp -query ids_prot.fa -db idprot -evalue 1e-5 -outfmt "6 qseqid sseqid sallseqid sacc saccver sgi stitle salltitles"
+blastp_ids.json     blastp -query ids_prot.fa -db idprot -evalue 1e-5 -outfmt 15
+# threads: both ways of splitting the work
+blastp_t4.txt       blastp -query prot_q.fa -db prot -num_threads 4 -mt_mode 2
+blastp_t4q.tsv      blastp -query prot_q.fa -db prot -num_threads 4 -mt_mode 1 -outfmt 6
+blastp_t4q.xml      blastp -query prot_q.fa -db prot -num_threads 4 -mt_mode 1 -outfmt 5 -max_target_seqs 3
+blastp.xml          blastp -query prot_q.fa -db prot -outfmt 5 -max_target_seqs 20
+blastp_ids.xml      blastp -query ids_prot.fa -db idprot -evalue 1e-5 -outfmt 5
+# hit filters
+blastp_cull.tsv     blastp -query prot_q.fa -db prot -culling_limit 1 -outfmt 6
+blastp_besthit.txt  blastp -query prot_q.fa -db prot -best_hit_overhang 0.1 -best_hit_score_edge 0.2 -num_descriptions 20 -num_alignments 5
+
+# blastn
+megablast.txt       blastn -query nucl_q.fa -db nucl
+megablast.json      blastn -query nucl_q.fa -db nucl -outfmt 15
+megablast.xml       blastn -query nucl_q.fa -db nucl -outfmt 5
+blastn_minus.xml    blastn -query nucl_q.fa -db nucl -task blastn -strand minus -outfmt 5 -max_target_seqs 5
+blastn_cull_t4.tsv  blastn -query nucl_q.fa -db nucl -task blastn -culling_limit 2 -num_threads 4 -mt_mode 1 -outfmt 6
+blastn_sbesthit.tsv blastn -query nucl_q.fa -db nucl -task blastn -subject_besthit -outfmt 6
+tblastx_besthit.tsv tblastx -query cds_q.fa -db nucl -best_hit_score_edge 0.1 -evalue 1e-5 -outfmt 6
+megablast.tsv       blastn -query nucl_q.fa -db nuclvol -outfmt "6 std sstrand qcovs btop"
+blastn_minus.txt    blastn -query nucl_q.fa -db nucl -task blastn -strand minus
+blastn_minus.json   blastn -query nucl_q.fa -db nucl -task blastn -strand minus -outfmt 15
+dc_megablast.tsv    blastn -query nucl_q.fa -db nucl -task dc-megablast -outfmt "6 std btop"
+dc_megablast.txt    blastn -query nucl_q.fa -db nucl -task dc-megablast -num_alignments 5
+blastn_short.tsv    blastn -query nucl_q.fa -db nucl -task blastn-short -evalue 1e-5 -outfmt 6
+blastn_nodust.txt   blastn -query nucl_q.fa -db nucl -dust no -ungapped
+blastn_ids.txt      blastn -query ids_nucl.fa -db idnucl -evalue 1e-5
+blastn_t4.tsv       blastn -query nucl_q.fa -db nucl -task blastn -num_threads 4 -mt_mode 2 -outfmt 6
+
+# blastx, tblastn, tblastx
+blastx.txt          blastx -query cds_q.fa -db prot
+blastx.json         blastx -query cds_q.fa -db prot -outfmt 15 -seg yes
+blastx_gc11.tsv     blastx -query cds_q.fa -db prot -query_gencode 11 -outfmt "6 std qframe sframe"
+blastx_t4.txt       blastx -query cds_q.fa -db prot -num_threads 4 -mt_mode 2
+tblastn.txt         tblastn -query prot_q.fa -db nuclvol
+tblastn.tsv         tblastn -query prot_q.fa -db nucl -comp_based_stats 0 -outfmt "6 std sframe sseq"
+tblastx.txt         tblastx -query cds_q.fa -db nucl -evalue 1e-5
+tblastx.json        tblastx -query cds_q.fa -db nucl -evalue 1e-5 -outfmt 15
+blastx.xml          blastx -query cds_q.fa -db prot -outfmt 5 -max_target_seqs 5
+tblastn.xml         tblastn -query prot_q.fa -db nucl -outfmt 5 -max_target_seqs 5
+tblastx.xml         tblastx -query cds_q.fa -db nucl -evalue 1e-10 -outfmt 5
+
+# FASTA subjects instead of a database (-subject, -subject_loc); subj_*.fa
+# have lower-case letters, ambiguities, O/U and a sequence without defline
+subject.tsv         blastn -task blastn -query nucl_q.fa -subject subj_n.fa -outfmt "6 std sseqid sallseqid stitle slen qcovus"
+subject_loc.txt     blastn -task blastn -query nucl_q.fa -subject subj_n.fa -subject_loc 100-1500 -lcase_masking
+subject_blastp.json blastp -query prot_q.fa -subject subj_p.fa -outfmt 15
+subject_blastn.xml  blastn -task blastn -query nucl_q.fa -subject subj_n.fa -outfmt 5
+# query titles: leading white space, control characters (titles_q.fa)
+titles.xml          blastp -query titles_q.fa -subject titles_q.fa -outfmt 5
+titles.json         blastp -query titles_q.fa -db prot -outfmt 15 -max_target_seqs 1
+subject_blastx.txt  blastx -query cds_q.fa -subject subj_p.fa -lcase_masking
+subject_tblastn.tsv tblastn -query prot_q.fa -subject subj_n.fa -subject_loc 50-1800 -outfmt "6 std sframe sseq"
+subject_tblastx.tsv tblastx -query nucl_q.fa -subject subj_n.fa -db_gencode 4 -outfmt 7
+
+# lower-case query letters masked (-lcase_masking), unique coverage (qcovus)
+lcase_blastn.tsv    blastn -query lc_q.fa -db nucl -task blastn -lcase_masking -outfmt "7 std qcovs qcovus"
+lcase_blastp.txt    blastp -query lc_p.fa -db prot -lcase_masking
+lcase_tblastx.json  tblastx -query lc_q.fa -db nucl -lcase_masking -evalue 1e-5 -outfmt 15
+qcovus.tsv          blastn -query nucl_q.fa -db nucl -task blastn -outfmt "6 qseqid sseqid qcovs qcovus qcovhsp"
+
+# blastdbcmd
+dbcmd_all.fa        blastdbcmd -db idprot -entry all
+dbcmd_fields.txt    blastdbcmd -db idnucl -entry all -outfmt "%a %g %l %t %h"
+dbcmd_range.fa      blastdbcmd -db nucl -entry all -range 10-80 -strand minus -line_length 30
+
+# taxonomy names from the taxdb.bti/taxdb.btd in the current directory
+# (tests/data/taxdb.tsv): 12345 has odd characters, no common name, "-" and
+# "unclassified"; 2222 has no super kingdom, so NCBI cannot look it up
+db  makeblastdb -in prot_db.fa -dbtype prot -out protax -taxid 12345
+db  makeblastdb -in nucl_db.fa -dbtype nucl -out nucltax -taxid 562
+db  makeblastdb -in ids_prot.fa -dbtype prot -out idtax -parse_seqids -blastdb_version 4 -taxid 2222
+tax_prot.tsv        blastp -query prot_q.fa -db protax -max_target_seqs 3 -outfmt "6 qseqid sacc staxid ssciname scomname sblastname sskingdom staxids sscinames scomnames sblastnames sskingdoms"
+tax_prot.csv        blastp -query prot_q.fa -db protax -max_target_seqs 3 -outfmt "10 qseqid sacc staxid ssciname scomname sblastname sskingdom staxids sscinames scomnames sblastnames sskingdoms"
+tax_nucl.tsv        blastn -query nucl_q.fa -db nucltax -outfmt "7 qseqid sacc ssciname scomname sblastname sskingdom sscinames"
+tax_ids.csv         blastp -query ids_prot.fa -db idtax -evalue 1e-5 -outfmt "10 sacc ssciname scomname sscinames scomnames sblastnames"
+tax_ids_staxids.csv blastp -query ids_prot.fa -db idtax -evalue 1e-5 -outfmt "10 sacc ssciname scomname staxids sscinames scomnames sblastnames"
+tax_prot.json       blastp -query prot_q.fa -db protax -max_target_seqs 3 -outfmt 15
+tax_nucl.json       blastn -query nucl_q.fa -db nucltax -outfmt 15
+tax_ids.json        blastp -query ids_prot.fa -db idtax -evalue 1e-5 -outfmt 15
+dbcmd_tax.txt       blastdbcmd -db protax -entry all -outfmt "%a %T %X|%L|%S|%B|%K|%C|%N"
+dbcmd_tax_nucl.txt  blastdbcmd -db nucltax -entry all -outfmt "%a|%L|%S|%B|%K"
+dbcmd_tax_ids.txt   blastdbcmd -db idtax -entry all -outfmt "%a %T|%L|%S|%B|%K|%C|%N"
+
+# database restrictions: gi and seqid lists, filtering alias files
+# (data/lists; the alias files name the databases built here)
+db  makeblastdb -in mix.fa -dbtype prot -parse_seqids -out lmix -blastdb_version 4
+db  makeblastdb -in nmix.fa -dbtype nucl -parse_seqids -out lnmix -blastdb_version 4
+lists_gi.txt        blastp -query q.fa -db lmix -evalue 1e10 -gilist g1.txt
+lists_neggi.tsv     blastp -query q.fa -db lmix -evalue 1e10 -negative_gilist g1.txt -outfmt "6 sseqid sallseqid staxids stitle evalue"
+lists_si.tsv        blastp -query q.fa -db lmix -evalue 1e10 -seqidlist si2.txt -outfmt "6 sseqid sallseqid staxids stitle evalue"
+lists_negsi.txt     blastp -query q.fa -db lmix -evalue 1e10 -negative_seqidlist si2.txt
+lists_gi.xml        blastp -query q.fa -db lmix -evalue 1e10 -gilist g2.txt -outfmt 5
+lists_nucl.txt      blastn -query nq.fa -db lnmix -evalue 1e5 -seqidlist nsi.txt
+alias_gi.txt        blastp -query q.fa -db lgi -evalue 1e10
+alias_si.tsv        blastp -query q.fa -db lsi -evalue 1e10 -outfmt "6 sseqid sallseqid staxids stitle evalue"
+alias_oid.txt       blastp -query q.fa -db loid -evalue 1e10
+alias_rng.tsv       blastp -query q.fa -db "lmix lrng" -evalue 1e10 -outfmt 6
+alias_nest.txt      blastp -query q.fa -db lnest -evalue 1e10
+alias_nucl.tsv      blastn -query nq.fa -db lnsi -evalue 1e5 -outfmt "6 sseqid sallseqid evalue"
+alias_dbcmd.fa      blastdbcmd -db lsi -entry all
+alias_dbcmd_rng.txt blastdbcmd -db "lmix lrng" -entry all -outfmt "%o %a"

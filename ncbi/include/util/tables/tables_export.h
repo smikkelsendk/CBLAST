@@ -1,0 +1,1 @@
+#define NCBI_TABLES_EXPORT

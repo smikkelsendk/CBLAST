@@ -1,0 +1,5 @@
+# keep "\n" line ends everywhere (Windows checkouts too): the test inputs
+# and expected outputs are compared byte for byte
+* text=auto eol=lf
+tests/data/** -text
+tests/expected/** -text

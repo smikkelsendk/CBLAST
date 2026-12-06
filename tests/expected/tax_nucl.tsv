@@ -1,0 +1,44 @@
+# BLASTN 2.17.0+
+# Query: nq0 nucleotide query 0
+# Database: nucltax
+# 0 hits found
+# BLASTN 2.17.0+
+# Query: nq1 nucleotide query 1
+# Database: nucltax
+# Fields: query id, subject acc., subject sci name, subject com names, subject blast name, subject super kingdom, subject sci names
+# 2 hits found
+nq1	contig28	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq1	contig28	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+# BLASTN 2.17.0+
+# Query: nq2 nucleotide query 2
+# Database: nucltax
+# Fields: query id, subject acc., subject sci name, subject com names, subject blast name, subject super kingdom, subject sci names
+# 7 hits found
+nq2	contig10	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq2	contig8	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq2	contig30	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq2	contig39	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq2	contig33	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq2	contig7	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+nq2	contig29	Escherichia coli	E. coli	enterobacteria	Bacteria	Escherichia coli
+# BLASTN 2.17.0+
+# Query: nq3 nucleotide query 3
+# Database: nucltax
+# 0 hits found
+# BLASTN 2.17.0+
+# Query: nq4 nucleotide query 4
+# Database: nucltax
+# 0 hits found
+# BLASTN 2.17.0+
+# Query: nq5 nucleotide query 5
+# Database: nucltax
+# 0 hits found
+# BLASTN 2.17.0+
+# Query: nq6 nucleotide query 6
+# Database: nucltax
+# 0 hits found
+# BLASTN 2.17.0+
+# Query: nq7 nucleotide query 7
+# Database: nucltax
+# 0 hits found
+# BLAST processed 8 queries

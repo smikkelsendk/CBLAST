@@ -1,0 +1,763 @@
+BLASTN 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+
+Database: User specified sequence set (Input: subj_n.fa).
+           8 sequences; 11,208 total letters
+
+
+
+Query= nq0 nucleotide query 0
+
+Length=232
+
+
+***** No hits found *****
+
+
+
+Lambda      K        H
+   0.634    0.408    0.912 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 2406096
+
+
+Query= nq1 nucleotide query 1
+
+Length=2492
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+                                                                      224     5e-61
+contig1 synthetic contig 1                                            187     1e-49
+gi|1005|gb|XY00005.2| a genbank looking defline that is rather lo...  135     8e-34
+contig4 synthetic contig 4                                            121     2e-29
+lcl|abc_3 some title words                                            22.9    3.4  
+
+
+> 
+Length=3000
+
+ Score = 224 bits (248),  Expect = 5e-61
+ Identities = 241/308 (78%), Gaps = 15/308 (5%)
+ Strand=Plus/Minus
+
+Query  1256  ATCTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATA  1314
+             ||| ||| |||| | | |  ||||||| |||||| |||||| ||| |||||| ||| |||
+Sbjct  683   ATCAGCGTGTAAGG-CGGCGCACGTATAGTCGCCCGCCTTTACGGGTGGATG-AGGAATA  626
+
+Query  1315  CTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTG  1374
+             | ||| || | ||||||||||| ||||||||||   ||||| |||||| |||||||||| 
+Sbjct  625   CATACCCCGGTGAGCCTTCTGGTCCAGTCGACC---ACCCTTTTGAATGAACTGGGTTTC  569
+
+Query  1375  TACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTAC  1434
+             ||||||  ||||||||| ||||||    | | ||||||||   ||||| | |||||||||
+Sbjct  568   TACAGACTCTTCCGTTT-GATACACGTGGTCCATAGCGTC---CGCTGAATGGAGTCTAC  513
+
+Query  1435  TGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGT-  1493
+              ||||||  |||| || | ||||   | ||| ||| ||| |||||||||||  ||| || 
+Sbjct  512   CGTCTCCTAATACTGGCG-TCGC--CTTGGCAATACACTGCCAGTTCGCACACGTTTGTG  456
+
+Query  1494  TTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAA  1553
+             |||| || ||||||||| |||||||||  |||||||||| ||||||| | |||   ||||
+Sbjct  455   TTACCAGTGGACGCTTTGTCACCCCATAGTTGTCAGCGTATGTTTGGCA-AAAAGCGCAA  397
+
+Query  1554  ACGCGGGT  1561
+             ||||| ||
+Sbjct  396   ACGCGCGT  389
+
+
+ Score = 192 bits (212),  Expect = 3e-51
+ Identities = 231/303 (76%), Gaps = 14/303 (5%)
+ Strand=Plus/Minus
+
+Query  1267  AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCC-G  1324
+             ||||| |  |||| ||| ||||| |||||| ||| |||||| ||| ||| | || ||  |
+Sbjct  974   AAGTCGGCGCACGGATG-TCGCCCGCCTTTACGGGTGGATG-AGGAATAATGACCCCATG  917
+
+Query  1325  AGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCT  1384
+             |||||||||| ||||||||||||||   ||| ||||||||||||| ||| |  ||| |||
+Sbjct  916   AGAGCCTTCTAGGCCAGTCGACCAC---CCTTTTGAATAAACTGGTTTTCTTTAGACCCT  860
+
+Query  1385  TCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGA  1444
+             |||| |||||| || | ||  |||||||||   ||||  ||||||||||| ||||||  |
+Sbjct  859   TCCG-TTCGATTCACTCCGTgaaTAGCGTC---CGCT-AAGGGAGTCTACCGTCTCCTAA  805
+
+Query  1445  TACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGA  1504
+             ||  || | |  |   | ||| |||  || |||||| ||||  ||| |||| |||| |||
+Sbjct  804   TAATGGCGTTTTC-CCTTGGCAATACGCTGCCAGTTAGCACACGTTTGTTTTCTAGTGGA  746
+
+Query  1505  CGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTA  1563
+             |||||| |||||||||   |||| ||||| |||||||  || |  |||||||||| ||||
+Sbjct  745   CGCTTTGTCACCCCATAGATGTCTAGCGTATGTTTGGCGGACAACTGCAAACGCGAGTTA  686
+
+Query  1564  TTA  1566
+              ||
+Sbjct  685   ATA  683
+
+
+ Score = 132 bits (145),  Expect = 9e-33
+ Identities = 144/188 (77%), Gaps = 12/188 (6%)
+ Strand=Plus/Minus
+
+Query  1267  AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGGT----GGATGTAGGGATACTTACGCC  1322
+             ||||| |  ||||||| |||||| |||||| || |    ||||| ||  |||||||| ||
+Sbjct  297   AAGTCGGCGCACGTATAGTCGCCCGCCTTTACGTTTGTTGGATGAAGA-ATACTTACCCC  239
+
+Query  1323  CGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGC  1382
+              ||||||||| ||||||||||||||   ||||| || ||  |||||||||| |||||| |
+Sbjct  238   TGAGAGCCTTTTGGGCCAGTCGACC---ACCCTTTTAAACTAACTGGGTTTCTACAGACC  182
+
+Query  1383  CTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCW  1442
+             |||||| |||||| || | |   |||| || |   ||||| ||||| ||||| |||||| 
+Sbjct  181   CTTCCG-TTCGATTCACTACATTAATACCGAC---CGCTGAAGGGATTCTACCGTCTCCT  126
+
+Query  1443  GATACGGG  1450
+              |||| ||
+Sbjct  125   AATACTGG  118
+
+
+ Score = 24.7 bits (26),  Expect = 0.98
+ Identities = 16/18 (89%), Gaps = 0/18 (0%)
+ Strand=Plus/Minus
+
+Query  2386  GTTGTCAGCGTTTGCTTG  2403
+             ||||||||||| || |||
+Sbjct  427   GTTGTCAGCGTATGTTTG  410
+
+
+> contig1 synthetic contig 1
+Length=3000
+
+ Score = 187 bits (206),  Expect = 1e-49
+ Identities = 214/280 (76%), Gaps = 14/280 (5%)
+ Strand=Plus/Minus
+
+Query  1280  TATGGTCGCCGGCCTTTGC-GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGC  1338
+             ||| || |||  ||||| | |||||||| ||| | |||||| || |||||||||||||||
+Sbjct  963   TATAGTGGCCCACCTTTACAGGTGGATG-AGGAAAACTTACCCCTGAGAGCCTTCTGGGC  905
+
+Query  1339  CAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACA  1398
+             ||||||   || |||||  || || ||||||||||  ||||| ||||||| |||||||| 
+Sbjct  904   CAGTCG---ACTACCCTCATGTAT-AACTGGGTTTCCACAGACCCTTCCG-TTCGATACG  850
+
+Query  1399  ATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCT  1458
+              | || ||||||||||   ||||| ||||||| |||  ||||   |||| || | || | 
+Sbjct  849   CTTCGTCAATAGCGTC---CGCTGAAGGGAGTTTACCTTCTCATAATACTGGTGTTCCC-  794
+
+Query  1459  AGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCC  1518
+               | ||| |||  || |||||||||||   |||||||| ||| ||||||||  |||||||
+Sbjct  793   --TTGGCAATACGCTGCcagttcgcacACATTGGTTTATTAGTGGACGCTTGGTCACCCC  736
+
+Query  1519  ATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGC  1557
+             ||  |||||  |||  | ||||| |||||  |||||||||
+Sbjct  735   ATAGTTGTCGCGCGAATTTTTGGCAGAAAGCTGCAAACGC  696
+
+
+> gi|1005|gb|XY00005.2| a genbank looking defline that is rather 
+long and goes on and on and on
+Length=3000
+
+ Score = 135 bits (149),  Expect = 8e-34
+ Identities = 145/187 (78%), Gaps = 8/187 (4%)
+ Strand=Plus/Minus
+
+Query  1276  CACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCT  1334
+             ||||||| |||| | |||||| ||| || ||| |||  ||||||| || |||||| ||||
+Sbjct  288   CACGTATAGTCGGCCGCCTTTACGGGTGCATG-AGGATTACTTACTCCTGAGAGCATTCT  230
+
+Query  1335  GGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGA  1394
+             |||| | ||||||||   ||||||||| ||||| || || |||||  ||||| | |||||
+Sbjct  229   GGGCGACTCGACCAC---CCTATTGAACAAACTCGGCTTCTACAGTCCCTTCAG-TTCGA  174
+
+Query  1395  TACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCT  1454
+             |||| | || ||||||||||   ||||| |||||||||   ||||||  |||| || | |
+Sbjct  173   TACACTTCGTCAATAGCGTC--TCGCTGAAGGGAGTCTGGCGTCTCCTAATACTGGCGTT  116
+
+Query  1455  CGCTAGT  1461
+             | || ||
+Sbjct  115   CCCTTGT  109
+
+
+> contig4 synthetic contig 4
+Length=3000
+
+ Score = 121 bits (133),  Expect = 2e-29
+ Identities = 142/184 (77%), Gaps = 13/184 (7%)
+ Strand=Plus/Minus
+
+Query  1277  ACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAG-GGATACTTACGCCCGAGAGCCTTCT  1334
+             |||||| | |||| |||||| ||| ||||||  | |||||||||| || ||||||||| |
+Sbjct  279   ACGTATAGGCGCCCGCCTTTACGGGTGGATGAGGAGGATACTTACCCCTGAGAGCCTT-T  221
+
+Query  1335  GGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGA  1394
+             |||||||||||||    |||| ||||||||||||||||  || | | ||||||| | |||
+Sbjct  220   GGGCCAGTCGACC----CCCT-TTGAATAAACTGGGTTACTAAATACCCTTCCG-TACGA  167
+
+Query  1395  TACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCT  1454
+             |||| | ||  |||||| ||   ||||| || ||||| || ||||||  | || || | |
+Sbjct  166   TACACTTCG-AAATAGCATC---CGCTGAAGCGAGTCAACCGTCTCCTAAGACTGGCGTT  111
+
+Query  1455  CGCT  1458
+             | ||
+Sbjct  110   CCCT  107
+
+
+> lcl|abc_3 some title words
+Length=2500
+
+ Score = 22.9 bits (24),  Expect = 3.4
+ Identities = 12/12 (100%), Gaps = 0/12 (0%)
+ Strand=Plus/Minus
+
+Query  287  TGCACACCATAT  298
+            ||||||||||||
+Sbjct  476  TGCACACCATAT  465
+
+
+
+Lambda      K        H
+   0.635    0.408    0.914 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 27372336
+
+
+Query= nq2 nucleotide query 2
+
+Length=1706
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+                                                                      289     1e-80
+contig1 synthetic contig 1                                            241     5e-66
+gi|1005|gb|XY00005.2| a genbank looking defline that is rather lo...  168     9e-44
+contig4 synthetic contig 4                                            150     7e-39
+contig0 synthetic contig 0                                            22.0    8.2  
+contig6 synthetic contig 6                                            21.1    8.2  
+
+
+> 
+Length=3000
+
+ Score = 289 bits (320),  Expect = 1e-80
+ Identities = 253/305 (83%), Gaps = 10/305 (3%)
+ Strand=Plus/Minus
+
+Query  1361  CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCC  1419
+             |||||||| ||| |||||||||||||||||||||| |||||| |||||||| || |||||
+Sbjct  678   CGTGTAAGGCGGCGCACGTATAGTCGCCCGCCTTTACGGGTGGATGAGGAATACATACCC  619
+
+Query  1420  TGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCC  1479
+              || ||| ||||||| |||||||||||||||||||| | ||||||||||||| ||||| |
+Sbjct  618   CGGTGAGCCTTCTGGTCCAGTCGACCACCCTTTTGAATGAACTGGGTTTCTA-CAGACTC  560
+
+Query  1480  TTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAAT  1539
+             ||||| |  |||||| | |  || |  ||||||  |||| || ||||||||||| |||||
+Sbjct  559   TTCCGTTTGATACACGTGG--TCCATAGCGTCCGCTGAATGGAGTCTACCGTCTCCTAAT  502
+
+Query  1540  ACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGT-CTACTAGTTGCACG  1598
+             |||||| | ||||  ||||| | | ||||||||||||| ||| ||  ||| || || |||
+Sbjct  501   ACTGGCGTCGCCTTGGCAATACACTGCCAGTTCGCACACGTTTGTGTTACCAG-TGGACG  443
+
+Query  1599  CTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTA  1658
+             ||||||||||||||||  | ||| |||||||||||| || ||| | |||||||||||| |
+Sbjct  442   CTTTGTCACCCCATAG--TTGTC-AGCGTATGTTTGGCA-AAAAGCGCAAACGCGCGTCA  387
+
+Query  1659  ATATC  1663
+             |||||
+Sbjct  386   ATATC  382
+
+
+ Score = 263 bits (291),  Expect = 1e-72
+ Identities = 250/307 (81%), Gaps = 12/307 (4%)
+ Strand=Plus/Minus
+
+Query  1361  CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCC  1419
+             |||||||| ||| ||||| || ||||||||||||| |||||| |||||||| |   ||||
+Sbjct  979   CGTGTAAGTCGGCGCACGGAT-GTCGCCCGCCTTTACGGGTGGATGAGGAATAATGACCC  921
+
+Query  1420  TG-GAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACC  1478
+                ||||| ||||| |||||||||||||||||||||| |||||||| ||||| | |||||
+Sbjct  920   CATGAGAGCCTTCTAGGCCAGTCGACCACCCTTTTGAATAAACTGGTTTTCT-TTAGACC  862
+
+Query  1479  CTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAA  1538
+             |||||| || || |||| ||  | ||  |||| |||  ||||| ||||||||||| ||||
+Sbjct  861   CTTCCGTTCGATTCACTCCG--TgaaTAGCGT-CCGCTAAGGGAGTCTACCGTCTCCTAA  805
+
+Query  1539  TACTGGC--ATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCA  1596
+             || ||||   || |||  ||||| ||| ||||||| ||||| ||| || | |||| || |
+Sbjct  804   TAATGGCGTTTTCCCTTGGCAATACGCTGCCAGTTAGCACACGTTTGTTTTCTAG-TGGA  746
+
+Query  1597  CGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGT  1656
+             |||||||||||||||||| || |||||||||||||||| | || |  |||||||||| ||
+Sbjct  745   CGCTTTGTCACCCCATAG-AT-GTCTAGCGTATGTTTGGCGGACAACTGCAAACGCGAGT  688
+
+Query  1657  TAATATC  1663
+             |||||||
+Sbjct  687   TAATATC  681
+
+
+ Score = 167 bits (184),  Expect = 9e-44
+ Identities = 163/206 (79%), Gaps = 7/206 (3%)
+ Strand=Plus/Minus
+
+Query  1361  CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGT---ATGAGGAAGACGTA  1416
+             |||||||| ||| |||||||||||||||||||||| ||  |||   |||| ||| || ||
+Sbjct  302   CGTGTAAGTCGGCGCACGTATAGTCGCCCGCCTTTACGTTTGTTGGATGAAGAATACTTA  243
+
+Query  1417  CCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGA  1476
+             |||  ||||| ||| |||||||||||||||||||||| |   ||||||||||||| ||||
+Sbjct  242   CCCCTGAGAGCCTTTTGGGCCAGTCGACCACCCTTTTAAACTAACTGGGTTTCTA-CAGA  184
+
+Query  1477  CCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACT  1536
+             |||||||| || || |||| |  || ||   || ||  |||||||  |||||||||| ||
+Sbjct  183   CCCTTCCGTTCGATTCACTAC--ATTAATACCGACCGCTGAAGGGATTCTACCGTCTCCT  126
+
+Query  1537  AATACTGGCATTGCCTCTGCAATCCG  1562
+             ||||||||  || ||   ||||| ||
+Sbjct  125   AATACTGGTGTTCCCGTGGCAATACG  100
+
+
+> contig1 synthetic contig 1
+Length=3000
+
+ Score = 241 bits (266),  Expect = 5e-66
+ Identities = 229/287 (80%), Gaps = 7/287 (2%)
+ Strand=Plus/Minus
+
+Query  1378  TATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCC  1437
+             |||||| |||| ||||| | |||| |||||||| || |||||  ||||| ||||||||||
+Sbjct  963   TATAGTGGCCCACCTTTACAGGTGGATGAGGAAAACTTACCCCTGAGAGCCTTCTGGGCC  904
+
+Query  1438  AGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTC  1497
+             ||||||| |||||  || |  ||||||||||| | |||||||||||| || |||| ||||
+Sbjct  903   AGTCGACTACCCTCATG-TATAACTGGGTTTCCA-CAGACCCTTCCGTTCGATACGCTTC  846
+
+Query  1498  GAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCA  1557
+             |  ||||  ||||||  ||||||| || |||| |||  |||||||||  || |||  |||
+Sbjct  845   G--TCAATAGCGTCCGCTGAAGGGAGTTTACCTTCTCATAATACTGGTGTTCCCTTGGCA  788
+
+Query  1558  ATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTAT  1617
+             || ||| |||||||||||||  ||||| || ||| || |||||| ||||||||||||  |
+Sbjct  787   ATACGCTGCcagttcgcacACATTGGTTTATTAG-TGGACGCTTGGTCACCCCATAG--T  731
+
+Query  1618  AGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCG  1664
+              |||  ||| || |||| ||||||  ||||||||| || ||||||||
+Sbjct  730   TGTCGCGCGAATTTTTGGCAGAAAGCTGCAAACGCACGGTAATATCG  684
+
+
+ Score = 21.1 bits (22),  Expect = 8.2
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Plus
+
+Query  744   CTAAAAGGAAA  754
+             |||||||||||
+Sbjct  1440  CTAAAAGGAAA  1450
+
+
+> gi|1005|gb|XY00005.2| a genbank looking defline that is rather 
+long and goes on and on and on
+Length=3000
+
+ Score = 168 bits (185),  Expect = 9e-44
+ Identities = 163/205 (80%), Gaps = 5/205 (2%)
+ Strand=Plus/Minus
+
+Query  1361  CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCC  1419
+             |||||||| ||  ||||||||||||| |||||||| |||||| |||||||  || ||| |
+Sbjct  302   CGTGTAAGTCGTAGCACGTATAGTCGGCCGCCTTTACGGGTGCATGAGGATTACTTACTC  243
+
+Query  1420  TGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCC  1479
+               |||||  |||||||| | ||||||||||| ||||  ||||| || ||||| ||| |||
+Sbjct  242   CTGAGAGCATTCTGGGCGACTCGACCACCCTATTGAACAAACTCGGCTTCTA-CAGTCCC  184
+
+Query  1480  TTCCGGTCCATACACTTCGAATCAARTGCGTCCCG-TGAAGGGTGTCTACCGTCTACTAA  1538
+             ||| | || ||||||||||  ||||  ||||| || ||||||| ||||  ||||| ||||
+Sbjct  183   TTCAGTTCGATACACTTCG--TCAATAGCGTCTCGCTGAAGGGAGTCTGGCGTCTCCTAA  126
+
+Query  1539  TACTGGCATTGCCTCTGCAATCCGC  1563
+             ||||||| || |||   |||| |||
+Sbjct  125   TACTGGCGTTCCCTTGTCAATACGC  101
+
+
+ Score = 21.1 bits (22),  Expect = 8.2
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Plus
+
+Query  525  TGGATGATTTT  535
+            |||||||||||
+Sbjct  360  TGGATGATTTT  370
+
+
+> contig4 synthetic contig 4
+Length=3000
+
+ Score = 150 bits (166),  Expect = 7e-39
+ Identities = 153/193 (79%), Gaps = 10/193 (5%)
+ Strand=Plus/Minus
+
+Query  1363  TGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGA--AGACGTACCC  1419
+             |||||| || || |||||||| ||||||||||| |||||| |||||||  | || |||||
+Sbjct  292   TGTAAGTCGTGGAACGTATAGGCGCCCGCCTTTACGGGTGGATGAGGAGGATACTTACCC  233
+
+Query  1420  TGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCC  1479
+               ||||| ||| |||||||||||||  ||| ||||| ||||||||||| |||  | ||||
+Sbjct  232   CTGAGAGCCTT-TGGGCCAGTCGAC--CCCCTTTGAATAAACTGGGTTACTA-AATACCC  177
+
+Query  1480  TTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAAT  1539
+             |||||  | |||||||||||   ||  || |||  ||||| | ||| ||||||| |||| 
+Sbjct  176   TTCCGTACGATACACTTCGA---AATAGCATCCGCTGAAGCGAGTCAACCGTCTCCTAAG  120
+
+Query  1540  ACTGGCATTGCCT  1552
+             |||||| || |||
+Sbjct  119   ACTGGCGTTCCCT  107
+
+
+> contig0 synthetic contig 0
+Length=3000
+
+ Score = 22.0 bits (23),  Expect = 8.2
+ Identities = 13/14 (93%), Gaps = 0/14 (0%)
+ Strand=Plus/Plus
+
+Query  795  ACGCGGGTGTTGTG  808
+            || |||||||||||
+Sbjct  283  ACACGGGTGTTGTG  296
+
+
+> contig6 synthetic contig 6
+Length=2601
+
+ Score = 21.1 bits (22),  Expect = 8.2
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Plus
+
+Query  756  GAACGATAACG  766
+            |||||||||||
+Sbjct  549  GAACGATAACG  559
+
+
+
+Lambda      K        H
+   0.635    0.408    0.914 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 18676032
+
+
+Query= nq3 nucleotide query 3
+
+Length=984
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig4 synthetic contig 4                                            35.6    2e-04
+lcl|abc_3 some title words                                            22.9    1.3  
+contig1 synthetic contig 1                                            21.1    4.7  
+contig0 synthetic contig 0                                            21.1    4.7  
+
+
+> contig4 synthetic contig 4
+Length=3000
+
+ Score = 35.6 bits (38),  Expect = 2e-04
+ Identities = 28/33 (85%), Gaps = 2/33 (6%)
+ Strand=Plus/Minus
+
+Query  919   CCTGGGAGTTTTT--ATAATCCAACCACCCTGA  949
+             |||||||||||||  ||||||||||  || |||
+Sbjct  1137  CCTGGGAGTTTTTGGATAATCCAACAGCCGTGA  1105
+
+
+> lcl|abc_3 some title words
+Length=2500
+
+ Score = 22.9 bits (24),  Expect = 1.3
+ Identities = 12/12 (100%), Gaps = 0/12 (0%)
+ Strand=Plus/Minus
+
+Query  860  CTTGTTTTACTC  871
+            ||||||||||||
+Sbjct  421  CTTGTTTTACTC  410
+
+
+> contig1 synthetic contig 1
+Length=3000
+
+ Score = 21.1 bits (22),  Expect = 4.7
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Minus
+
+Query  311  GTCCGCCGCGG  321
+            |||||||||||
+Sbjct  547  GTCCGCCGCGG  537
+
+
+> contig0 synthetic contig 0
+Length=3000
+
+ Score = 21.1 bits (22),  Expect = 4.7
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Plus
+
+Query  700  CGTTCCGCCCT  710
+            |||||||||||
+Sbjct  422  CGTTCCGCCCT  432
+
+
+ Score = 21.1 bits (22),  Expect = 4.7
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Minus
+
+Query  91   GGATTAAGCGC  101
+            |||||||||||
+Sbjct  812  GGATTAAGCGC  802
+
+
+
+Lambda      K        H
+   0.634    0.408    0.912 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 10706624
+
+
+Query= nq4 nucleotide query 4
+
+Length=2132
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig6 synthetic contig 6                                            26.5    0.24 
+lcl|abc_3 some title words                                            25.6    0.84 
+gi|1005|gb|XY00005.2| a genbank looking defline that is rather lo...  22.9    2.9  
+
+
+> contig6 synthetic contig 6
+Length=2601
+
+ Score = 26.5 bits (28),  Expect = 0.24
+ Identities = 14/14 (100%), Gaps = 0/14 (0%)
+ Strand=Plus/Plus
+
+Query  53   ATATCGATTTCAGG  66
+            ||||||||||||||
+Sbjct  533  ATATCGATTTCAGG  546
+
+
+> lcl|abc_3 some title words
+Length=2500
+
+ Score = 25.6 bits (27),  Expect = 0.84
+ Identities = 15/16 (94%), Gaps = 0/16 (0%)
+ Strand=Plus/Minus
+
+Query  968  CATTTGAAGCTGTTTG  983
+            ||||||||||| ||||
+Sbjct  611  CATTTGAAGCTATTTG  596
+
+
+> gi|1005|gb|XY00005.2| a genbank looking defline that is rather 
+long and goes on and on and on
+Length=3000
+
+ Score = 22.9 bits (24),  Expect = 2.9
+ Identities = 12/12 (100%), Gaps = 0/12 (0%)
+ Strand=Plus/Plus
+
+Query  548   ATACTCGCATTC  559
+             ||||||||||||
+Sbjct  1432  ATACTCGCATTC  1443
+
+
+
+Lambda      K        H
+   0.634    0.408    0.913 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 23389296
+
+
+Query= nq5 nucleotide query 5
+
+Length=1294
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+                                                                      24.7    0.51 
+contig1 synthetic contig 1                                            24.7    0.51 
+gi|1005|gb|XY00005.2| a genbank looking defline that is rather lo...  21.1    6.2  
+lcl|abc_3 some title words                                            21.1    6.2  
+
+
+> 
+Length=3000
+
+ Score = 24.7 bits (26),  Expect = 0.51
+ Identities = 13/13 (100%), Gaps = 0/13 (0%)
+ Strand=Plus/Minus
+
+Query  283  TAGCGTCCGCTAA  295
+            |||||||||||||
+Sbjct  837  TAGCGTCCGCTAA  825
+
+
+ Score = 23.8 bits (25),  Expect = 1.8
+ Identities = 14/15 (93%), Gaps = 0/15 (0%)
+ Strand=Plus/Minus
+
+Query  283  TAGCGTCCGCTAAAT  297
+            ||||||||||| |||
+Sbjct  536  TAGCGTCCGCTGAAT  522
+
+
+> contig1 synthetic contig 1
+Length=3000
+
+ Score = 24.7 bits (26),  Expect = 0.51
+ Identities = 13/13 (100%), Gaps = 0/13 (0%)
+ Strand=Plus/Plus
+
+Query  249   TCAATCTCGACGC  261
+             |||||||||||||
+Sbjct  1398  TCAATCTCGACGC  1410
+
+
+ Score = 22.0 bits (23),  Expect = 6.2
+ Identities = 13/14 (93%), Gaps = 0/14 (0%)
+ Strand=Plus/Minus
+
+Query  283  TAGCGTCCGCTAAA  296
+            ||||||||||| ||
+Sbjct  840  TAGCGTCCGCTGAA  827
+
+
+> gi|1005|gb|XY00005.2| a genbank looking defline that is rather 
+long and goes on and on and on
+Length=3000
+
+ Score = 21.1 bits (22),  Expect = 6.2
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Minus
+
+Query  1086  TAACAAGTAGG  1096
+             |||||||||||
+Sbjct  1005  TAACAAGTAGG  995
+
+
+> lcl|abc_3 some title words
+Length=2500
+
+ Score = 21.1 bits (22),  Expect = 6.2
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Plus
+
+Query  650  ACGAAGTTATT  660
+            |||||||||||
+Sbjct  725  ACGAAGTTATT  735
+
+
+
+Lambda      K        H
+   0.634    0.408    0.912 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 14138944
+
+
+Query= nq6 nucleotide query 6
+
+Length=629
+
+
+***** No hits found *****
+
+
+
+Lambda      K        H
+   0.634    0.408    0.912 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 6792040
+
+
+Query= nq7 nucleotide query 7
+
+Length=666
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+gi|1005|gb|XY00005.2| a genbank looking defline that is rather lo...  22.0    3.1  
+
+
+> gi|1005|gb|XY00005.2| a genbank looking defline that is rather 
+long and goes on and on and on
+Length=3000
+
+ Score = 22.0 bits (23),  Expect = 3.1
+ Identities = 13/14 (93%), Gaps = 0/14 (0%)
+ Strand=Plus/Plus
+
+Query  104  CAGGAGTAAGTGAT  117
+            ||||||||||| ||
+Sbjct  240  CAGGAGTAAGTAAT  253
+
+
+ Score = 21.1 bits (22),  Expect = 3.1
+ Identities = 11/11 (100%), Gaps = 0/11 (0%)
+ Strand=Plus/Minus
+
+Query  414   CTTTACCAGTT  424
+             |||||||||||
+Sbjct  1293  CTTTACCAGTT  1283
+
+
+
+Lambda      K        H
+   0.634    0.408    0.912 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 7185728
+
+
+  Database: User specified sequence set (Input: subj_n.fa).
+    Posted date:  (date)
+  Number of letters in database: 11,208
+  Number of sequences in database:  8
+
+
+
+Matrix: blastn matrix 2 -3
+Gap Penalties: Existence: 5, Extension: 2

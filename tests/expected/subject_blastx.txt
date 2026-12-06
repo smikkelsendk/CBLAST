@@ -1,0 +1,734 @@
+BLASTX 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+
+Database: User specified sequence set (Input: subj_p.fa).
+           24 sequences; 11,198 total letters
+
+
+
+Query= cq0 coding query 0
+
+Length=1791
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam13_m5 protein family 13 member 5                                   585     0.0   
+fam13_m3 protein family 13 member 3                                   320     5e-105
+rnd310 random protein 310                                             21.9    1.4   
+unnamed protein product                                               21.9    1.4   
+rnd316 random protein 316                                             20.8    3.6   
+fam37_m2 protein family 37 member 2                                   19.6    7.0   
+fam28_m4 protein family 28 member 4                                   19.2    8.2   
+rnd94 random protein 94                                               19.6    8.6   
+
+
+> fam13_m5 protein family 13 member 5
+Length=586
+
+ Score = 585 bits (1509),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 327/588 (56%), Positives = 395/588 (67%), Gaps = 8/588 (1%)
+ Frame = +1
+
+Query  28    LSENMEVDIPGCGFRLLDSGYGHSKPDWIWAHLLEYMDMSPDQRRVASYATKGKSTNPPK  207
+              SEN++ +IPGC   L D  YG  KPDWI A L+EY+ +SP+ RR  SYA K KSTNPP 
+Sbjct  6     FSENLDSEIPGCDISLDDLYYGDPKPDWIRASLIEYIVLSPENRRAGSYAAKLKSTNPPL  65
+
+Query  208   EFGSLLtttgttPNYTIRSPIVAECNGSQTHVQTGQPVYNEFFDINYCWVSSIQ*HVTAT  387
+             E  SL +TTGTTP Y+I +P+V + NGSQ HV   + VYN F  INYCW+S+IQ H+T +
+Sbjct  66    EVHSLRSTTGTTPEYSIGTPMVYQSNGSQAHVNRTKTVYNAFEQINYCWLSTIQRHITYS  125
+
+Query  388   I*ATPGLTKGTTSLHD*HERFRYFWKETAGDK*TLIWGDKGLPRTAVAASELFTEGLWIL  567
+             I  T GLTK TT L +  E+FRYFW E AGDK  ++W D GLPRTA A   LF E LW  
+Sbjct  126   IWITLGLTKKTTFLKEEDEKFRYFWNENAGDKLVMVWADSGLPRTAGADYALFRERLWCH  185
+
+Query  568   VLKVSNYHGYANPRFNTIHTEQEAIRTQEICFKSTQEDLSQKNNGIASSHYDSRCSFSQL  747
+             VLKVS+  GYANP + TI +EQ+AI +Q +  K TQEDL QKNNG   SH D   +FSQ+
+Sbjct  186   VLKVSSKKGYANPTYQTILSEQKAIVSQRVGIKGTQEDLVQKNNG---SHDDPLTTFSQM  242
+
+Query  748   HEKKGLTLCGRLPFLGEIDTGLLKVELKANHRVACAAKGGTTVSRDISERDSIGYDGGGD  927
+             +EKKG T CGRL +LGE+ TGLL VEL+A HR ACA KGG  VSRD+SERDS G+D GGD
+Sbjct  243   YEKKGPTQCGRLAylgemctgllGVELEAQHRQACAPKGGKAVsrdmserdsgGWDVGGD  302
+
+Query  928   AGTSSIKGGVSPGYLEGFNQ*V-SNVLKAVHADIRLPVAGTLCCNRTDNKVCEVSKRFMG  1104
+                  IKG V+   LEGF+Q V S++LKA+HADIRL VA TL CNRT N VC+  KR+  
+Sbjct  303   ----QIKGAVTHDDLEGFSQEVESDLLKALHADIRLHVAATLLCNRTTNSVCDFLKRWDM  358
+
+Query  1105  RIDADNPKITDTKPKKPNNLNHQDYASETGGAKPANKYIAWTPTGADIDVDCVQAIIYCL  1284
+              +D D PKI  T   KPN + H D+ASE    K A K I +T  G  +D D V A +Y L
+Sbjct  359   DVDPdepkikttcrgkpnkvthpdwasepaaikqamktigftligggmdddlviaklysl  418
+
+Query  1285  KA*FFTTVSVDLSSSTELKSIITRR*CIIKQTIAGMGFAAELFRRAPLVKDAPLLHSAL*  1464
+             KA F T VS  LSSS  L S+ITRR C     IA +G+AA+LF RAP V +A L +SAL 
+Sbjct  419   kakfitpvstplssskllmsmitrrvcfphnkiaalgwaadlflraprvyeaqlUnsale  478
+
+Query  1465  DAVINSSASKAKVMIIAKPEYVVYHTIAGTFEPLGLIDADKQGENGKSQQYVVFFDLLVE  1644
+             +AVI+ S SK +V++IA  E VV H   G   P GL+D  ++ E GK Q YVV F LLV+
+Sbjct  479   eavisrsgskvqvvviatvepvvghcadglavptglldlqeeaekgklqnyvvvfkllvq  538
+
+Query  1645  VDSGAAIKVAAFRLRGRELIRSDELKNTLASGIDSTFWSPSDEKLDDC  1788
+             VD  AAI+ AAFR+R    IRSDE+KNT   G DS F +PSDE LD+C
+Sbjct  539   vdwtaaiegaafrmRVLNEIRSDEMKNTFCCG*DSIFGTPSDE*LDEC  586
+
+
+> fam13_m3 protein family 13 member 3
+Length=584
+
+ Score = 320 bits (821),  Expect = 5e-105, Method: Compositional matrix adjust.
+ Identities = 205/576 (36%), Positives = 314/576 (55%), Gaps = 10/576 (2%)
+ Frame = +1
+
+Query  58    GCGFRLLDSGYGHSKPDWIWAHLLEYMDMSPDQRRVASYATKGKSTNPPKEFGSLLtttg  237
+             G G  L+DS Y  + P +++A L+E+M +SP+ RR+ASY    K + PP    S+ + TG
+Sbjct  16    GQGITLVDSYYADTYPFYLYACLIEFMVLSPecrRLASYGGITKCSVPPINMSSVRSQTG  75
+
+Query  238   ttPNYTIRSPIVAECNGSQTHVQTGQPVYNEFFDINYCWVSSIQ*HVTATI*ATPGLTKG  417
+             T+ + T+ SPIV   +GSQ+HVQ    +Y  F  +N CW+S IQ  V+ATI      T  
+Sbjct  76    TSGDITMGSPIVWIYDGSQSHVQRTSTIYXAFDGLNKCWLSPIQRSVSATIWKKDHSTPK  135
+
+Query  418   TTSLHD*HERFRYFWKETAGDK*TLIWGDKGLPRTAVAASELFTEGLWILVLKVSNYHGY  597
+             +T L +  E +   W +T G+K   +  D  +  T      ++ E L  LV+ +S+ H Y
+Sbjct  136   STWLKEQDEHYHCGWDQTGGNKlvgveadtam-HTCGGGYTIWRERLRCLVMHISHRHAY  194
+
+Query  598   ANPRFNTIHTEQEAIRTQEICFKSTQEDLSQKNNGIASSHYDSRCSFSQLHEKKGLTLCG  777
+                 +N++  EQ+  RTQ I  K++QEDL Q N G      +   ++  ++ K   T+ G
+Sbjct  195   PEQNYNSMVWEQKDTRTQRIGIKASQEDLYQDNYGFrD---EMLTTWGNMYNKHAPTVGG  251
+
+Query  778   RLPFLGEIDTGLLKVELKANHRVACAAKGGTTVSRDISERDSIGYDGGGDAGTSSIKGGV  957
+             RL FLGE+DTG++K+ +    RV CA   G T +RDI+ R+S    G  + G   IKGGV
+Sbjct  252   RLHFLGEVDTGMMKINIPKQERVGCAQCCGKTFTRDITVRNS----GSWEIGVEYIKGGV  307
+
+Query  958   SPGYLEGFNQ*V-SNVLKAVHADIRLPVAGTLCCNRTDNKVCEVSKRFMGRIDADNPKIT  1134
+             +P  +EG +Q + S +L AV ADI   +  +L CN TD  V     RF   +D +N K+ 
+Sbjct  308   TPNNVEGLSQELCSELLHAVKADIDWSLWASLRCNPTDESVERELDRFDMPVDPENLKLK  367
+
+Query  1135  DTKPKKPNNLNHQDYASETGGAKPANKYIAWTPTGADIDVDCVQAIIYCLKA*FFTTVSV  1314
+               +  K +  +H+D  S   G KP  + I +    AD+D D V+A++Y +K  F + VS 
+Sbjct  368   SWRRPKYDRPSHRDMWSNPMGGKPGLRSIGFCLIMADMDDDWVEavlysvkgkfispvst  427
+
+Query  1315  DLSSSTELKSIITRR*CIIKQTIAGMGFAAELFRRAPLVKDAPLLHSAL*DAVINSSASK  1494
+             + SS+ E  S+++ R CI K  +A + F AE F + P +  A L++S + D  I  S S+
+Sbjct  428   ersstkepmslvswrycikkykvaALDFGAEOFMKKPRMVIAGLVNSEMEDCPIMYSGSR  487
+
+Query  1495  AKVMIIAKPEYVVYHTIAGTFEPLGLIDADKQGENGKSQQYVVFFDLLVEVDSGAAIKVA  1674
+              ++++I     V++        P  ++DAD   E+G+ Q YV+   L+V V  GAAI  A
+Sbjct  488   PQMVMIGSMTCVIFKFGNAHDPPTAVVDADLTAEHGRIQDYVILEKLIVGVQRGAAIPGA  547
+
+Query  1675  AFRLRGRELIRSDELKNTLASGIDSTFWSPSDEKLD  1782
+              F+L+    I S E+ ++   GI+S F + SDE  D
+Sbjct  548   PFKLKQMNEIWSQEI-DSFQCGINSRFQTKSDEPAD  582
+
+
+> rnd310 random protein 310
+Length=481
+
+ Score = 21.9 bits (45),  Expect = 1.4, Method: Compositional matrix adjust.
+ Identities = 10/22 (45%), Positives = 12/22 (55%), Gaps = 2/22 (9%)
+ Frame = -3
+
+Query  895  VLKYPWTRSCLLW--PRMLPDG  836
+             LKYP     L++  PR  PDG
+Sbjct  211  TLKYPSAHQILMFEFPRQQPDG  232
+
+
+> unnamed protein product
+Length=787
+
+ Score = 21.9 bits (45),  Expect = 1.4, Method: Compositional matrix adjust.
+ Identities = 6/19 (32%), Positives = 11/19 (58%), Gaps = 0/19 (0%)
+ Frame = -2
+
+Query  695  FFWDKSSCVLLKHISCVRM  639
+            +F+D+ +   L H+S   M
+Sbjct  634  YFYDRPTTGFLTHVSLTEM  652
+
+
+> rnd316 random protein 316
+Length=777
+
+ Score = 20.8 bits (42),  Expect = 3.6, Method: Compositional matrix adjust.
+ Identities = 5/9 (56%), Positives = 9/9 (100%), Gaps = 0/9 (0%)
+ Frame = -3
+
+Query  1486  HYYLSPRPI  1460
+             HYY++P+P+
+Sbjct  250   HYYMTPKPL  258
+
+
+> fam37_m2 protein family 37 member 2
+Length=449
+
+ Score = 19.6 bits (39),  Expect = 7.0, Method: Compositional matrix adjust.
+ Identities = 6/19 (32%), Positives = 13/19 (68%), Gaps = 2/19 (11%)
+ Frame = -2
+
+Query  1574  ISPNGSKVPAIVWYTTYSG  1518
+             + P+G K  +++W  +Y+G
+Sbjct  194   VHPHGEKEDSMLW--SYTG  210
+
+
+> fam28_m4 protein family 28 member 4
+Length=216
+
+ Score = 19.2 bits (38),  Expect = 8.2, Method: Compositional matrix adjust.
+ Identities = 15/64 (23%), Positives = 24/64 (38%), Gaps = 5/64 (8%)
+ Frame = +1
+
+Query  559  WILVLKVSNYHGYANPRFNTIHTEQEAIRTQEICFKSTQEDLSQKNNGIASSHYDSRCSF  738
+            W+L ++  NY G +    N      E    +   F  T E +  KN     + YD +   
+Sbjct  132  WLLGMRFINYQGVST--CNGWARRLEGENMKATIFPRTGETVKNKN---GKNAYDMQSMS  186
+
+Query  739  SQLH  750
+              +H
+Sbjct  187  GYIH  190
+
+
+> rnd94 random protein 94
+Length=490
+
+ Score = 19.6 bits (39),  Expect = 8.6, Method: Compositional matrix adjust.
+ Identities = 11/29 (38%), Positives = 15/29 (52%), Gaps = 7/29 (24%)
+ Frame = -1
+
+Query  882  PGHGRASFGR-AC------YPMVSFQFDL  817
+            P H +  +GR +C      YP+  F FDL
+Sbjct  205  PSHSQGGYGRYSCDLELDGYPIGWFAFDL  233
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.134    0.401    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 5308200
+
+
+Query= cq1 coding query 1
+
+Length=1811
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+rnd310 random protein 310                                             22.7    0.98 
+rnd312 random protein 312                                             21.2    2.7  
+fam13_m3 protein family 13 member 3                                   20.8    3.1  
+unnamed protein product                                               20.0    5.8  
+
+
+> rnd310 random protein 310
+Length=481
+
+ Score = 22.7 bits (47),  Expect = 0.98, Method: Compositional matrix adjust.
+ Identities = 9/22 (41%), Positives = 14/22 (64%), Gaps = 0/22 (0%)
+ Frame = -1
+
+Query  1175  LMEYRVNGVREEWLPHPISGES  1110
+             ++E +  G +  WL HPISG +
+Sbjct  15    ILEDKDMGFQHWWLGHPISGAA  36
+
+
+ Score = 20.8 bits (42),  Expect = 3.7, Method: Compositional matrix adjust.
+ Identities = 18/55 (33%), Positives = 19/55 (35%), Gaps = 10/55 (18%)
+ Frame = -3
+
+Query  588  FVHCKCTHPIGTHGATRKPPESVETCN*VARAYGCTAGLVLGSHCCADSPLVYPN  424
+            F H    HPI        PP S       ARA  C     LG     +S LV  N
+Sbjct  23   FQHWWLGHPISGAAGYYYPPSS------HARADSC----ALGIKALLESALVEQN  67
+
+
+> rnd312 random protein 312
+Length=793
+
+ Score = 21.2 bits (43),  Expect = 2.7, Method: Compositional matrix adjust.
+ Identities = 10/39 (26%), Positives = 17/39 (44%), Gaps = 0/39 (0%)
+ Frame = -1
+
+Query  869  QDCGEETPDGMTYCSCDYAGEKDPVTTSKFPANILNLYM  753
+            Q C     D  T CS ++   +     +K   N++ L+M
+Sbjct  205  QGCNATVGDLAtECSSEHQNTRFRTRANKHNPNLVPLFM  243
+
+
+> fam13_m3 protein family 13 member 3
+Length=584
+
+ Score = 20.8 bits (42),  Expect = 3.1, Method: Compositional matrix adjust.
+ Identities = 7/13 (54%), Positives = 8/13 (62%), Gaps = 0/13 (0%)
+ Frame = +1
+
+Query  1567  HCAWDGAGINLLL  1605
+             HC WD  G N L+
+Sbjct  147   HCGWDQTGGNKlv  159
+
+
+> unnamed protein product
+Length=787
+
+ Score = 20.0 bits (40),  Expect = 5.8, Method: Compositional matrix adjust.
+ Identities = 11/43 (26%), Positives = 22/43 (51%), Gaps = 4/43 (9%)
+ Frame = -1
+
+Query  761  LYMVEIAKWYYDWRQMGPTSGIGCAKWQHMHTPSLPDIQEDEG  633
+            L  V + +   D R++ P  G+G + W +     +PD+++  G
+Sbjct  644  LTHVSLTEMKPDAREVYP-QGVGGSAWNY---GKIPDLRQGAG  682
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.134    0.401    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 5367180
+
+
+Query= cq2 coding query 2
+
+Length=1453
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+rnd316 random protein 316                                             21.2    2.0  
+lcl|abc_3 some title words                                            20.4    2.9  
+fam13_m5 protein family 13 member 5                                   20.4    3.6  
+unnamed protein product                                               20.4    3.8  
+rnd301 random protein 301                                             19.6    5.5  
+rnd396 random protein 396                                             19.6    6.3  
+fam59_m2 protein family 59 member 2                                   19.6    6.6  
+rnd170 random protein 170                                             18.9    9.2  
+
+
+> rnd316 random protein 316
+Length=777
+
+ Score = 21.2 bits (43),  Expect = 2.0, Method: Compositional matrix adjust.
+ Identities = 11/20 (55%), Positives = 15/20 (75%), Gaps = 2/20 (10%)
+ Frame = +1
+
+Query  220  IVYS*HPTCALNTSVVSVTA  279
+            IVYS   T ++NT V+S+TA
+Sbjct  338  IVYS--KTASMNTCVLSITA  355
+
+
+> lcl|abc_3 some title words
+Length=341
+
+ Score = 20.4 bits (41),  Expect = 2.9, Method: Compositional matrix adjust.
+ Identities = 11/26 (42%), Positives = 15/26 (58%), Gaps = 2/26 (8%)
+ Frame = +3
+
+Query  642  PEGKNTVESYLYIHCQSNSIGQLPRK  719
+            P+G  T +SYLY H  S +   LP +
+Sbjct  269  pqg--TQDSYLYAHDMSVAGtdLPHR  292
+
+
+> fam13_m5 protein family 13 member 5
+Length=586
+
+ Score = 20.4 bits (41),  Expect = 3.6, Method: Compositional matrix adjust.
+ Identities = 15/56 (27%), Positives = 25/56 (45%), Gaps = 5/56 (9%)
+ Frame = +3
+
+Query  357  IGCRRLSITSKVGT-----QTRYGRHQSRVIDKAPHLGTQGTVPPSSHGNGSGPLT  509
+            + C  L ++SK G      QT     ++ V  +    GTQ  +   ++G+   PLT
+Sbjct  182  LWCHVLKVSSKKGYANPTYQTILSEQKAIVSQRVGIKGTQEDLVQKNNGSHDDPLT  237
+
+
+ Score = 19.2 bits (38),  Expect = 9.3, Method: Compositional matrix adjust.
+ Identities = 5/13 (38%), Positives = 10/13 (77%), Gaps = 0/13 (0%)
+ Frame = +3
+
+Query  615  AIVEYLPLQPEGK  653
+            +++EY+ L PE +
+Sbjct  37   SLIEYIVLSPENR  49
+
+
+> unnamed protein product
+Length=787
+
+ Score = 20.4 bits (41),  Expect = 3.8, Method: Compositional matrix adjust.
+ Identities = 7/18 (39%), Positives = 12/18 (67%), Gaps = 0/18 (0%)
+ Frame = +2
+
+Query  347  AFIYRMSSFIYHFKSWHS  400
+            A+IY M + +Y F+S  +
+Sbjct  40   AYIYGMVTALYKFESQET  57
+
+
+> rnd301 random protein 301
+Length=333
+
+ Score = 19.6 bits (39),  Expect = 5.5, Method: Compositional matrix adjust.
+ Identities = 9/22 (41%), Positives = 11/22 (50%), Gaps = 0/22 (0%)
+ Frame = -2
+
+Query  798  IMHLRPPKPSGRCIVEERNISE  733
+            + HLRP    G  +   RNI E
+Sbjct  80   VFHLRPMWRGGHYVQAVRNIRE  101
+
+
+> rnd396 random protein 396
+Length=486
+
+ Score = 19.6 bits (39),  Expect = 6.3, Method: Compositional matrix adjust.
+ Identities = 12/30 (40%), Positives = 15/30 (50%), Gaps = 1/30 (3%)
+ Frame = +1
+
+Query  13   WGASRVDVCQTLSTRKVQ-PSHRGTVSMRG  99
+            WG S VDV   L    V   +H+G VS+  
+Sbjct  203  WGMSPVDVRSNLGQMVVAYVTHQGQVSVEA  232
+
+
+> fam59_m2 protein family 59 member 2
+Length=496
+
+ Score = 19.6 bits (39),  Expect = 6.6, Method: Compositional matrix adjust.
+ Identities = 6/20 (30%), Positives = 10/20 (50%), Gaps = 0/20 (0%)
+ Frame = -1
+
+Query  172  MPRLSINCAYVRYFFCVWIY  113
+            +PR   N  Y++    +W Y
+Sbjct  79   LPRGGENFNYLQNIALIWFY  98
+
+
+> rnd170 random protein 170
+Length=461
+
+ Score = 18.9 bits (37),  Expect = 9.2, Method: Compositional matrix adjust.
+ Identities = 7/14 (50%), Positives = 10/14 (71%), Gaps = 0/14 (0%)
+ Frame = +2
+
+Query  542  VGYVDEPSMLLRGS  583
+            +GY+  PS LLR +
+Sbjct  93   LGYIARPSRLLRNA  106
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.134    0.401    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 4237662
+
+
+Query= cq3 coding query 3
+
+Length=734
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam59_m2 protein family 59 member 2                                   21.6    0.66 
+rnd276 random protein 276                                             20.0    2.0  
+rnd396 random protein 396                                             19.6    2.4  
+rnd135 random protein 135                                             19.6    2.7  
+rnd310 random protein 310                                             19.6    2.7  
+
+
+> fam59_m2 protein family 59 member 2
+Length=496
+
+ Score = 21.6 bits (44),  Expect = 0.66, Method: Compositional matrix adjust.
+ Identities = 10/35 (29%), Positives = 20/35 (57%), Gaps = 1/35 (3%)
+ Frame = +3
+
+Query  81   ILGYDSKHRTLTKKTFEL-KAPDSVIYYESILEIY  182
+            +LGY ++ R +    FEL +  ++  Y ++I  I+
+Sbjct  62   VLGYQARFRGMQGIQFELPRGGENFNYLQNIALIW  96
+
+
+ Score = 18.5 bits (36),  Expect = 6.7, Method: Compositional matrix adjust.
+ Identities = 5/12 (42%), Positives = 11/12 (92%), Gaps = 0/12 (0%)
+ Frame = -1
+
+Query  269  LRTFRIGYELLQ  234
+            ++TFR+G+E+ +
+Sbjct  290  VQTFRVGHEItk  301
+
+
+> rnd276 random protein 276
+Length=517
+
+ Score = 20.0 bits (40),  Expect = 2.0, Method: Compositional matrix adjust.
+ Identities = 11/40 (28%), Positives = 21/40 (53%), Gaps = 6/40 (15%)
+ Frame = -1
+
+Query  401  IFLYVVSDTFAPNR----YVAVDLPILIQ--VTGGNGGFL  300
+            I+ ++    F P +    + AV++P+  +  VTG   GF+
+Sbjct  64   IYDHIRFSEFVPEKVTVEHNAVEVPVFEKTSVTGQKSGFM  103
+
+
+> rnd396 random protein 396
+Length=486
+
+ Score = 19.6 bits (39),  Expect = 2.4, Method: Compositional matrix adjust.
+ Identities = 7/15 (47%), Positives = 10/15 (67%), Gaps = 0/15 (0%)
+ Frame = -2
+
+Query  550  IWSVNPLITPIRPSF  506
+            + + NPLIT +R  F
+Sbjct  311  VHTANPLITDLRSLF  325
+
+
+> rnd135 random protein 135
+Length=701
+
+ Score = 19.6 bits (39),  Expect = 2.7, Method: Compositional matrix adjust.
+ Identities = 7/20 (35%), Positives = 12/20 (60%), Gaps = 0/20 (0%)
+ Frame = -3
+
+Query  177  FQVCSRSRSRCLALLAQRFF  118
+             +VC++  + C  L A+RF 
+Sbjct  375  LRVCNKLTTLCFYLAAERFI  394
+
+
+ Score = 18.1 bits (35),  Expect = 8.5, Method: Compositional matrix adjust.
+ Identities = 7/13 (54%), Positives = 9/13 (69%), Gaps = 0/13 (0%)
+ Frame = +2
+
+Query  581  SVERTGFFKKISP  619
+            S +RTG   KI+P
+Sbjct  3    SRQRTGMSDKIAP  15
+
+
+> rnd310 random protein 310
+Length=481
+
+ Score = 19.6 bits (39),  Expect = 2.7, Method: Compositional matrix adjust.
+ Identities = 7/22 (32%), Positives = 12/22 (55%), Gaps = 0/22 (0%)
+ Frame = -1
+
+Query  482  PFLRLIGCHLRQGMLGTENADI  417
+            PF+     H+ +G  G  +AD+
+Sbjct  277  PFVANASPHISRGFYGFFDADV  298
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.134    0.401    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 1939612
+
+
+Query= cq4 coding query 4
+
+Length=876
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+rnd94 random protein 94                                               23.5    0.24 
+fam13_m3 protein family 13 member 3                                   20.0    2.9  
+rnd170 random protein 170                                             19.2    4.0  
+rnd181 random protein 181                                             18.9    6.5  
+rnd65 random protein 65                                               18.1    9.5  
+
+
+> rnd94 random protein 94
+Length=490
+
+ Score = 23.5 bits (49),  Expect = 0.24, Method: Compositional matrix adjust.
+ Identities = 14/37 (38%), Positives = 18/37 (49%), Gaps = 4/37 (11%)
+ Frame = -1
+
+Query  540  GFFV----ISDPCSKMIDKALLIPDILCGLTTRGLVN  442
+            GFFV    +S     + DK LL P+I C +    L N
+Sbjct  399  GFFVATCKVSSAMRTVDDKNLLFPEIQCQVGQNLLAN  435
+
+
+> fam13_m3 protein family 13 member 3
+Length=584
+
+ Score = 20.0 bits (40),  Expect = 2.9, Method: Compositional matrix adjust.
+ Identities = 8/23 (35%), Positives = 12/23 (52%), Gaps = 0/23 (0%)
+ Frame = -2
+
+Query  221  LNSPTSQAGNRSRGNAGWPIIWL  153
+            ++S  SQ G       G PI+W+
+Sbjct  67   MSSVRSQTGTSGDITMGSPIVWI  89
+
+
+> rnd170 random protein 170
+Length=461
+
+ Score = 19.2 bits (38),  Expect = 4.0, Method: Compositional matrix adjust.
+ Identities = 10/43 (23%), Positives = 20/43 (47%), Gaps = 0/43 (0%)
+ Frame = -1
+
+Query  270  HKGYGSIRWVLVTRKIVEFAHEPSRESVPGKCRLANYMAHLYN  142
+            H+G  +I  ++ + K VEF    + E +  K    ++  + Y 
+Sbjct  330  HEGVTTIEDIIKSVKAVEFPTRITTEDLIKKLNQLSFWTNGYQ  372
+
+
+> rnd181 random protein 181
+Length=633
+
+ Score = 18.9 bits (37),  Expect = 6.5, Method: Compositional matrix adjust.
+ Identities = 8/21 (38%), Positives = 12/21 (57%), Gaps = 0/21 (0%)
+ Frame = +2
+
+Query  410  TYSTRWLGIFALTSPRVVSPQ  472
+            T  T  + IFA+ + R+  PQ
+Sbjct  489  TSKTMAVDIFAIXAVRIKGPQ  509
+
+
+> rnd65 random protein 65
+Length=292
+
+ Score = 18.1 bits (35),  Expect = 9.5, Method: Compositional matrix adjust.
+ Identities = 11/38 (29%), Positives = 18/38 (47%), Gaps = 1/38 (3%)
+ Frame = +1
+
+Query  55   GGCIKTSRHLSFLNIRPAQDPGYERAKQVIVKMSHIIG  168
+            GG IK   HL+ +++ P +    ER       +  +IG
+Sbjct  224  GGAIKRCLHLN-IDVPPFKPSSLERYTDEPAGIVDLIG  260
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.134    0.401    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 2403734
+
+
+Query= cq5 coding query 5
+
+Length=930
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+rnd118 random protein 118                                             21.6    0.85 
+fam37_m2 protein family 37 member 2                                   19.6    3.8  
+unnamed protein product                                               19.2    4.4  
+gi|1005|gb|XY00005.2| a genbank looking defline that is rather lo...  19.2    4.6  
+fam13_m3 protein family 13 member 3                                   18.5    7.6  
+rnd94 random protein 94                                               18.5    8.1  
+rnd396 random protein 396                                             18.5    8.8  
+
+
+> rnd118 random protein 118
+Length=678
+
+ Score = 21.6 bits (44),  Expect = 0.85, Method: Compositional matrix adjust.
+ Identities = 13/57 (23%), Positives = 26/57 (46%), Gaps = 2/57 (4%)
+ Frame = +1
+
+Query  142  SDLVFGTKNMGILIYIKLLDRMDPLITDGTKTIWSGAILINFGIGHVGLRTFEEPKG  312
+            +D VF +++  +  +    + +  ++ DG + I       +  +GH  LRTF   K 
+Sbjct  552  TDTVFESEDPPVDCWADARETL--VVVDGPEDIGKAEATPSTVVGHGALRTFNSCKS  606
+
+
+> fam37_m2 protein family 37 member 2
+Length=449
+
+ Score = 19.6 bits (39),  Expect = 3.8, Method: Compositional matrix adjust.
+ Identities = 8/22 (36%), Positives = 12/22 (55%), Gaps = 0/22 (0%)
+ Frame = +3
+
+Query  165  EYGDFNLHKALGPHGSPHNRRY  230
+            EYG   +  A GP  S  +R++
+Sbjct  289  EYGQRKIQNAAGPRISQFDRKH  310
+
+
+> unnamed protein product
+Length=787
+
+ Score = 19.2 bits (38),  Expect = 4.4, Method: Compositional matrix adjust.
+ Identities = 11/46 (24%), Positives = 20/46 (43%), Gaps = 0/46 (0%)
+ Frame = +1
+
+Query  763  DAALRLAGLTPIKHGIPPFRMYKVRQQSHILMSYVQSASLLQILPE  900
+            D  LR A  T + H  PP  +Y        +   +++   + ++PE
+Sbjct  576  DVKLRCALETMMVHTSPPMVLYTREAGVPYMKVQLKTIQAVTLVPE  621
+
+
+> gi|1005|gb|XY00005.2| a genbank looking defline that is rather 
+long and goes on and on and on
+Length=351
+
+ Score = 19.2 bits (38),  Expect = 4.6, Method: Compositional matrix adjust.
+ Identities = 12/34 (35%), Positives = 15/34 (44%), Gaps = 1/34 (3%)
+ Frame = -1
+
+Query  405  RFGDIGYFPHPCLREEIKLGVSTKDPLLDVVTFR  304
+            +F    Y PH   R  +KL V  + P   V  FR
+Sbjct  209  KFRQNAYAPHTLKRARVKLKVPCR-PDRSVEVFR  241
+
+
+> fam13_m3 protein family 13 member 3
+Length=584
+
+ Score = 18.5 bits (36),  Expect = 7.6, Method: Compositional matrix adjust.
+ Identities = 8/34 (24%), Positives = 12/34 (35%), Gaps = 0/34 (0%)
+ Frame = +2
+
+Query  284  DYALLRSLKVTTSRSGSFVETPNLISSRRHGWGK  385
+            DY +L  L V   R  +    P  +      W +
+Sbjct  527  DYVILEKLIVGVQRGAAIPGAPFKLKQMNEIWSQ  560
+
+
+> rnd94 random protein 94
+Length=490
+
+ Score = 18.5 bits (36),  Expect = 8.1, Method: Compositional matrix adjust.
+ Identities = 8/21 (38%), Positives = 12/21 (57%), Gaps = 0/21 (0%)
+ Frame = +1
+
+Query  646  IKQMALRKVELSRPGKLFVEI  708
+            IK MA+     + P K+ VE+
+Sbjct  255  IKLMAIMAANNTVPAKVTVEV  275
+
+
+> rnd396 random protein 396
+Length=486
+
+ Score = 18.5 bits (36),  Expect = 8.8, Method: Compositional matrix adjust.
+ Identities = 12/44 (27%), Positives = 16/44 (36%), Gaps = 0/44 (0%)
+ Frame = +3
+
+Query  150  GLRNQEYGDFNLHKALGPHGSPHNRRYKDNLVGGNSHKFRNRAC  281
+            G   Q Y   N HK    + +  +  Y  N+   N   F   AC
+Sbjct  425  GYAAQLYEGLNKHKHNTLYQAAVSALYNGNITRANDMDFNENAC  468
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.134    0.401    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 2567100
+
+
+  Database: User specified sequence set (Input: subj_p.fa).
+    Posted date:  (date)
+  Number of letters in database: 11,198
+  Number of sequences in database:  24
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 12
+Window for multiple hits: 40

@@ -1,0 +1,405 @@
+{
+"BlastOutput2": [
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_1",
+          "query_title": "lead space title",
+          "query_len": 242,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|130",
+                  "accession": "130",
+                  "title": "fam33_m7 protein family 33 member 7"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.975,
+                  "score": 759,
+                  "evalue": 1.64926e-104,
+                  "identity": 155,
+                  "positive": 187,
+                  "query_from": 1,
+                  "query_to": 242,
+                  "hit_from": 1,
+                  "hit_to": 235,
+                  "align_len": 242,
+                  "gaps": 7,
+                  "qseq": "DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE",
+                  "hseq": "DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE",
+                  "midline": "DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 65,
+            "eff_space": 17680353,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_2",
+          "query_title": "lead tab",
+          "query_len": 242,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|130",
+                  "accession": "130",
+                  "title": "fam33_m7 protein family 33 member 7"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.975,
+                  "score": 759,
+                  "evalue": 1.64926e-104,
+                  "identity": 155,
+                  "positive": 187,
+                  "query_from": 1,
+                  "query_to": 242,
+                  "hit_from": 1,
+                  "hit_to": 235,
+                  "align_len": 242,
+                  "gaps": 7,
+                  "qseq": "DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE",
+                  "hseq": "DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE",
+                  "midline": "DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 65,
+            "eff_space": 17680353,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_3",
+          "query_title": "tab inside",
+          "query_len": 242,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|130",
+                  "accession": "130",
+                  "title": "fam33_m7 protein family 33 member 7"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.975,
+                  "score": 759,
+                  "evalue": 1.64926e-104,
+                  "identity": 155,
+                  "positive": 187,
+                  "query_from": 1,
+                  "query_to": 242,
+                  "hit_from": 1,
+                  "hit_to": 235,
+                  "align_len": 242,
+                  "gaps": 7,
+                  "qseq": "DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE",
+                  "hseq": "DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE",
+                  "midline": "DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 65,
+            "eff_space": 17680353,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4",
+          "query_title": "ctl x",
+          "query_len": 242,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|130",
+                  "accession": "130",
+                  "title": "fam33_m7 protein family 33 member 7"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.975,
+                  "score": 759,
+                  "evalue": 1.64926e-104,
+                  "identity": 155,
+                  "positive": 187,
+                  "query_from": 1,
+                  "query_to": 242,
+                  "hit_from": 1,
+                  "hit_to": 235,
+                  "align_len": 242,
+                  "gaps": 7,
+                  "qseq": "DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE",
+                  "hseq": "DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE",
+                  "midline": "DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 65,
+            "eff_space": 17680353,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_5",
+          "query_title": "two",
+          "query_len": 242,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|130",
+                  "accession": "130",
+                  "title": "fam33_m7 protein family 33 member 7"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.975,
+                  "score": 759,
+                  "evalue": 1.64926e-104,
+                  "identity": 155,
+                  "positive": 187,
+                  "query_from": 1,
+                  "query_to": 242,
+                  "hit_from": 1,
+                  "hit_to": 235,
+                  "align_len": 242,
+                  "gaps": 7,
+                  "qseq": "DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE",
+                  "hseq": "DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE",
+                  "midline": "DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 65,
+            "eff_space": 17680353,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_6",
+          "query_title": "unnamed protein product",
+          "query_len": 242,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|130",
+                  "accession": "130",
+                  "title": "fam33_m7 protein family 33 member 7"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.975,
+                  "score": 759,
+                  "evalue": 1.64926e-104,
+                  "identity": 155,
+                  "positive": 187,
+                  "query_from": 1,
+                  "query_to": 242,
+                  "hit_from": 1,
+                  "hit_to": 235,
+                  "align_len": 242,
+                  "gaps": 7,
+                  "qseq": "DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE",
+                  "hseq": "DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE",
+                  "midline": "DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 65,
+            "eff_space": 17680353,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+]
+}

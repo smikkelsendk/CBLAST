@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  # build and compare with the expected outputs (tests/expected, made by
+  # NCBI BLAST+ 2.17.0) on every platform
+  unix:
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Linux x64 (gcc), os: ubuntu-latest, cc: gcc }
+          - { name: Linux x64 (clang), os: ubuntu-latest, cc: clang }
+          - { name: Linux ARM64 (gcc), os: ubuntu-24.04-arm, cc: gcc }
+          - { name: macOS ARM64 (clang), os: macos-latest, cc: clang }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build
+        run: make -j4 CC=${{ matrix.cc }}
+      - run: ./cblast -version
+      - name: Test
+        run: make check
+
+  windows:
+    name: Windows x64 (MinGW-w64 gcc)
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          install: make diffutils mingw-w64-ucrt-x86_64-gcc
+      - name: Build
+        run: make -j4 CC=gcc
+      - name: Check that cblast.exe needs only Windows' own DLLs
+        run: |
+          objdump -p cblast.exe | grep 'DLL Name' | tee dlls.txt
+          ! grep -iv -e 'KERNEL32' -e 'api-ms-win-' -e 'ucrtbase' -e 'ADVAPI32' -e 'msvcrt' dlls.txt
+      - run: ./cblast.exe -version
+      - name: Tool copies (blastn.exe, ...) select their tool, in any case
+        run: |
+          ./blastn.exe -version | grep '^blastn: '
+          ./BLASTP.EXE -version | grep '^blastp: '
+          ./makeblastdb.exe -version | grep '^makeblastdb: '
+      - name: Test
+        run: make check
+      - name: Test make install
+        run: |
+          make install PREFIX=$PWD/inst
+          ls inst/bin
+          inst/bin/tblastx.exe -version | grep '^tblastx: '
+
+  # compare with the official NCBI BLAST+ 2.17.0 binaries on generated data:
+  # all programs, tasks, options, output formats, threads, databases
+  compare-ncbi:
+    name: Compare with NCBI BLAST+ 2.17.0
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Download NCBI BLAST+ 2.17.0
+        run: |
+          base=https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.17.0
+          curl -fsSLO $base/ncbi-blast-2.17.0+-x64-linux.tar.gz
+          curl -fsSLO $base/ncbi-blast-2.17.0+-x64-linux.tar.gz.md5
+          md5sum -c ncbi-blast-2.17.0+-x64-linux.tar.gz.md5
+          tar xzf ncbi-blast-2.17.0+-x64-linux.tar.gz
+      - name: Build
+        run: make -j4
+      - name: Compare
+        run: make compare REF_BIN=$PWD/ncbi-blast-2.17.0+/bin

@@ -1,0 +1,855 @@
+TBLASTN 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+
+Database: test volumes
+           40 sequences; 236,746 total letters
+
+
+
+Query= pq0 query protein 0
+
+Length=590
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig34 synthetic contig 34                                          533     3e-173
+contig15 synthetic contig 15                                          525     2e-168
+contig19 synthetic contig 19                                          23.1    5.5   
+contig36 synthetic contig 36                                          22.7    6.1   
+contig13 synthetic contig 13                                          22.7    6.1   
+
+
+>contig34 synthetic contig 34
+Length=6150
+
+ Score = 533 bits (1374),  Expect = 3e-173, Method: Compositional matrix adjust.
+ Identities = 303/604 (50%), Positives = 398/604 (66%), Gaps = 24/604 (4%)
+ Frame = +1
+
+Query  1     GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLD  59
+             GK ASAEE  ATG +NA +  S+++M TY K MV +S+D E+LTE G+GR FS  + DLD
+Sbjct  3502  GKIASAEEDCATGINNANIRESDMFMNTYFKEMVPDSEDMELLTEWGQGRLFSMGIPDLD  3681
+
+Query  60    VFHKVSAVVPW-GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWD  118
+             VF K++ V+P  GGITR+C+SVQ  FAVL GVITA +S++FGD+TCV+ ID DPIES  D
+Sbjct  3682  VFRKLTGVIPTPGGITRICSSVQCVFAVLPGVITASVSNYFGDETCVQTIDDDPIESSTD  3861
+
+Query  119   VNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGA  178
+             + N+S  NG+M   EAK AGY AI R+ R LA+ +E+ LVF+ +EA+ SPN ED  +DG 
+Sbjct  3862  LFNFSPQNGTMITNEAKYAGYSAI-RVSRLLALLTEDQLVFITMEAFHSPNEEDCAEDGG  4038
+
+Query  179   SAPFGNIAKSFLESDPDTNGI-ATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMME  237
+             SAPF  I +S L SDP + G  A  A+H  +DAL  G   +++D++Y ST    R+  M 
+Sbjct  4039  SAPFAAINQSKLVSDPVSEGQGACPAEHQELDALKPGE--MLVDSRYHST----RTGGMV  4200
+
+Query  238   WKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQ  297
+             W  LKLDLKVAC I  L + I D LGT  + ++ETMFTS E+D +K  Q SEHLE   MQ
+Sbjct  4201  WPELKLDLKVACPIAKLQQYIIDALGTCCDATSETMFTSKETDKEKLPQASEHLEPKGMQ  4380
+
+Query  298   NASSLLKGHIGKIEQDQVGGKASEPNTQQTN--SFVLPTDTVARSRFPYWTDFR--SCTE  353
+                SL+  H GK++  Q+ GK SE     TN  SF LPTDT+A  +FPYW +FR  +C E
+Sbjct  4381  ERQSLIIMHGGKVKLSQMAGKGSENQFGATNTDSFRLPTDTMAHRKFPYWCNFRHVTCQE  4560
+
+Query  354   VSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAK---NMGVIDTFTEEP  410
+             VS +  LAKT   +  KATPGA+I+I KQLG +LI+ +  +KR +    M  +  F  EP
+Sbjct  4561  VSNLTALAKTATLVPSKATPGALILITKQLGAILILQNLTTKRTRLQPEMINMADFMIEP  4740
+
+Query  411   VASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKV  469
+             VA  A++ A++  YR+LDSA FFK   R  E I+ T D M+S+MA+  RDGAG+    KV
+Sbjct  4741  VAFNALVIAKVTPYRSLDSAAFFKGGARCIECISSTYDPMMSIMALGLRDGAGSYQLTKV  4920
+
+Query  470   RMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAET---QSALAKP  526
+              M    +EV+GL+ ++V SY E L V+C  TRS   FKRT R+EGD A+     SAL KP
+Sbjct  4921  WMNQTREEVEGLFNIDVRSYEEGLDVECQKTRSHPTFKRTARREGDHAQLTPEHSALRKP  5100
+
+Query  527   WYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKP  586
+             W F LR ++ A SG I+K+G+GV  S RFI+NLF PRI+ DP++T S  + G    T KP
+Sbjct  5101  WKFQLRMKDRAPSGCIRKWGMGVKGSGRFIENLFSPRIETDPKITVSDSWWGG---TGKP  5271
+
+Query  587   TQRA  590
+             +Q+A
+Sbjct  5272  SQQA  5283
+
+
+>contig15 synthetic contig 15
+Length=10580
+
+ Score = 525 bits (1352),  Expect = 2e-168, Method: Compositional matrix adjust.
+ Identities = 292/598 (49%), Positives = 384/598 (64%), Gaps = 17/598 (3%)
+ Frame = +1
+
+Query  1     GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLD  59
+             GK AS EE  ATG +NA +  S+++  +Y KIMV + DDS ILTE  + R FS  V D D
+Sbjct  652   GKAASNEEDCATGLNNANIRDSDMFHNSYWKIMVPDYDDSSILTEQKQIRLFSMAVPDFD  831
+
+Query  60    VFHKVSAVVPW-GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWD  118
+             VF K++A +P  GGITR+CTS +  F +L GVITA + + F D+ CV+ ID DPIES  D
+Sbjct  832   VFRKLTAKIPGPGGITRICTSPECVFYLLPGVITAMVGNLFADEPCVQSIDDDPIESSTD  1011
+
+Query  119   VNNYSTS---NGSMREEEAKNAG-YIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAG  174
+             V N+S     NG++  EEAK AG   + VR+ R LA+ +E+ LVF  +E+Y SPN  DA 
+Sbjct  1012  VFNFSAQTPQNGTIITEEAKEAGERWSAVRVSRLLALATEDQLVFYTMESYHSPNENDAQ  1191
+
+Query  175   QDGASAPFGNIAKSFLESDPDT-NGIATQADHPNVDALYSGYGCIILDTKYKSTLLVLRS  233
+             +D  SAPFG I++S +ES+P T  G AT A+HP + AL  G+  + LD++YKST    R+
+Sbjct  1192  EDWGSAPFGAISQSRMESNPSTEGGGATGAEHPELTALKPGFEMVSLDSRYKST----RT  1359
+
+Query  234   EMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQ  293
+               M W +LKLD+KV  YIG L   I D +GT I+ +TETMFTS E+DH    Q SEHLE 
+Sbjct  1360  GGMNWPVLKLDIKVQRYIGLLQCEILDAIGTAIDATTETMFTSKETDHDNMGQASEHLEP  1539
+
+Query  294   HVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRSCTE  353
+               MQ   SL+    GK+   Q+GGK SEP+T  T+SF LPTDT+A  + PYW++F+   E
+Sbjct  1540  KGMQERQSLIIASGGKVHLSQMGGKGSEPDTNWTDSFNLPTDTMAHRKRPYWSNFKKYQE  1719
+
+Query  354   VSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVAS  413
+             VS +  LAK+   +  K TPGA+I+I KQLG +LI+    +KR + M V+  FT E +A+
+Sbjct  1720  VSNLTRLAKSATLVPTKGTPGALILIPKQLGQILILRELTTKRPREMIVLADFTIETLAA  1899
+
+Query  414   VAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMC  472
+             + I  A++K +R+LDSA FFKA  R+ E I+ TGD MLS+M +  RDGAGT DQ KV+M 
+Sbjct  1900  IVI--AKIKPWRSLDSAAFFKAEGRVEEFISSTGDPMLSIMQLGNRDGAGTSDQTKVKMN  2073
+
+Query  473   DLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLR  532
+              L   VKGL+ ++  SYWE L   C  TRS   FKRT R+E D A  +SAL KPW F LR
+Sbjct  2074  QLRANVKGLFNLDKRSYWEGLDWQCFKTRSHPTFKRTARREPDNANLESALRKPWKFQLR  2253
+
+Query  533   CRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA  590
+               +   S  +Q + +GV  S RF++NLF PR+  DPR+T SQ F G      KP+Q A
+Sbjct  2254  WPDIGPSACLQFWAMGVMGSGRFMENLFSPRLTTDPRITVSQSFYG---FEGKPSQDA  2418
+
+
+>contig19 synthetic contig 19
+Length=7953
+
+ Score = 23.1 bits (48),  Expect = 5.5, Method: Compositional matrix adjust.
+ Identities = 9/20 (45%), Positives = 11/20 (55%), Gaps = 1/20 (5%)
+ Frame = -1
+
+Query  59    DVFHKVSAVVPWGGITR-LC  77
+             D  H      PWGG++R LC
+Sbjct  3762  DARHSAGRDPPWGGLSRGLC  3703
+
+
+>contig36 synthetic contig 36
+Length=8894
+
+ Score = 22.7 bits (47),  Expect = 6.1, Method: Compositional matrix adjust.
+ Identities = 13/43 (30%), Positives = 19/43 (44%), Gaps = 8/43 (19%)
+ Frame = +1
+
+Query  319   ASEPNTQQTNSFVLPTDTVARSRFPYWTDFRS--CTEVSEMGH  359
+             A+ P   + N      D   R   P W +FRS    ++S +GH
+Sbjct  6358  ANPPQRTECN------DCTQRVLIPRWRNFRSYGTVDISLLGH  6468
+
+
+>contig13 synthetic contig 13
+Length=7631
+
+ Score = 22.7 bits (47),  Expect = 6.1, Method: Compositional matrix adjust.
+ Identities = 10/30 (33%), Positives = 15/30 (50%), Gaps = 3/30 (10%)
+ Frame = +3
+
+Query  251   IGCLHEVIP---DGLGTFINGSTETMFTSW  277
+             +GCLHEV P   DG   +   +    + +W
+Sbjct  4287  LGCLHEVAPS*VDGNAPYCGVTLHRTWANW  4376
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.133    0.399    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 39482925
+
+
+Query= pq1 query protein 1
+
+Length=81
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig12 synthetic contig 12                                          22.7    0.27 
+contig23 synthetic contig 23                                          19.2    5.7  
+contig32 synthetic contig 32                                          18.9    6.0  
+contig29 synthetic contig 29                                          18.9    6.8  
+contig4 synthetic contig 4                                            18.9    6.9  
+
+
+>contig12 synthetic contig 12
+Length=7638
+
+ Score = 22.7 bits (47),  Expect = 0.27, Method: Composition-based stats.
+ Identities = 14/34 (41%), Positives = 18/34 (53%), Gaps = 1/34 (3%)
+ Frame = -2
+
+Query  24    NRPAQPLEVGLLVQRQMVNVM-DGSFEEIRTKSF  56
+             +RP     VGLL+   +VN M DG   EI+   F
+Sbjct  5615  HRPINNGRVGLLLFALLVNCMIDGFITEIKFSYF  5514
+
+
+>contig23 synthetic contig 23
+Length=6450
+
+ Score = 19.2 bits (38),  Expect = 5.7, Method: Composition-based stats.
+ Identities = 6/9 (67%), Positives = 8/9 (89%), Gaps = 0/9 (0%)
+ Frame = +2
+
+Query  50    EIRTKSFPL  58
+             ++RT SFPL
+Sbjct  5171  DVRTHSFPL  5197
+
+
+>contig32 synthetic contig 32
+Length=9171
+
+ Score = 18.9 bits (37),  Expect = 6.0, Method: Composition-based stats.
+ Identities = 7/18 (39%), Positives = 14/18 (78%), Gaps = 0/18 (0%)
+ Frame = +1
+
+Query  28   QPLEVGLLVQRQMVNVMD  45
+            Q LEV ++++  MVN+++
+Sbjct  196  QTLEVMIVLESLMVNLLE  249
+
+
+>contig29 synthetic contig 29
+Length=10627
+
+ Score = 18.9 bits (37),  Expect = 6.8, Method: Composition-based stats.
+ Identities = 7/13 (54%), Positives = 9/13 (69%), Gaps = 0/13 (0%)
+ Frame = -2
+
+Query  45    DGSFEEIRTKSFP  57
+             DGSF+E   +S P
+Sbjct  3828  DGSFDETCIRSAP  3790
+
+
+>contig4 synthetic contig 4
+Length=6059
+
+ Score = 18.9 bits (37),  Expect = 6.9, Method: Compositional matrix adjust.
+ Identities = 8/22 (36%), Positives = 13/22 (59%), Gaps = 0/22 (0%)
+ Frame = +2
+
+Query  45    DGSFEEIRTKSFPLQVEWPDKQ  66
+             +G  E   T + P  V+WP+K+
+Sbjct  3971  EGFSENSNTIASP*NVDWPNKR  4036
+
+
+
+Lambda      K        H        a         alpha
+   0.316    0.134    0.412    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 2306250
+
+
+Query= pq2 query protein 2
+
+Length=242
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig17 synthetic contig 17                                          196     1e-59
+contig6 synthetic contig 6                                            22.3    3.0  
+contig0 synthetic contig 0                                            21.2    6.5  
+
+
+>contig17 synthetic contig 17
+Length=6519
+
+ Score = 196 bits (498),  Expect = 1e-59, Method: Compositional matrix adjust.
+ Identities = 125/251 (50%), Positives = 166/251 (66%), Gaps = 14/251 (6%)
+ Frame = -1
+
+Query  1    DGWDTRARRIDAEKQDSKTQssggiafyaggifgEIAENMKSLFGDYDFAVNDPLNRGFI  60
+            +GW+TR   +D E QD+K+ S+GGIAF A G  G ++ N+KSLF D+       L RGFI
+Sbjct  741  NGWNTRGHVLDGEHQDTKSVSTGGIAFIAAGEPGNLSNNLKSLFRDF----YRELARGFI  574
+
+Query  61   TTTQEWL---EVLKTDYEYVYNYFNV--AKSA-LMWLARYRNAWDMRLGQDVKFAGEEEL  114
+             T+++ L   +V++TD EYV   FNV  +K+A +MWL R      M+ GQD  FAG E  
+Sbjct  573  PTSEDDLKRSQVVRTDVEYVIEPFNVFMSKAAEIMWLGRAFEGLMMKRGQDFHFAGGEAC  394
+
+Query  115  KFALHES---WHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATT  171
+            K+AL E+     LK+LA+ QF I+A QG+LQ TPWLR GL+A N T GS+TQ +  + T+
+Sbjct  393  KWALRETTRNGKLKELAFTQFQIDATQGVLQRTPWLRAGLRAMNWTNGSITQPTWGLGTS  214
+
+Query  172  KDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFF  231
+            +D +LA+V+ LRMNKE G+NQR G C +GHE+  K MTSL VR  VYS     VTWAS  
+Sbjct  213  RDAALAMVSNLRMNKEEGFNQRGGSCHSGHELMHKTMTSLHVRRCVYSTGEFAVTWAS-K  37
+
+Query  232  FTWRQEPSNSE  242
+            +T++QE SN E
+Sbjct  36   WTFKQEASNDE  4
+
+
+ Score = 23.1 bits (48),  Expect = 1.5, Method: Compositional matrix adjust.
+ Identities = 11/41 (27%), Positives = 15/41 (37%), Gaps = 0/41 (0%)
+ Frame = +2
+
+Query  40    MKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNY  80
+             +   FG  D  +  P+NR          EVL     Y Y +
+Sbjct  5111  IAGPFGGQDGRIV*PINRDCTAHPAVPAEVLSASLSYFYGF  5233
+
+
+>contig6 synthetic contig 6
+Length=2601
+
+ Score = 22.3 bits (46),  Expect = 3.0, Method: Compositional matrix adjust.
+ Identities = 8/36 (22%), Positives = 18/36 (50%), Gaps = 3/36 (8%)
+ Frame = -1
+
+Query  63    TQEWLEVLKTDYEYVYNYF---NVAKSALMWLARYR  95
+             T   +  +++   ++  Y    N+A +A +W A +R
+Sbjct  1605  TPRAVTAIRSGLRHLSTYLASLNIATAASLWAASHR  1498
+
+
+>contig0 synthetic contig 0
+Length=4269
+
+ Score = 21.2 bits (43),  Expect = 6.5, Method: Compositional matrix adjust.
+ Identities = 10/32 (31%), Positives = 18/32 (56%), Gaps = 4/32 (13%)
+ Frame = -2
+
+Query  134   IEAAQGILQNTPWLRVGLKADNGTKGSMTQHS  165
+             + +AQ +L+    L +   +  G +GSM QH+
+Sbjct  3572  VRSAQNVLR----LPLSSGSPPGRRGSMVQHT  3489
+
+
+
+Lambda      K        H        a         alpha
+   0.319    0.132    0.426    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 13591190
+
+
+Query= pq3 query protein 3
+
+Length=86
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig5 synthetic contig 5                                            20.8    1.7  
+contig34 synthetic contig 34                                          18.9    7.4  
+
+
+>contig5 synthetic contig 5
+Length=5296
+
+ Score = 20.8 bits (42),  Expect = 1.7, Method: Composition-based stats.
+ Identities = 11/30 (37%), Positives = 17/30 (57%), Gaps = 1/30 (3%)
+ Frame = +2
+
+Query  50    VKPGGVWMYEKYVMIHVVNVVSVLLPRLRA  79
+             V+P G W+ ++Y M ++ N      PRL A
+Sbjct  4619  VRPMGQWINDRYYM-NIYNTDYYGSPRLTA  4705
+
+
+>contig34 synthetic contig 34
+Length=6150
+
+ Score = 18.9 bits (37),  Expect = 7.4, Method: Composition-based stats.
+ Identities = 8/25 (32%), Positives = 14/25 (56%), Gaps = 0/25 (0%)
+ Frame = +2
+
+Query  33    ATSECNMDGTRWLAMISVKPGGVWM  57
+             AT E   DGT + +++  +  G W+
+Sbjct  2597  ATVEIRKDGTTYESLLIREHEGGWL  2671
+
+
+
+Lambda      K        H        a         alpha
+   0.321    0.133    0.412    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 2612390
+
+
+Query= pq4 query protein 4
+
+Length=553
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig9 synthetic contig 9                                            25.4    0.90 
+contig17 synthetic contig 17                                          23.9    3.0  
+contig39 synthetic contig 39                                          23.1    4.8  
+contig24 synthetic contig 24                                          22.3    8.3  
+contig0 synthetic contig 0                                            22.3    8.8  
+
+
+>contig9 synthetic contig 9
+Length=3214
+
+ Score = 25.4 bits (54),  Expect = 0.90, Method: Compositional matrix adjust.
+ Identities = 12/45 (27%), Positives = 22/45 (49%), Gaps = 0/45 (0%)
+ Frame = +2
+
+Query  82    RPIDALHNANNSTEYSPDEWFFWQESMIARLLTAEVPPEFICEYH  126
+             +PI+ + +  NS   S   + FW+   ++R   + V    I E+H
+Sbjct  2417  KPIERVRSFRNSRLLSGCLYGFWRIGFLSRFDLSRVINTCIIEFH  2551
+
+
+>contig17 synthetic contig 17
+Length=6519
+
+ Score = 23.9 bits (50),  Expect = 3.0, Method: Compositional matrix adjust.
+ Identities = 7/17 (41%), Positives = 11/17 (65%), Gaps = 0/17 (0%)
+ Frame = +2
+
+Query  326   AIQQTCTLHPGTQFAGI  342
+              + Q C+ HPG + +GI
+Sbjct  2969  VLLQMCSFHPGYRLSGI  3019
+
+
+>contig39 synthetic contig 39
+Length=3429
+
+ Score = 23.1 bits (48),  Expect = 4.8, Method: Compositional matrix adjust.
+ Identities = 16/53 (30%), Positives = 26/53 (49%), Gaps = 5/53 (9%)
+ Frame = -1
+
+Query  146  KLTRHWG----IFNLLQLYKGGCTAAGKPAEQGLFFEWMHMKQESRFEVDSTD  194
+            K    WG     F+ L+L    CT A +   QG+FF  + + +++   + STD
+Sbjct  315  KCCNGWGTVRSFFDPLEL*VFVCTLAPRMLIQGIFFS-VSILEDTLIHI*STD  160
+
+
+>contig24 synthetic contig 24
+Length=3591
+
+ Score = 22.3 bits (46),  Expect = 8.3, Method: Compositional matrix adjust.
+ Identities = 9/21 (43%), Positives = 13/21 (62%), Gaps = 0/21 (0%)
+ Frame = +2
+
+Query  111   RLLTAEVPPEFICEYHTAPGL  131
+             R L+A + P+F C Y T  G+
+Sbjct  2999  RSLSALLVPQFTCYYGTCHGI  3061
+
+
+>contig0 synthetic contig 0
+Length=4269
+
+ Score = 22.3 bits (46),  Expect = 8.8, Method: Compositional matrix adjust.
+ Identities = 12/28 (43%), Positives = 15/28 (54%), Gaps = 2/28 (7%)
+ Frame = -1
+
+Query  106   ESMIARLLTAEVPPEFICEYHTAPGLTG  133
+             +S   RL  A+ PP   CE    PG+TG
+Sbjct  3681  DSYTPRL--AKPPPLHTCECGRCPGVTG  3604
+
+
+
+Lambda      K        H        a         alpha
+   0.321    0.134    0.422    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 36668150
+
+
+Query= pq5 query protein 5
+
+Length=445
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig39 synthetic contig 39                                          737     0.0  
+contig34 synthetic contig 34                                          685     0.0  
+contig38 synthetic contig 38                                          681     0.0  
+contig19 synthetic contig 19                                          23.9    1.9  
+contig36 synthetic contig 36                                          23.1    4.1  
+contig2 synthetic contig 2                                            22.3    5.9  
+contig13 synthetic contig 13                                          21.9    7.9  
+
+
+>contig39 synthetic contig 39
+Length=3429
+
+ Score = 737 bits (1902),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 361/448 (81%), Positives = 397/448 (89%), Gaps = 5/448 (1%)
+ Frame = +1
+
+Query  1     PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSC  60
+             PLHM SE+C+QDQQSYSGNDFARNVALEPPQKKKDDA  NDIVCHVP GNL  EDKKNSC
+Sbjct  697   PLHMESEVCFQDQQSYSGNDFARNVALEPPQKKKDDATINDIVCHVPCGNLKWEDKKNSC  876
+
+Query  61    GVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNL  120
+              VMQF QKHY AIDE+ SPS+EPAT L +RVVVKEAQ+S+ ENVKAG LQE+M VLQ NL
+Sbjct  877   AVMQFGQKHYKAIDEFGSPSNEPATTLSLRVVVKEAQISDGENVKAGGLQERMDVLQYNL  1056
+
+Query  121   IAIYSTIVIGPEGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFY  180
+             IAIYST VIGP+ K++PL E +LN EGPDFSHTLDKSFLHTN+V+DMVIENDQQAKHL+Y
+Sbjct  1057  IAIYSTQVIGPDAKSTPLSE-RLN-EGPDFSHTLDKSFLHTNNVTDMVIENDQQAKHLYY  1230
+
+Query  181   VEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQ  240
+             V+V+PNHLCKA+ M PRGQ +DFMVMTYSG KN+TI ISAF TGRD DKYILPFRSG LQ
+Sbjct  1231  VDVLPNHLCKAICMFPRGQMDDFMVMTYSGGKNFTIGISAFGTGRDYDKYILPFRSGELQ  1410
+
+Query  241   KRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAG  300
+             KRK TNLRLC EA+DFLNVARATSIGQ REQLPVNL+  NESYVTPADIEFGNKKVQEAG
+Sbjct  1411  KRKPTNLRLCSEALDFLNVARATSIGQNREQLPVNLRDSNESYVTPADIEFGNKKVQEAG  1590
+
+Query  301   GPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQC  360
+             GPRI+QFDR AYALETPGRGAAPTQ+NRQLEQ N A SFAA+LQLGV T++AKLFLGEQC
+Sbjct  1591  GPRIYQFDRMAYALETPGRGAAPTQRNRQLEQNNPAASFAALLQLGVNTQKAKLFLGEQC  1770
+
+Query  361   IGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGD---LIEKFNVFNANVEPMEYLEQSA  417
+             IGS+G VSEE +EAHAG NEGPVQLIVYILEAFG    L++K N+F+A VEP+EY+E SA
+Sbjct  1771  IGSFGFVSEEQREAHAGSNEGPVQLIVYILEAFGPLLILLQKMNLFSAAVEPIEYMEASA  1950
+
+Query  418   CQQNLAWSRGLKSELQNSKESLQRVFAY  445
+             CQQNLAWSRGLKS LQN+KESLQR FAY
+Sbjct  1951  CQQNLAWSRGLKSILQNNKESLQRCFAY  2034
+
+
+>contig34 synthetic contig 34
+Length=6150
+
+ Score = 685 bits (1768),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 349/448 (78%), Positives = 380/448 (85%), Gaps = 5/448 (1%)
+ Frame = +1
+
+Query  1     PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSC  60
+             PL M SELCYQ+QQSYS N FARNVAL+PP KKKDDA  NDIVCHVP GNLGRE KK SC
+Sbjct  1     PLRMESELCYQEQQSYSANQFARNVALDPPNKKKDDATANDIVCHVPCGNLGREHKKYSC  180
+
+Query  61    GVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNL  120
+             G+MQFA KHYDAIDEYA+PS+EPATLLI++VVV EAQV N ENVKAG LQE+M VLQP+L
+Sbjct  181   GLMQFANKHYDAIDEYATPSEEPATLLILKVVVFEAQVQNGENVKAGGLQERMDVLQPDL  360
+
+Query  121   IAIYSTIVIGPEGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFY  180
+             IAIYSTIV+GPEGKASP+PES+LNFE PD SHTLDKSFL T++VSDMVIE DQ+AKHL Y
+Sbjct  361   IAIYSTIVLGPEGKASPIPESRLNFEPPD-SHTLDKSFLRTDNVSDMVIE-DQEAKHLCY  534
+
+Query  181   VEVIPNHLCKAVIMKPRGQQEDF--MVMTYSGNKN-YTILISAFSTGRDLDKYILPFRSG  237
+              EVIPNHLCKAV +KPRGQ EDF  MVMTYSGNK  +TI ISA+STGRDL+KYILP+R  
+Sbjct  535   EEVIPNHLCKAVRVKPRGQDEDFANMVMTYSGNKQGWTIAISAWSTGRDLEKYILPWRPA  714
+
+Query  238   TLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQ  297
+              LQ R  T+L LC  AVDFLNVARAT IGQ REQLPVNLKS NESYV PADIEFGN+K+ 
+Sbjct  715   ELQARMPTDLHLCSIAVDFLNVARATIIGQNREQLPVNLKSPNESYVYPADIEFGNRKMD  894
+
+Query  298   EAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLG  357
+             EAGGPRIFQF R A ALETPGRGAAPTQKNRQ +Q NKA S AA+LQLGV T+RAKLFLG
+Sbjct  895   EAGGPRIFQFRRRAKALETPGRGAAPTQKNRQPDQNNKAASSAALLQLGVNTQRAKLFLG  1074
+
+Query  358   EQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSA  417
+              QC  S+G  S ED+EAHAGENE PV LIV ILEAF DL EKF VF+AN+E  EYLE+SA
+Sbjct  1075  HQCNSSWGFQSLEDREAHAGENEAPVNLIVEILEAFADLQEKFQVFSANLECYEYLEESA  1254
+
+Query  418   CQQNLAWSRGLKSELQNSKESLQRVFAY  445
+             CQQ LAWSRGLKS LQN KESLQRVFAY
+Sbjct  1255  CQQELAWSRGLKSILQNEKESLQRVFAY  1338
+
+
+>contig38 synthetic contig 38
+Length=8334
+
+ Score = 681 bits (1756),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 340/449 (76%), Positives = 381/449 (85%), Gaps = 5/449 (1%)
+ Frame = +1
+
+Query  1     PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSC  60
+             P+HM SELCYQDQQSYSG DFA NVALEP QK+KDDA  NDIVCHV  G+LGRED+KNSC
+Sbjct  781   PVHMESELCYQDQQSYSGYDFAHNVALEPEQKRKDDASANDIVCHVDCGDLGREDRKNSC  960
+
+Query  61    GVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNL  120
+              VMQF QKHY+A+D +AS SDEPATL+I+RVVVKE  V N ENVKAG LQE+M +LQP+L
+Sbjct  961   TVMQFTQKHYNALDYFASTSDEPATLIILRVVVKEDNVDNGENVKAGGLQERMKMLQPDL  1140
+
+Query  121   IAIYSTIVIGP---EGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDM-VIENDQQAK  176
+              AIYS IVIGP   EGKAS + ES+L FEGPDFSHT+D+SF+HTN+VSDM VIEN+ QAK
+Sbjct  1141  NAIYSFIVIGPAAEEGKASRINESRLQFEGPDFSHTVDRSFIHTNNVSDMMVIENNPQAK  1320
+
+Query  177   HLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRS  236
+             HL+YVEVIP HL KAV MKPRGQ  DFMVMTYSGNKNYT+ ISA+STGRDLD++I PFRS
+Sbjct  1321  HLYYVEVIPGHLDKAVPMKPRGQYRDFMVMTYSGNKNYTLAISAWSTGRDLDRWIXPFRS  1500
+
+Query  237   GTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKV  296
+             G LQKRK T  R+C EA DFLNV RATSIG  REQLPVNLKS +ESYVTPA+I FGNKKV
+Sbjct  1501  GELQKRKPTETRMCSEAWDFLNVNRATSIGDNREQLPVNLKSPBESYVTPAEICFGNKKV  1680
+
+Query  297   QEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFL  356
+             QE GGP  FQFDRHAYALETPGRG APT+KNR LEQ NKA SFA +LQLG  T+RAK++L
+Sbjct  1681  QETGGPHXFQFDRHAYALETPGRGIAPTEKNRYLEQNNKAASFAPLLQLGYNTQRAKMWL  1860
+
+Query  357   GEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQS  416
+             G +CI  +  +SEE++EAHAGEN GPV LIVYIL AFGDL EK +VF+ANV+P+EYLEQS
+Sbjct  1861  GSECI-XFPFMSEEEREAHAGENGGPVILIVYILYAFGDLEEKQSVFSANVDPIEYLEQS  2037
+
+Query  417   ACQQNLAWSRGLKSELQNSKESLQRVFAY  445
+             ACQQNLAWSRGLKS LQN KESLQRVFAY
+Sbjct  2038  ACQQNLAWSRGLKSILQNDKESLQRVFAY  2124
+
+
+>contig19 synthetic contig 19
+Length=7953
+
+ Score = 23.9 bits (50),  Expect = 1.9, Method: Compositional matrix adjust.
+ Identities = 9/24 (38%), Positives = 13/24 (54%), Gaps = 0/24 (0%)
+ Frame = -3
+
+Query  266   GQGREQLPVNLKSCNESYVTPADI  289
+             G+GR    + L+ C  SY  P D+
+Sbjct  6985  GRGRALDAMGLEGCKMSYTQPTDL  6914
+
+
+>contig36 synthetic contig 36
+Length=8894
+
+ Score = 23.1 bits (48),  Expect = 4.1, Method: Compositional matrix adjust.
+ Identities = 16/49 (33%), Positives = 22/49 (45%), Gaps = 5/49 (10%)
+ Frame = +1
+
+Query  224   GRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQL  272
+             G  +++ +LP   G     K +N  L CE       AR TSI  G  Q+
+Sbjct  6757  GMGVNELVLPHSYG-----KKSNF*LNCEPGRATKTARGTSIEIGEVQV  6888
+
+
+>contig2 synthetic contig 2
+Length=5862
+
+ Score = 22.3 bits (46),  Expect = 5.9, Method: Compositional matrix adjust.
+ Identities = 13/41 (32%), Positives = 20/41 (49%), Gaps = 2/41 (5%)
+ Frame = -1
+
+Query  356   LGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDL  396
+             LGE   G Y  + + D+  H      P+Q +VYI   F ++
+Sbjct  2268  LGEH--GIYSSLRKADEVPHCEAMIAPLQPLVYIDYKFTEI  2152
+
+
+>contig13 synthetic contig 13
+Length=7631
+
+ Score = 21.9 bits (45),  Expect = 7.9, Method: Compositional matrix adjust.
+ Identities = 8/17 (47%), Positives = 11/17 (65%), Gaps = 0/17 (0%)
+ Frame = -1
+
+Query  302   PRIFQFDRHAYALETPG  318
+             PR++ + RH Y  ET G
+Sbjct  1769  PRLYGWMRHTYP*ETSG  1719
+
+
+
+Lambda      K        H        a         alpha
+   0.316    0.133    0.389    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 28634280
+
+
+Query= pq6 query protein 6
+
+Length=182
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig15 synthetic contig 15                                          285     2e-91
+contig34 synthetic contig 34                                          276     1e-88
+contig3 synthetic contig 3                                            22.3    1.9  
+contig24 synthetic contig 24                                          21.6    3.5  
+contig13 synthetic contig 13                                          21.2    5.0  
+contig7 synthetic contig 7                                            20.4    9.0  
+
+
+>contig15 synthetic contig 15
+Length=10580
+
+ Score = 285 bits (728),  Expect = 2e-91, Method: Compositional matrix adjust.
+ Identities = 146/187 (78%), Positives = 162/187 (87%), Gaps = 5/187 (3%)
+ Frame = +1
+
+Query  1     DPIESSTDVFNFS---PENGSIITNEAKEAG--FSAVRVSRLLANKTEDQLVFTTMESFH  55
+             DPIESSTDVFNFS   P+NG+IIT EAKEAG  +SAVRVSRLLA  TEDQLVF TMES+H
+Sbjct  988   DPIESSTDVFNFSAQTPQNGTIITEEAKEAGERWSAVRVSRLLALATEDQLVFYTMESYH  1167
+
+Query  56    SPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYK  115
+             SPN+NDA ED GSAPFGAISQS++ES+ STEG G T AEHPEL ALKPGFEM+SLDSRYK
+Sbjct  1168  SPNENDAQEDWGSAPFGAISQSRMESNPSTEGGGATGAEHPELTALKPGFEMVSLDSRYK  1347
+
+Query  116   STRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQAST  175
+             STRTGGMNWP+LKLD+KV  YIG LQ  ILDA+GT IDATT TMFTSKETDH+++GQAS 
+Sbjct  1348  STRTGGMNWPVLKLDIKVQRYIGLLQCEILDAIGTAIDATTETMFTSKETDHDNMGQASE  1527
+
+Query  176   HVEPKQM  182
+             H+EPK M
+Sbjct  1528  HLEPKGM  1548
+
+
+>contig34 synthetic contig 34
+Length=6150
+
+ Score = 276 bits (707),  Expect = 1e-88, Method: Compositional matrix adjust.
+ Identities = 139/182 (76%), Positives = 153/182 (84%), Gaps = 2/182 (1%)
+ Frame = +1
+
+Query  1     DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDN  60
+             DPIESSTD+FNFSP+NG++ITNEAK AG+SA+RVSRLLA  TEDQLVF TME+FHSPN+ 
+Sbjct  3838  DPIESSTDLFNFSPQNGTMITNEAKYAGYSAIRVSRLLALLTEDQLVFITMEAFHSPNEE  4017
+
+Query  61    DAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTG  120
+             D  EDGGSAPF AI+QSKL SD  +EGQG  PAEH ELDALKPG EML +DSRY STRTG
+Sbjct  4018  DCAEDGGSAPFAAINQSKLVSDPVSEGQGACPAEHQELDALKPG-EML-VDSRYHSTRTG  4191
+
+Query  121   GMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPK  180
+             GM WP LKLDLKVAC I  LQQYI+DALGTC DAT+ TMFTSKETD E L QAS H+EPK
+Sbjct  4192  GMVWPELKLDLKVACPIAKLQQYIIDALGTCCDATSETMFTSKETDKEKLPQASEHLEPK  4371
+
+Query  181   QM  182
+              M
+Sbjct  4372  GM  4377
+
+
+>contig3 synthetic contig 3
+Length=2500
+
+ Score = 22.3 bits (46),  Expect = 1.9, Method: Compositional matrix adjust.
+ Identities = 11/23 (48%), Positives = 13/23 (57%), Gaps = 1/23 (4%)
+ Frame = -3
+
+Query  93    AEHPELDALKPGFE-MLSLDSRY  114
+             A HPE     PG+   LS+ SRY
+Sbjct  1724  ARHPERRRHPPGYSGHLSVRSRY  1656
+
+
+>contig24 synthetic contig 24
+Length=3591
+
+ Score = 21.6 bits (44),  Expect = 3.5, Method: Compositional matrix adjust.
+ Identities = 8/14 (57%), Positives = 10/14 (71%), Gaps = 0/14 (0%)
+ Frame = -2
+
+Query  93    AEHPELDALKPGFE  106
+             A H  LDAL PG++
+Sbjct  2441  AAHIRLDALHPGWK  2400
+
+
+>contig13 synthetic contig 13
+Length=7631
+
+ Score = 21.2 bits (43),  Expect = 5.0, Method: Compositional matrix adjust.
+ Identities = 12/39 (31%), Positives = 18/39 (46%), Gaps = 1/39 (3%)
+ Frame = -2
+
+Query  143   YILDALGTCIDATTW-TMFTSKETDHEHLGQASTHVEPK  180
+             Y+L  L    D     + F  K+  + H+G  S H +PK
+Sbjct  3103  YVLATLSLVRDCPCMGSSFGLKQPTYLHVGYLSRHEDPK  2987
+
+
+>contig7 synthetic contig 7
+Length=6257
+
+ Score = 20.4 bits (41),  Expect = 9.0, Method: Compositional matrix adjust.
+ Identities = 16/58 (28%), Positives = 27/58 (47%), Gaps = 3/58 (5%)
+ Frame = -1
+
+Query  14    PENGSIITNEA---KEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGS  68
+             P NG+ I   A   ++   SA  +   L  +   +L+   +E+ +SP   +A   GGS
+Sbjct  1877  PSNGNPILPSAPASRKERRSASLLPVTLTWRLGRRLIRPPVEAHYSPVSVEAKHVGGS  1704
+
+
+
+Lambda      K        H        a         alpha
+   0.311    0.129    0.375    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 9253475
+
+
+Query= pq7 query protein 7
+
+Length=76
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig29 synthetic contig 29                                          53.5    3e-12
+contig27 synthetic contig 27                                          52.0    1e-11
+contig38 synthetic contig 38                                          18.5    7.7  
+
+
+>contig29 synthetic contig 29
+Length=10627
+
+ Score = 53.5 bits (127),  Expect = 3e-12, Method: Composition-based stats.
+ Identities = 27/39 (69%), Positives = 31/39 (79%), Gaps = 3/39 (8%)
+ Frame = +2
+
+Query  38    PHYEFREIVELTAAAWLESRERSNCEAPVLPNIECDHLQ  76
+             PHY +REIVE TA   L S+E SN EAP+LPNI+CDHLQ
+Sbjct  9848  PHY-YREIVENTAK--LSSKEHSNDEAPLLPNIQCDHLQ  9955
+
+
+>contig27 synthetic contig 27
+Length=7006
+
+ Score = 52.0 bits (123),  Expect = 1e-11, Method: Composition-based stats.
+ Identities = 25/39 (64%), Positives = 29/39 (74%), Gaps = 2/39 (5%)
+ Frame = -1
+
+Query  38    PHYEFREIVELTAAAWLESRERSNCEAPVLPNIECDHLQ  76
+             PH ++REIVE TA  WLE +ERSN EAP+ PN  C HLQ
+Sbjct  6973  PHDDYREIVEGTA--WLEQKERSNPEAPLPPNYYCQHLQ  6863
+
+
+>contig38 synthetic contig 38
+Length=8334
+
+ Score = 18.5 bits (36),  Expect = 7.7, Method: Composition-based stats.
+ Identities = 6/8 (75%), Positives = 8/8 (100%), Gaps = 0/8 (0%)
+ Frame = +2
+
+Query  56    SRERSNCE  63
+             +RERS+CE
+Sbjct  6281  TRERSSCE  6304
+
+
+
+Lambda      K        H        a         alpha
+   0.318    0.133    0.427    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 1999790
+
+
+  Database: test volumes
+    Posted date:  (date)
+  Number of letters in database: 236,746
+  Number of sequences in database:  40
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 13
+Window for multiple hits: 40

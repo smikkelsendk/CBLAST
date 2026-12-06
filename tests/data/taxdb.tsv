@@ -1,0 +1,10 @@
+# taxid, scientific, common, blast name, super kingdom (tab-separated); make_taxdb.py
+9606	Homo sapiens	human	primates	Eukaryota
+10090	Mus musculus	house mouse	rodents	Eukaryota
+562	Escherichia coli	E. coli	enterobacteria	Bacteria
+7227	Drosophila melanogaster	fruit fly	flies	Eukaryota
+4932	Saccharomyces cerevisiae	baker's yeast	ascomycetes	Eukaryota
+12345	Odd "quoted" name, x\y		-	unclassified
+2222	No kingdom	nk	bn	
+3702	Arabidopsis thaliana	thale cress	eudicots	Eukaryota
+99999	semi;colon sp.	semi common	-	Bacteria

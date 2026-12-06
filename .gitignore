@@ -1,0 +1,11 @@
+/build/
+/cblast
+/cblast.exe
+/makeblastdb
+/blastdbcmd
+/blastn
+/blastp
+/blastx
+/tblastn
+/tblastx
+/*.exe

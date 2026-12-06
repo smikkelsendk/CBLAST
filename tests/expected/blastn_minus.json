@@ -1,0 +1,3007 @@
+{
+"BlastOutput2": [
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_1",
+          "query_title": "nq0 nucleotide query 0",
+          "query_len": 232,
+          "query_masking": [
+            {
+              "from": 87,
+              "to": 93
+            }
+          ],
+          "hits": [
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 19,
+            "eff_space": 50265018,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          },
+          "message": "No hits found"
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_2",
+          "query_title": "nq1 nucleotide query 1",
+          "query_len": 2492,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|28",
+                  "accession": "28",
+                  "title": "contig28 synthetic contig 28"
+                }
+              ],
+              "len": 3309,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 3066.11,
+                  "score": 3399,
+                  "evalue": 0,
+                  "identity": 2046,
+                  "query_from": 2,
+                  "query_to": 2213,
+                  "query_strand": "Plus",
+                  "hit_from": 3168,
+                  "hit_to": 969,
+                  "hit_strand": "Minus",
+                  "align_len": 2232,
+                  "gaps": 52,
+                  "qseq": "GCCTTTAATGGC-TCATTTTGTTATTTGACTTGGAACTGACGCCATAGTGACGGTGGGAGGAATTACACAGTGTTTCTAAGTACGCGCATTCCACT-GGTTATAACCTTGTCCTGTACTCTCGACGGCATCAC--TTCCTTGCGTATACTCGAAACCCAGCGGCTAGTTCTTTATTCGGAGGCACCGTTACACCCCGCACACAGTTACACGTCTGCGCGTTTTGGTAAAATGCCAGCAGGCCCGCATGCTCAAGCGAGTTCG-TTGATTGACAGGCATTATTAGGATGTCTGCACACCATATAAGGCTTCGATGCGCCGTAAA-CCGCCTGCAGCTGGATATCTACA-CATTCGCTA-CCTACGCTTAGCGGCACCCCGTGTGC-CTTACTCATGTGCTCTTCKTCACGGAAAAAGG-TGATTCCATTACGCAGAGCCAGTTAACCTGCACGCCTAAGAAGACTAGATTAGGACTGACGCAAGCACGGCCGCACACGTGTTGCGCATTTGCTTGTCACAACCTGCCCCTTGTGGCCGTA-AGCCCCTAACACTTTTAAGTCTGCTCCTAATTCGCTCCCATTGGCTGCTCCCTGCTTCATCTTCTACTGAATTATTGGTCCACATTTCTCGAGAACTGGCATTATTGTTTCGGGTAGACAGATCTTAAGGTCCGTAAAAGAGTAGACGCTTACGGATGGCTGCATCGCCGTCTCGAGGGTAGTAGCTATGTAATTATTGCGCATGCCGTAGATCAAGCCACTTAATGGAGTAGGTTCACTGACACGCTGCATGATTGCGTGGTTAACAGCCATGAAGTTAGCCATTGAGACCGGTCCAATGTAAAGGGTGTCTGAGATGCTTTTTACTACTTTCTTTTCCCCGTGCTTCCCG-GCCTGGTAACAGTCGTCATTTGGTGAACTATAAGAGGGTGATTAATATTCCCGCGGCCGTTAAAAAGAAAGGGGAATTGCCGCTCAGGGGGGCGCYTCATGGACGCCCGCACGACAGCATACACT-ATTTAAGTAGCGGTGTTGTAGCGGCATTCWCCATTGGGGGCTTATAGGACGTTTCGGACCTGATTACCGTTGTACTGTACCGATCCTCCCTTCTTCAGCCCTGTACTGGCCACGAGTCCTTCTGCGGGGACCCACTGTTTCTTCGTGAGGTACTCTAGGACCAAGGGAAGGTCTTGTTCTGACAGATGTACGTGGCCAAAGGCCAAAAATCCGGGGTCTGAGTATGCATTAGCGTATGTATGTTTGTCATCTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGC-GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTAGCTTGCTCGGTGA-TTACATGAAAGCCCGGCGGCCTTGC-GGCATCCACTCGACTCGACTACGCTATCTGTGCAGAGCAAAATGAATAAGTATTACATGGTGGGCGTGCTACTCTAAACGTTGACGGTGTTCCTAATTTGAATAAAAAGAAAAAGTCGTTAAACGGCGGCACGTCGTACGCAACTCGCATGGCCTCAAGTAGACCGTTTAATCGTCTGGCTCAAGGACAAGCTCACGTTATTGACTTCGGACACTGTAATTATACCGAAATTCAGTCACCAAGGGATACGTACGCGACAGCTCACCACGACAAATCCGCTAGTGGCATTTAGAACAAATCAGCAATGGTGAACAAAGC-ATGCGCCGAGCATCTTTATGAAACTTGATTATGGAAGGGTTTTCTGTATAGATAGCGACTTCCTCGGAGCCAATGA-ATGAAACGAGACATAAAGAAGGGGAGCAGCAATTCAGATATTGACGGTTCATTTCATATCCAAGTTCGTCCACCCATAAACGGCCAGGTCGCACAGTTGGCACACGACTCTGTTTGGCTCAAGACGGCCGGTTCTGTGTCGAACCAAAATATTGGAGTAGTTTTGTAGCAGTATGCGCCCAATGC-CTTGGCCCTGTTCGTTCAAGAATTCAATAG",
+                  "hseq": "GCCTTTAATTGCCTCGTTTT-TTATT-GACTTGAAACTGACGCGAGAGTGACGGTGGGAGGAATTACAAAGTGTTTCAAAGTACGCGCATTCCACTTGGTTATAACCCTGTCCTGTACTCTCAACGGCGTTCCCTTTCCTTTCGGATACTCGTAACCCAGCGGCTAGTGCTTTATTCGGATGCACCGTTCCACCCAGCACACAGTTACACGTCTGCGCGTTTTCGTAAAAGGCCAG---GCCCGCCTGCTCAAGAGAGTTCCATTGATTGACAGGCATTATTAGGATGTCTGCACACCATAT--GGCTTCGACGCGACGTAAATCCGCCTGCAGCAGGATATCTACAACCTTCGCTAACCTACGATTTGCGGCATCCCGTGTGCTCTTACTCATGTGCTCTTCKTCACGCAAAAAGGGTGATCCCATTACGCAGAGCCAGTTAACCTGCACGCAAAAGAAGACTAGATTAGG-CTGACGGA-GCACGGCCGCATACGTGA---GCATTTGCTTGTCACAGCCTGCCCCTTGTGGCCGTTTAGCCCCTAACTCTTTCAAGTCTGCTCCTAATTCGCTCCCATTGGCTGCTCCCTGGTTCATCTTCTTCTGAATTATTGGTCCACATTTCTCTAGCACTGGCATTATTGTTTCGGGTAGACAGATCTTAAGGTCCGTAAAAGTGTAGACGCTTACGGATGGCTGCATCGCCGTCTTCACGGTAGTAGCTATGTAATTATTGCGCATGCCGTAGATCAAGCCACTTAATGGAGTAGGTTCACTAACAAGCTGCATGTTTGCGTGGTTAACAGCCATGAAGTTAGCCATTGAGGCCGGTCCAATGTAAAGTGTGTCTGAGATGCTTTTTAGTATTTTCTTTTCCCCGTGCTTCCCGAGCGTGGTAACAGTCGTTATTTGGTGAACTATAAGAGGGTGATTCATA---CAGCGGCCGTTAAAACGAAAGGGGAATTGCCGCTCAGGGGGGCGCYTCATGGACGCCCGCACGACAGCATACACTAATTTAAGTAGCGGGGTTGTAGCGGCATTCWCCATTGGGGGCTTATAGGACGTTTCGGACCTGA-TACGGTTGTACTGTACTGATCCTCCTTTCTTCAGCCCTGTACTGTCCACGAGTCCTTCTGCGGGGACCCACTGTTTCTGCTTGAGGTACTCTGGGACCAAGGGAAGGTCTTGTTCTGTCAGATGGACGTTGCCAAAGGCCAAAAATCCGGGGTCTGAGCATGCATTAGCGTATGTATGTTTGTCATCAGCGTGTAAAGTCCGTGCACGTATGGTCGCCGGCCTTTACGGGTGGATG-AGGAATACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACC---ACCCGAATGAATAAACTGGGTTTCTACAGAGCCTTCCG-TTCGATACAATTCGCCAATAGCGTC---CGCTGAAGGGAGTCTACTGTCTCCWGATACGGGCGTTCGCTAGTTGGCAATACGCTTCCAGTTCGCACAGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATATTTGTCTAGCGTGTGTTTGGCAGAAACCTGCAAACGCGGGTTATTATCTTGCACGGTGATTTACAAGAAAGCCCGGCGGCCTTGCAGGCAACCCCTCTACTCGACTACGCTATCTGCGCAGAGCAAAATGAACAAGTATTACATGGTGTGCTTGATACTCTAAACGTTGACGGTGTTCCTAACTTGAATAACAAGAAAAAGTCGTTAAACGGCGGCACGTCGTACGCAACTCGCATAGTCTCATGTAGACCGTATAATCGTCTGGCTCAAGGACAATCTCACGTTATTGACTACGGACACTGTAATTATA---AAATTCAGTCACCAAGGGATACCTACGCGACAGCTCACCACGACAAATC--CCAGTGGCATTTAGAAGAAATCAGCAATGGTGAACAAAGCAATGCGCCGAACGTCTTTATGAAACTTGATTATGGAAGGGTTTTCTGTAAAGATAGCTACTTCCTCGGAGCCAATGATATGAAACGAGACATAAAGAAGGGGCGCAGCAATGCAGATATTGACGGTACATGTCATATCCAAGTGCGTCCACCCATA---GGCCAGGTCGCACAGTTGGCACACGACTCTGTTTGGCTCAAGAAGGCCGGTTCTGTCTCGAACCAAAATATCGGAGTAGTGTTGCACCAGTATGCGCCCAATGCGCTTGGCCTTGTTCGTTCAAGAATTCAATAG",
+                  "midline": "||||||||| || || |||| ||||| |||||| ||||||||| | |||||||||||||||||||||| |||||||| |||||||||||||||||| |||||||||| |||||||||||||| ||||| |  |  |||||| || ||||||| ||||||||||||||| ||||||||||| |||||||| ||||| ||||||||||||||||||||||||||| |||||| |||||   |||||| |||||||| ||||||  |||||||||||||||||||||||||||||||||||||||  |||||||| ||| |||||| ||||||||||| ||||||||||| | ||||||| |||||| || |||||| ||||||||| |||||||||||||||||||||||| ||||||| |||| ||||||||||||||||||||||||||||||  ||||||||||||||||| |||||| | ||||||||||| |||||    |||||||||||||||| ||||||||||||||||||  |||||||||| |||| |||||||||||||||||||||||||||||||||||||| |||||||||| |||||||||||||||||||||||| || |||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||  | ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||| |||||||| ||||||||||||||||||||||||||||||||||| |||||||||||||||| ||||||||||||||||||| || |||||||||||||||||||||| || ||||||||||||| |||||||||||||||||||||||||| |||   | ||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||| ||| |||||||||||| |||||||| |||||||||||||||||| ||||||||||||||||||||||||||||||||| | ||||||||||| |||||||||||||||||||||||| |||||| |||| |||||||||||||||||||||||||||| |||||||||||||||||||||||||||| ||| ||||||||||| ||||||||||||||||||||| | |||||||| ||| |||||||| || ||||||||||||||||||||||||   |||| | |||||||||||||||| |||||||||||||| ||||||||||| |||||||||||||   ||||| ||||||||||||||||||||||||||| | |||||||| ||| |||  |||||||||||||| |||||||||||||||||||||||||||||||||| |||||| ||||||||||||| |||||| |||||||||||||||||| ||||| |||||| ||||| ||||||||||||||||||| |||| || ||| |||||||||||||||||| ||||||||||||||| ||||||||||||||| || || ||||||||||||||||||||||||||| |||||||| |||||||||||||||||||||||||||||||||||||||||||| | |||| ||||||||| |||||||||||||||||||||| ||||||||||||||| |||||||||||||||||   |||||||||||||||||||||| ||||||||||||||||||||||||||  | |||||||||||||| ||||||||||||||||||||||| ||||||||| | |||||||||||||||||||||||||||||||||||| ||||||| ||||||||||||||||||| |||||||||||||||||||||||| |||||||| |||||||||||||| ||| |||||||||||| ||||||||||||   ||||||||||||||||||||||||||||||||||||||||||| |||||||||||| |||||||||||||| |||||||| ||| | ||||||||||||||||| ||||||| ||||||||||||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 319.581,
+                  "score": 353,
+                  "evalue": 6.81334e-88,
+                  "identity": 208,
+                  "query_from": 2272,
+                  "query_to": 2492,
+                  "query_strand": "Plus",
+                  "hit_from": 909,
+                  "hit_to": 686,
+                  "hit_strand": "Minus",
+                  "align_len": 224,
+                  "gaps": 3,
+                  "qseq": "TCAACCATCTACTCGAGCGGTCGTAATGTGCGCCACGGCGTCTATTATCTTCAGACGAAAAGTAAGCCCCGTGTTGTTGAACCCCAGG-GAGTACCGTTGATCCCATGATGTGTTGTTGTCAGCGTTTGCTTGTGACCCCG-TAATGGGTGCCCTTGTCGATTCCTCYTTCCTGCATATTCCTTTTCTTAA-CTTTCTGACCCCTGCTATTGGCTGCTACGGTG",
+                  "hseq": "TCAATCATATCCTCGAGCCGTCGTAATGTGCGCCACGGCGTCTATTATCGTCAGACGAAAACTATCCCCCGTGTTGTTGAACCCCAGGAGAGTACCGTTGATCCCTTGATGTGTTGTTGTCAGCGTTTGCTTGTGACCCCGATAATGGGTGCCCTTGTCGATTCCTCYTTCCTGCATATTCTTTTTCTTAACCTTTCTGTCCCCTGCTATTGGCTGCTCCGATG",
+                  "midline": "|||| ||| | ||||||| |||||||||||||||||||||||||||||| ||||||||||| ||  |||||||||||||||||||||| |||||||||||||||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||| ||||||||| ||||||| |||||||||||||||||| || ||"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|13",
+                  "accession": "13",
+                  "title": "contig13 synthetic contig 13"
+                }
+              ],
+              "len": 7631,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 238.429,
+                  "score": 263,
+                  "evalue": 1.82989e-63,
+                  "identity": 240,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 1790,
+                  "hit_to": 1497,
+                  "hit_strand": "Minus",
+                  "align_len": 305,
+                  "gaps": 16,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCG-GCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGT---CTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGCGCCCTTATAGTCGCCCCGCCTTTACGGGTGGATG-AGGCATACTTACCCCTGAGAGACTTCTGGGCCTGTCGACCAC---CCTTTTGAATAAACTGGGTTTCTACAGACCCTTCCGTT-CGATACAATTCGTCAATCGCGTC---CGCTTAAGGGAGTCTACCGTTATCTCCTGATACTGGCGTTCCCTTG---GCAATACTCTGCCAGTTCGCACACGTTGGTTTACTAATGGACGCTTTGTCACCCCATAGTTGTCAGCGTATGCTTAGCAGTAAGCTGCCAACGCGCGTTAATA",
+                  "midline": "||||| |  | | ||| ||||||  |||||| ||| |||||| ||| |||||||| || ||||| |||||||||| |||||||||   ||| ||||||||||||||||| |||||| ||||||||| ||||||||| || |||| |||||   ||||  ||||||||||| ||   |||| ||||| || | || || |   || |||  || |||||||||||  ||||||||||||  ||||||||| |||||||||  |||||||||| || || | || ||  ||| |||||| |||| ||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 27.4352,
+                  "score": 29,
+                  "evalue": 5.99781,
+                  "identity": 16,
+                  "query_from": 2386,
+                  "query_to": 2402,
+                  "query_strand": "Plus",
+                  "hit_from": 1541,
+                  "hit_to": 1525,
+                  "hit_strand": "Minus",
+                  "align_len": 17,
+                  "gaps": 0,
+                  "qseq": "GTTGTCAGCGTTTGCTT",
+                  "hseq": "GTTGTCAGCGTATGCTT",
+                  "midline": "||||||||||| |||||"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|10",
+                  "accession": "10",
+                  "title": "contig10 synthetic contig 10"
+                }
+              ],
+              "len": 7220,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 237.528,
+                  "score": 262,
+                  "evalue": 1.82989e-63,
+                  "identity": 239,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 7213,
+                  "hit_to": 6922,
+                  "hit_strand": "Minus",
+                  "align_len": 303,
+                  "gaps": 14,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTT-GCGGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCC-TTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGCGCACGTATAGTCGCCCGCCTTTAGGGGTGGATG-AGGAATACTTACACCTGAGAGCCTTGTGGGCCAATCGAGCAC---CCTTTTGAATAAGCTTGGTTTGCACAGACCCCTTTCGTT-CGATACACTCCGTCAATAGCGTC---CGCTGAAGGGAGTCTACCGTCTCCTCATACTGGGGTTCCCT---GGACAATACGCTGCAAGTTCGCACACGTTGGTTTACTAACGGAAGATGTGTCACCCCATAGTTGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATA",
+                  "midline": "||||| |  ||||||| |||||| |||||| | |||||||| ||| |||||||| || ||||||||| ||||||| |||| |||   ||| |||||||| || |||||| ||||| || || |||| ||||||| | || ||||||||||   ||||| ||||||||||| ||||||  |||| |||| || ||   || | |||  || | |||||||||  ||||||||||||  ||| | | | |||||||||  ||||| ||||| ||||||| |||||  |||||||||| |||| ||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 187.033,
+                  "score": 206,
+                  "evalue": 2.90223e-48,
+                  "identity": 231,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 5385,
+                  "hit_to": 5091,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 17,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCG--CCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCAT--CTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATG-AGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACC---ACCCTTTTGATTAAACTGGGTTTCTACAGACCCTTCCG-GTCCATACACTTCGAATCAARTGCGTC---CCCTGAAGGGTGTCTACCGTCTACTAATAC-TGGCATTGC--CTCTGCAATACGCGGCCAGTTCGCACACGTTGGTCTACTAGTGCACGCTTTGTCACCCCATAGTATTGTCTAGCGTATGTTTGGCAGAAAGGTGCAAACGCGCGTTAATA",
+                  "midline": "||||| |  ||||||| |||||| |||||| ||| || ||| ||| | || ||| |  ||||| ||||||||||||||||||   ||||| |||| |||||||||||| |||||| |||||||  || ||||| | ||   |||  |||||   | ||| |||| |||||| |||| |  ||||  ||  | ||   |  || |||  |  |||||||||||  |||||| |||||| | ||||||| |||||||||    ||||| ||||| ||||||| |||||  |||||||||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|39",
+                  "accession": "39",
+                  "title": "contig39 synthetic contig 39"
+                }
+              ],
+              "len": 3429,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 235.724,
+                  "score": 260,
+                  "evalue": 6.38694e-63,
+                  "identity": 244,
+                  "query_from": 1260,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 2338,
+                  "hit_to": 2040,
+                  "hit_strand": "Minus",
+                  "align_len": 311,
+                  "gaps": 16,
+                  "qseq": "GCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTT--TGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "GCGAGTAAC-TCGGCGCACATATAGTCGCCCGGGTTTACGGGTGGATG-AGGAATACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCAC---CCTTTTGAATAAACTGGGTTATTCTACAGACCCTTCCGTT-CGAGACACTTCGTCAATAGCGTC---CGCTGAACGGCGTCTACCGTCTCCTAATACGGGGGTTCCCTTG---GCAATACGCTGCCAGTTCGCACACGTTGGTTTATTAGTGGACGCTTTGTCACCCCATAGTTGTCTAGCGTATGTTTTCCATAAAGCTTCAAACGCGCGATAATA",
+                  "midline": "||||||||  || |  ||| ||| |||||| |  ||| ||| |||||| ||| |||||||| || ||||||||||||||||||||||||||   ||| ||||||||||||||||  | |||||| ||||||||| ||| ||| | || ||||||||||   ||||| | || |||||| ||||||  ||||||||| || || |   || |||  || |||||||||||  ||||||||| ||| ||||||||| |||||||||  ||||| ||||| |||||   | |||  | |||||||| | || ||"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|8",
+                  "accession": "8",
+                  "title": "contig8 synthetic contig 8"
+                }
+              ],
+              "len": 6761,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 232.118,
+                  "score": 256,
+                  "evalue": 7.78089e-62,
+                  "identity": 244,
+                  "query_from": 1256,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 300,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 312,
+                  "gaps": 15,
+                  "qseq": "ATCTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "ATCAGCGAGTAA-GTCAGCGCATGTATCGTAGCCCCCCTCAACGGTGGATG-AGGAATACTTACCCCTGAAAGCCTTCGCGGGCAGTCGACCACCA---TTTTGAATAAACTGGGTTTCTACAGACCCTTCCG-TTCGATACACTTCGTCAATAGCGTC---CGCTGAAGGAAGTCTACCGTCTCCTAATACTGGCGATCCC---TTGGCAATACGCTGCCAGTTCGCACACGTTGGTTTAGTAGTGGACGCTTTGTC-CCCCATAGTTGTCTAGCGTATGTTT-GCAGACAGCTGCAAACGCGCGTTATTA",
+                  "midline": "||| |||||||| ||| |  || |||| || |||  |||   ||||||||| ||| |||||||| || || |||||||  || ||||||||||| |   | ||||||||||||||||| |||||| ||||||| ||||||||| | || ||||||||||   ||||| ||| ||||||| ||||||  |||| || | || |   | ||| |||  || |||||||||||  ||||||||| ||| ||||||||| || ||||||  ||||| ||||| ||||| | ||| |  |||||||||| |||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 214.986,
+                  "score": 237,
+                  "evalue": 2.0879e-56,
+                  "identity": 228,
+                  "query_from": 1276,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 580,
+                  "hit_to": 300,
+                  "hit_strand": "Minus",
+                  "align_len": 293,
+                  "gaps": 14,
+                  "qseq": "CACGTATGGTCGCCGGCCTTTGCGGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTA-GAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "CACG-ATAGTCGCCGACTGTACGGGTGGATG-AGGAATACTTACCACTGAGAGCCTTCTGGGCCAGTCGACCAC---CCTTTTGAATAAACTGGGTTTCTACAGACCCTTCCG-TTCGATACGCGTCGTCAATAGCGTC---CGCCGAAGGGAGTCTACTGTCTCCTAATACTGGCATTCCC---TCGGCAATACGCTGCCAGTTCGCACACGTTGGTTTACCATCTGGACACTTTGTCACCCCATAGTTGTCTAGCGTATGTGTGGCAGACAGCTGCAAATGCGCGTTAATA",
+                  "midline": "|||| || ||||||| |  |   |||||||| ||| ||||||||  | ||||||||||||||||||||||||||   ||| ||||||||||||||||| |||||| ||||||| ||||||||    || ||||||||||   ||| | ||||||||||||||||||  |||| ||   || |   | ||| |||  || |||||||||||  |||||||||| |   |||| |||| |||||||||  ||||| ||||| ||| ||| ||| |  |||||| ||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|2",
+                  "accession": "2",
+                  "title": "contig2 synthetic contig 2"
+                }
+              ],
+              "len": 5862,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 224.904,
+                  "score": 248,
+                  "evalue": 1.15479e-59,
+                  "identity": 241,
+                  "query_from": 1256,
+                  "query_to": 1561,
+                  "query_strand": "Plus",
+                  "hit_from": 683,
+                  "hit_to": 389,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 15,
+                  "qseq": "ATCTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGT-TTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGT",
+                  "hseq": "ATCAGCGTGTAAGG-CGGCGCACGTATAGTCGCCCGCCTTTACGGGTGGATG-AGGAATACATACCCCGGTGAGCCTTCTGGTCCAGTCGACC---ACCCTTTTGAATGAACTGGGTTTCTACAGACTCTTCCGTTT-GATACACGTGGTCCATAGCGTC---CGCTGAATGGAGTCTACCGTCTCCTAATACTGGCG-TCGC--CTTGGCAATACACTGCCAGTTCGCACACGTTTGTGTTACCAGTGGACGCTTTGTCACCCCATAGTTGTCAGCGTATGTTTGGCA-AAAAGCGCAAACGCGCGT",
+                  "midline": "||| ||| |||| | | |  ||||||| |||||| |||||| ||| |||||| ||| |||| ||| || | ||||||||||| ||||||||||   ||||| |||||| |||||||||| ||||||  ||||||||| ||||||    | | ||||||||   ||||| | ||||||||| ||||||  |||| || | ||||   | ||| ||| ||| |||||||||||  ||| || |||| || ||||||||| |||||||||  |||||||||| ||||||| | |||   ||||||||| ||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 200.559,
+                  "score": 221,
+                  "evalue": 4.59891e-52,
+                  "identity": 233,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 297,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 17,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGGT----GGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCA-CCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGCGCACGTATAGTCGCCCGCCTTTACGTTTGTTGGATGAAGA-ATACTTACCCCTGAGAGCCTTTTGGGCCAGTCGACC---ACCCTTTTAAACTAACTGGGTTTCTACAGACCCTTCCG-TTCGATTCACTACATTAATACCGAC---CGCTGAAGGGATTCTACCGTCTCCTAATACTGGTGTTCCC--GT-GGCAATACGCTGCCAGTCCGCACACGTTGGTTTACTAGTGGCGGCTTAGTCACCCCCATAGTTGTCTAACGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATA",
+                  "midline": "||||| |  ||||||| |||||| |||||| || |    ||||| ||  |||||||| || ||||||||| ||||||||||||||   ||||| || ||  |||||||||| |||||| ||||||| |||||| || | |   |||| || |   ||||| ||||| ||||| ||||||  |||| || | || |  || ||| |||  || ||||| |||||  ||||||||||||| ||  ||||  ||| ||||||  ||||| | ||| ||||||| |||||  |||||||||| |||| ||"
+                },
+                {
+                  "num": 3,
+                  "bit_score": 192.443,
+                  "score": 212,
+                  "evalue": 6.82539e-50,
+                  "identity": 231,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 974,
+                  "hit_to": 683,
+                  "hit_strand": "Minus",
+                  "align_len": 303,
+                  "gaps": 14,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCC-GAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGCGCACGGATG-TCGCCCGCCTTTACGGGTGGATG-AGGAATAATGACCCCATGAGAGCCTTCTAGGCCAGTCGACCAC---CCTTTTGAATAAACTGGTTTTCTTTAGACCCTTCCG-TTCGATTCACTCCGTGAATAGCGTC---CGCT-AAGGGAGTCTACCGTCTCCTAATAATGGCGTTTTC-CCTTGGCAATACGCTGCCAGTTAGCACACGTTTGTTTTCTAGTGGACGCTTTGTCACCCCATAGATGTCTAGCGTATGTTTGGCGGACAACTGCAAACGCGAGTTAATA",
+                  "midline": "||||| |  |||| ||| ||||| |||||| ||| |||||| ||| ||| | || ||  ||||||||||| ||||||||||||||   ||| ||||||||||||| ||| |  ||| ||||||| |||||| || | ||  |||||||||   ||||  ||||||||||| ||||||  |||  || | |  |   | ||| |||  || |||||| ||||  ||| |||| |||| ||||||||| |||||||||   |||| ||||| |||||||  || |  |||||||||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|7",
+                  "accession": "7",
+                  "title": "contig7 synthetic contig 7"
+                }
+              ],
+              "len": 6257,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 223.101,
+                  "score": 246,
+                  "evalue": 4.0306e-59,
+                  "identity": 245,
+                  "query_from": 1258,
+                  "query_to": 1569,
+                  "query_strand": "Plus",
+                  "hit_from": 3397,
+                  "hit_to": 3095,
+                  "hit_strand": "Minus",
+                  "align_len": 316,
+                  "gaps": 17,
+                  "qseq": "CTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGC--CTTTGC-GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGG-AAGAAACTTGCAAACGCGGGTTATTAGCT",
+                  "hseq": "CTGCGTGTAA-GTCGGCTCACGTATAGTCGCCAGCACCTTTACCGGTGGATGAAGAG-TACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCAC---CCTTTTGAATAAACTGGGTTTCTACATACCCTTAAGTT-CGAAACACTTCGTAAATAGCGTC---CGCTGAAGGGATTGTACCGTCTCCTAATACTGGGGTTCCCTTG---GCAATACGCTGCCAGATCGCACACGTTGGTTTACTAGTGGACCCTTTGTCACCCCATAGTTGTCTAGGTATTTTTGGCAAGAAGC-TGCAAACGAGCGTTAATATCT",
+                  "midline": "||||| |||| ||| |  ||||||| |||||| ||  |||| | |||||||| || | ||||||| || ||||||||||||||||||||||||||   ||| ||||||||||||||||| |||| | ||||  ||| ||| ||| | ||  |||||||||   ||||| ||||| | ||| ||||||  |||| |||| || || |   || |||  || |||| ||||||  ||||||||||||| |||| |||| |||||||||  |||||   || | ||||| ||||| | |||||||| | |||| || ||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 188.837,
+                  "score": 208,
+                  "evalue": 8.31502e-49,
+                  "identity": 218,
+                  "query_from": 1276,
+                  "query_to": 1558,
+                  "query_strand": "Plus",
+                  "hit_from": 3762,
+                  "hit_to": 3487,
+                  "hit_strand": "Minus",
+                  "align_len": 287,
+                  "gaps": 15,
+                  "qseq": "CACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCT--TTG-TCAGCGTGTGTTTGGAAGAAACTTGCAAACGCG",
+                  "hseq": "CACGTATAGTCGCCCGCCCTTACGGGTGGATG-AGGCATACTTACCCCTGAGAGCCTTCTGGGCCAGTAG---ACTACCCTTTTGAATAATCTGGGTTTCTACAGACCCTTCC-CTTCGATACACTTCGTCAGAATTGTC---CGCTGAATGGAGTCGACCGTCTCCTAATACTGGCGTTCACTA---GGCAATMCGCTGCAAATTCACACACGTTGGTTAACTAGTGGACGCTTTGTTACCCCATTTAGTTGTTTAGCGTATATTTTGCAGAAAGGTGCAATCGCG",
+                  "midline": "||||||| |||||| ||| || ||| |||||| ||| |||||||| || ||||||||||||||||||| |   || ||||| |||||||| |||||||| |||||| ||||||  ||||||||| | || ||  |  |||   ||||| | |||||| || ||||||  |||| || | || |||   ||| ||   || | | ||| |||  ||||||| ||||| ||||||||| | ||||||| |  ||| | ||||| | ||| | |||||  ||||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|14",
+                  "accession": "14",
+                  "title": "contig14 synthetic contig 14"
+                }
+              ],
+              "len": 3334,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 222.199,
+                  "score": 245,
+                  "evalue": 1.40682e-58,
+                  "identity": 232,
+                  "query_from": 1267,
+                  "query_to": 1562,
+                  "query_strand": "Plus",
+                  "hit_from": 3328,
+                  "hit_to": 3041,
+                  "hit_strand": "Minus",
+                  "align_len": 298,
+                  "gaps": 12,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGGT-GGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTT",
+                  "hseq": "AAGTCGGCGCACGTCTAGTCGCCCGCCTTTACGGTTGGATG-ACGAATACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCACG--CTTTTTGAATAAATCTTGTTTCTACAGACCCTTCCG-ATCGATACACTTCGTCAAAAGCGTC---CGCTTAAGGGAGTCTAGCGTCTCATAATACTGGCGTTCCC---TTGGCTATACGCTGACAGTTCGCACTCGCTGGTTTACGAGTGGACGCTTTGTCACCCCATAGTTGTCTAGCGTATGGTTGCAAGAAAGCTGCAAACGCGCGTT",
+                  "midline": "||||| |  ||||| | |||||| |||||| |||| ||||| | | |||||||| || |||||||||||||||||||||||||||  | | |||||||||    |||| |||||| |||||||  |||||||| | || ||| ||||||   ||||  ||||||||||  |||||   |||| || | || |   | |||||||  ||  ||||||||||  | |||||||| || ||||||||| |||||||||  ||||| ||||| || ||| ||||||  |||||||||| |||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 184.328,
+                  "score": 203,
+                  "evalue": 3.53564e-47,
+                  "identity": 217,
+                  "query_from": 1276,
+                  "query_to": 1558,
+                  "query_strand": "Plus",
+                  "hit_from": 281,
+                  "hit_to": 11,
+                  "hit_strand": "Minus",
+                  "align_len": 285,
+                  "gaps": 16,
+                  "qseq": "CACGTATGGTCGCCGGCCTTTGCGGT-GGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCG",
+                  "hseq": "CACGTATTGTCGCCCGCCTTTACGGGAGGATG-AGGACTATTGAACCCTCAGAGCCTTCTTGGTCAATCCAC----ACCTTTTTGAATAAACCGGGTTTCTACATACCCTTCCGCT-CGATACACTTCGTCAATAGCGTC---CGCTGAAGTGAATCTACCGTCTCCTAATACTGGCGGTCC---GTTGGTAATACGCTGCCAGT-CGCACACGTTGGTTTACTAGTGGACGCTTTGTCACCC-ATAGTTGTCCAGCGTATGTTTGGCAAAAAGTTGCAAACGCG",
+                  "midline": "||||||| |||||| |||||| |||  ||||| |||  || | |  ||  |||||||||| || || || ||    ||| | |||||||||| |||||| |||| | ||||||| | ||||||| | || ||||||||||   ||||| || || ||||| ||||||  |||| || | ||    || ||  |||  || ||||| |||||  ||||||||||||| ||||||||| |||||| ||  ||||| ||||| ||||||| | ||| |||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|5",
+                  "accession": "5",
+                  "title": "contig5 synthetic contig 5"
+                }
+              ],
+              "len": 5296,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 216.789,
+                  "score": 239,
+                  "evalue": 5.98194e-57,
+                  "identity": 230,
+                  "query_from": 1276,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 288,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 296,
+                  "gaps": 15,
+                  "qseq": "CACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGG---GTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "CACGTATAGTCGGCCGCCTTTACGGGTGCATG-AGGATTACTTACTCCTGAGAGCATTCTGGGCGACTCGACCAC---CCTATTGAACAAACTCGGCTTCTACAGTCCCTTCAGTT-CGATACACTTCGTCAATAGCGTCT--CGCTGAAGGGAGTCTGGCGTCTCCTAATACTGGCGTTCCCTTGT---CAATACGCTGCCAGTTCGCATTGCACGTTGGTTTACTAGTGGACGCATTGTCACCCCATAGTTGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATA",
+                  "midline": "||||||| |||| | |||||| ||| || ||| |||  ||||||| || |||||| |||||||| | ||||||||   ||||||||| ||||| || || |||||  ||||| ||| ||||||| | || ||||||||||   ||||| |||||||||   ||||||  |||| || | || || ||   | |||  || ||||||||||  |   ||||||||||||| |||||| || |||||||||  ||||| ||||| ||||||| |||||  |||||||||| |||| ||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 214.084,
+                  "score": 236,
+                  "evalue": 2.0879e-56,
+                  "identity": 238,
+                  "query_from": 1260,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 5295,
+                  "hit_to": 4997,
+                  "hit_strand": "Minus",
+                  "align_len": 310,
+                  "gaps": 14,
+                  "qseq": "GCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCG-GTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGT--TCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "GCGTGTAAA-TCGGCGCATGTATAGTCGCCCGCCTTTACGCGTGGATG-AGGAATACTTACCCCTGAGAGTCTCCTGGGCCAGTCCACCAC---CCGTGTGAATAAACTGGGTTTCTACAGACCCTTCAGTT-CGATACACTTCGTAAATAGCATT---CCCTGAAGGGAATCTACCGTCTCCTAATACTGGGATTCCCC--TTGGCAATACGCTCCCAGTGATCGCAGACGTTGGTTTGCTAGTGGACGCTTTGTCGCCCCATAGTTGTCTACGTATGTTTGGCAGAAAGCTGCAAACGCGGGTTAATA",
+                  "midline": "||| ||||| || |  || |||| |||||| |||||| || ||||||| ||| |||||||| || ||||| || ||||||||||| |||||   ||   |||||||||||||||| |||||| ||||| ||| ||||||| | ||  |||||| |    | ||| ||||| ||||| ||||||  |||| |||  || |   | ||| |||  || |||||  |||||   |||||||| |||| ||||||||| || ||||||  |||||  ||| ||||||| |||||  ||||||||||||||| ||"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|35",
+                  "accession": "35",
+                  "title": "contig35 synthetic contig 35"
+                }
+              ],
+              "len": 10109,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 214.986,
+                  "score": 237,
+                  "evalue": 2.0879e-56,
+                  "identity": 233,
+                  "query_from": 1260,
+                  "query_to": 1557,
+                  "query_strand": "Plus",
+                  "hit_from": 5360,
+                  "hit_to": 5074,
+                  "hit_strand": "Minus",
+                  "align_len": 300,
+                  "gaps": 15,
+                  "qseq": "GCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGC",
+                  "hseq": "GCGTGTAAA-TCGGCGCACGTATAGTCGCCCGCCTTCACGGGTGGATG-AGGAATACTTACCCTTGAGAGACTTCTGGGCCAGTCGACCAA---CCTGTTGAATAAACTAGGTTTCTAAAGACCCTTGCGTT-CGATACACTTCGTTAATAGGGTC---CGCTGAAGGGAGTCGACCGTCTCCTACTACTGGCGTTACCTTG---GCAATAC-CTGCCAGTTCGCACACGTTGGTTTACTAGTGGACGCTTTGTCACCCCATAGTTCTCTAGCGTATGTTTAGCAGAAAGCTGCAAACGC",
+                  "midline": "||| ||||| || |  ||||||| |||||| |||||  ||| |||||| ||| |||||||| |  ||||| |||||||||||||||||||    ||| ||||||||||| ||||| || ||| |||| |||| ||||||| | ||  ||||| |||   ||||| |||||||| || ||||||   ||| || | |  || |   || |||  || |||||||||||  ||||||||||||| ||||||||| |||||||||  || || ||||| ||||| | |||||  |||||||||"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|26",
+                  "accession": "26",
+                  "title": "contig26 synthetic contig 26"
+                }
+              ],
+              "len": 14055,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 214.084,
+                  "score": 236,
+                  "evalue": 2.0879e-56,
+                  "identity": 237,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 297,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 17,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGC-GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCT-TTTTCACCCCATCTTTGT-CAGCGTGTGTTTG---GAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCCGCGCACGTATAGTCGCCCGCCCTTACAGGTGGATG-AGGAATACTTACCCCTGAGAGCCTTCTGCGCCAGTCGACC---ACCCGTTTGAATAAACTGGG-TACTACAAACCCTTCCG-TTCGACACACTTCGTCAATAGCGGCG---GCTGAAGGGAGTGTTCCGGCTCCTAATACTGGCGTTCCC--CTTGGCAATACGCTGCCAGTTCGCACACGTTGGTTTACTAGTGGACTCTCTTGGCACCCCATATTTGTCCAGCGTATGTTTGACATAAGATAGCTGCAAACGCGCGTTAATA",
+                  "midline": "|||||||  ||||||| |||||| ||| || | |||||||| ||| |||||||| || |||||||||||| |||||||||||   ||||  |||||||||||||| |  |||| | ||||||| ||||| ||| | || |||||||| ||   |||| ||||||| | | | ||||  |||| || | || |   | ||| |||  || |||||||||||  ||||||||||||| |||| || ||  |||||||| ||||| |||||| ||||||    |||| |  |||||||||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|22",
+                  "accession": "22",
+                  "title": "contig22 synthetic contig 22"
+                }
+              ],
+              "len": 1939,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 214.084,
+                  "score": 236,
+                  "evalue": 2.0879e-56,
+                  "identity": 254,
+                  "query_from": 1267,
+                  "query_to": 1590,
+                  "query_strand": "Plus",
+                  "hit_from": 1932,
+                  "hit_to": 1610,
+                  "hit_strand": "Minus",
+                  "align_len": 334,
+                  "gaps": 21,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCG-GTGGATGTAGGGATACTTACGCCCGAGA-GCCTTCTGGGC--CAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTC--CWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGG---GTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTAGCTTGCTCGGTGATTA-CATGAAAG",
+                  "hseq": "AAGTCGGCGCACGTATACCCGCCCGCATTTACGTGTGGATG-AGGAATATTGACCCCTGAGAAGCCTTCTGGGCGACAATCGACCAGCACCCTTTTGAATAAACTCGGTTTCTACCGACCCTTCCGTT-CGATACACTTCGTCAATAGCGTC---CGCTGAAGGGAGTTTACCGTCTCAACTAATACTGGCGCCCCTT----GGCAATAAGCTGCCAGTTCGCACACCTTGTTGGTTTACTAGTGGACGCTTTGTCACCCCATAGTTGCTAGCTAATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATATCCTG--CGGTTTTTATCCTGAAAG",
+                  "midline": "||||| |  |||||||   |||| || ||| || ||||||| ||| ||| | || || |||| |||||||||||  || |||||||  ||||| ||||||||||| ||||| ||| || ||||||||| ||||||| | || ||||||||||   ||||| ||||||| ||| |||||  |  |||| || || |  |    ||| |||| || |||||||||||     ||||||||||||| ||||||||| |||||||||  |||  |||   ||||||| |||||  |||||||||| |||| || | ||  ||||  ||| | ||||||"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|16",
+                  "accession": "16",
+                  "title": "contig16 synthetic contig 16"
+                }
+              ],
+              "len": 956,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 210.477,
+                  "score": 232,
+                  "evalue": 2.54359e-55,
+                  "identity": 227,
+                  "query_from": 1276,
+                  "query_to": 1562,
+                  "query_strand": "Plus",
+                  "hit_from": 940,
+                  "hit_to": 660,
+                  "hit_strand": "Minus",
+                  "align_len": 292,
+                  "gaps": 16,
+                  "qseq": "CACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCG--TTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTT-TCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTT",
+                  "hseq": "CACGTATAGTCGCACGCCTTTACGGGTGGAAG-AGGAATACTTACGCCTGAAAGCCTTCTGGGCCAGTGGACC---ACCCTTTTGAATAAACTGAGTGTCTACAGAACCTTGAGGCGTCCGATACACCTGGTCAATAGCGTC---CGCTGAAGGGAGTATACCGTCTCCTCATACTGGCGTTCCCTA---GGCAATACCCTTCCAGTTCGCTCACGTTGGTTCACTAGTGGACGCTTTTGTCACCCCATAGTTGTCTAGCCTGTGCTTGGCAGAAAGCTGC-ACCGCGCGTT",
+                  "midline": "||||||| |||||  |||||| ||| |||| | ||| ||||||||||| || |||||||||||||||| ||||   ||||| |||||||||||| || | |||||| ||||  |   | |||||||    | ||||||||||   ||||| ||||||| ||| ||||||  |||| || | || |||   ||| |||  |||||||||||| |  ||||||| ||||| |||||||||| |||||||||  ||||| ||| |||| |||| |||||  ||| | |||| |||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 193.345,
+                  "score": 213,
+                  "evalue": 6.82539e-50,
+                  "identity": 229,
+                  "query_from": 1267,
+                  "query_to": 1558,
+                  "query_strand": "Plus",
+                  "hit_from": 598,
+                  "hit_to": 309,
+                  "hit_strand": "Minus",
+                  "align_len": 302,
+                  "gaps": 22,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCC---TTTGCGGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAG-AGCCTTCCGTTTCGATACAATGCGC---CAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAA--ACGCG",
+                  "hseq": "AAGTCGGCGCACGTATAGTCGCCAGCGCCGTTAGGGGTGGATG-AGAAATATTTACCCCTGAGAGCCTTCTGGGCCGGTCGACC---ACCCTTTTGAATAAACTGTGTTTCTAGAGTACCCTTCCG-TTCGATACATTTCGCGCTCAATAGCGTCG---GCTGAAGGGAGTCTACCGTCTCCTAATACTGG----CGTTCCTTGGCAATCCTCTGCCAGCTCGCACAAGTTGGTTTGCTAGTGGACGCTTTGTCACCCCACAGTTGCCTTGCGTATGGTTGGCAGAAAGCTGCAACCACGCG",
+                  "midline": "||||| |  ||||||| |||||| ||    || | |||||||| ||  ||| |||| || |||||||||||||||| |||||||   ||||| |||||||||||| |||| || || | ||||||| ||||||||| | |||   |||||||||||   |||| ||||||||||| ||||||  |||| ||    || |  | ||| ||   || |||| ||||||  |||||||| |||| ||||||||| ||||||||   ||| |  |||| || |||| |||||  |||||  |||||"
+                },
+                {
+                  "num": 3,
+                  "bit_score": 178.016,
+                  "score": 196,
+                  "evalue": 1.50339e-45,
+                  "identity": 229,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 293,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 305,
+                  "gaps": 19,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACT---TCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGCGCACGTTTAGTCGCCCGCCTTGACGGGTGGATATGGAG-TACTTACCCCTG-GAGCGTTCTGGGCAAG-CGACCAC---CCTTTTGAATAAACTGGGTTTCTACAGACCCTGCCG-TTCGATACAATTCGACAATAGCGTC---CGCTCAAGGGAGTCTAACGTCTCCA-CTACTGGCTTTCCC---TTGGCAATTCGCTGCATAGAGTTCGCACACGTTGGTTTACTAGTGGACCCTTTGTCACCGCATAGATGTCTAGCGTATGTTTGMCCGAAAGCTGCAAACGAGCGTTAATA",
+                  "midline": "||||| |  ||||| | |||||| |||||  ||| ||||| | | | ||||||| || | |||| |||||||| || |||||||   ||| ||||||||||||||||| |||||| ||| ||| ||||||||||| || ||||||||||   ||||  ||||||||||  ||||||   ||| ||   || |   | ||| ||   ||   |  |||||||||  ||||||||||||| |||| |||| ||||| |||   |||| ||||| ||||||   ||||  |||||||| | |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|30",
+                  "accession": "30",
+                  "title": "contig30 synthetic contig 30"
+                }
+              ],
+              "len": 4944,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 205.067,
+                  "score": 226,
+                  "evalue": 1.08156e-53,
+                  "identity": 225,
+                  "query_from": 1276,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 1304,
+                  "hit_to": 1023,
+                  "hit_strand": "Minus",
+                  "align_len": 293,
+                  "gaps": 13,
+                  "qseq": "CACGTATGGTCGCCGGCCTTTGCG-GTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "CACGTATAGTCGCCCCTCTTTACGCGTGGATG-AGGAAGACTTACCGCTGAGACCCTTCTGGGCCAGTCGACCAC---CCTTTTGAATAATCTGGGGTTCTACGGACCCTTCCGTT-CAATACACTTCGTCGATAGCGTC---CGCTGAAGGGACTCTACCGTCTACTAATACTGGCGTTCCCTTGA---CAATACCCTGCCAGTTCGCACACGTCGGTTTACTAGTGGATGCTTTGTCACTCCATAGTTGTCTCGCGTATGTTTGGCAGAAAGCTGCTAACGCGCGTTAATA",
+                  "midline": "||||||| ||||||   |||| || ||||||| ||| | ||||||  | |||| |||||||||||||||||||||   ||| |||||||| ||||| || ||| || ||||||||| | ||||| | || | ||||||||   ||||| ||||| ||||| |||| |  |||| || | || || |    | |||  || |||||||||||  || |||||||||| ||| ||||| |||| ||||  |||||  |||| ||||||| |||||  ||| |||||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|18",
+                  "accession": "18",
+                  "title": "contig18 synthetic contig 18"
+                }
+              ],
+              "len": 8533,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 203.264,
+                  "score": 224,
+                  "evalue": 3.77502e-53,
+                  "identity": 226,
+                  "query_from": 1277,
+                  "query_to": 1564,
+                  "query_strand": "Plus",
+                  "hit_from": 2026,
+                  "hit_to": 1748,
+                  "hit_strand": "Minus",
+                  "align_len": 291,
+                  "gaps": 15,
+                  "qseq": "ACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTG-GAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCAT-CTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTAT",
+                  "hseq": "ACGTCTAGTCGCCTGCCTTTACGGGTGGATG-AGGAATTCTAACCCCTGAGAGCCTTCTGGGCCAGTCGACC---ACCCTGTTAAATAAACTGGGTATCTACACACCCTT-CGATTCGATACACTTCGTCAATAGCGTC---CGCTGAAAGGGAGTCTACGGTCTCCTAATTCTGGCG-TTGC--CTTGGCATTAGACTCCTAG-TCGCACACGTTGGTTTACTAGTGGACCTTTTGGCACCCCATAGTTGGCCATCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAT",
+                  "midline": "|||| | |||||| |||||| ||| |||||| ||| || || || || ||||||||||||||||||||||||   ||||| || |||||||||||| | |||| | |||| || ||||||||| | || ||||||||||   |||||  ||||||||||| ||||||  || | || | | ||   | |||  || ||| | || ||||||  ||||||||||||| ||||  |||  ||||||||  || | || ||| ||||||| |||||  |||||||||| |||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 201.46,
+                  "score": 222,
+                  "evalue": 1.31761e-52,
+                  "identity": 223,
+                  "query_from": 1277,
+                  "query_to": 1565,
+                  "query_strand": "Plus",
+                  "hit_from": 7835,
+                  "hit_to": 7556,
+                  "hit_strand": "Minus",
+                  "align_len": 291,
+                  "gaps": 13,
+                  "qseq": "ACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATT",
+                  "hseq": "ACGTATAGTAGGCCGCCTTTACGGGTGGATG-AGGAATACTTACCCCTGGGAGCCTTCGGGGCCAGTCGACC---ACCCTTTTGCAGAATCTGGATTTCTACCGACCCTTCCG-TACGATACACTTCGTCAATAGCGTC---CGCTGAAGGGGGTCTATCGTCTCCTAATACTGGCGTTCCC---TTGGCAATACGCTGCTAGTTCGCACACCCTCGTTTACTAGTGGACGCTTTGTCACCCCTTAGCTGTCTAGCGTATGTTTGGCAGAGAGATGCAAACGCGCGTTATT",
+                  "midline": "|||||| || | | |||||| ||| |||||| ||| |||||||| || | |||||||| |||||||||||||   ||||| ||| | || |||| ||| ||| || ||||||| | ||||||| | || ||||||||||   ||||| |||| |||||  ||||||  |||| || | || |   | ||| |||  || | |||||||||    | ||||||||| ||||||||| ||||||| |   |||| ||||| ||||||| ||| |  |||||||||| ||||||"
+                }
+              ]
+            },
+            {
+              "num": 16,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|20",
+                  "accession": "20",
+                  "title": "contig20 synthetic contig 20"
+                }
+              ],
+              "len": 399,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 201.46,
+                  "score": 222,
+                  "evalue": 1.31761e-52,
+                  "identity": 222,
+                  "query_from": 1278,
+                  "query_to": 1560,
+                  "query_strand": "Plus",
+                  "hit_from": 282,
+                  "hit_to": 11,
+                  "hit_strand": "Minus",
+                  "align_len": 285,
+                  "gaps": 15,
+                  "qseq": "CGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGG",
+                  "hseq": "CGTATAGTCGCCCGCCATTACGGGTGGATG-AGGAATACTTACCACTGAGAGCCGTCTGGGCCAGTCGACC---AACCTTTAGAATAACCTGGGTTTCTACAGACCCTTCCG-TTCGATACACTTCGTCAATACCGTC---CGCTGAAGGGAGTCTACCGTTTCCTACTCCGGGCGTTC-CT--TTGTCAGTACGCTGCCAGTTCG-ACACGTTGGTTTACTAGTGGAGGCTTTGTCCCCCCATAGTTGTCTAGCGTATGTTCGGCAG-AACGTGCAAACGCCGG",
+                  "midline": "||||| |||||| ||| || ||| |||||| ||| ||||||||  | ||||||| ||||||||||||||||   | ||| | |||||| |||||||| |||||| ||||||| ||||||||| | || ||||| ||||   ||||| ||||||||||| || |||   | |||| | || ||  | | |  ||  || |||||||| ||  ||||||||||||| ||| ||||| || ||||||  ||||| ||||| |||| || || ||| ||||||||| ||"
+                }
+              ]
+            },
+            {
+              "num": 17,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|0",
+                  "accession": "0",
+                  "title": "contig0 synthetic contig 0"
+                }
+              ],
+              "len": 4269,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 196.952,
+                  "score": 217,
+                  "evalue": 5.60262e-51,
+                  "identity": 211,
+                  "query_from": 1299,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 4228,
+                  "hit_to": 3972,
+                  "hit_strand": "Minus",
+                  "align_len": 270,
+                  "gaps": 15,
+                  "qseq": "GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGT-CGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "GGTGGAGG-AGGAATACTTACCCCTTAGAGCCATCTGGGCCAATTCGACCAC---CCTTTTGAATAAACTGGGTTTCTACAGACCCTTCCG-TTCGATACACTTCGTCAATAGCGTC---CGATGAAGGGAGTC-ACCGTCTCCTAATACTGGCGTTCCC---TTGGCAATACGCTGCCA-TCCGCACACGTGGGTTTACTAGTGGACGCTTTGTCACAACATAGTTGTCTAGCGTATGTTTGGCAGAAAGCTGCAACCGCGCGTTACTA",
+                  "midline": "|||||| | ||| |||||||| ||  |||||| ||||||||| | |||||||   ||| ||||||||||||||||| |||||| ||||||| ||||||||| | || ||||||||||   || || |||||||| || ||||||  |||| || | || |   | ||| |||  || ||| | |||||  || |||||||||| ||||||||| ||||  |||  ||||| ||||| ||||||| |||||  ||||| |||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 18,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|33",
+                  "accession": "33",
+                  "title": "contig33 synthetic contig 33"
+                }
+              ],
+              "len": 2858,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 196.05,
+                  "score": 216,
+                  "evalue": 5.60262e-51,
+                  "identity": 228,
+                  "query_from": 1267,
+                  "query_to": 1561,
+                  "query_strand": "Plus",
+                  "hit_from": 432,
+                  "hit_to": 146,
+                  "hit_strand": "Minus",
+                  "align_len": 299,
+                  "gaps": 16,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTC--CAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGT",
+                  "hseq": "AAGTCGGCGCACGTATAGTAGCCCGCCTTTACGGGTGGATG-AGGAGTACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACC---ACCCTTTTGAGTAAATTGTGTTTTTTCAGACCTTTCCG-TTCGCTACACTTCCTCAATAG-GTC---CGCTGAAGGGAATCTACCGTCTCCTAATACTGGCGTTACC---TTGGCAGTATGCTGCAGCAATTCCCACACGATGGTTTACTAGTGGACGCTTTGTCACCCCATAGTGGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGT",
+                  "midline": "||||| |  ||||||| || ||| |||||| ||| |||||| |||  ||||||| || ||||||||||||||||||||||||   ||||| |||| |||| || |||| | |||| | ||||| |||| |||| | |  |||||| |||   ||||| ||||| ||||| ||||||  |||| || | |  |   | |||  ||  || |  || ||| |||  | ||||||||||| ||||||||| |||||||||  | ||| ||||| ||||||| |||||  |||||||||| ||"
+                }
+              ]
+            },
+            {
+              "num": 19,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|38",
+                  "accession": "38",
+                  "title": "contig38 synthetic contig 38"
+                }
+              ],
+              "len": 8334,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 195.148,
+                  "score": 215,
+                  "evalue": 1.95551e-50,
+                  "identity": 227,
+                  "query_from": 1267,
+                  "query_to": 1556,
+                  "query_strand": "Plus",
+                  "hit_from": 4561,
+                  "hit_to": 4274,
+                  "hit_strand": "Minus",
+                  "align_len": 299,
+                  "gaps": 20,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCT--TCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAA---TGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGG---AAGAAACTTGCAAACG",
+                  "hseq": "AAGTCGGCGCACTTATAGTCGCCCGCCTTTACGGGTGGAT-TAGGAATACTTACCCCTGAGAGCCTAATCGGGGCCAGTAGACCAA---CCTTTTAACTAAACTGGGTTTCTACAGACCCTGCCGTT-CGATACAACACTTCGTCAATAGCGTC---CGCTGAAGGAAGTCTACCGTCCCCTAAGACTGGCCTTCCATTG---GTTATACGCTTCCAGTTCGCACACGTTGGTTTACTATTGGACGCTTTATGACCCCATCGTTGTCTGCGTATATTTGGCTTCGGAAAGCTGCAAACG",
+                  "midline": "||||| |  ||| ||| |||||| |||||| ||| ||||| |||| |||||||| || ||||||||  || |||||||| |||||    ||| || | |||||||||||| |||||| ||| ||||| ||||||||   | || ||||||||||   ||||| ||| ||||||| ||| ||  | || ||   ||  | |   | ||||  ||||||||||||||  ||||||||||||  ||||||||| | |||||||| ||||| |||| | |||||     ||||  ||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 5.99781,
+                  "identity": 17,
+                  "query_from": 1320,
+                  "query_to": 1338,
+                  "query_strand": "Plus",
+                  "hit_from": 7906,
+                  "hit_to": 7888,
+                  "hit_strand": "Minus",
+                  "align_len": 19,
+                  "gaps": 0,
+                  "qseq": "GCCCGAGAGCCTTCTGGGC",
+                  "hseq": "GCCCGAGAGCCATCTGAGC",
+                  "midline": "||||||||||| |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 20,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|36",
+                  "accession": "36",
+                  "title": "contig36 synthetic contig 36"
+                }
+              ],
+              "len": 8894,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 191.542,
+                  "score": 211,
+                  "evalue": 2.38229e-49,
+                  "identity": 237,
+                  "query_from": 1267,
+                  "query_to": 1572,
+                  "query_strand": "Plus",
+                  "hit_from": 5328,
+                  "hit_to": 5028,
+                  "hit_strand": "Minus",
+                  "align_len": 314,
+                  "gaps": 21,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGT---ACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTT---GGAAGAAACTTGCAAACGCGGGTTATTAGCTTGC",
+                  "hseq": "AAGTCGGCGCACGGATAGTCCCCCGCCTTTACGGGTGGATG-AGTAATACTTAACCCTGAGAGCCATCTGGTCCAGTCTACCAC---CCTTTTGAATAAACTGGGTTTCTTCCACTGATCCTTCCG-TTCAATACACTTGGTCAATAGCGTC---CGCTGAAGGTAGTCTACCGTCTCCTAATACGGGG---CGTTCCTTGCCAAT-CGCTGCCAGTTCGCACACGTTGGTATACTAG-TGACGCGTTGTCACCCCATAGTTGTCGAGCGTATGTTTGTAGGCAGAAAGCTGCACACGCGCGTTAATATCGTGC",
+                  "midline": "||||| |  |||| || ||| || |||||| ||| |||||| ||  |||||||  || ||||||| ||||| |||||| |||||   ||| ||||||||||||||||| |   || || ||||||| ||| ||||| |  | ||||||||||   ||||| ||| ||||||| ||||||  ||||||||   || |  | | | ||   || |||||||||||  |||||| ||||||  ||||| || |||||||||  ||||| ||||| |||||   || |||||  |||| ||||| |||| || | |||"
+                }
+              ]
+            },
+            {
+              "num": 21,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|17",
+                  "accession": "17",
+                  "title": "contig17 synthetic contig 17"
+                }
+              ],
+              "len": 6519,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 189.738,
+                  "score": 209,
+                  "evalue": 8.31502e-49,
+                  "identity": 237,
+                  "query_from": 1267,
+                  "query_to": 1570,
+                  "query_strand": "Plus",
+                  "hit_from": 3648,
+                  "hit_to": 3352,
+                  "hit_strand": "Minus",
+                  "align_len": 312,
+                  "gaps": 23,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGC-GGTGGATGTAGGGATACTTACGCCCGA---GAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAAC---TTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTAGCTT",
+                  "hseq": "AAGTCGG-CGACGTATAGTCGCCCGCCTTTACAGGTGGATGC-GGAATACTTAC-CCAGATAAGAGCCTTCTCGGCCAGTCGACCAC---CCTTTTGAATAAACTGGGTTTCAACAGACCCTTCCGTT-CGTTACAGTTCGTTAATAG-GTC---CGCTGAATGGAGTCTATCATCTCCTAATACTGGCGTTCCCTTG---GCAATACGCGCCTGCCAGTTCGCACCCGTTGTTTCACTAGTGGACGCTTTGTCACCCCTTAGTTGTCTGGCGTATATTTGGCAGAAAGCTGC-AACGCGCGTTAATATCTT",
+                  "midline": "||||| | | |||||| |||||| |||||| | ||||||||  || |||||||| || ||   ||||||||| ||||||||||||||   ||| |||||||||||||||||  ||||| ||||||||| || |||| | ||  ||||| |||   ||||| | ||||||||   |||||  |||| || | || || |   || |||  |   | |||||||||||  |||| || ||||| ||||||||| ||||||| |  |||||  |||| | ||||| |||||  ||| |||||| |||| || |||"
+                }
+              ]
+            },
+            {
+              "num": 22,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|1",
+                  "accession": "1",
+                  "title": "contig1 synthetic contig 1"
+                }
+              ],
+              "len": 4192,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 187.033,
+                  "score": 206,
+                  "evalue": 2.90223e-48,
+                  "identity": 214,
+                  "query_from": 1280,
+                  "query_to": 1557,
+                  "query_strand": "Plus",
+                  "hit_from": 963,
+                  "hit_to": 696,
+                  "hit_strand": "Minus",
+                  "align_len": 280,
+                  "gaps": 14,
+                  "qseq": "TATGGTCGCCGGCCTTTGC-GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGC",
+                  "hseq": "TATAGTGGCCCACCTTTACAGGTGGATG-AGGAAAACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACTAC---CCTCATGTATAA-CTGGGTTTCCACAGACCCTTCCGTT-CGATACGCTTCGTCAATAGCGTC---CGCTGAAGGGAGTTTACCTTCTCATAATACTGGTGTTCCCTTG---GCAATACGCTGCCAGTTCGCACACATTGGTTTATTAGTGGACGCTTGGTCACCCCATAGTTGTCGCGCGAATTTTTGGCAGAAAGCTGCAAACGC",
+                  "midline": "||| || |||  ||||| | |||||||| ||| | |||||| || ||||||||||||||||||||||| ||   |||  || |||| ||||||||  ||||| ||||||||| ||||||  | || ||||||||||   ||||| ||||||| |||  ||||   |||| || | || || |   || |||  || |||||||||||   |||||||| ||| ||||||||  |||||||||  |||||  |||  | ||||| |||||  |||||||||"
+                }
+              ]
+            },
+            {
+              "num": 23,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|12",
+                  "accession": "12",
+                  "title": "contig12 synthetic contig 12"
+                }
+              ],
+              "len": 7638,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 184.328,
+                  "score": 203,
+                  "evalue": 3.53564e-47,
+                  "identity": 228,
+                  "query_from": 1267,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 2357,
+                  "hit_to": 2064,
+                  "hit_strand": "Minus",
+                  "align_len": 305,
+                  "gaps": 16,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCC---TTTGCGGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTG-GAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "AAGTCGGCGCAAGTATAGTCGCCCGCCGCTTTTAGGGTTGATG-AGGGATACTTACCCCTCAGGGCCTACTAGCCCAGTT---CAATAGCCTTTTGAATAAACTGGGTTTCTACAGACCCTTCC-CTTCGATACACCTCGTCAATAGCGTC---CGCTGAAAGGGAGACTACCGTCTCCTAATAGTGGCGTTCCC---TTGGCAATACCCTGCCAGTACGCACACGTTGGATTACTAGTGGACACTTGGTCTCCCCATAGTTTTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATA",
+                  "midline": "||||| |  || |||| |||||| |||   |||  ||| |||| |||||||||||| ||  || |||| || | |||||    ||  | ||| ||||||||||||||||| |||||| ||||||  |||||||||   || ||||||||||   |||||  |||||| |||| ||||||  |||  || | || |   | ||| |||  || ||||| |||||  ||||| ||||||| |||| |||  || ||||||  || || ||||| ||||||| |||||  |||||||||| |||| ||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 169.901,
+                  "score": 187,
+                  "evalue": 7.78776e-43,
+                  "identity": 229,
+                  "query_from": 1259,
+                  "query_to": 1562,
+                  "query_strand": "Plus",
+                  "hit_from": 7074,
+                  "hit_to": 6782,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 19,
+                  "qseq": "TGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGGTGG-ATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTG--AATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTT",
+                  "hseq": "TGCGTGTAA-GTCGGCGCGCGTATG-TCCCCG-CCTTTACGGGGGGATG-AGGAATACTTACCCCTGAGAGCCTTCTGGGACAGTCGAGC---ACCCTTTAGCCAATAGACTGGGTTTCTAGTTACCCTTCCG--TCGATACACTTCGTCAATAGCGTC---CGAAGCAGGGAGTCTACCGTCTCCTCAAACTGGCGTTCCCTTGT---CAATACACTGCGAGTTCGCCCACGTTGGTTTACTAGGGTACGCTTTGTCTCACAATAGTTGTCTAGCATAAGTTTGACAGAAAGCTGCACACGCGCGTT",
+                  "midline": "|||| |||| ||| |  | |||||| || ||| ||||| ||| || ||| ||| |||||||| || |||||||||||||| ||||||| |   ||||| | |  |||| ||||||||| ||   | |||||||  |||||||| | || ||||||||||   ||  | ||||||||||| ||||||  | || || | || || ||   | ||| ||| | ||||||| |  ||||||||||||| | ||||||| || | | ||  ||||| ||| |  |||||  |||||  |||| ||||| |||"
+                }
+              ]
+            },
+            {
+              "num": 24,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|29",
+                  "accession": "29",
+                  "title": "contig29 synthetic contig 29"
+                }
+              ],
+              "len": 10627,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 178.918,
+                  "score": 197,
+                  "evalue": 1.50339e-45,
+                  "identity": 226,
+                  "query_from": 1267,
+                  "query_to": 1563,
+                  "query_strand": "Plus",
+                  "hit_from": 2634,
+                  "hit_to": 2348,
+                  "hit_strand": "Minus",
+                  "align_len": 301,
+                  "gaps": 18,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGGTGG-ATGTAGGGATACTTACGCCCGAGAG---CCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTCAGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTA",
+                  "hseq": "AAGTCGGCGCACGTATAGTCGCCCGCCTTTACGGGGGGATG-AGGAATACTTAC-CCAGAGAGGAGCCTTCTGGGGCAGACGACCAC---CCTTTTGAATAAACTGGGGTTGTACAGACATTTCCGTT-CGATACGTT-CGTCAATAGCGTC---CGCTGAAGGGAATTTACCGTCACCTAATATTGCGT-TCCCTTG---GCTATACGCTGTGAGTCCGCACACGTTGGTTTACTAGTGGACGCTGTGTCACCCCATATTGCCTAGCGTATGTTTCGGAGAAAGATGCTAAAGCCCGTTA",
+                  "midline": "||||| |  ||||||| |||||| |||||| ||| || ||| ||| |||||||| || |||||   ||||||||| ||| |||||||   ||| |||||||||||||| |||||||||   ||||||| ||||||  | || ||||||||||   ||||| ||||| | ||| ||| ||  |||  | |  || || |   ||||||  ||   ||| |||||  ||||||||||||| ||||||| | ||||||||| ||    ||||| ||||| | |||||  ||| || ||  ||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 162.688,
+                  "score": 179,
+                  "evalue": 1.15581e-40,
+                  "identity": 236,
+                  "query_from": 1256,
+                  "query_to": 1563,
+                  "query_strand": "Plus",
+                  "hit_from": 2345,
+                  "hit_to": 2037,
+                  "hit_strand": "Minus",
+                  "align_len": 321,
+                  "gaps": 25,
+                  "qseq": "ATCTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAG---AGCCTTCCGTTTCGATACAATGCGCCAAT---AGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTT-CCAGTTCGCACGGGTTGGTT--TACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGG--AAGAAACTTGCAAACGCGGGTTA",
+                  "hseq": "ATCAGCGTGTAA-GTCGGCGCACGTCTAGTCGCCCGTGTTTACGGGTGGACG-AGGAATACTTACCCATGAGAGCCTTCTGGGCCAGTCGACC---ACCCTTTTGAATAAACTGGGTCTCTAAGGACTACCCTTCCG-TTCGATACACTTCGTCAGTTCCAGCGTC---CACTGAAGCGAGGCTACCGCCTCATAATACTCGCGCAC---CGTTGGCAATACGCTTGCCAGTTCGCTCGCGTTGGTTTCTACTAGTGCACGCTTTGTCACCCCATAGGTGTCTATCATATGTTTGGCAAAGTGAGCTGCAAACGCGCGTTA",
+                  "midline": "||| ||| |||| ||| |  ||||| | |||||| |  ||| ||| |||| | ||| |||||||| |  ||||||||||||||||||||||||   ||||| ||||||||||||||| | ||  |   | ||||||| ||||||||| | || || |   ||||||   | ||| || ||| |||| | |||   ||||  | || |    || ||| |||  ||| ||||||||| || |||||||  |||||| | ||||||| |||||||||   |||| | | | |||||||  |||  |  |||||||||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 25,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|4",
+                  "accession": "4",
+                  "title": "contig4 synthetic contig 4"
+                }
+              ],
+              "len": 6059,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 178.918,
+                  "score": 197,
+                  "evalue": 1.50339e-45,
+                  "identity": 223,
+                  "query_from": 1277,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 279,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 293,
+                  "gaps": 19,
+                  "qseq": "ACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAG-GGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "ACGTATAGGCGCCCGCCTTTACGGGTGGATGAGGAGGATACTTACCCCTGAGAGCCTT-TGGGCCAGTCGACC----CCCT-TTGAATAAACTGGGTTACTAAATACCCTTCCG-TACGATACACTTCG-AAATAGCATC---CGCTGAAGCGAGTCAACCGTCTCCTAAGACTGGCGTTCCC---TTGACAAT-CGCTGCC-GTTCGCACACGTTGTTTTACTAGTGGAAGCTTTGTCACCCCAAAGTTGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGAGCGTTACTA",
+                  "midline": "|||||| | |||| |||||| ||| ||||||  | |||||||||| || ||||||||| ||||||||||||||    |||| ||||||||||||||||  || | | ||||||| | ||||||| | ||  |||||| ||   ||||| || ||||| || ||||||  | || || | || |   | | | ||   || || ||||||||  |||| |||||||| ||| ||||| ||||||||   ||||| ||||| ||||||| |||||  |||||||| | |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 26,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|32",
+                  "accession": "32",
+                  "title": "contig32 synthetic contig 32"
+                }
+              ],
+              "len": 9171,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 177.115,
+                  "score": 195,
+                  "evalue": 5.24735e-45,
+                  "identity": 229,
+                  "query_from": 1267,
+                  "query_to": 1569,
+                  "query_strand": "Plus",
+                  "hit_from": 8959,
+                  "hit_to": 8667,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 16,
+                  "qseq": "AAGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGC-CTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTAGCT",
+                  "hseq": "AAGTCGGTGAACGTATAGTCGCCCGCCTTTACGGATGGATG-AGGAATACTTACCCCTGAGTGCACATCTGGGCCAGTCGACC---ACCCTTTTGAATGAACTGGGTTTCTACAGA-CCTTCCG-TGCCAGACACTCCGTCAATAGCGCC---CGCAGAAGTGAGT-TACCGTTTCCTACTACTGGCGATCCC---CTGGCAATATGCTGCCAGCTCGCACACGTTGGTTGACTAGTGGACGCGTTGTCACCCCGTAGGTGTCTAACGTATGTGTGGCAGGAAGCTTCAAACGCGCGTTAATATCT",
+                  "midline": "||||| ||  |||||| |||||| |||||| ||| |||||| ||| |||||||| || ||| || | ||||||||||||||||   ||||| |||||| |||||||||| |||||| ||||||| | | | ||| | || |||||||| |   ||| | || |||| ||| || |||   ||| || | || |     ||| |||  || |||| ||||||  ||||||| ||||| |||||| || ||||||| |   |||| | ||| ||| ||| || ||  | |||||||| |||| || ||"
+                }
+              ]
+            },
+            {
+              "num": 27,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|23",
+                  "accession": "23",
+                  "title": "contig23 synthetic contig 23"
+                }
+              ],
+              "len": 6450,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 176.213,
+                  "score": 194,
+                  "evalue": 5.24735e-45,
+                  "identity": 228,
+                  "query_from": 1268,
+                  "query_to": 1570,
+                  "query_strand": "Plus",
+                  "hit_from": 343,
+                  "hit_to": 50,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 15,
+                  "qseq": "AGTCCGTCCACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTT-TCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTAGCTT",
+                  "hseq": "AGTCGGCGCACCTATAGTCGTCCGCCTTTACGGGTGGATG-AGGAGTACTTACCCCTTAGAGCCTTCTGG-CCATTCAACCAC---CCTTTTGAATAAACTGGATCTCTACATCCCCTTCCGTA-CGATACACTTCGTCAACAGCCTCCGG---TGAAAGGAGTATACCGTCTCCTAATACTGGCGTGCCCTTG---GCAAGACGCTGCCAGCCCGCACCCGTTGGTTTTCCAGTGGACGCATTTGTCACCCCATKCTTGTCTAGCGTGTGTTTTGCAGAAAGCTGCAAACGGGCGTTAATAGCTT",
+                  "midline": "|||| |  ||| ||| |||| | |||||| ||| |||||| |||  ||||||| ||  |||||||||||| ||| || |||||   ||| ||||||||||||| | | ||||   ||||||||  ||||||| | || ||| ||| || ||   || | ||||| ||| ||||||  |||| || |  | || |   || | |  || ||||  |||||  |||||||| | || |||||| ||| |||||||||  ||||| ||||||||||| | |||||  |||||||| | |||| ||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 169.901,
+                  "score": 187,
+                  "evalue": 7.78776e-43,
+                  "identity": 227,
+                  "query_from": 1267,
+                  "query_to": 1563,
+                  "query_strand": "Plus",
+                  "hit_from": 2513,
+                  "hit_to": 2223,
+                  "hit_strand": "Minus",
+                  "align_len": 302,
+                  "gaps": 16,
+                  "qseq": "AAGTCCGTC-CACGTATGGTCGCCGGCCTTTGCGG-TGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTTTGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGC-TGGAGGGAGTCTACTGTCTCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGTTCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGG-GTTA",
+                  "hseq": "AAGTC-GTCGCACCTATAGGCGCCCGCCTCTATGGGTGGATG-AGGACTACTTCCTCCTGAAAAACTTCTGGGCCAGTCGACCAC---CCTATTGAATAAACTGGGTTTCTACAGACCCTTCCG-TTCGATACACTTCGTCAATAGCGTC---CGCTTGAAGGGAGTCTACCGTCGCCTAATGCTGGCGGTCTTCCCTTGACAATACGCTGCCACTCCGGAC-ACATGGTTTCCTAGTGGACGGTTTGTCCCCCCA-AGTTGTCTAGCGTATGTTTCGCAGAAAGCTGTAAACGCGGTGTTA",
+                  "midline": "||||| ||| ||| ||| | |||| |||| |  || |||||| |||  ||||| | || || |  ||||||||||||||||||||   ||||||||||||||||||||| |||||| ||||||| ||||||||| | || ||||||||||   ||| || ||||||||||| ||| ||  || | || | ||     | | | |||  || ||| | || ||    |||||| |||| ||||| ||| || |||||   ||||| ||||| ||||| | |||||  || |||||||| ||||"
+                },
+                {
+                  "num": 3,
+                  "bit_score": 167.196,
+                  "score": 184,
+                  "evalue": 2.7182e-42,
+                  "identity": 235,
+                  "query_from": 1255,
+                  "query_to": 1566,
+                  "query_strand": "Plus",
+                  "hit_from": 2221,
+                  "hit_to": 1914,
+                  "hit_strand": "Minus",
+                  "align_len": 320,
+                  "gaps": 20,
+                  "qseq": "CATCTGCGAGTAAAGTCCGTCCACGTATGGTCGCCGGCCTTTGC-GGTGGATGTAGGGATACTTACGCCCGAGAGCCTTCTGGGCCAGTCGACCACGACCCTATTGAATAAACTGGGTT-TGTACAGAGCCTTCCGTTTCGATACAATGCGCCAATAGCGTCGGGCGCTGGAGGGAGTCTACTGTC---TCCWGATACGGGGGCTCGCTAGTGGGCTATAAACTTCCAGT--TCGCACGGGTTGGTTTACTAGAGGACGCTTTTTCACCCCATCTTTGTC-AGCGTGTGTTTGGAAGAAACTTGCAAACGCGGGTTATTA",
+                  "hseq": "CATCAGCGGGTAA-GTGGGCGCACGTAAAGTCGCCCGCTTTTACTGGTGAATG-AGGAATGCTTACCCCTGGGAGCATTCTGGGTCAGTCGACC---ACCCGTTGGAATATACTGGGTTCTACATAGAGCCTTCCG-TTCGCTCCACTTCGTGAATAGCGTC---CGCTGAAGGGAGTCTWGCGTCTCTTCCTAATACTGGCGTTCCCTTGTG---AATACGCTGCCAGTTATCGCACACGTTAGTGTACTAGTGGACGCTTTGTCACCCCATAGTTGTCTGGCGTATGTGTCGCAGAAAACTGCAAACCCGCGTTAATA",
+                  "midline": "|||| ||| |||| ||  |  ||||||  |||||| || ||| | |||| ||| ||| || ||||| || | |||| ||||||| |||||||||   ||||  | ||||| |||||||| |  | ||||||||||| |||| | || | ||  |||||||||   ||||| |||||||||   |||   |||  |||| || | || || |||    |||  || |||||  ||||||  ||| || |||||| ||||||||| |||||||||  |||||  |||| ||| | | |||||  ||||||| || |||| ||"
+                }
+              ]
+            },
+            {
+              "num": 28,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|25",
+                  "accession": "25",
+                  "title": "contig25 synthetic contig 25"
+                }
+              ],
+              "len": 5229,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 5.99781,
+                  "identity": 14,
+                  "query_from": 1387,
+                  "query_to": 1400,
+                  "query_strand": "Plus",
+                  "hit_from": 3466,
+                  "hit_to": 3453,
+                  "hit_strand": "Minus",
+                  "align_len": 14,
+                  "gaps": 0,
+                  "qseq": "CGTTTCGATACAAT",
+                  "hseq": "CGTTTCGATACAAT",
+                  "midline": "||||||||||||||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 22,
+            "eff_space": 582589020,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_3",
+          "query_title": "nq2 nucleotide query 2",
+          "query_len": 1706,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|10",
+                  "accession": "10",
+                  "title": "contig10 synthetic contig 10"
+                }
+              ],
+              "len": 7220,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 2648.63,
+                  "score": 2936,
+                  "evalue": 0,
+                  "identity": 1645,
+                  "query_from": 1,
+                  "query_to": 1706,
+                  "query_strand": "Plus",
+                  "hit_from": 6725,
+                  "hit_to": 5049,
+                  "hit_strand": "Minus",
+                  "align_len": 1718,
+                  "gaps": 53,
+                  "qseq": "ATTTATTTGCCTAGCACGATACTAGTGTCGGAAGCTGTCGGGCACTGGCGTGTGACCTGACGGGACCTCGCGGGGGTAGAAAAGCCTACTCGCCGCAACCTGGAACAGTCAGACCGAGCCACTTTGAGGTACAGCGAGGATACTA-ATAAAACCAGGTCACTTTGCATACAGGAGTATTATGCACTTCGTGAAACGTTTMAATCGGTCGTAAGATATCCCGCGCTGTCGTAGGCGCAGGTTCACAATTCGCGCACTGCCGTGACGGTATGCTCCGCAATCACGAAATACCATTGCGCGAATGT-TGCGAGAAGAAGAGGGATCCGGATTTGGAATGCCGCTACTGCATCGGGATATCGGGAACAGAATACACCAACACCCGGTCCGGAGAGTGAGTGTCTAGGCT-CTGATTTAGGGGCTATAGACTCAGAAATTCAACTCTGCATATAGTGTAACACAGGCGTGTATTTTCGGTTCGAGA-TCGTTGATCACAGGCGTATGGATCTGGCGTAATC-AACTAAGGTT-TTTGGATGATTTT-GGGGAGC-AGTATAACTCGGCCCCCC-GTAGATGCGACGTAACCGCGCGAGTATAACAAGAYGCGCTGTTTGACATGGCCTCTGCTGCGCANCACCACAACAGGGCTCCACGAGCCTCCAATATAGGAGCTAAACATCACCTAAGGCCATGAGTAGTCACCTCGCGCAGCCTCGTAGCGTGGCAGGATATACCCTGAGTACAAACACTAGCTAAAAGGAAACGAACGATAACGGTTCTTACGAGGCGCCAAGACAAGGTTAACGCGGGTGTTGTGTCTACTAGAGTATGCGGGCTCGTT-TTGTATTGTGTAAAGCCGTGGCCCAGCGAGGAATAACCTGTTTCGCTTTTATGAGGGTACCTACAACTGCCCACGGGTATCCGAGGGTCAATGCTTTCGGAGTACAGGCCTTCCTCGGATAGTCAGAGGACGCTATACCACAGTCTCTCACCTGGAAAGAGGTTGTCCCGTGCATAGTCCCTACTTTCCCATCGGTGCGCCGTATCTAGGAGACCGATAACAGGGCTAGCGATACAGTATCGTGCCTGGGCCTGCCATTGGAGAGTTAATCGAGTTAATAGACTCGTTGGACCCATGTGACGTTAATATACTGGCTTATCGTTTGTATGACTGAAGCCCGCGCCCCTCAATATAGGTGCGTCAACCGCTATGGGACTACATAAATTAACGTTTGCGGCATTTAGGTCTTACGGAGACCAGCCAAAGAGCTCACATGGATCTTACTCACACTCGGAATGCCTCAGTCTGTTGCTCTGTACTAAGCTTGGGAAGCGTTTCTGCCTGGGCAAA-TCCTTAATTAACGCCAATCGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCGCAATGCAGGGGAACCTACAGCATATAGAATGCCTTAATGGCA",
+                  "hseq": "ATTTATTTGCCTAGCACGATACTAGTGTCGGAAGCTGTCCGGCACTGGCGTGTGACCT-ACGGGACCTCGCGGGGGTAGAAAAGCCTACTCGCCGCAACCTGGAACAGTCAGACCGAGCCACTTT-AGGTACAGCGAGGATACTATATAAAATCAGGTCACTTTGCATACAGGAGTATTTTGCACTTCGTGAAACGTTCMAATCGGTCGTAAGATATCCCGCGCTGTCGTAGGCGCAGGTTCACAATTCGCGCACTGCCGTGACGGTATGCTCCGCAATCACGAAATACCATTGCGCGAATGTATGCGAGAAGAAGAGGGATCCGGATTTGGAATGCCGCTACTGCATCGGGATATCGGGAACAGAATACACCAACACCCGGTCCGGAGAGTGAGTGTCTAGGCTCCTGATTTAGGGGCTATCGACTCAGAAATTCAACTCTGCATATAGTGTAACCCAGGCG-GTATTTTCGGTTCGAGACTCGTTGATCACA---GTATGG--GTGGCGTAATCTAACTAAGGTTGTTTGGATGATTTTGGGGGAGCTAGTATAACTCGGCCCCCCGGTAGAT---ACGTAACCGCGCGAGTATAACAAGAYGCGCTGTTTG-CATGGCCTCTGCTGCGCANCACCACAACAGGGCTCCACGAGCCTCCAATATAGGAGCTAAACATCACCTAAGGCCATGAGTAGTCACCTCGCGCAGCC-CGTAGCGTGGCAGGAT---CCCTGAGTACAAACACTAGCTAAAAGGAAACGAACGATAACCGTTCTTACGAGGCGCCAAGACAAGGTTAACGCGGGTGTTGTGTCTACTAGAGTATGCGGGCTCGTTCTTGTATT-TGTAAATC--TGGCCCAGCGAGGAATAACCTGTTTCG--TTTATGAGGGCACCTACAACTGCCCACGGGTATCCGA--GTCAATGCTTTCGGAGTACAGGCCTTCCTCGGATAGTCAGAGGACGCTATACCACAGTCTCTCA--TGGAAAGAGGTTGTCCCGTGCATAGTCCCTAC--TCCCATCGGTGCGCCGTATCTA-GAGACCGATAACATGGCTAGCGATACAGTATCGTGCCTGGGTCTGCCATTGGAGAGTTAATCGAGTTAATAGACTCGTTGGACCCATGTAACGTTAATATACTGGCTTATCGTTTGTATGACTGAAGCCCGCGCC---CAATATAGGTGCGTCA--CGCTATGGGACTACATAAATTAACGTTTGCGGCATTTAGGTCTTACGGAGACCAGCCAAAGAGCTCACATGGATCTT-CTCACACTCGGAAAGCCTCAGTCTGTTGCTCTGTAC--AGCTTGGGAAGCGTTTCTGCCTGGGCAAATTCCTTAATTAACGCCAATCGTGTAAGTCGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTA-CAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCCTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATACGCGGCCAGTTCGCACACGTTGGTCTACTAG-TGCACGCTTTGTCACCCCATAGTATTGTCTAGCGTATGTTTGGCAGAAAGGTGCAAACGCGCGTTAATATCGCA---CAGGGGAACCTACAGCATATAGAATGCCTTAATGGCA",
+                  "midline": "||||||||||||||||||||||||||||||||||||||| |||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||| |||||| |||||||||||||||||||||||||| |||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||| ||||||||||||||||||||||||||||||||| |||||| ||||||||||||||||| ||||||||||||   ||||||   |||||||||| |||||||||| ||||||||||||| ||||||| |||||||||||||||||| ||||||   |||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||   ||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||| |||||| |  |||||||||||||||||||||||||||  |||||||||| ||||||||||||||||||||||||||  ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  ||||||||||||||||||||||||||||||||  |||||||||||||||||||||| ||||||||||||| ||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||   ||||||||||||||||  ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||| ||||||||||||||||||||||  ||||||||||||||||||||||||||||| |||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||| ||||||||||||| ||||||||||||||||||||||||| |||||||||||||||| |||||| ||||||||||||||||||||||||   |||||||||||||||||||||||||||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 269.988,
+                  "score": 298,
+                  "evalue": 2.11079e-73,
+                  "identity": 247,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 7218,
+                  "hit_to": 6920,
+                  "hit_strand": "Minus",
+                  "align_len": 305,
+                  "gaps": 8,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGA-CCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGTATAGTCGCCCGCCTTTAGGGGTGGATGAGGAATACTTACACCTGAGAGCCTTGTGGGCCAATCGAGCACCCTTTTGAATAAGCTTGGTTTGCA-CAGACCCCTTTCGTTCGATACACTCCG--TCAATAGCGTCCGCTGAAGGGAGTCTACCGTCTCCTCATACTGGGGTTCCCTGGACAATACGCTGCAAGTTCGCACACGTTGGTTTACTA-ACGGAAGATGTGTCACCCCATAG--TTGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATATC",
+                  "midline": "|||||||| ||| ||||||||||||||||||||||  ||||| |||||||| || ||| |  ||||| ||| ||||||| |||| ||||||||||| ||| || |||||  | |||| ||||| || || ||||||| ||  ||||  ||||||  ||||||| ||||||||||| || |||||||  || |||   |||| ||| || |||||||||| |||||| |||||   | | | | |||||||||||||  | |||||||||||||||| ||||||  ||||||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|8",
+                  "accession": "8",
+                  "title": "contig8 synthetic contig 8"
+                }
+              ],
+              "len": 6761,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 299.744,
+                  "score": 331,
+                  "evalue": 4.35065e-82,
+                  "identity": 253,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 594,
+                  "hit_to": 298,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 8,
+                  "qseq": "CGTGTAAGCGGG-GCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGGAGGCGCACG-ATAGTCGCC-GACTGTACGGGTGGATGAGGAATACTTACCACTGAGAGCCTTCTGGGCCAGTCGACCACCCTTTTGAATAAACTGGGTTTCTA-CAGACCCTTCCGTTCGATACGCGTCG--TCAATAGCGTCCGCCGAAGGGAGTCTACTGTCTCCTAATACTGGCATTCCCTCGGCAATACGCTGCCAGTTCGCACACGTTGGTTTACCATCTGGACACTTTGTCACCCCATAG--TTGTCTAGCGTATGTGTGGCAGACAGCTGCAAATGCGCGTTAATATC",
+                  "midline": "||||||||  || ||||| ||||||||| | || | |||||| |||||||| || ||||   ||||| |||||||||||||||||||||||||||| ||||||||||||||| |||||||||||| || |||| | |||  ||||  ||||||   |||||| |||||| |||| |||||||||||||| |||| ||||| ||| ||||||||||||| |||||| ||| |  || || ||||||||||||||||  | ||||||||||||| || |||| |  |||||| |||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 265.48,
+                  "score": 293,
+                  "evalue": 8.97529e-72,
+                  "identity": 247,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 295,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 10,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGAGTAAGTCAGCGCATGTATCGTAGCCCCCCTCAACGG-TGGATGAGGAATACTTACCCCTGAAAGCCTTCGCGGGCAGTCGACCACCATTTTGAATAAACTGGGTTTCTA-CAGACCCTTCCGTTCGATACACTTCG--TCAATAGCGTCCGCTGAAGGAAGTCTACCGTCTCCTAATACTGGCGATCCCTTGGCAATACGCTGCCAGTTCGCACACGTTGGTTTAGTAG-TGGACGCTTTGTC-CCCCATAG--TTGTCTAGCGTATGTTTG-CAGACAGCTGCAAACGCGCGTTATTATC",
+                  "midline": "|| ||||| | | ||| |||| || |||| |||   ||| || |||||||| || |||||  || || ||||  || |||||||||||| |||||| ||||||||||||||| |||||||||||| || ||||||||||  ||||  ||||||  ||||||  ||||||||||| |||||||||||  | |||  ||||| ||| ||||||||||||| |||||| || ||| || |||||||||| ||||||||  | |||||||||||||||| |||| |  ||||||||||||||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|30",
+                  "accession": "30",
+                  "title": "contig30 synthetic contig 30"
+                }
+              ],
+              "len": 4944,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 297.039,
+                  "score": 328,
+                  "evalue": 1.51853e-81,
+                  "identity": 249,
+                  "query_from": 1361,
+                  "query_to": 1661,
+                  "query_strand": "Plus",
+                  "hit_from": 1317,
+                  "hit_to": 1023,
+                  "hit_strand": "Minus",
+                  "align_len": 301,
+                  "gaps": 6,
+                  "qseq": "CGTGTAAGCGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATA",
+                  "hseq": "CGTGTAATCGGCGCACGTATAGTCGCCCCTCTTTACGCGTGGATGAGGAAGACTTACCGCTGAGACCCTTCTGGGCCAGTCGACCACCCTTTTGAATAATCTGGGGTTCTA-CGGACCCTTCCGTTCAATACACTTCG--TCGATAGCGTCCGCTGAAGGGACTCTACCGTCTACTAATACTGGCGTTCCCTTGACAATACCCTGCCAGTTCGCACACGTCGGTTTACTAG-TGGATGCTTTGTCACTCCATAG--TTGTCTCGCGTATGTTTGGCAGAAAGCTGCTAACGCGCGTTAATA",
+                  "midline": "||||||| ||| ||||||||||||||||  |||| || ||| ||||||||||| ||||   ||||  |||||||||||||||||||||||||||| ||| ||||| ||||| | |||||||||| || ||||||||||  || |  ||||||  |||||||  |||||||||||||||||||||| || |||   |||| | | ||||||||||||| || ||| |||||| || | |||||||||| ||||||  | |||| ||||||||||| ||||||  ||| ||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|39",
+                  "accession": "39",
+                  "title": "contig39 synthetic contig 39"
+                }
+              ],
+              "len": 3429,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 296.137,
+                  "score": 327,
+                  "evalue": 5.30018e-81,
+                  "identity": 250,
+                  "query_from": 1369,
+                  "query_to": 1668,
+                  "query_strand": "Plus",
+                  "hit_from": 2328,
+                  "hit_to": 2033,
+                  "hit_strand": "Minus",
+                  "align_len": 302,
+                  "gaps": 8,
+                  "qseq": "CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGT--TTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCGCAAT",
+                  "hseq": "CGGCGCACATATAGTCGCCCGGGTTTACGGGTGGATGAGGAATACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCACCCTTTTGAATAAACTGGGTTATTCTA-CAGACCCTTCCGTTCGAGACACTTCG--TCAATAGCGTCCGCTGAACGGCGTCTACCGTCTCCTAATACGGGGGTTCCCTTGGCAATACGCTGCCAGTTCGCACACGTTGGTTTATTAG-TGGACGCTTTGTCACCCCATAG--TTGTCTAGCGTATGTTTTCCATAAAGCTTCAAACGCGCGATAATATGTCAAT",
+                  "midline": "||| |||| ||||||||||||  ||| |||||| |||||||| || |||||  ||||| |||||||||||||||||||||||||||| ||||||||||  ||||| |||||||||||| || | ||||||||  ||||  ||||||  |||| || ||||||||||| ||||||| ||  || |||  ||||| ||| ||||||||||||| |||||| || ||| || |||||||||||||||||||  | |||||||||||||||  || |||  | |||||||||| ||||||  ||||"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|35",
+                  "accession": "35",
+                  "title": "contig35 synthetic contig 35"
+                }
+              ],
+              "len": 10109,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 295.235,
+                  "score": 326,
+                  "evalue": 5.30018e-81,
+                  "identity": 252,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 5359,
+                  "hit_to": 5063,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 8,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAATCGGCGCACGTATAGTCGCCCGCCTTCACGGGTGGATGAGGAATACTTACCCTTGAGAGACTTCTGGGCCAGTCGACCAACCTGTTGAATAAACTAGGTTTCTA-AAGACCCTTGCGTTCGATACACTTCG--TTAATAGGGTCCGCTGAAGGGAGTCGACCGTCTCCTACTACTGGCGTTACCTTGGCAATAC-CTGCCAGTTCGCACACGTTGGTTTACTAG-TGGACGCTTTGTCACCCCATAG--TTCTCTAGCGTATGTTTAGCAGAAAGCTGCAAACGCCCGATAATATC",
+                  "midline": "|||||||  ||| |||||||||||||||||||||  |||||| |||||||| || |||||| ||||| ||||||||||||||||||| ||| |||| |||||| ||||||||  |||||||| || || ||||||||||  | ||  | ||||  ||||||| ||| ||||||| ||| ||||||| || |||  ||||| | | ||||||||||||| |||||| |||||| || |||||||||||||||||||  |  ||||||||||||||  ||||||  ||||||||| || |||||||"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|2",
+                  "accession": "2",
+                  "title": "contig2 synthetic contig 2"
+                }
+              ],
+              "len": 5862,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 289.825,
+                  "score": 320,
+                  "evalue": 2.25369e-79,
+                  "identity": 253,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 678,
+                  "hit_to": 382,
+                  "hit_strand": "Minus",
+                  "align_len": 305,
+                  "gaps": 10,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGT-CTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGGCGGCGCACGTATAGTCGCCCGCCTTTACGGGTGGATGAGGAATACATACCCCGGTGAGCCTTCTGGTCCAGTCGACCACCCTTTTGAATGAACTGGGTTTCTA-CAGACTCTTCCGTTTGATACACGTGG--TCCATAGCGTCCGCTGAATGGAGTCTACCGTCTCCTAATACTGGCGTCGCCTTGGCAATACACTGCCAGTTCGCACACGTTTGTGTTACCAG-TGGACGCTTTGTCACCCCATAG--TTGTC-AGCGTATGTTTGGCA-AAAAGCGCAAACGCGCGTCAATATC",
+                  "midline": "|||||||| ||| |||||||||||||||||||||| |||||| |||||||| || ||||| || ||| ||||||| |||||||||||||||||||| | ||||||||||||| ||||| |||||| |  |||||| | |  || |  ||||||  |||| || ||||||||||| ||||||||||| | ||||  ||||| | | ||||||||||||| ||| ||  ||| || || |||||||||||||||||||  | ||| |||||||||||| || ||| | |||||||||||| ||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 269.087,
+                  "score": 297,
+                  "evalue": 7.36736e-73,
+                  "identity": 249,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 302,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 11,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGT---ATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCA-CCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGTATAGTCGCCCGCCTTTACGTTTGTTGGATGAAGAATACTTACCCCTGAGAGCCTTTTGGGCCAGTCGACCACCCTTTTAAACTAACTGGGTTTCTA-CAGACCCTTCCGTTCGATTCACTAC--ATTAATACCGACCGCTGAAGGGATTCTACCGTCTCCTAATACTGGTGTTCCCGTGGCAATACGCTGCCAGTCCGCACACGTTGGTTTACTAGTGGC-GGCTTAGTCACCCCCATAG--TTGTCTAACGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATATC",
+                  "midline": "|||||||| ||| |||||||||||||||||||||| ||  |||   |||| ||| || |||||  ||||| ||| |||||||||||||||||||||| |   ||||||||||||| |||||||||||| || || |||| |  || ||   || ||  |||||||  |||||||||| ||||||||||  || ||   ||||| ||| |||||| |||||| |||||| ||||||| ||  |||| |||| ||||||||  | ||||| |||||||||| ||||||  ||||||||||||||||||||"
+                },
+                {
+                  "num": 3,
+                  "bit_score": 263.676,
+                  "score": 291,
+                  "evalue": 3.13268e-71,
+                  "identity": 250,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 979,
+                  "hit_to": 681,
+                  "hit_strand": "Minus",
+                  "align_len": 307,
+                  "gaps": 12,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTG-GAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGC--ATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGGAT-GTCGCCCGCCTTTACGGGTGGATGAGGAATAATGACCCCATGAGAGCCTTCTAGGCCAGTCGACCACCCTTTTGAATAAACTGGTTTTCT-TTAGACCCTTCCGTTCGATTCACTCCG--TGAATAGCGT-CCGCTAAGGGAGTCTACCGTCTCCTAATAATGGCGTTTTCCCTTGGCAATACGCTGCCAGTTAGCACACGTTTGTTTTCTAG-TGGACGCTTTGTCACCCCATAG-AT-GTCTAGCGTATGTTTGGCGGACAACTGCAAACGCGAGTTAATATC",
+                  "midline": "|||||||| ||| ||||| || ||||||||||||| |||||| |||||||| |   ||||   ||||| ||||| |||||||||||||||||||||| |||||||| ||||| | ||||||||||| || || |||| ||  | ||  |||| |||  ||||| ||||||||||| |||||| ||||   || |||  ||||| ||| ||||||| ||||| ||| || | |||| || ||||||||||||||||||| || |||||||||||||||| | || |  |||||||||| |||||||||"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|13",
+                  "accession": "13",
+                  "title": "contig13 synthetic contig 13"
+                }
+              ],
+              "len": 7631,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 287.12,
+                  "score": 317,
+                  "evalue": 2.74556e-78,
+                  "identity": 255,
+                  "query_from": 1362,
+                  "query_to": 1666,
+                  "query_strand": "Plus",
+                  "hit_from": 1794,
+                  "hit_to": 1492,
+                  "hit_strand": "Minus",
+                  "align_len": 310,
+                  "gaps": 12,
+                  "qseq": "GTGTAAG-CGGGGCACGTATAGTCGCCC-GCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCG---TCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCGCA",
+                  "hseq": "GTGTAAGTCGGCGCCCTTATAGTCGCCCCGCCTTTACGGGTGGATGAGGCATACTTACCCCTGAGAGACTTCTGGGCCTGTCGACCACCCTTTTGAATAAACTGGGTTTCTA-CAGACCCTTCCGTTCGATACAATTCG--TCAATCGCGTCCGCTTAAGGGAGTCTACCGTTATCTCCTGATACTGGCGTTCCCTTGGCAATACTCTGCCAGTTCGCACACGTTGGTTTACTA-ATGGACGCTTTGTCACCCCATAG--TTGTC-AGCGTATGCTTAGCAGTAAGCTGCCAACGCGCGTTAATATCGCA",
+                  "midline": "||||||| ||| || | ||||||||||| |||||| |||||| |||||| | || |||||  ||||| |||||||||| ||||||||||||||||| ||||||||||||||| |||||||||||| || ||||| ||||  ||||  ||||||  | ||||| ||||||||   ||| || |||||||| || |||  ||||| | | ||||||||||||| |||||| |||||  || |||||||||||||||||||  | ||| |||||||| ||  ||| ||  ||| |||||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|5",
+                  "accession": "5",
+                  "title": "contig5 synthetic contig 5"
+                }
+              ],
+              "len": 5296,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 279.907,
+                  "score": 309,
+                  "evalue": 4.07477e-76,
+                  "identity": 253,
+                  "query_from": 1361,
+                  "query_to": 1665,
+                  "query_strand": "Plus",
+                  "hit_from": 5294,
+                  "hit_to": 4993,
+                  "hit_strand": "Minus",
+                  "align_len": 309,
+                  "gaps": 11,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATT-GCCTCTGCAATCCGCGGCCAGT--TCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCGC",
+                  "hseq": "CGTGTAAATCGGCGCATGTATAGTCGCCCGCCTTTACGCGTGGATGAGGAATACTTACCCCTGAGAGTCTCCTGGGCCAGTCCACCACCCGTGTGAATAAACTGGGTTTCTA-CAGACCCTTCAGTTCGATACACTTCG--TAAATAGCATTCCCTGAAGGGAATCTACCGTCTCCTAATACTGGGATTCCCCTTGGCAATACGCTCCCAGTGATCGCAGACGTTGGTTTGCTAG-TGGACGCTTTGTCGCCCCATAG--TTGTCTA-CGTATGTTTGGCAGAAAGCTGCAAACGCGGGTTAATATCGC",
+                  "midline": "|||||||  ||| ||| |||||||||||||||||| || ||| |||||||| || |||||  |||||||| ||||||||||| ||||||| | ||| ||||||||||||||| |||||||||| | || ||||||||||  | ||  || | || |||||||  |||||||||| |||||||||| |||  |||  ||||| |||  |||||  ||||| | |||||| | |||| || |||||||||| ||||||||  | ||||| |||||||||| ||||||  |||||||||| |||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 278.103,
+                  "score": 307,
+                  "evalue": 1.42224e-75,
+                  "identity": 251,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 302,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 11,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCG-TGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCA---CATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGTAGCACGTATAGTCGGCCGCCTTTACGGGTGCATGAGGATTACTTACTCCTGAGAGCATTCTGGGCGACTCGACCACCCTATTGAACAAACTCGGCTTCTA-CAGTCCCTTCAGTTCGATACACTTCG--TCAATAGCGTCTCGCTGAAGGGAGTCTGGCGTCTCCTAATACTGGCGTTCCCTTGTCAATACGCTGCCAGTTCGCATTGCACGTTGGTTTACTAG-TGGACGCATTGTCACCCCATAG--TTGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATATC",
+                  "midline": "|||||||| ||  ||||||||||||| |||||||| |||||| |||||||  || ||| |  |||||  |||||||| | ||||||||||| ||||  ||||| || ||||| ||| |||||| | || ||||||||||  ||||  ||||| || ||||||| ||||  ||||| ||||||||||| || |||   |||| ||| |||||||||||   || |||||| |||||| || |||| ||||||||||||||  | |||||||||||||||| ||||||  ||||||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|33",
+                  "accession": "33",
+                  "title": "contig33 synthetic contig 33"
+                }
+              ],
+              "len": 2858,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 279.005,
+                  "score": 308,
+                  "evalue": 4.07477e-76,
+                  "identity": 249,
+                  "query_from": 1363,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 435,
+                  "hit_to": 139,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 10,
+                  "qseq": "TGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGC--CAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "TGTAAGTCGGCGCACGTATAGTAGCCCGCCTTTACGGGTGGATGAGGAGTACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCACCCTTTTGAGTAAATTGTGTTT-TTTCAGACCTTTCCGTTCGCTACACTTC--CTCAA-TAGGTCCGCTGAAGGGAATCTACCGTCTCCTAATACTGGCGTTACCTTGGCAGTATGCTGCAGCAATTCCCACACGATGGTTTACTAG-TGGACGCTTTGTCACCCCATAG--TGGTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTAAATATC",
+                  "midline": "|||||| ||| ||||||||||| |||||||||| |||||| |||||||  || |||||  ||||| |||||||||||||||||||||||||||| |||| || |||| | ||||||| ||||| ||  ||||||||   |||| |  ||||  |||||||  |||||||||| ||||||||||| || |||  ||| |  || ||  || ||| |||| | |||| |||||| || |||||||||||||||||||  | |||||||||||||||| ||||||  ||||||||||||| ||||||"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|0",
+                  "accession": "0",
+                  "title": "contig0 synthetic contig 0"
+                }
+              ],
+              "len": 4269,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 274.497,
+                  "score": 303,
+                  "evalue": 1.73264e-74,
+                  "identity": 251,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 4267,
+                  "hit_to": 3970,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 11,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCC-CGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGT-CGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGTTCAGTCGCCTCGCCTCCACGGGTGGAGGAGGAATACTTACCCCTTAGAGCCATCTGGGCCAATTCGACCACCCTTTTGAATAAACTGGGTTTCTA-CAGACCCTTCCGTTCGATACACTTCG--TCAATAGCGTCCGATGAAGGGAGTC-ACCGTCTCCTAATACTGGCGTTCCCTTGGCAATACGCTGCCA-TCCGCACACGTGGGTTTACTAGTGG-ACGCTTTGTCACAACATAGTT--GTCTAGCGTATGTTTGGCAGAAAGCTGCAACCGCGCGTTACTATC",
+                  "midline": "|||||||| ||| ||||||  ||||||| |||||   |||||| | |||||| || |||||   |||| | ||||||||| | ||||||||||||||| ||||||||||||||| |||||||||||| || ||||||||||  ||||  ||||||  ||||||| ||| ||||||| ||||||||||| || |||  ||||| ||| |||| | |||||| || ||| ||||||| | ||||||||||||  ||||||   |||||||||||||||| ||||||  ||||| ||||||||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|14",
+                  "accession": "14",
+                  "title": "contig14 synthetic contig 14"
+                }
+              ],
+              "len": 3334,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 270.89,
+                  "score": 299,
+                  "evalue": 2.11079e-73,
+                  "identity": 245,
+                  "query_from": 1364,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 3330,
+                  "hit_to": 3035,
+                  "hit_strand": "Minus",
+                  "align_len": 302,
+                  "gaps": 8,
+                  "qseq": "GTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCAC-CCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "GTAAGTCGGCGCACGTCTAGTCGCCCGCCTTTACGGTTGGATGACGAATACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCACGCTTTTTGAATAAATCTTGTTTCTA-CAGACCCTTCCGATCGATACACTTCG--TCAAAAGCGTCCGCTTAAGGGAGTCTAGCGTCTCATAATACTGGCGTTCCCTTGGCTATACGCTGACAGTTCGCACTCGCTGGTTTACGAG-TGGACGCTTTGTCACCCCATAG--TTGTCTAGCGTATGGTTGCAAGAAAGCTGCAAACGCGCGTTGATATC",
+                  "midline": "||||| ||| |||||| ||||||||||||||| ||| || |||| ||| || |||||  ||||| |||||||||||||||||||| | |||||| ||||    ||||||| |||||||||||| || ||||||||||  ||||  ||||||  | ||||| ||||| |||||  |||||||||| || |||  || || ||| | ||||||||||  | |||| ||| || || |||||||||||||||||||  | |||||||||||| |||  |||||  |||||||||||||| |||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 239.331,
+                  "score": 264,
+                  "evalue": 3.57439e-64,
+                  "identity": 242,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 294,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 11,
+                  "qseq": "CGTGTAAGCGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGA-CGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAATCGACGCACGTATTGTCGCCCGCCTTTACGGGAGGATGAGGACTATTGAACCCT-CAGAGCCTTCTTGGTCAATCCA-CACCTTTTTGAATAAACCGGGTTTCTA-CATACCCTTCCGCTCGATACACTTCG--TCAATAGCGTCCGCTGAAGTGAATCTACCGTCTCCTAATACTGGCGGTCCGTTGGTAATACGCTGCCAG-TCGCACACGTTGGTTTACTAG-TGGACGCTTTGTCA-CCCATAG--TTGTCCAGCGTATGTTTGGCAAAAAGTTGCAAACGCGCCTTAATCTC",
+                  "midline": "||||||| ||  |||||||| ||||||||||||| |||| | |||||||  |  | |||||  |||| ||||| || || || | |||| |||||| ||||| ||||||||| || ||||||||| || ||||||||||  ||||  ||||||  ||||| |  |||||||||| |||||||||||  | | |  | ||| ||| ||||| ||||||| |||||| |||||| || ||||||||||| |||||||  | ||| |||||||||||| || |||  ||||||||||| ||||| ||"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|18",
+                  "accession": "18",
+                  "title": "contig18 synthetic contig 18"
+                }
+              ],
+              "len": 8533,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 266.382,
+                  "score": 294,
+                  "evalue": 2.57146e-72,
+                  "identity": 244,
+                  "query_from": 1361,
+                  "query_to": 1658,
+                  "query_strand": "Plus",
+                  "hit_from": 7853,
+                  "hit_to": 7558,
+                  "hit_strand": "Minus",
+                  "align_len": 302,
+                  "gaps": 10,
+                  "qseq": "CGTGTAAG-CGGGGC---ACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTA",
+                  "hseq": "CGTGTAAGTCGGCGCCCTACGTATAGTAGGCCGCCTTTACGGGTGGATGAGGAATACTTACCCCTGGGAGCCTTCGGGGCCAGTCGACCACCCTTTTGCAGAATCTGGATTTCTA-CCGACCCTTCCGTACGATACACTTCG--TCAATAGCGTCCGCTGAAGGGGGTCTATCGTCTCCTAATACTGGCGTTCCCTTGGCAATACGCTGCTAGTTCGCACACCCTCGTTTACTAG-TGGACGCTTTGTCACCCCTTAG--CTGTCTAGCGTATGTTTGGCAGAGAGATGCAAACGCGCGTTA",
+                  "midline": "|||||||| ||| ||   ||||||||| | |||||||| |||||| |||||||| || |||||  | ||| |||| ||||||||||||||||||||||   || |||| |||||| | ||||||||||  | ||||||||||  ||||  ||||||  ||||||| ||||| ||||| ||||||||||| || |||  ||||| ||| || ||||||||||   | || |||||| || ||||||||||||||| |||    |||||||||||||||| |||| |  |||||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 234.823,
+                  "score": 259,
+                  "evalue": 1.51987e-62,
+                  "identity": 237,
+                  "query_from": 1361,
+                  "query_to": 1658,
+                  "query_strand": "Plus",
+                  "hit_from": 2041,
+                  "hit_to": 1749,
+                  "hit_strand": "Minus",
+                  "align_len": 300,
+                  "gaps": 9,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTG-AAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTA",
+                  "hseq": "CGTATAAGTCGGCGGACGTCTAGTCGCCTGCCTTTACGGGTGGATGAGGAATTCTAACCCCTGAGAGCCTTCTGGGCCAGTCGACCACCCTGTTAAATAAACTGGGTATCTA-CACACCCTTCGATTCGATACACTTCG--TCAATAGCGTCCGCTGAAAGGGAGTCTACGGTCTCCTAATTCTGGCGTTGCCTTGGCATTAGACTCCTAG-TCGCACACGTTGGTTTACTAG-TGGACCTTTTGGCACCCCATAG--TTGGCCATCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTA",
+                  "midline": "||| |||| ||| | |||| |||||||| |||||| |||||| ||||||||  |  ||||  ||||| ||||||||||||||||||||||| || | |||||||||| |||| || |||||||   || ||||||||||  ||||  ||||||  || ||||| |||||| |||| ||||| ||||| ||||||  ||| |   |  | || ||||||| |||||| |||||| || ||  |||| ||||||||||  | | | | |||||||||| ||||||  |||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|16",
+                  "accession": "16",
+                  "title": "contig16 synthetic contig 16"
+                }
+              ],
+              "len": 956,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 264.578,
+                  "score": 292,
+                  "evalue": 8.97529e-72,
+                  "identity": 247,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 603,
+                  "hit_to": 301,
+                  "hit_strand": "Minus",
+                  "align_len": 307,
+                  "gaps": 8,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCC--CGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCG-AATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGTATAGTCGCCAGCGCCGTTAGGGGTGGATGAGAAATATTTACCCCTGAGAGCCTTCTGGGCCGGTCGACCACCCTTTTGAATAAACTGTGTTTCTAGAGTACCCTTCCGTTCGATACATTTCGCGCTCAATAGCGTCGGCTGAAGGGAGTCTACCGTCTCCTAATACTGGCGTT-CCTTGGCAATCCTCTGCCAGCTCGCACAAGTTGGTTTGCTAG-TGGACGCTTTGTCACCCCACAG--TTGCCTTGCGTATGGTTGGCAGAAAGCTGCAACCACGCGCTAATATC",
+                  "midline": "|||||||| ||| |||||||||||||||  |||| ||  ||||| ||||| || |  |||||  ||||| |||||||||| ||||||||||||||||| ||||||| |||||||    ||||||||| || ||||| ||||   ||||  |||||   ||||||| ||||||||||| ||||||||||| || |||  ||||||| | ||||| ||||||| |||||| | |||| || |||||||||||||||| ||  | | || ||||||| ||| ||||||  ||||| | |||| |||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 260.971,
+                  "score": 288,
+                  "evalue": 1.09341e-70,
+                  "identity": 250,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 298,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 15,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCC-TGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCC---AGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGTTTAGTCGCCCGCCTTGACGGGTGGATATGGAGTACTTACCCCTGGAGCGT--TCTGGGCAAG-CGACCACCCTTTTGAATAAACTGGGTTTCTA-CAGACCCTGCCGTTCGATACAATTCGA--CAATAGCGTCCGCTCAAGGGAGTCTAACGTCTCC-ACTACTGGCTTTCCCTTGGCAATTCGCTGCATAGAGTTCGCACACGTTGGTTTACTAGTGG-ACCCTTTGTCACCGCATAG-AT-GTCTAGCGTATGTTTGMCCGAAAGCTGCAAACGAGCGTTAATATC",
+                  "midline": "|||||||| ||| |||||| ||||||||||||||  |||||| ||  |||  || ||||| ||||| ||  ||||||| || ||||||||||||||| ||||||||||||||| |||||||| ||| || ||||| |||||  |||  ||||||  | ||||| ||||| ||||| | | ||||||| || |||  ||||| ||| ||    |||||||||| |||||| ||||||| | || |||||||||| ||||| || |||||||||||||||| | ||||  |||||||| |||||||||||"
+                },
+                {
+                  "num": 3,
+                  "bit_score": 242.938,
+                  "score": 268,
+                  "evalue": 2.93404e-65,
+                  "identity": 245,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 954,
+                  "hit_to": 654,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 12,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCG--GTCC-ATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGC-TTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGACGGCGCACGTATAGTCGCACGCCTTTACGGGTGGAAGAGGAATACTTACGCCTGAAAGCCTTCTGGGCCAGTGGACCACCCTTTTGAATAAACTGAGTGTCTA-CAGAACCTTGAGGCGTCCGATACACCTGG--TCAATAGCGTCCGCTGAAGGGAGTATACCGTCTCCTCATACTGGCGTTCCCTAGGCAATACCCTTCCAGTTCGCTCACGTTGGTTCACTAG-TGGACGCTTTTGTCACCCCATAG--TTGTCTAGCCTGTGCTTGGCAGAAAGCTGC-ACCGCGCGTTTATATC",
+                  "midline": "|||||||| ||| |||||||||||||| ||||||| |||||| | |||||| || ||| |  || || ||||||||||||| |||||||||||||| ||||||| || |||| |||| ||||  |  |||| |||||| | |  ||||  ||||||  ||||||| || |||||||| || |||||||| || |||  ||||| | |  ||||||||| || ||||||  ||||| || |||| |||||||||||||||  | ||||||| | || ||| ||||||  ||| | |||||||| |||||"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|7",
+                  "accession": "7",
+                  "title": "contig7 synthetic contig 7"
+                }
+              ],
+              "len": 6257,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 264.578,
+                  "score": 292,
+                  "evalue": 8.97529e-72,
+                  "identity": 247,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 3394,
+                  "hit_to": 3096,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 10,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGC--CTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCTCACGTATAGTCGCCAGCACCTTTACCGGTGGATGAAGAGTACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCACCCTTTTGAATAAACTGGGTTTCTA-CATACCCTTAAGTTCGAAACACTTCG--TAAATAGCGTCCGCTGAAGGGATTGTACCGTCTCCTAATACTGGGGTTCCCTTGGCAATACGCTGCCAGATCGCACACGTTGGTTTACTAG-TGGACCCTTTGTCACCCCATAG--TTGTCTAG-GTATTTTTGGCAAGAAGCTGCAAACGAGCGTTAATATC",
+                  "midline": "|||||||| |||  |||||||||||||| ||  |||| | |||| |||| ||  || |||||  ||||| |||||||||||||||||||||||||||| ||||||||||||||| || ||||||  | || | ||||||||  | ||  ||||||  |||||||  | |||||||| ||||||||||  || |||  ||||| ||| ||||| ||||||| |||||| |||||| || || ||||||||||||||||  | |||||| |||| |||| ||  ||  |||||||| |||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 260.07,
+                  "score": 287,
+                  "evalue": 3.81639e-70,
+                  "identity": 242,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 3776,
+                  "hit_to": 3477,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 5,
+                  "qseq": "CGTGTAAGCGGG-GCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTAGGCGCACGTATAGTCGCCCGCCCTTACGGGTGGATGAGGCATACTTACCCCTGAGAGCCTTCTGGGCCAGTAGACTACCCTTTTGAATAATCTGGGTTTCTA-CAGACCCTTCCCTTCGATACACTTCG--TCAGAATTGTCCGCTGAATGGAGTCGACCGTCTCCTAATACTGGCGTTCACTAGGCAATMCGCTGCAAATTCACACACGTTGGTTAACTAG-TGGACGCTTTGTTACCCCATTTAGTTGTTTAGCGTATATTTTGCAGAAAGGTGCAATCGCGCGCTAAAATC",
+                  "midline": "||||||||  || ||||||||||||||||||| || |||||| |||||| | || |||||  ||||| ||||||||||||| ||| |||||||||| ||| ||||||||||| |||||||||||  || ||||||||||  |||     ||||  |||| || ||| ||||||| ||||||||||| ||  ||  ||||| ||| || | ||| |||| ||||||  ||||| || ||||||||| |||||||    | || |||||||| |||  |||||| |||||| |||||| ||| |||"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|36",
+                  "accession": "36",
+                  "title": "contig36 synthetic contig 36"
+                }
+              ],
+              "len": 8894,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 261.873,
+                  "score": 289,
+                  "evalue": 1.09341e-70,
+                  "identity": 247,
+                  "query_from": 1363,
+                  "query_to": 1664,
+                  "query_strand": "Plus",
+                  "hit_from": 5331,
+                  "hit_to": 5031,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 13,
+                  "qseq": "TGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCA--GACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTT---GACAGAAATGTGCAAACGCGCGTTAATATCG",
+                  "hseq": "TGTAAGTCGGCGCACGGATAGTCCCCCGCCTTTACGGGTGGATGAGTAATACTTAACCCTGAGAGCCATCTGGTCCAGTCTACCACCCTTTTGAATAAACTGGGTTTCTTCCACTGATCCTTCCGTTCAATACACTTGG--TCAATAGCGTCCGCTGAAGGTAGTCTACCGTCTCCTAATACGGGGCGTTCCT-TGCCAATCGCTGCCAGTTCGCACACGTTGGTATACTAGT--GACGCGTTGTCACCCCATAG--TTGTCGAGCGTATGTTTGTAGGCAGAAAGCTGCACACGCGCGTTAATATCG",
+                  "midline": "|||||| ||| ||||| |||||| ||||||||| |||||| ||||| || || || ||  ||||| | ||||| |||||| ||||||||||||| ||||||||||||||  ||  || ||||||| || |||||||| |  ||||  ||||||  ||||||  ||||||||||| ||||||| ||   | ||| ||| |  ||| ||||||||||||| |||||| |||||||   |||| ||||||||||||||  | ||| |||||||||||   | ||||||  |||| ||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 16,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|20",
+                  "accession": "20",
+                  "title": "contig20 synthetic contig 20"
+                }
+              ],
+              "len": 399,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 260.971,
+                  "score": 288,
+                  "evalue": 1.09341e-70,
+                  "identity": 243,
+                  "query_from": 1369,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 289,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 298,
+                  "gaps": 12,
+                  "qseq": "CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTG-CAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGC--GCGTTAATATC",
+                  "hseq": "CGGCGCCCGTATAGTCGCCCGCCATTACGGGTGGATGAGGAATACTTACCACTGAGAGCCGTCTGGGCCAGTCGACCAACCTTTAGAATAACCTGGGTTTCTA-CAGACCCTTCCGTTCGATACACTTCG--TCAATACCGTCCGCTGAAGGGAGTCTACCGTTTCCTACTCCGGGCGTT-CCTTTGTCAGTACGCTGCCAGTTCG-ACACGTTGGTTTACTAG-TGGAGGCTTTGTCCCCCCATAG--TTGTCTAGCGTATGTTCGGCAG-AACGTGCAAACGCCGGCGTTAATATC",
+                  "midline": "||| || |||||||||||||||| || |||||| |||||||| || ||||   ||||| | ||||||||||||||||| ||||| || ||| ||||||||||| |||||||||||| || ||||||||||  ||||   |||||  ||||||| ||||||||| | ||| | | ||| || ||| || || | ||| ||||||||| ||| |||||| |||||| || | |||||||| ||||||||  | |||||||||||||| | ||| || ||||||||||  |||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 17,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|28",
+                  "accession": "28",
+                  "title": "contig28 synthetic contig 28"
+                }
+              ],
+              "len": 3309,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 257.365,
+                  "score": 284,
+                  "evalue": 1.33205e-69,
+                  "identity": 237,
+                  "query_from": 1373,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 1898,
+                  "hit_to": 1611,
+                  "hit_strand": "Minus",
+                  "align_len": 294,
+                  "gaps": 9,
+                  "qseq": "GCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATT-GC--CTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "GCACGTATGGTCGCCGGCCTTTACGGGTGGATGAGGAATACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACCACCCGAATGAATAAACTGGGTTTCTA-CAGAGCCTTCCGTTCGATACAATTCG--CCAATAGCGTCCGCTGAAGGGAGTCTACTGTCTCCWGATACGGGCGTTCGCTAGTTGGCAATACGCTTCCAGTTCGCACAGGTTGGTTTACTAG-AGGACGCTTTTTCACCCCATA--TTTGTCTAGCGTGTGTTTGGCAGAAACCTGCAAACGCGGGTTATTATC",
+                  "midline": "|||||||| |||||| |||||| |||||| |||||||| || |||||  ||||| ||||||||||||||||||||||   ||| ||||||||||||||| |||| ||||||| || ||||| ||||   |||  ||||||  ||||||| |||||| |||| |  |||| ||| || ||   |  ||||| |||  |||||||||||| |||||| ||||||  | ||||||| ||||||||||   | ||||||||| |||||| ||||||  |||||||||| |||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 18,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|17",
+                  "accession": "17",
+                  "title": "contig17 synthetic contig 17"
+                }
+              ],
+              "len": 6519,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 257.365,
+                  "score": 284,
+                  "evalue": 1.33205e-69,
+                  "identity": 247,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 3653,
+                  "hit_to": 3354,
+                  "hit_strand": "Minus",
+                  "align_len": 308,
+                  "gaps": 13,
+                  "qseq": "CGTGTAAGCGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGG--AGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCG---GCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGACGTATAGTCGCCCGCCTTTACAGGTGGATGCGGAATACTTACCCAGATAAGAGCCTTCTCGGCCAGTCGACCACCCTTTTGAATAAACTGGGTTTC-AACAGACCCTTCCGTTCGTTACAGTTCG--TTAA-TAGGTCCGCTGAATGGAGTCTATCATCTCCTAATACTGGCGTTCCCTTGGCAATACGCGCCTGCCAGTTCGCACCCGTTGTTTCACTAG-TGGACGCTTTGTCACCCCTTAG--TTGTCTGGCGTATATTTGGCAGAAAGCTGC-AACGCGCGTTAATATC",
+                  "midline": "||||||||  ||  |||||||||||||||||||| | |||| ||| |||| || ||||| |   |||| ||||| |||||||||||||||||||||| ||||||||||||| | |||||||||||| ||  |||| ||||  | || |  ||||  |||| || ||||| | ||| ||||||||||| || |||  ||||| ||||   ||||||||||||  |||| |  ||||| || ||||||||||||||| |||  | |||| |||||| |||| ||||||  ||| ||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 19,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|26",
+                  "accession": "26",
+                  "title": "contig26 synthetic contig 26"
+                }
+              ],
+              "len": 14055,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 255.561,
+                  "score": 282,
+                  "evalue": 4.64931e-69,
+                  "identity": 247,
+                  "query_from": 1361,
+                  "query_to": 1661,
+                  "query_strand": "Plus",
+                  "hit_from": 302,
+                  "hit_to": 3,
+                  "hit_strand": "Minus",
+                  "align_len": 307,
+                  "gaps": 13,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATT-GCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCT-TTGTCACCCCATAGTATAGTCTAGCGTATGTTTGAC---AGAAATGTGCAAACGCGCGTTAATA",
+                  "hseq": "CGTGTAAGTCCGCGCACGTATAGTCGCCCGCCCTTACAGGTGGATGAGGAATACTTACCCCTGAGAGCCTTCTGCGCCAGTCGACCACCCGTTTGAATAAACTGGG-TACTA-CAAACCCTTCCGTTCGACACACTTCG--TCAATAGCGGCGGCTGAAGGGAGTGTTCCGGCTCCTAATACTGGCGTTCCCCTTGGCAATACGCTGCCAGTTCGCACACGTTGGTTTACTAG-TGGACTCTCTTGGCACCCCATA--TTTGTCCAGCGTATGTTTGACATAAGATAGCTGCAAACGCGCGTTAATA",
+                  "midline": "|||||||| | | ||||||||||||||||||| || | |||| |||||||| || |||||  ||||| |||||| ||||||||||||||| ||||| ||||||||| | ||| || ||||||||| || | ||||||||  ||||  ||| |   ||||||| || | ||| || ||||||||||| ||  |||  ||||| ||| ||||||||||||| |||||| |||||| || || || ||| |||||||||   | ||| ||||||||||||||   ||| |  ||||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 20,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|22",
+                  "accession": "22",
+                  "title": "contig22 synthetic contig 22"
+                }
+              ],
+              "len": 1939,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 251.955,
+                  "score": 278,
+                  "evalue": 5.66402e-68,
+                  "identity": 253,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 1937,
+                  "hit_to": 1631,
+                  "hit_strand": "Minus",
+                  "align_len": 317,
+                  "gaps": 24,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGA-GTCTTCTGGGC--CAGTCGACCA---CCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCT--ACTAATACTGGCATTGCCTCT--GCAATCCGCGGCCAGTTCGCACA---TGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTATAAGTCGGCGCACGTATACCCGCCCGCATTTACGTGTGGATGAGGAATATTGACCCCTGAGAAGCCTTCTGGGCGACAATCGACCAGCACCCTTTTGAATAAACTCGGTTTCTACC-GACCCTTCCGTTCGATACACTTCG--TCAATAGCGTCCGCTGAAGGGAGTTTACCGTCTCAACTAATACTGGC---GCCCCTTGGCAATAAGCTGCCAGTTCGCACACCTTGTTGGTTTACTAGTGG-ACGCTTTGTCACCCCATAGTTG---CTAGCTAATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATATC",
+                  "midline": "||| |||| ||| |||||||||  ||||||| ||| || ||| |||||||| |   ||||  |||| | |||||||||  || |||||||   ||||||||| |||||| |||||||| | |||||||||| || ||||||||||  ||||  ||||||  ||||||| || ||||||||  ||||||||||||   ||| ||  |||||  || |||||||||||||   ||||||| ||||||| | ||||||||||||||||||||     |||||  ||||||| ||||||  ||||||||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 21,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|38",
+                  "accession": "38",
+                  "title": "contig38 synthetic contig 38"
+                }
+              ],
+              "len": 8334,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 242.938,
+                  "score": 268,
+                  "evalue": 2.93404e-65,
+                  "identity": 254,
+                  "query_from": 1361,
+                  "query_to": 1673,
+                  "query_strand": "Plus",
+                  "hit_from": 4566,
+                  "hit_to": 4251,
+                  "hit_strand": "Minus",
+                  "align_len": 323,
+                  "gaps": 17,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCT--TCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACA---CTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTG---ACAGAAATGTGCAAACGCGCGTTAATATCG-CAATGCAGG",
+                  "hseq": "CGTGTAAGTCGGCGCACTTATAGTCGCCCGCCTTTACGGGTGGATTAGGAATACTTACCCCTGAGAGCCTAATCGGGGCCAGTAGACCAACCTTTTAACTAAACTGGGTTTCTA-CAGACCCTGCCGTTCGATACAACACTTCG--TCAATAGCGTCCGCTGAAGGAAGTCTACCGTCCCCTAAGACTGGCCTTCCATTGGTTATACGCTTCCAGTTCGCACACGTTGGTTTACTA-TTGGACGCTTTATGACCCCATCG--TTGTCT-GCGTATATTTGGCTTCGGAAAGCTGCAAACGAGCGGTAATATCGACACTGCAGG",
+                  "midline": "|||||||| ||| |||| ||||||||||||||||| |||||| || ||||| || |||||  ||||| ||  || |||||||| ||||| |||||| | ||||||||||||||| |||||||| ||| || |||||   |||||  ||||  ||||||  ||||||  ||||||||||  |||| |||||| || | |  |  || |||  |||||||||||| |||||| ||||| ||| ||||||| | ||||||| |  | |||| |||||| ||||    | ||||  |||||||| ||| |||||||| || ||||||"
+                }
+              ]
+            },
+            {
+              "num": 22,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|4",
+                  "accession": "4",
+                  "title": "contig4 synthetic contig 4"
+                }
+              ],
+              "len": 6059,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 242.938,
+                  "score": 268,
+                  "evalue": 2.93404e-65,
+                  "identity": 243,
+                  "query_from": 1363,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 292,
+                  "hit_to": 1,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 15,
+                  "qseq": "TGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGA--CGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "TGTAAGTCGTGGAACGTATAGGCGCCCGCCTTTACGGGTGGATGAGGAGGATACTTACCCCTGAGAGCCTT-TGGGCCAGTCGACCCCC--TTTGAATAAACTGGGTTACTAA-ATACCCTTCCGTACGATACACTTCGAAATA---GCATCCGCTGAAGCGAGTCAACCGTCTCCTAAGACTGGCGTTCCCTTGACAATC-GCTGCC-GTTCGCACACGTTGTTTTACTAGTGGAA-GCTTTGTCACCCCAAAGTT--GTCTAGCGTATGTTTGGCAGAAAGCTGCAAACGAGCGTTACTATC",
+                  "midline": "|||||| || || |||||||| ||||||||||| |||||| ||||||| ||  | |||||  ||||| ||| |||||||||||||| ||  ||||| ||||||||||| |||  | |||||||||  | ||||||||||||  |   || |||  ||||| | ||| ||||||| |||| |||||| || |||   ||||| || ||| ||||||||| |||| | ||||||| | | |||||||||||||| |||   |||||||||||||||| ||||||  |||||||| |||||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 23,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|1",
+                  "accession": "1",
+                  "title": "contig1 synthetic contig 1"
+                }
+              ],
+              "len": 4192,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 241.134,
+                  "score": 266,
+                  "evalue": 1.02408e-64,
+                  "identity": 229,
+                  "query_from": 1378,
+                  "query_to": 1664,
+                  "query_strand": "Plus",
+                  "hit_from": 963,
+                  "hit_to": 684,
+                  "hit_strand": "Minus",
+                  "align_len": 287,
+                  "gaps": 7,
+                  "qseq": "TATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCG",
+                  "hseq": "TATAGTGGCCCACCTTTACAGGTGGATGAGGAAAACTTACCCCTGAGAGCCTTCTGGGCCAGTCGACTACCCTCATG-TATAACTGGGTTTCCA-CAGACCCTTCCGTTCGATACGCTTCG--TCAATAGCGTCCGCTGAAGGGAGTTTACCTTCTCATAATACTGGTGTTCCCTTGGCAATACGCTGCCAGTTCGCACACATTGGTTTATTAG-TGGACGCTTGGTCACCCCATAG--TTGTCGCGCGAATTTTTGGCAGAAAGCTGCAAACGCACGGTAATATCG",
+                  "midline": "|||||| |||| ||||| | |||| |||||||| || |||||  ||||| ||||||||||||||||| |||||  || |  ||||||||||| | |||||||||||| || |||| |||||  ||||  ||||||  ||||||| || |||| |||  |||||||||  || |||  ||||| ||| |||||||||||||  ||||| || ||| || |||||| ||||||||||||  | |||  ||| || |||| ||||||  ||||||||| || ||||||||"
+                }
+              ]
+            },
+            {
+              "num": 24,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|32",
+                  "accession": "32",
+                  "title": "contig32 synthetic contig 32"
+                }
+              ],
+              "len": 9171,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 240.233,
+                  "score": 265,
+                  "evalue": 3.57439e-64,
+                  "identity": 245,
+                  "query_from": 1361,
+                  "query_to": 1668,
+                  "query_strand": "Plus",
+                  "hit_from": 8964,
+                  "hit_to": 8663,
+                  "hit_strand": "Minus",
+                  "align_len": 310,
+                  "gaps": 10,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGT-CTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCGCAAT",
+                  "hseq": "CGTGTAAGTCGGTGAACGTATAGTCGCCCGCCTTTACGGATGGATGAGGAATACTTACCCCTGAGTGCACATCTGGGCCAGTCGACCACCCTTTTGAATGAACTGGGTTTCTA-CAGA-CCTTCCGTGCCAGACACTCCG--TCAATAGCGCCCGCAGAAGTGAGT-TACCGTTTCCTACTACTGGCGATCCCCTGGCAATATGCTGCCAGCTCGCACACGTTGGTTGACTAG-TGGACGCGTTGTCACCCCGTAG--GTGTCTAACGTATGTGTGGCAGGAAGCTTCAAACGCGCGTTAATATCTCAAT",
+                  "midline": "|||||||| ||| | |||||||||||||||||||| ||| || |||||||| || |||||  ||| |  | |||||||||||||||||||||||||| | ||||||||||||| |||| |||||||  ||| ||||| ||  ||||  ||| ||   |||| | || |||||| | ||| |||||||  | ||   |||||  || ||||| ||||||| ||||||  ||||| || |||| |||||||||| |||    ||||| ||||||| || ||| ||  | |||||||||||||||||| ||||"
+                }
+              ]
+            },
+            {
+              "num": 25,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|12",
+                  "accession": "12",
+                  "title": "contig12 synthetic contig 12"
+                }
+              ],
+              "len": 7638,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 237.528,
+                  "score": 262,
+                  "evalue": 1.24758e-63,
+                  "identity": 241,
+                  "query_from": 1361,
+                  "query_to": 1662,
+                  "query_strand": "Plus",
+                  "hit_from": 2362,
+                  "hit_to": 2063,
+                  "hit_strand": "Minus",
+                  "align_len": 306,
+                  "gaps": 10,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCC--TTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAA-GGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATAT",
+                  "hseq": "CGTTTAAGTCGGCGCAAGTATAGTCGCCCGCCGCTTTTAGGGTTGATGAGGGATACTTACCCCTCAGGGCCTACTAGCCCAGTTCAATAGCCTTTTGAATAAACTGGGTTTCTA-CAGACCCTTCCCTTCGATACACCTCG--TCAATAGCGTCCGCTGAAAGGGAGACTACCGTCTCCTAATAGTGGCGTTCCCTTGGCAATACCCTGCCAGTACGCACACGTTGGATTACTAGTGG-ACACTTGGTCTCCCCATAGTTT--TCTAGCGTATGTTTGGCAGAAAGCTGCAAACGCGCGTTAATAT",
+                  "midline": "||| |||| ||| ||| |||||||||||||||  |||  ||||  |||||| | || |||||   || | || || | |||||  |  | |||||||| ||||||||||||||| |||||||||||  || |||||| |||  ||||  ||||||  |||| ||| | ||||||||| |||||| |||| || |||  ||||| | | |||||| |||||| |||||  ||||||| | || ||| ||| ||||||||| |  ||||||||||||||| ||||||  |||||||||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 232.118,
+                  "score": 256,
+                  "evalue": 5.30486e-62,
+                  "identity": 242,
+                  "query_from": 1361,
+                  "query_to": 1664,
+                  "query_strand": "Plus",
+                  "hit_from": 7072,
+                  "hit_to": 6775,
+                  "hit_strand": "Minus",
+                  "align_len": 307,
+                  "gaps": 12,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTG--ATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCG",
+                  "hseq": "CGTGTAAGTCGGCGCGCGTAT-GTC-CCCGCCTTTACGGGGGGATGAGGAATACTTACCCCTGAGAGCCTTCTGGGACAGTCGAGCACCCTTTAGCCAATAGACTGGGTTTCTAGTT-ACCCTTCCG-TCGATACACTTCG--TCAATAGCGTCCGAAGCAGGGAGTCTACCGTCTCCTCAAACTGGCGTTCCCTTGTCAATACACTGCGAGTTCGCCCACGTTGGTTTACTAG-GGTACGCTTTGTCTCACAATAG--TTGTCTAGCATAAGTTTGACAGAAAGCTGCACACGCGCGTTGATATCG",
+                  "midline": "|||||||| ||| || ||||| ||| ||||||||| |||| | |||||||| || |||||  ||||| |||||||| ||||||| |||||||| |  | || ||||||||||||    ||||||||| || ||||||||||  ||||  ||||||   | |||| ||||||||||| || | |||||| || |||   |||| | | || ||||||| || |||||| ||||||  | |||||||||| | | ||||  | ||||||| || ||||||||||||  |||| ||||||||| ||||||"
+                }
+              ]
+            },
+            {
+              "num": 26,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|29",
+                  "accession": "29",
+                  "title": "contig29 synthetic contig 29"
+                }
+              ],
+              "len": 10627,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 236.626,
+                  "score": 261,
+                  "evalue": 4.3545e-63,
+                  "identity": 249,
+                  "query_from": 1361,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 2340,
+                  "hit_to": 2032,
+                  "hit_strand": "Minus",
+                  "align_len": 317,
+                  "gaps": 22,
+                  "qseq": "CGTGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAG----ACCCTTCCGGTCCATACACTTCGAATCAART---GCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGC-GGCCAGTTCGCACATGTTGG--TCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATG---TGCAAACGCGCGTTAATATC",
+                  "hseq": "CGTGTAAGTCGGCGCACGTCTAGTCGCCCGTGTTTACGGGTGGACGAGGAATACTTACCCATGAGAGCCTTCTGGGCCAGTCGACCACCCTTTTGAATAAACTGGGTCTCTA--AGGACTACCCTTCCGTTCGATACACTTCG--TCAGTTCCAGCGTCCACTGAAGCGAGGCTACCGCCTCATAATACTCGCGCACCGTTGGCAATACGCTTGCCAGTTCGCTCGCGTTGGTTTCTACTAG-TGCACGCTTTGTCACCCCATAG--GTGTCTATCATATGTTTGGCA-AAGTGAGCTGCAAACGCGCGTTAACATC",
+                  "midline": "|||||||| ||| |||||| ||||||||||  ||| |||||| | |||||| || |||||  ||||| |||||||||||||||||||||||||||| |||||||||| ||||  ||    ||||||||| || ||||||||||  |||  |   ||||||  ||||| | | |||||| ||  ||||||| ||    | |  ||||| |||  |||||||||| |  |||||  |||||||| ||||||||||||||||||||||    ||||| | |||||||| || || ||   |||||||||||||||| |||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 226.707,
+                  "score": 250,
+                  "evalue": 2.25569e-60,
+                  "identity": 239,
+                  "query_from": 1363,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 2637,
+                  "hit_to": 2343,
+                  "hit_strand": "Minus",
+                  "align_len": 304,
+                  "gaps": 12,
+                  "qseq": "TGTAAG-CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTG-GA-GAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATC",
+                  "hseq": "TGTAAGTCGGCGCACGTATAGTCGCCCGCCTTTACGGGGGGATGAGGAATACTTACCCAGAGAGGAGCCTTCTGGGGCAGACGACCACCCTTTTGAATAAACTGGGGTTGTA-CAGACATTTCCGTTCGATAC-GTTCG--TCAATAGCGTCCGCTGAAGGGAATTTACCGTCACCTAATA-TTGCGTTCCCTTGGCTATACGCTGTGAGTCCGCACACGTTGGTTTACTAG-TGGACGCTGTGTCACCCCA---TATTGCCTAGCGTATGTTTCGGAGAAAGATGCTAAAGCCCGTTAAGATC",
+                  "midline": "|||||| ||| |||||||||||||||||||||| |||| | |||||||| || ||||| | || ||| |||||||| ||| ||||||||||||||| ||||||||| || || |||||  ||||| || ||||  ||||  ||||  ||||||  |||||||  | |||||||  |||||| | || || |||  || || ||| |  ||| |||||| |||||| |||||| || ||||| ||||||||||   ||| | |||||||||||||   |||||  ||| || || |||||| |||"
+                }
+              ]
+            },
+            {
+              "num": 27,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|23",
+                  "accession": "23",
+                  "title": "contig23 synthetic contig 23"
+                }
+              ],
+              "len": 6450,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 229.412,
+                  "score": 253,
+                  "evalue": 6.46265e-61,
+                  "identity": 231,
+                  "query_from": 1369,
+                  "query_to": 1661,
+                  "query_strand": "Plus",
+                  "hit_from": 340,
+                  "hit_to": 54,
+                  "hit_strand": "Minus",
+                  "align_len": 294,
+                  "gaps": 8,
+                  "qseq": "CGGGGCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTCTACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGC-TTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATA",
+                  "hseq": "CGGCGCACCTATAGTCGTCCGCCTTTACGGGTGGATGAGGAGTACTTACCCCTTAGAGCCTTCTGG-CCATTCAACCACCCTTTTGAATAAACTGGATCTCTA-CATCCCCTTCCGTACGATACACTTCG--TCAACAGCCTCCGGTGAAAGGAGTATACCGTCTCCTAATACTGGCGTGCCCTTGGCAAGACGCTGCCAGCCCGCACCCGTTGGTTTTCCAGTGG-ACGCATTTGTCACCCCAT--KCTTGTCTAGCGTGTGTTTTGCAGAAAGCTGCAAACGGGCGTTAATA",
+                  "midline": "||| |||| |||||||| |||||||| |||||| |||||||  || |||||   |||| ||||||| ||| || ||||||||||||| |||||||| | |||| ||  ||||||||  | ||||||||||  ||||  || ||| ||||| || || |||||||| ||||||||||| |  |||  ||||  ||| |||||  |||||  |||||| | | ||| | |||| |||||||||||||    | ||||||||| |||||  ||||||  |||||||| |||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 228.511,
+                  "score": 252,
+                  "evalue": 6.46265e-61,
+                  "identity": 242,
+                  "query_from": 1361,
+                  "query_to": 1664,
+                  "query_strand": "Plus",
+                  "hit_from": 2215,
+                  "hit_to": 1911,
+                  "hit_strand": "Minus",
+                  "align_len": 311,
+                  "gaps": 13,
+                  "qseq": "CGTGTAAGCGGG-GCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTA-TCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCCCGTGAAGGGTGTCTACCGTC---TACTAATACTGGCATTGCCTCTGCAATCCGCGGCCAGT--TCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGCGCGTTAATATCG",
+                  "hseq": "CGGGTAAGTGGGCGCACGTAAAGTCGCCCGCTTTTACTGGTGAATGAGGAATGCTTACCCCTGGGAGCATTCTGGGTCAGTCGACCACCCGTTGGAATATACTGGG-TTCTACATAGAGCCTTCCGTTCGCTCCACTTCG--TGAATAGCGTCCGCTGAAGGGAGTCTWGCGTCTCTTCCTAATACTGGCGTTCCCTTGTGAATACGCTGCCAGTTATCGCACACGTTAGTGTACTAG-TGGACGCTTTGTCACCCCATAG--TTGTCTGGCGTATGTGTCGCAGAAAACTGCAAACCCGCGTTAATATCG",
+                  "midline": "|| ||||| ||| ||||||| |||||||||| ||| | |||| ||||||||  | |||||  | |||  ||||||| ||||||||||||| || || || |||||| |||||   ||| ||||||| ||  | |||||||  | ||  ||||||  ||||||| ||||  ||||   | ||||||||||| || |||    ||| ||| ||||||  ||||||| ||| || |||||| || |||||||||||||||||||  | |||| |||||||| |  ||||||  ||||||| |||||||||||||"
+                },
+                {
+                  "num": 3,
+                  "bit_score": 213.182,
+                  "score": 235,
+                  "evalue": 4.96848e-56,
+                  "identity": 231,
+                  "query_from": 1373,
+                  "query_to": 1663,
+                  "query_strand": "Plus",
+                  "hit_from": 2505,
+                  "hit_to": 2218,
+                  "hit_strand": "Minus",
+                  "align_len": 296,
+                  "gaps": 13,
+                  "qseq": "GCACGTATAGTCGCCCGCCTTTCCGGGTGTATGAGGAAGACGTACCCTGGAGAGTCTTCTGGGCCAGTCGACCACCCTTTTGATTAAACTGGGTTTCTATCAGACCCTTCCGGTCCATACACTTCGAATCAARTGCGTCC-CGTGAAGGGTGTCTACCGTCTACTAATACTGGC---ATTGCCTCTGCAATCCGCGGCCAGTTCGCACATGTTGGTCTACTAGTTGCACGCTTTGTCACCCCATAGTATAGTCTAGCGTATGTTTGACAGAAATGTGCAAACGC-GCGTTAATATC",
+                  "hseq": "GCACCTATAGGCGCCCGCCTCTATGGGTGGATGAGGACTACTTCCTCCTGAAAAACTTCTGGGCCAGTCGACCACCCTATTGAATAAACTGGGTTTCTA-CAGACCCTTCCGTTCGATACACTTCG--TCAATAGCGTCCGCTTGAAGGGAGTCTACCGTCGCCTAATGCTGGCGGTCTTCCCTTGACAATACGCTGCCACTCCGGACA-CATGGTTTCCTAG-TGGACGGTTTGTCCCCCCA-AG--TTGTCTAGCGTATGTTTCGCAGAAAGCTGTAAACGCGGTGTTAACATC",
+                  "midline": "|||| ||||| ||||||||| |  ||||| |||||||  || | | |  || |  ||||||||||||||||||||||| |||| ||||||||||||||| |||||||||||| || ||||||||||  ||||  |||||| | ||||||| ||||||||||  ||||| |||||    || |||   |||| ||| |||| | || |||   |||| | |||| || ||| |||||| ||||| ||  | |||||||||||||||  ||||||  || |||||| | ||||| |||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 22,
+            "eff_space": 397198344,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4",
+          "query_title": "nq3 nucleotide query 3",
+          "query_len": 984,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|8",
+                  "accession": "8",
+                  "title": "contig8 synthetic contig 8"
+                }
+              ],
+              "len": 6761,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.9604,
+                  "score": 44,
+                  "evalue": 0.000106182,
+                  "identity": 40,
+                  "query_from": 377,
+                  "query_to": 428,
+                  "query_strand": "Plus",
+                  "hit_from": 5548,
+                  "hit_to": 5497,
+                  "hit_strand": "Minus",
+                  "align_len": 52,
+                  "gaps": 0,
+                  "qseq": "GTTAATGGCCCGAAGTTAAAAATCCCTCCTCGGTGATAACCCAGATCCTCTA",
+                  "hseq": "GTTAGGGCCCCAAACTTAAAAATCCCACCTCTCTGGTATCCCACATCTTCTA",
+                  "midline": "||||  | ||| || ||||||||||| ||||  || || |||| ||| ||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 25.6318,
+                  "score": 27,
+                  "evalue": 8.16326,
+                  "identity": 15,
+                  "query_from": 536,
+                  "query_to": 551,
+                  "query_strand": "Plus",
+                  "hit_from": 5388,
+                  "hit_to": 5373,
+                  "hit_strand": "Minus",
+                  "align_len": 16,
+                  "gaps": 0,
+                  "qseq": "CGGACTTACCACAAGA",
+                  "hseq": "CGGACTTACCACACGA",
+                  "midline": "||||||||||||| ||"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|4",
+                  "accession": "4",
+                  "title": "contig4 synthetic contig 4"
+                }
+              ],
+              "len": 6059,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 35.5503,
+                  "score": 38,
+                  "evalue": 0.00451497,
+                  "identity": 28,
+                  "query_from": 919,
+                  "query_to": 949,
+                  "query_strand": "Plus",
+                  "hit_from": 1137,
+                  "hit_to": 1105,
+                  "hit_strand": "Minus",
+                  "align_len": 33,
+                  "gaps": 2,
+                  "qseq": "CCTGGGAGTTTTT--ATAATCCAACCACCCTGA",
+                  "hseq": "CCTGGGAGTTTTTGGATAATCCAACAGCCGTGA",
+                  "midline": "|||||||||||||  ||||||||||  || |||"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|18",
+                  "accession": "18",
+                  "title": "contig18 synthetic contig 18"
+                }
+              ],
+              "len": 8533,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 27.4352,
+                  "score": 29,
+                  "evalue": 2.33881,
+                  "identity": 19,
+                  "query_from": 787,
+                  "query_to": 808,
+                  "query_strand": "Plus",
+                  "hit_from": 683,
+                  "hit_to": 662,
+                  "hit_strand": "Minus",
+                  "align_len": 22,
+                  "gaps": 0,
+                  "qseq": "ACCACAAACAGAGCATCGGGGT",
+                  "hseq": "ACCACAAACAGATCATGGCGGT",
+                  "midline": "|||||||||||| ||| | |||"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|25",
+                  "accession": "25",
+                  "title": "contig25 synthetic contig 25"
+                }
+              ],
+              "len": 5229,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 24.7301,
+                  "score": 26,
+                  "evalue": 8.16326,
+                  "identity": 13,
+                  "query_from": 218,
+                  "query_to": 230,
+                  "query_strand": "Plus",
+                  "hit_from": 1137,
+                  "hit_to": 1125,
+                  "hit_strand": "Minus",
+                  "align_len": 13,
+                  "gaps": 0,
+                  "qseq": "GTGTTGTCACGTC",
+                  "hseq": "GTGTTGTCACGTC",
+                  "midline": "|||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|24",
+                  "accession": "24",
+                  "title": "contig24 synthetic contig 24"
+                }
+              ],
+              "len": 3591,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 24.7301,
+                  "score": 26,
+                  "evalue": 8.16326,
+                  "identity": 19,
+                  "query_from": 756,
+                  "query_to": 778,
+                  "query_strand": "Plus",
+                  "hit_from": 2039,
+                  "hit_to": 2017,
+                  "hit_strand": "Minus",
+                  "align_len": 23,
+                  "gaps": 0,
+                  "qseq": "CATGTCCTAATTTGACGATCAAT",
+                  "hseq": "CATGCTCAAATTTGACGATTAAT",
+                  "midline": "||||  | ||||||||||| |||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 21,
+            "eff_space": 227177478,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_5",
+          "query_title": "nq4 nucleotide query 4",
+          "query_len": 2132,
+          "query_masking": [
+            {
+              "from": 621,
+              "to": 627
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|35",
+                  "accession": "35",
+                  "title": "contig35 synthetic contig 35"
+                }
+              ],
+              "len": 10109,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 28.3368,
+                  "score": 30,
+                  "evalue": 1.46795,
+                  "identity": 15,
+                  "query_from": 466,
+                  "query_to": 480,
+                  "query_strand": "Plus",
+                  "hit_from": 9634,
+                  "hit_to": 9620,
+                  "hit_strand": "Minus",
+                  "align_len": 15,
+                  "gaps": 0,
+                  "qseq": "ACATTCGGGCTGCTG",
+                  "hseq": "ACATTCGGGCTGCTG",
+                  "midline": "|||||||||||||||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 22,
+            "eff_space": 497677260,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_6",
+          "query_title": "nq5 nucleotide query 5",
+          "query_len": 1294,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|35",
+                  "accession": "35",
+                  "title": "contig35 synthetic contig 35"
+                }
+              ],
+              "len": 10109,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 28.3368,
+                  "score": 30,
+                  "evalue": 0.885788,
+                  "identity": 15,
+                  "query_from": 874,
+                  "query_to": 888,
+                  "query_strand": "Plus",
+                  "hit_from": 1001,
+                  "hit_to": 987,
+                  "hit_strand": "Minus",
+                  "align_len": 15,
+                  "gaps": 0,
+                  "qseq": "GGGAGGAGGTCTTTA",
+                  "hseq": "GGGAGGAGGTCTTTA",
+                  "midline": "|||||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 3.0917,
+                  "identity": 14,
+                  "query_from": 1115,
+                  "query_to": 1128,
+                  "query_strand": "Plus",
+                  "hit_from": 2061,
+                  "hit_to": 2048,
+                  "hit_strand": "Minus",
+                  "align_len": 14,
+                  "gaps": 0,
+                  "qseq": "AAATTCCATAATAT",
+                  "hseq": "AAATTCCATAATAT",
+                  "midline": "||||||||||||||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 21,
+            "eff_space": 300308338,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_7",
+          "query_title": "nq6 nucleotide query 6",
+          "query_len": 629,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|7",
+                  "accession": "7",
+                  "title": "contig7 synthetic contig 7"
+                }
+              ],
+              "len": 6257,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 29.2385,
+                  "score": 31,
+                  "evalue": 0.423831,
+                  "identity": 17,
+                  "query_from": 476,
+                  "query_to": 493,
+                  "query_strand": "Plus",
+                  "hit_from": 5151,
+                  "hit_to": 5134,
+                  "hit_strand": "Minus",
+                  "align_len": 18,
+                  "gaps": 0,
+                  "qseq": "TAATTTCTTGTAATGATA",
+                  "hseq": "TATTTTCTTGTAATGATA",
+                  "midline": "|| |||||||||||||||"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 1.47931,
+                  "identity": 14,
+                  "query_from": 384,
+                  "query_to": 397,
+                  "query_strand": "Plus",
+                  "hit_from": 5575,
+                  "hit_to": 5562,
+                  "hit_strand": "Minus",
+                  "align_len": 14,
+                  "gaps": 0,
+                  "qseq": "ACTAGATTAGCAAA",
+                  "hseq": "ACTAGATTAGCAAA",
+                  "midline": "||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|25",
+                  "accession": "25",
+                  "title": "contig25 synthetic contig 25"
+                }
+              ],
+              "len": 5229,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 1.47931,
+                  "identity": 14,
+                  "query_from": 88,
+                  "query_to": 101,
+                  "query_strand": "Plus",
+                  "hit_from": 2029,
+                  "hit_to": 2016,
+                  "hit_strand": "Minus",
+                  "align_len": 14,
+                  "gaps": 0,
+                  "qseq": "TGAGTCCGACCCAT",
+                  "hseq": "TGAGTCCGACCCAT",
+                  "midline": "||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|9",
+                  "accession": "9",
+                  "title": "contig9 synthetic contig 9"
+                }
+              ],
+              "len": 3214,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 1.47931,
+                  "identity": 14,
+                  "query_from": 246,
+                  "query_to": 259,
+                  "query_strand": "Plus",
+                  "hit_from": 486,
+                  "hit_to": 473,
+                  "hit_strand": "Minus",
+                  "align_len": 14,
+                  "gaps": 0,
+                  "qseq": "AAACTTAAATTTTA",
+                  "hseq": "AAACTTAAATTTTA",
+                  "midline": "||||||||||||||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 20,
+            "eff_space": 143691114,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastn",
+      "version": "BLASTN 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "nucl"
+      },
+      "params": {
+        "expect": 10,
+        "sc_match": 2,
+        "sc_mismatch": -3,
+        "gap_open": 5,
+        "gap_extend": 2,
+        "filter": "L;m;"
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_8",
+          "query_title": "nq7 nucleotide query 7",
+          "query_len": 666,
+          "query_masking": [
+            {
+              "from": 200,
+              "to": 206
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|33",
+                  "accession": "33",
+                  "title": "contig33 synthetic contig 33"
+                }
+              ],
+              "len": 2858,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 1.56919,
+                  "identity": 14,
+                  "query_from": 422,
+                  "query_to": 435,
+                  "query_strand": "Plus",
+                  "hit_from": 2245,
+                  "hit_to": 2232,
+                  "hit_strand": "Minus",
+                  "align_len": 14,
+                  "gaps": 0,
+                  "qseq": "GTTAGTAAACGGCC",
+                  "hseq": "GTTAGTAAACGGCC",
+                  "midline": "||||||||||||||"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|13",
+                  "accession": "13",
+                  "title": "contig13 synthetic contig 13"
+                }
+              ],
+              "len": 7631,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.5335,
+                  "score": 28,
+                  "evalue": 1.56919,
+                  "identity": 17,
+                  "query_from": 110,
+                  "query_to": 128,
+                  "query_strand": "Plus",
+                  "hit_from": 4459,
+                  "hit_to": 4441,
+                  "hit_strand": "Minus",
+                  "align_len": 19,
+                  "gaps": 0,
+                  "qseq": "TAAGTGATTGAGCGTCCTA",
+                  "hseq": "TAATTGATTGAGCGTACTA",
+                  "midline": "||| ||||||||||| |||"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 40,
+            "db_len": 236746,
+            "hsp_len": 20,
+            "eff_space": 152421116,
+            "kappa": 0.41,
+            "lambda": 0.625,
+            "entropy": 0.78
+          }
+        }
+      }
+    }
+  }
+]
+}

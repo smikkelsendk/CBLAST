@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>tblastn</BlastOutput_program>
+  <BlastOutput_version>TBLASTN 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>nucl</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>pq0 query protein 0</BlastOutput_query-def>
+  <BlastOutput_query-len>590</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>L;</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>pq0 query protein 0</Iteration_query-def>
+  <Iteration_query-len>590</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|34</Hit_id>
+  <Hit_def>contig34 synthetic contig 34</Hit_def>
+  <Hit_accession>34</Hit_accession>
+  <Hit_len>6150</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>533.872</Hsp_bit-score>
+      <Hsp_score>1374</Hsp_score>
+      <Hsp_evalue>3.23207e-173</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>590</Hsp_query-to>
+      <Hsp_hit-from>3502</Hsp_hit-from>
+      <Hsp_hit-to>5283</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>303</Hsp_identity>
+      <Hsp_positive>398</Hsp_positive>
+      <Hsp_gaps>24</Hsp_gaps>
+      <Hsp_align-len>604</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPW-GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDTNGI-ATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTN--SFVLPTDTVARSRFPYWTDFR--SCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAK---NMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAET---QSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA</Hsp_qseq>
+      <Hsp_hseq>GKIASAEEDCATGINNANIRESDMFMNTYFKEMVPDSEDMELLTEWGQGRLFSMGIPDLDVFRKLTGVIPTPGGITRICSSVQCVFAVLPGVITASVSNYFGDETCVQTIDDDPIESSTDLFNFSPQNGTMITNEAKYAGYSAI-RVSRLLALLTEDQLVFITMEAFHSPNEEDCAEDGGSAPFAAINQSKLVSDPVSEGQGACPAEHQELDALKPGE--MLVDSRYHST----RTGGMVWPELKLDLKVACPIAKLQQYIIDALGTCCDATSETMFTSKETDKEKLPQASEHLEPKGMQERQSLIIMHGGKVKLSQMAGKGSENQFGATNTDSFRLPTDTMAHRKFPYWCNFRHVTCQEVSNLTALAKTATLVPSKATPGALILITKQLGAILILQNLTTKRTRLQPEMINMADFMIEPVAFNALVIAKVTPYRSLDSAAFFKGGARCIECISSTYDPMMSIMALGLRDGAGSYQLTKVWMNQTREEVEGLFNIDVRSYEEGLDVECQKTRSHPTFKRTARREGDHAQLTPEHSALRKPWKFQLRMKDRAPSGCIRKWGMGVKGSGRFIENLFSPRIETDPKITVSDSWWGG---TGKPSQQA</Hsp_hseq>
+      <Hsp_midline>GK ASAEE  ATG +NA +  S+++M TY K MV +S+D E+LTE G+GR FS  + DLDVF K++ V+P  GGITR+C+SVQ  FAVL GVITA +S++FGD+TCV+ ID DPIES  D+ N+S  NG+M   EAK AGY AI R+ R LA+ +E+ LVF+ +EA+ SPN ED  +DG SAPF  I +S L SDP + G  A  A+H  +DAL  G   +++D++Y ST    R+  M W  LKLDLKVAC I  L + I D LGT  + ++ETMFTS E+D +K  Q SEHLE   MQ   SL+  H GK++  Q+ GK SE     TN  SF LPTDT+A  +FPYW +FR  +C EVS +  LAKT   +  KATPGA+I+I KQLG +LI+ +  +KR +    M  +  F  EPVA  A++ A++  YR+LDSA FFK   R  E I+ T D M+S+MA+  RDGAG+    KV M    +EV+GL+ ++V SY E L V+C  TRS   FKRT R+EGD A+     SAL KPW F LR ++ A SG I+K+G+GV  S RFI+NLF PRI+ DP++T S  + G    T KP+Q+A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|15</Hit_id>
+  <Hit_def>contig15 synthetic contig 15</Hit_def>
+  <Hit_accession>15</Hit_accession>
+  <Hit_len>10580</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>525.398</Hsp_bit-score>
+      <Hsp_score>1352</Hsp_score>
+      <Hsp_evalue>1.97184e-168</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>590</Hsp_query-to>
+      <Hsp_hit-from>652</Hsp_hit-from>
+      <Hsp_hit-to>2418</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>292</Hsp_identity>
+      <Hsp_positive>384</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>598</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPW-GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTS---NGSMREEEAKNAG-YIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDT-NGIATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA</Hsp_qseq>
+      <Hsp_hseq>GKAASNEEDCATGLNNANIRDSDMFHNSYWKIMVPDYDDSSILTEQKQIRLFSMAVPDFDVFRKLTAKIPGPGGITRICTSPECVFYLLPGVITAMVGNLFADEPCVQSIDDDPIESSTDVFNFSAQTPQNGTIITEEAKEAGERWSAVRVSRLLALATEDQLVFYTMESYHSPNENDAQEDWGSAPFGAISQSRMESNPSTEGGGATGAEHPELTALKPGFEMVSLDSRYKST----RTGGMNWPVLKLDIKVQRYIGLLQCEILDAIGTAIDATTETMFTSKETDHDNMGQASEHLEPKGMQERQSLIIASGGKVHLSQMGGKGSEPDTNWTDSFNLPTDTMAHRKRPYWSNFKKYQEVSNLTRLAKSATLVPTKGTPGALILIPKQLGQILILRELTTKRPREMIVLADFTIETLAAIVI--AKIKPWRSLDSAAFFKAEGRVEEFISSTGDPMLSIMQLGNRDGAGTSDQTKVKMNQLRANVKGLFNLDKRSYWEGLDWQCFKTRSHPTFKRTARREPDNANLESALRKPWKFQLRWPDIGPSACLQFWAMGVMGSGRFMENLFSPRLTTDPRITVSQSFYG---FEGKPSQDA</Hsp_hseq>
+      <Hsp_midline>GK AS EE  ATG +NA +  S+++  +Y KIMV + DDS ILTE  + R FS  V D DVF K++A +P  GGITR+CTS +  F +L GVITA + + F D+ CV+ ID DPIES  DV N+S     NG++  EEAK AG   + VR+ R LA+ +E+ LVF  +E+Y SPN  DA +D  SAPFG I++S +ES+P T  G AT A+HP + AL  G+  + LD++YKST    R+  M W +LKLD+KV  YIG L   I D +GT I+ +TETMFTS E+DH    Q SEHLE   MQ   SL+    GK+   Q+GGK SEP+T  T+SF LPTDT+A  + PYW++F+   EVS +  LAK+   +  K TPGA+I+I KQLG +LI+    +KR + M V+  FT E +A++ I  A++K +R+LDSA FFKA  R+ E I+ TGD MLS+M +  RDGAGT DQ KV+M  L   VKGL+ ++  SYWE L   C  TRS   FKRT R+E D A  +SAL KPW F LR  +   S  +Q + +GV  S RF++NLF PR+  DPR+T SQ F G      KP+Q A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|19</Hit_id>
+  <Hit_def>contig19 synthetic contig 19</Hit_def>
+  <Hit_accession>19</Hit_accession>
+  <Hit_len>7953</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.0978</Hsp_bit-score>
+      <Hsp_score>48</Hsp_score>
+      <Hsp_evalue>5.54778</Hsp_evalue>
+      <Hsp_query-from>59</Hsp_query-from>
+      <Hsp_query-to>77</Hsp_query-to>
+      <Hsp_hit-from>3703</Hsp_hit-from>
+      <Hsp_hit-to>3762</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>20</Hsp_align-len>
+      <Hsp_qseq>DVFHKVSAVVPWGGITR-LC</Hsp_qseq>
+      <Hsp_hseq>DARHSAGRDPPWGGLSRGLC</Hsp_hseq>
+      <Hsp_midline>D  H      PWGG++R LC</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|36</Hit_id>
+  <Hit_def>contig36 synthetic contig 36</Hit_def>
+  <Hit_accession>36</Hit_accession>
+  <Hit_len>8894</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.7126</Hsp_bit-score>
+      <Hsp_score>47</Hsp_score>
+      <Hsp_evalue>6.05371</Hsp_evalue>
+      <Hsp_query-from>319</Hsp_query-from>
+      <Hsp_query-to>359</Hsp_query-to>
+      <Hsp_hit-from>6358</Hsp_hit-from>
+      <Hsp_hit-to>6468</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>13</Hsp_identity>
+      <Hsp_positive>19</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>43</Hsp_align-len>
+      <Hsp_qseq>ASEPNTQQTNSFVLPTDTVARSRFPYWTDFRS--CTEVSEMGH</Hsp_qseq>
+      <Hsp_hseq>ANPPQRTECN------DCTQRVLIPRWRNFRSYGTVDISLLGH</Hsp_hseq>
+      <Hsp_midline>A+ P   + N      D   R   P W +FRS    ++S +GH</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|13</Hit_id>
+  <Hit_def>contig13 synthetic contig 13</Hit_def>
+  <Hit_accession>13</Hit_accession>
+  <Hit_len>7631</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.7126</Hsp_bit-score>
+      <Hsp_score>47</Hsp_score>
+      <Hsp_evalue>6.08397</Hsp_evalue>
+      <Hsp_query-from>251</Hsp_query-from>
+      <Hsp_query-to>277</Hsp_query-to>
+      <Hsp_hit-from>4287</Hsp_hit-from>
+      <Hsp_hit-to>4376</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>3</Hsp_hit-frame>
+      <Hsp_identity>10</Hsp_identity>
+      <Hsp_positive>15</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>30</Hsp_align-len>
+      <Hsp_qseq>IGCLHEVIP---DGLGTFINGSTETMFTSW</Hsp_qseq>
+      <Hsp_hseq>LGCLHEVAPS*VDGNAPYCGVTLHRTWANW</Hsp_hseq>
+      <Hsp_midline>+GCLHEV P   DG   +   +    + +W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>71</Statistics_hsp-len>
+      <Statistics_eff-space>39482925</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>2</Iteration_iter-num>
+  <Iteration_query-ID>Query_2</Iteration_query-ID>
+  <Iteration_query-def>pq1 query protein 1</Iteration_query-def>
+  <Iteration_query-len>81</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|12</Hit_id>
+  <Hit_def>contig12 synthetic contig 12</Hit_def>
+  <Hit_accession>12</Hit_accession>
+  <Hit_len>7638</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.7126</Hsp_bit-score>
+      <Hsp_score>47</Hsp_score>
+      <Hsp_evalue>0.270179</Hsp_evalue>
+      <Hsp_query-from>24</Hsp_query-from>
+      <Hsp_query-to>56</Hsp_query-to>
+      <Hsp_hit-from>5514</Hsp_hit-from>
+      <Hsp_hit-to>5615</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-2</Hsp_hit-frame>
+      <Hsp_identity>14</Hsp_identity>
+      <Hsp_positive>18</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>34</Hsp_align-len>
+      <Hsp_qseq>NRPAQPLEVGLLVQRQMVNVM-DGSFEEIRTKSF</Hsp_qseq>
+      <Hsp_hseq>HRPINNGRVGLLLFALLVNCMIDGFITEIKFSYF</Hsp_hseq>
+      <Hsp_midline>+RP     VGLL+   +VN M DG   EI+   F</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|23</Hit_id>
+  <Hit_def>contig23 synthetic contig 23</Hit_def>
+  <Hit_accession>23</Hit_accession>
+  <Hit_len>6450</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>19.2458</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>5.66425</Hsp_evalue>
+      <Hsp_query-from>50</Hsp_query-from>
+      <Hsp_query-to>58</Hsp_query-to>
+      <Hsp_hit-from>5171</Hsp_hit-from>
+      <Hsp_hit-to>5197</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>6</Hsp_identity>
+      <Hsp_positive>8</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>9</Hsp_align-len>
+      <Hsp_qseq>EIRTKSFPL</Hsp_qseq>
+      <Hsp_hseq>DVRTHSFPL</Hsp_hseq>
+      <Hsp_midline>++RT SFPL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|32</Hit_id>
+  <Hit_def>contig32 synthetic contig 32</Hit_def>
+  <Hit_accession>32</Hit_accession>
+  <Hit_len>9171</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.8606</Hsp_bit-score>
+      <Hsp_score>37</Hsp_score>
+      <Hsp_evalue>6.02666</Hsp_evalue>
+      <Hsp_query-from>28</Hsp_query-from>
+      <Hsp_query-to>45</Hsp_query-to>
+      <Hsp_hit-from>196</Hsp_hit-from>
+      <Hsp_hit-to>249</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>7</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>18</Hsp_align-len>
+      <Hsp_qseq>QPLEVGLLVQRQMVNVMD</Hsp_qseq>
+      <Hsp_hseq>QTLEVMIVLESLMVNLLE</Hsp_hseq>
+      <Hsp_midline>Q LEV ++++  MVN+++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|29</Hit_id>
+  <Hit_def>contig29 synthetic contig 29</Hit_def>
+  <Hit_accession>29</Hit_accession>
+  <Hit_len>10627</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.8606</Hsp_bit-score>
+      <Hsp_score>37</Hsp_score>
+      <Hsp_evalue>6.84462</Hsp_evalue>
+      <Hsp_query-from>45</Hsp_query-from>
+      <Hsp_query-to>57</Hsp_query-to>
+      <Hsp_hit-from>3790</Hsp_hit-from>
+      <Hsp_hit-to>3828</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-2</Hsp_hit-frame>
+      <Hsp_identity>7</Hsp_identity>
+      <Hsp_positive>9</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>13</Hsp_align-len>
+      <Hsp_qseq>DGSFEEIRTKSFP</Hsp_qseq>
+      <Hsp_hseq>DGSFDETCIRSAP</Hsp_hseq>
+      <Hsp_midline>DGSF+E   +S P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|4</Hit_id>
+  <Hit_def>contig4 synthetic contig 4</Hit_def>
+  <Hit_accession>4</Hit_accession>
+  <Hit_len>6059</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.8606</Hsp_bit-score>
+      <Hsp_score>37</Hsp_score>
+      <Hsp_evalue>6.8711</Hsp_evalue>
+      <Hsp_query-from>45</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>3971</Hsp_hit-from>
+      <Hsp_hit-to>4036</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>22</Hsp_align-len>
+      <Hsp_qseq>DGSFEEIRTKSFPLQVEWPDKQ</Hsp_qseq>
+      <Hsp_hseq>EGFSENSNTIASP*NVDWPNKR</Hsp_hseq>
+      <Hsp_midline>+G  E   T + P  V+WP+K+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>51</Statistics_hsp-len>
+      <Statistics_eff-space>2306250</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>3</Iteration_iter-num>
+  <Iteration_query-ID>Query_3</Iteration_query-ID>
+  <Iteration_query-def>pq2 query protein 2</Iteration_query-def>
+  <Iteration_query-len>242</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|17</Hit_id>
+  <Hit_def>contig17 synthetic contig 17</Hit_def>
+  <Hit_accession>17</Hit_accession>
+  <Hit_len>6519</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.438</Hsp_bit-score>
+      <Hsp_score>498</Hsp_score>
+      <Hsp_evalue>1.46308e-59</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>242</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>741</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>166</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>251</Hsp_align-len>
+      <Hsp_qseq>DGWDTRARRIDAEKQDSKTQXXXXXXXXXXXXXXEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWL---EVLKTDYEYVYNYFNV--AKSA-LMWLARYRNAWDMRLGQDVKFAGEEELKFALHES---WHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE</Hsp_qseq>
+      <Hsp_hseq>NGWNTRGHVLDGEHQDTKSVSTGGIAFIAAGEPGNLSNNLKSLFRDF----YRELARGFIPTSEDDLKRSQVVRTDVEYVIEPFNVFMSKAAEIMWLGRAFEGLMMKRGQDFHFAGGEACKWALRETTRNGKLKELAFTQFQIDATQGVLQRTPWLRAGLRAMNWTNGSITQPTWGLGTSRDAALAMVSNLRMNKEEGFNQRGGSCHSGHELMHKTMTSLHVRRCVYSTGEFAVTWAS-KWTFKQEASNDE</Hsp_hseq>
+      <Hsp_midline>+GW+TR   +D E QD+K+ S+GGIAF A G  G ++ N+KSLF D+       L RGFI T+++ L   +V++TD EYV   FNV  +K+A +MWL R      M+ GQD  FAG E  K+AL E+     LK+LA+ QF I+A QG+LQ TPWLR GL+A N T GS+TQ +  + T++D +LA+V+ LRMNKE G+NQR G C +GHE+  K MTSL VR  VYS     VTWAS  +T++QE SN E</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>23.0978</Hsp_bit-score>
+      <Hsp_score>48</Hsp_score>
+      <Hsp_evalue>1.51926</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>80</Hsp_query-to>
+      <Hsp_hit-from>5111</Hsp_hit-from>
+      <Hsp_hit-to>5233</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>15</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>41</Hsp_align-len>
+      <Hsp_qseq>MKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNY</Hsp_qseq>
+      <Hsp_hseq>IAGPFGGQDGRIV*PINRDCTAHPAVPAEVLSASLSYFYGF</Hsp_hseq>
+      <Hsp_midline>+   FG  D  +  P+NR          EVL     Y Y +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|6</Hit_id>
+  <Hit_def>contig6 synthetic contig 6</Hit_def>
+  <Hit_accession>6</Hit_accession>
+  <Hit_len>2601</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.3274</Hsp_bit-score>
+      <Hsp_score>46</Hsp_score>
+      <Hsp_evalue>3.00626</Hsp_evalue>
+      <Hsp_query-from>63</Hsp_query-from>
+      <Hsp_query-to>95</Hsp_query-to>
+      <Hsp_hit-from>1498</Hsp_hit-from>
+      <Hsp_hit-to>1605</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>18</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>36</Hsp_align-len>
+      <Hsp_qseq>TQEWLEVLKTDYEYVYNYF---NVAKSALMWLARYR</Hsp_qseq>
+      <Hsp_hseq>TPRAVTAIRSGLRHLSTYLASLNIATAASLWAASHR</Hsp_hseq>
+      <Hsp_midline>T   +  +++   ++  Y    N+A +A +W A +R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|0</Hit_id>
+  <Hit_def>contig0 synthetic contig 0</Hit_def>
+  <Hit_accession>0</Hit_accession>
+  <Hit_len>4269</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.1718</Hsp_bit-score>
+      <Hsp_score>43</Hsp_score>
+      <Hsp_evalue>6.46437</Hsp_evalue>
+      <Hsp_query-from>134</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>3489</Hsp_hit-from>
+      <Hsp_hit-to>3572</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-2</Hsp_hit-frame>
+      <Hsp_identity>10</Hsp_identity>
+      <Hsp_positive>18</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>32</Hsp_align-len>
+      <Hsp_qseq>IEAAQGILQNTPWLRVGLKADNGTKGSMTQHS</Hsp_qseq>
+      <Hsp_hseq>VRSAQNVLR----LPLSSGSPPGRRGSMVQHT</Hsp_hseq>
+      <Hsp_midline>+ +AQ +L+    L +   +  G +GSM QH+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>64</Statistics_hsp-len>
+      <Statistics_eff-space>13591190</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>4</Iteration_iter-num>
+  <Iteration_query-ID>Query_4</Iteration_query-ID>
+  <Iteration_query-def>pq3 query protein 3</Iteration_query-def>
+  <Iteration_query-len>86</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|5</Hit_id>
+  <Hit_def>contig5 synthetic contig 5</Hit_def>
+  <Hit_accession>5</Hit_accession>
+  <Hit_len>5296</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.7866</Hsp_bit-score>
+      <Hsp_score>42</Hsp_score>
+      <Hsp_evalue>1.7082</Hsp_evalue>
+      <Hsp_query-from>50</Hsp_query-from>
+      <Hsp_query-to>79</Hsp_query-to>
+      <Hsp_hit-from>4619</Hsp_hit-from>
+      <Hsp_hit-to>4705</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>17</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>30</Hsp_align-len>
+      <Hsp_qseq>VKPGGVWMYEKYVMIHVVNVVSVLLPRLRA</Hsp_qseq>
+      <Hsp_hseq>VRPMGQWINDRYYM-NIYNTDYYGSPRLTA</Hsp_hseq>
+      <Hsp_midline>V+P G W+ ++Y M ++ N      PRL A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|34</Hit_id>
+  <Hit_def>contig34 synthetic contig 34</Hit_def>
+  <Hit_accession>34</Hit_accession>
+  <Hit_len>6150</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.8606</Hsp_bit-score>
+      <Hsp_score>37</Hsp_score>
+      <Hsp_evalue>7.42069</Hsp_evalue>
+      <Hsp_query-from>33</Hsp_query-from>
+      <Hsp_query-to>57</Hsp_query-to>
+      <Hsp_hit-from>2597</Hsp_hit-from>
+      <Hsp_hit-to>2671</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>25</Hsp_align-len>
+      <Hsp_qseq>ATSECNMDGTRWLAMISVKPGGVWM</Hsp_qseq>
+      <Hsp_hseq>ATVEIRKDGTTYESLLIREHEGGWL</Hsp_hseq>
+      <Hsp_midline>AT E   DGT + +++  +  G W+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>52</Statistics_hsp-len>
+      <Statistics_eff-space>2612390</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>5</Iteration_iter-num>
+  <Iteration_query-ID>Query_5</Iteration_query-ID>
+  <Iteration_query-def>pq4 query protein 4</Iteration_query-def>
+  <Iteration_query-len>553</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|9</Hit_id>
+  <Hit_def>contig9 synthetic contig 9</Hit_def>
+  <Hit_accession>9</Hit_accession>
+  <Hit_len>3214</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>25.409</Hsp_bit-score>
+      <Hsp_score>54</Hsp_score>
+      <Hsp_evalue>0.897446</Hsp_evalue>
+      <Hsp_query-from>82</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>2417</Hsp_hit-from>
+      <Hsp_hit-to>2551</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>22</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>45</Hsp_align-len>
+      <Hsp_qseq>RPIDALHNANNSTEYSPDEWFFWQESMIARLLTAEVPPEFICEYH</Hsp_qseq>
+      <Hsp_hseq>KPIERVRSFRNSRLLSGCLYGFWRIGFLSRFDLSRVINTCIIEFH</Hsp_hseq>
+      <Hsp_midline>+PI+ + +  NS   S   + FW+   ++R   + V    I E+H</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|17</Hit_id>
+  <Hit_def>contig17 synthetic contig 17</Hit_def>
+  <Hit_accession>17</Hit_accession>
+  <Hit_len>6519</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.8682</Hsp_bit-score>
+      <Hsp_score>50</Hsp_score>
+      <Hsp_evalue>3.03065</Hsp_evalue>
+      <Hsp_query-from>326</Hsp_query-from>
+      <Hsp_query-to>342</Hsp_query-to>
+      <Hsp_hit-from>2969</Hsp_hit-from>
+      <Hsp_hit-to>3019</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>7</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>17</Hsp_align-len>
+      <Hsp_qseq>AIQQTCTLHPGTQFAGI</Hsp_qseq>
+      <Hsp_hseq>VLLQMCSFHPGYRLSGI</Hsp_hseq>
+      <Hsp_midline> + Q C+ HPG + +GI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|39</Hit_id>
+  <Hit_def>contig39 synthetic contig 39</Hit_def>
+  <Hit_accession>39</Hit_accession>
+  <Hit_len>3429</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.0978</Hsp_bit-score>
+      <Hsp_score>48</Hsp_score>
+      <Hsp_evalue>4.82889</Hsp_evalue>
+      <Hsp_query-from>146</Hsp_query-from>
+      <Hsp_query-to>194</Hsp_query-to>
+      <Hsp_hit-from>160</Hsp_hit-from>
+      <Hsp_hit-to>315</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>16</Hsp_identity>
+      <Hsp_positive>26</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>53</Hsp_align-len>
+      <Hsp_qseq>KLTRHWG----IFNLLQLYKGGCTAAGKPAEQGLFFEWMHMKQESRFEVDSTD</Hsp_qseq>
+      <Hsp_hseq>KCCNGWGTVRSFFDPLEL*VFVCTLAPRMLIQGIFFS-VSILEDTLIHI*STD</Hsp_hseq>
+      <Hsp_midline>K    WG     F+ L+L    CT A +   QG+FF  + + +++   + STD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|24</Hit_id>
+  <Hit_def>contig24 synthetic contig 24</Hit_def>
+  <Hit_accession>24</Hit_accession>
+  <Hit_len>3591</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.3274</Hsp_bit-score>
+      <Hsp_score>46</Hsp_score>
+      <Hsp_evalue>8.34868</Hsp_evalue>
+      <Hsp_query-from>111</Hsp_query-from>
+      <Hsp_query-to>131</Hsp_query-to>
+      <Hsp_hit-from>2999</Hsp_hit-from>
+      <Hsp_hit-to>3061</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>21</Hsp_align-len>
+      <Hsp_qseq>RLLTAEVPPEFICEYHTAPGL</Hsp_qseq>
+      <Hsp_hseq>RSLSALLVPQFTCYYGTCHGI</Hsp_hseq>
+      <Hsp_midline>R L+A + P+F C Y T  G+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|0</Hit_id>
+  <Hit_def>contig0 synthetic contig 0</Hit_def>
+  <Hit_accession>0</Hit_accession>
+  <Hit_len>4269</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.3274</Hsp_bit-score>
+      <Hsp_score>46</Hsp_score>
+      <Hsp_evalue>8.78203</Hsp_evalue>
+      <Hsp_query-from>106</Hsp_query-from>
+      <Hsp_query-to>133</Hsp_query-to>
+      <Hsp_hit-from>3604</Hsp_hit-from>
+      <Hsp_hit-to>3681</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>15</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>28</Hsp_align-len>
+      <Hsp_qseq>ESMIARLLTAEVPPEFICEYHTAPGLTG</Hsp_qseq>
+      <Hsp_hseq>DSYTPRL--AKPPPLHTCECGRCPGVTG</Hsp_hseq>
+      <Hsp_midline>+S   RL  A+ PP   CE    PG+TG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>71</Statistics_hsp-len>
+      <Statistics_eff-space>36668150</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>6</Iteration_iter-num>
+  <Iteration_query-ID>Query_6</Iteration_query-ID>
+  <Iteration_query-def>pq5 query protein 5</Iteration_query-def>
+  <Iteration_query-len>445</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|39</Hit_id>
+  <Hit_def>contig39 synthetic contig 39</Hit_def>
+  <Hit_accession>39</Hit_accession>
+  <Hit_len>3429</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>737.258</Hsp_bit-score>
+      <Hsp_score>1902</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>697</Hsp_hit-from>
+      <Hsp_hit-to>2034</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>361</Hsp_identity>
+      <Hsp_positive>397</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>448</Hsp_align-len>
+      <Hsp_qseq>PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGPEGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGD---LIEKFNVFNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>PLHMESEVCFQDQQSYSGNDFARNVALEPPQKKKDDATINDIVCHVPCGNLKWEDKKNSCAVMQFGQKHYKAIDEFGSPSNEPATTLSLRVVVKEAQISDGENVKAGGLQERMDVLQYNLIAIYSTQVIGPDAKSTPLSE-RLN-EGPDFSHTLDKSFLHTNNVTDMVIENDQQAKHLYYVDVLPNHLCKAICMFPRGQMDDFMVMTYSGGKNFTIGISAFGTGRDYDKYILPFRSGELQKRKPTNLRLCSEALDFLNVARATSIGQNREQLPVNLRDSNESYVTPADIEFGNKKVQEAGGPRIYQFDRMAYALETPGRGAAPTQRNRQLEQNNPAASFAALLQLGVNTQKAKLFLGEQCIGSFGFVSEEQREAHAGSNEGPVQLIVYILEAFGPLLILLQKMNLFSAAVEPIEYMEASACQQNLAWSRGLKSILQNNKESLQRCFAY</Hsp_hseq>
+      <Hsp_midline>PLHM SE+C+QDQQSYSGNDFARNVALEPPQKKKDDA  NDIVCHVP GNL  EDKKNSC VMQF QKHY AIDE+ SPS+EPAT L +RVVVKEAQ+S+ ENVKAG LQE+M VLQ NLIAIYST VIGP+ K++PL E +LN EGPDFSHTLDKSFLHTN+V+DMVIENDQQAKHL+YV+V+PNHLCKA+ M PRGQ +DFMVMTYSG KN+TI ISAF TGRD DKYILPFRSG LQKRK TNLRLC EA+DFLNVARATSIGQ REQLPVNL+  NESYVTPADIEFGNKKVQEAGGPRI+QFDR AYALETPGRGAAPTQ+NRQLEQ N A SFAA+LQLGV T++AKLFLGEQCIGS+G VSEE +EAHAG NEGPVQLIVYILEAFG    L++K N+F+A VEP+EY+E SACQQNLAWSRGLKS LQN+KESLQR FAY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|34</Hit_id>
+  <Hit_def>contig34 synthetic contig 34</Hit_def>
+  <Hit_accession>34</Hit_accession>
+  <Hit_len>6150</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>685.641</Hsp_bit-score>
+      <Hsp_score>1768</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>1338</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>349</Hsp_identity>
+      <Hsp_positive>380</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>448</Hsp_align-len>
+      <Hsp_qseq>PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGPEGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDF--MVMTYSGNKN-YTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>PLRMESELCYQEQQSYSANQFARNVALDPPNKKKDDATANDIVCHVPCGNLGREHKKYSCGLMQFANKHYDAIDEYATPSEEPATLLILKVVVFEAQVQNGENVKAGGLQERMDVLQPDLIAIYSTIVLGPEGKASPIPESRLNFEPPD-SHTLDKSFLRTDNVSDMVIE-DQEAKHLCYEEVIPNHLCKAVRVKPRGQDEDFANMVMTYSGNKQGWTIAISAWSTGRDLEKYILPWRPAELQARMPTDLHLCSIAVDFLNVARATIIGQNREQLPVNLKSPNESYVYPADIEFGNRKMDEAGGPRIFQFRRRAKALETPGRGAAPTQKNRQPDQNNKAASSAALLQLGVNTQRAKLFLGHQCNSSWGFQSLEDREAHAGENEAPVNLIVEILEAFADLQEKFQVFSANLECYEYLEESACQQELAWSRGLKSILQNEKESLQRVFAY</Hsp_hseq>
+      <Hsp_midline>PL M SELCYQ+QQSYS N FARNVAL+PP KKKDDA  NDIVCHVP GNLGRE KK SCG+MQFA KHYDAIDEYA+PS+EPATLLI++VVV EAQV N ENVKAG LQE+M VLQP+LIAIYSTIV+GPEGKASP+PES+LNFE PD SHTLDKSFL T++VSDMVIE DQ+AKHL Y EVIPNHLCKAV +KPRGQ EDF  MVMTYSGNK  +TI ISA+STGRDL+KYILP+R   LQ R  T+L LC  AVDFLNVARAT IGQ REQLPVNLKS NESYV PADIEFGN+K+ EAGGPRIFQF R A ALETPGRGAAPTQKNRQ +Q NKA S AA+LQLGV T+RAKLFLG QC  S+G  S ED+EAHAGENE PV LIV ILEAF DL EKF VF+AN+E  EYLE+SACQQ LAWSRGLKS LQN KESLQRVFAY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|38</Hit_id>
+  <Hit_def>contig38 synthetic contig 38</Hit_def>
+  <Hit_accession>38</Hit_accession>
+  <Hit_len>8334</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>681.019</Hsp_bit-score>
+      <Hsp_score>1756</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>781</Hsp_hit-from>
+      <Hsp_hit-to>2124</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>340</Hsp_identity>
+      <Hsp_positive>381</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>449</Hsp_align-len>
+      <Hsp_qseq>PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGP---EGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDM-VIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>PVHMESELCYQDQQSYSGYDFAHNVALEPEQKRKDDASANDIVCHVDCGDLGREDRKNSCTVMQFTQKHYNALDYFASTSDEPATLIILRVVVKEDNVDNGENVKAGGLQERMKMLQPDLNAIYSFIVIGPAAEEGKASRINESRLQFEGPDFSHTVDRSFIHTNNVSDMMVIENNPQAKHLYYVEVIPGHLDKAVPMKPRGQYRDFMVMTYSGNKNYTLAISAWSTGRDLDRWIXPFRSGELQKRKPTETRMCSEAWDFLNVNRATSIGDNREQLPVNLKSPBESYVTPAEICFGNKKVQETGGPHXFQFDRHAYALETPGRGIAPTEKNRYLEQNNKAASFAPLLQLGYNTQRAKMWLGSECI-XFPFMSEEEREAHAGENGGPVILIVYILYAFGDLEEKQSVFSANVDPIEYLEQSACQQNLAWSRGLKSILQNDKESLQRVFAY</Hsp_hseq>
+      <Hsp_midline>P+HM SELCYQDQQSYSG DFA NVALEP QK+KDDA  NDIVCHV  G+LGRED+KNSC VMQF QKHY+A+D +AS SDEPATL+I+RVVVKE  V N ENVKAG LQE+M +LQP+L AIYS IVIGP   EGKAS + ES+L FEGPDFSHT+D+SF+HTN+VSDM VIEN+ QAKHL+YVEVIP HL KAV MKPRGQ  DFMVMTYSGNKNYT+ ISA+STGRDLD++I PFRSG LQKRK T  R+C EA DFLNV RATSIG  REQLPVNLKS +ESYVTPA+I FGNKKVQE GGP  FQFDRHAYALETPGRG APT+KNR LEQ NKA SFA +LQLG  T+RAK++LG +CI  +  +SEE++EAHAGEN GPV LIVYIL AFGDL EK +VF+ANV+P+EYLEQSACQQNLAWSRGLKS LQN KESLQRVFAY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|19</Hit_id>
+  <Hit_def>contig19 synthetic contig 19</Hit_def>
+  <Hit_accession>19</Hit_accession>
+  <Hit_len>7953</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.8682</Hsp_bit-score>
+      <Hsp_score>50</Hsp_score>
+      <Hsp_evalue>1.86697</Hsp_evalue>
+      <Hsp_query-from>266</Hsp_query-from>
+      <Hsp_query-to>289</Hsp_query-to>
+      <Hsp_hit-from>6914</Hsp_hit-from>
+      <Hsp_hit-to>6985</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-3</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>24</Hsp_align-len>
+      <Hsp_qseq>GQGREQLPVNLKSCNESYVTPADI</Hsp_qseq>
+      <Hsp_hseq>GRGRALDAMGLEGCKMSYTQPTDL</Hsp_hseq>
+      <Hsp_midline>G+GR    + L+ C  SY  P D+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|36</Hit_id>
+  <Hit_def>contig36 synthetic contig 36</Hit_def>
+  <Hit_accession>36</Hit_accession>
+  <Hit_len>8894</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.0978</Hsp_bit-score>
+      <Hsp_score>48</Hsp_score>
+      <Hsp_evalue>4.06452</Hsp_evalue>
+      <Hsp_query-from>224</Hsp_query-from>
+      <Hsp_query-to>272</Hsp_query-to>
+      <Hsp_hit-from>6757</Hsp_hit-from>
+      <Hsp_hit-to>6888</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>16</Hsp_identity>
+      <Hsp_positive>22</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>49</Hsp_align-len>
+      <Hsp_qseq>GRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQL</Hsp_qseq>
+      <Hsp_hseq>GMGVNELVLPHSYG-----KKSNF*LNCEPGRATKTARGTSIEIGEVQV</Hsp_hseq>
+      <Hsp_midline>G  +++ +LP   G     K +N  L CE       AR TSI  G  Q+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>69</Statistics_hsp-len>
+      <Statistics_eff-space>28634280</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>7</Iteration_iter-num>
+  <Iteration_query-ID>Query_7</Iteration_query-ID>
+  <Iteration_query-def>pq6 query protein 6</Iteration_query-def>
+  <Iteration_query-len>182</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|15</Hit_id>
+  <Hit_def>contig15 synthetic contig 15</Hit_def>
+  <Hit_accession>15</Hit_accession>
+  <Hit_len>10580</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>285.034</Hsp_bit-score>
+      <Hsp_score>728</Hsp_score>
+      <Hsp_evalue>1.99555e-91</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>182</Hsp_query-to>
+      <Hsp_hit-from>988</Hsp_hit-from>
+      <Hsp_hit-to>1548</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>146</Hsp_identity>
+      <Hsp_positive>162</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>187</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFS---PENGSIITNEAKEAG--FSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPKQM</Hsp_qseq>
+      <Hsp_hseq>DPIESSTDVFNFSAQTPQNGTIITEEAKEAGERWSAVRVSRLLALATEDQLVFYTMESYHSPNENDAQEDWGSAPFGAISQSRMESNPSTEGGGATGAEHPELTALKPGFEMVSLDSRYKSTRTGGMNWPVLKLDIKVQRYIGLLQCEILDAIGTAIDATTETMFTSKETDHDNMGQASEHLEPKGM</Hsp_hseq>
+      <Hsp_midline>DPIESSTDVFNFS   P+NG+IIT EAKEAG  +SAVRVSRLLA  TEDQLVF TMES+HSPN+NDA ED GSAPFGAISQS++ES+ STEG G T AEHPEL ALKPGFEM+SLDSRYKSTRTGGMNWP+LKLD+KV  YIG LQ  ILDA+GT IDATT TMFTSKETDH+++GQAS H+EPK M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|34</Hit_id>
+  <Hit_def>contig34 synthetic contig 34</Hit_def>
+  <Hit_accession>34</Hit_accession>
+  <Hit_len>6150</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>276.944</Hsp_bit-score>
+      <Hsp_score>707</Hsp_score>
+      <Hsp_evalue>1.2293e-88</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>182</Hsp_query-to>
+      <Hsp_hit-from>3838</Hsp_hit-from>
+      <Hsp_hit-to>4377</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>139</Hsp_identity>
+      <Hsp_positive>153</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>182</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPKQM</Hsp_qseq>
+      <Hsp_hseq>DPIESSTDLFNFSPQNGTMITNEAKYAGYSAIRVSRLLALLTEDQLVFITMEAFHSPNEEDCAEDGGSAPFAAINQSKLVSDPVSEGQGACPAEHQELDALKPG-EML-VDSRYHSTRTGGMVWPELKLDLKVACPIAKLQQYIIDALGTCCDATSETMFTSKETDKEKLPQASEHLEPKGM</Hsp_hseq>
+      <Hsp_midline>DPIESSTD+FNFSP+NG++ITNEAK AG+SA+RVSRLLA  TEDQLVF TME+FHSPN+ D  EDGGSAPF AI+QSKL SD  +EGQG  PAEH ELDALKPG EML +DSRY STRTGGM WP LKLDLKVAC I  LQQYI+DALGTC DAT+ TMFTSKETD E L QAS H+EPK M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|3</Hit_id>
+  <Hit_def>contig3 synthetic contig 3</Hit_def>
+  <Hit_accession>3</Hit_accession>
+  <Hit_len>2500</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.3274</Hsp_bit-score>
+      <Hsp_score>46</Hsp_score>
+      <Hsp_evalue>1.87677</Hsp_evalue>
+      <Hsp_query-from>93</Hsp_query-from>
+      <Hsp_query-to>114</Hsp_query-to>
+      <Hsp_hit-from>1656</Hsp_hit-from>
+      <Hsp_hit-to>1724</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-3</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>23</Hsp_align-len>
+      <Hsp_qseq>AEHPELDALKPGFE-MLSLDSRY</Hsp_qseq>
+      <Hsp_hseq>ARHPERRRHPPGYSGHLSVRSRY</Hsp_hseq>
+      <Hsp_midline>A HPE     PG+   LS+ SRY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|24</Hit_id>
+  <Hit_def>contig24 synthetic contig 24</Hit_def>
+  <Hit_accession>24</Hit_accession>
+  <Hit_len>3591</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.557</Hsp_bit-score>
+      <Hsp_score>44</Hsp_score>
+      <Hsp_evalue>3.46771</Hsp_evalue>
+      <Hsp_query-from>93</Hsp_query-from>
+      <Hsp_query-to>106</Hsp_query-to>
+      <Hsp_hit-from>2400</Hsp_hit-from>
+      <Hsp_hit-to>2441</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-2</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>10</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>14</Hsp_align-len>
+      <Hsp_qseq>AEHPELDALKPGFE</Hsp_qseq>
+      <Hsp_hseq>AAHIRLDALHPGWK</Hsp_hseq>
+      <Hsp_midline>A H  LDAL PG++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|13</Hit_id>
+  <Hit_def>contig13 synthetic contig 13</Hit_def>
+  <Hit_accession>13</Hit_accession>
+  <Hit_len>7631</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.1718</Hsp_bit-score>
+      <Hsp_score>43</Hsp_score>
+      <Hsp_evalue>5.04853</Hsp_evalue>
+      <Hsp_query-from>143</Hsp_query-from>
+      <Hsp_query-to>180</Hsp_query-to>
+      <Hsp_hit-from>2987</Hsp_hit-from>
+      <Hsp_hit-to>3103</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-2</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>18</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>39</Hsp_align-len>
+      <Hsp_qseq>YILDALGTCIDATTW-TMFTSKETDHEHLGQASTHVEPK</Hsp_qseq>
+      <Hsp_hseq>YVLATLSLVRDCPCMGSSFGLKQPTYLHVGYLSRHEDPK</Hsp_hseq>
+      <Hsp_midline>Y+L  L    D     + F  K+  + H+G  S H +PK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>61</Statistics_hsp-len>
+      <Statistics_eff-space>9253475</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>8</Iteration_iter-num>
+  <Iteration_query-ID>Query_8</Iteration_query-ID>
+  <Iteration_query-def>pq7 query protein 7</Iteration_query-def>
+  <Iteration_query-len>76</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|29</Hit_id>
+  <Hit_def>contig29 synthetic contig 29</Hit_def>
+  <Hit_accession>29</Hit_accession>
+  <Hit_len>10627</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.5286</Hsp_bit-score>
+      <Hsp_score>127</Hsp_score>
+      <Hsp_evalue>2.98248e-12</Hsp_evalue>
+      <Hsp_query-from>38</Hsp_query-from>
+      <Hsp_query-to>76</Hsp_query-to>
+      <Hsp_hit-from>9848</Hsp_hit-from>
+      <Hsp_hit-to>9955</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>39</Hsp_align-len>
+      <Hsp_qseq>PHYEFREIVELTAAAWLESRERSNCEAPVLPNIECDHLQ</Hsp_qseq>
+      <Hsp_hseq>PHY-YREIVENTAK--LSSKEHSNDEAPLLPNIQCDHLQ</Hsp_hseq>
+      <Hsp_midline>PHY +REIVE TA   L S+E SN EAP+LPNI+CDHLQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|27</Hit_id>
+  <Hit_def>contig27 synthetic contig 27</Hit_def>
+  <Hit_accession>27</Hit_accession>
+  <Hit_len>7006</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>51.9878</Hsp_bit-score>
+      <Hsp_score>123</Hsp_score>
+      <Hsp_evalue>9.79636e-12</Hsp_evalue>
+      <Hsp_query-from>38</Hsp_query-from>
+      <Hsp_query-to>76</Hsp_query-to>
+      <Hsp_hit-from>6863</Hsp_hit-from>
+      <Hsp_hit-to>6973</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>29</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>39</Hsp_align-len>
+      <Hsp_qseq>PHYEFREIVELTAAAWLESRERSNCEAPVLPNIECDHLQ</Hsp_qseq>
+      <Hsp_hseq>PHDDYREIVEGTA--WLEQKERSNPEAPLPPNYYCQHLQ</Hsp_hseq>
+      <Hsp_midline>PH ++REIVE TA  WLE +ERSN EAP+ PN  C HLQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|38</Hit_id>
+  <Hit_def>contig38 synthetic contig 38</Hit_def>
+  <Hit_accession>38</Hit_accession>
+  <Hit_len>8334</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.4754</Hsp_bit-score>
+      <Hsp_score>36</Hsp_score>
+      <Hsp_evalue>7.68572</Hsp_evalue>
+      <Hsp_query-from>56</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>6281</Hsp_hit-from>
+      <Hsp_hit-to>6304</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>2</Hsp_hit-frame>
+      <Hsp_identity>6</Hsp_identity>
+      <Hsp_positive>8</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>8</Hsp_align-len>
+      <Hsp_qseq>SRERSNCE</Hsp_qseq>
+      <Hsp_hseq>TRERSSCE</Hsp_hseq>
+      <Hsp_midline>+RERS+CE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>40</Statistics_db-num>
+      <Statistics_db-len>236746</Statistics_db-len>
+      <Statistics_hsp-len>50</Statistics_hsp-len>
+      <Statistics_eff-space>1999790</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

@@ -1,0 +1,1855 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>prot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>pq0 query protein 0</BlastOutput_query-def>
+  <BlastOutput_query-len>590</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>pq0 query protein 0</Iteration_query-def>
+  <Iteration_query-len>590</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|161</Hit_id>
+  <Hit_def>fam18_m8 protein family 18 member 8</Hit_def>
+  <Hit_accession>161</Hit_accession>
+  <Hit_len>584</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>628.632</Hsp_bit-score>
+      <Hsp_score>1620</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>590</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>584</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>329</Hsp_identity>
+      <Hsp_positive>417</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>594</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPW-GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDTNGI-ATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA</Hsp_qseq>
+      <Hsp_hseq>GKAASAEEDCATGLNNANIRDSDMFMNSYWKIMVPDSDDSEILTENGNGRLFSMGVPDLDVFRKLTAVIPTPGGITRICTSVQCVFAVLPGVITAPISNLFADETCVQTICDDPLESSTDVFNFSPQNGTIITNEAKEAGFSA-VRVSRVLALKTEDQLVFITPESQHSPNENDAGEDGGSAPFGGISQSKLESDPSTEGQGATPAEHPELDALKPGFEMLSTDSRYKST----RTGGINWPILKLDLKVACYIGPLNQYILDAFGTCIDATTETMFTSKETDHEHLGQASEHLEPKGMQERQSLIIAHGGKVELSQRQGKGSEPDPNFTDSFRLPTDTMAHRKFPYWTNFRTCQEVSNLTRLAKSATLVPSKATPGALILIPKQLGAILILRELTTKRPREMIVLAQFTIEPVALIVI--AKVKPYRSLDSAAFFKAEGRVTEPISSTGDPMLSIMALGNRDGAGTSDPTKVKMNQLRQNVKGIFNLDVRSYWEGLDVECEKTRSHPTFKRTARREGDPANLESALRKPWKFQLRVPDRAPSGCIQKWAMGVFGSGRFIENLFSPKIETDCKITVSQSFWGG---TGKPTQQA</Hsp_hseq>
+      <Hsp_midline>GK ASAEE  ATG +NA +  S+++M +Y KIMV +SDDSEILTENG GR FS  V DLDVF K++AV+P  GGITR+CTSVQ  FAVL GVITAP+S+ F D+TCV+ I  DP+ES  DV N+S  NG++   EAK AG+ A VR+ R LA+ +E+ LVF+  E+  SPN  DAG+DG SAPFG I++S LESDP T G  AT A+HP +DAL  G+  +  D++YKST    R+  + W +LKLDLKVACYIG L++ I D  GT I+ +TETMFTS E+DH+   Q SEHLE   MQ   SL+  H GK+E  Q  GK SEP+   T+SF LPTDT+A  +FPYWT+FR+C EVS +  LAK+   +  KATPGA+I+I KQLG +LI+    +KR + M V+  FT EPVA + I  A++K YR+LDSA FFKA  R+TE I+ TGD MLS+MA+  RDGAGT D  KV+M  L Q VKG++ ++V SYWE L V+C+ TRS   FKRT R+EGD A  +SAL KPW F LR  + A SG IQK+ +GVF S RFI+NLF P+I+ D ++T SQ F G    T KPTQ+A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|193</Hit_id>
+  <Hit_def>fam18_m6 protein family 18 member 6</Hit_def>
+  <Hit_accession>193</Hit_accession>
+  <Hit_len>586</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>400.593</Hsp_bit-score>
+      <Hsp_score>1028</Hsp_score>
+      <Hsp_evalue>5.40238e-135</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>590</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>586</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>231</Hsp_identity>
+      <Hsp_positive>363</Hsp_positive>
+      <Hsp_gaps>20</Hsp_gaps>
+      <Hsp_align-len>598</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMG---TYKIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVV-PWGGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVE-YIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDTNGI-ATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLS-VMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA</Hsp_qseq>
+      <Hsp_hseq>GKAAHAEFECAKGKNQAQIDDLDIFMAGNCTWHIMVEDIDDYELLHENAQ-EIFAMFVPNLQMFRKISAVIQPPMGISHICTSMQSIWAVLMGLVTGQVSNTFANETCIQSKMDDDRIESSTDIFNWSPDGGTMRTWEAKYGGF-SKVRVSLLVALKTEQQLMWITCNSFHTKNENDGGEDGASAPRGAISQSKLESNEWTNGTYATEAEHPHIPGLKPGFEMLWLDSRYKS----FSVGGMNWPIIKLDIKVGCFAGPIQYWILDAIARCVEDPWETMWTNKETHHEHLAQASLPLENRGVEERQSVIVGHGQKMELSEMGGKGSEWQTEFSD-YRLPSDVTAHLKTPYWTSFRTCQEVSNQYRWARSAVQVPSKPESGAMILMKHQLGAILIIKELTTKRTREMLVLAEFTIEPV--YALLKAKIKTWRSLMTGAFFKAEGRVSQNITTTGDPMISEQMALGNRDGAYTTNPKRMHMNDIRDNIKGLFNLCGMSYWEGPDVEPEKTRSHPTFKRTARREVNSKELETSLRKPYHFYLRVPERAPSHCIQHIAMKTFGSGRFIENCWSPKIETRRKITVSQYFWGG---SGKPSQKA</Hsp_hseq>
+      <Hsp_midline>GK A AE + A G + AQ+   +++M    T+ IMV++ DD E+L EN +   F+ +V +L +F K+SAV+ P  GI+ +CTS+Q  +AVL G++T  +S+ F ++TC++  +D D IES  D+ N+S   G+MR  EAK  G+ + VR+   +A+ +E  L+++   ++ + N  D G+DGASAP G I++S LES+  TNG  AT+A+HP++  L  G+  + LD++YKS         M W ++KLD+KV C+ G +   I D +   +    ETM+T+ E+ H+   Q S  LE   ++   S++ GH  K+E  ++GGK SE  T+ ++ + LP+D  A  + PYWT FR+C EVS     A++   +  K   GAMI++  QLG +LI+    +KR + M V+  FT EPV   A++ A++K +R+L +  FFKA  R+++ IT TGD M+S  MA+  RDGA T + +++ M D+   +KGL+ +   SYWE   V+ + TRS   FKRT R+E +  E +++L KP++F+LR    A S  IQ   +  F S RFI+N + P+I+   ++T SQ F G    + KP+Q+A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|113</Hit_id>
+  <Hit_def>fam18_m0 protein family 18 member 0</Hit_def>
+  <Hit_accession>113</Hit_accession>
+  <Hit_len>640</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>389.808</Hsp_bit-score>
+      <Hsp_score>1000</Hsp_score>
+      <Hsp_evalue>5.03424e-130</Hsp_evalue>
+      <Hsp_query-from>39</Hsp_query-from>
+      <Hsp_query-to>590</Hsp_query-to>
+      <Hsp_hit-from>96</Hsp_hit-from>
+      <Hsp_hit-to>640</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>230</Hsp_identity>
+      <Hsp_positive>326</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>555</Hsp_align-len>
+      <Hsp_qseq>SEILTENGEGREFSHYVSDLDVFHKVSAVVPW-GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDTNGI-ATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA</Hsp_qseq>
+      <Hsp_hseq>SEILTEDGTERVFRLGDPDLDLFRKLSAVLPTPGGVTRICTSMQCHFGVLPGLDSGPVMNLYAPETSVQSIDDDPIESKTNVFNFFAQEGTIITVEAKEGGFSA-TRVSRRVACKTEDQLWWVTMYTSHSENDNDAGEEASGAPYGAISQSTLESDPSTYGQGAMAAEHPDMMAMRVGFQMLSLWIRYKS----VRQAGMNLPLLHLDLKVLCYIANLPEYILEALGTCIDATTQQMFSSKRTQPDHLAQASMHLEPKATDERQSLIVAYAGHVPLSQMGGKASEPQTNFSDSFKEFSDTMAHRKFPYWTNFRTVQDMSNLTNQAKTATLVCSKATPGALILIPIQLAALLMWRELTTKRSHEVIVLGDGTRHKVAAVVI--AKSKPFRTCDTAAFFKSEGRVTQPISSTGDQLMSIEALAWRQAQGTTDLTKVKWNQLYQRVKGLWETDVGTYWEGLDVCCDSTRSHQTFKRTDRRERDPCNMERATRWPWKFEVYVPRRAPSGCMQTTALGYCGSAHFIVNCFSPRDLSKQKISVSQSFWRG---TEKPLNQA</Hsp_hseq>
+      <Hsp_midline>SEILTE+G  R F     DLD+F K+SAV+P  GG+TR+CTS+Q  F VL G+ + P+ + +  +T V+ ID DPIES  +V N+    G++   EAK  G+ A  R+ RR+A  +E+ L +V +    S N+ DAG++ + AP+G I++S LESDP T G  A  A+HP++ A+  G+  + L  +YKS    +R   M   +L LDLKV CYI  L E I + LGT I+ +T+ MF+S  +      Q S HLE        SL+  + G +   Q+GGKASEP T  ++SF   +DT+A  +FPYWT+FR+  ++S + + AKT   +  KATPGA+I+I  QL  LL+     +KR+  + V+   T   VA+V I  A+ K +RT D+A FFK+  R+T+ I+ TGD ++S+ A+A R   GT D  KV+   L+Q VKGL+  +V +YWE L V CD TRS   FKRT+R+E D    + A   PW F +     A SG +Q   LG   SA FI N F PR     +++ SQ F      T KP  +A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|176</Hit_id>
+  <Hit_def>fam18_m3 protein family 18 member 3</Hit_def>
+  <Hit_accession>176</Hit_accession>
+  <Hit_len>587</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>358.607</Hsp_bit-score>
+      <Hsp_score>919</Hsp_score>
+      <Hsp_evalue>1.24418e-118</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>574</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>574</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>219</Hsp_identity>
+      <Hsp_positive>340</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>582</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPWGG-ITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDTNGI-ATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSR---FP-YWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGDM-LSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQ</Hsp_qseq>
+      <Hsp_hseq>GKKASAENDCGTLVNFANVRDSEMHDNSFFKLMIPDMRESNVLTDNGQGKLFTMAHNDADLYH-LTAVIPSSAKVPKMCTSLDCKFYVDLGVITAPVSNLYADTFLVQSVDDDPIESSTEGFQESHQNQYLITLEAKEAAMTA-PRMHRALAATTEQQLVFITMESFHQENENDGREDGGSAPFGAISGSHLDSDQSTEGEGATPSEHDELIAMKPGFDLLTKNHYPGSS----RTGGMNWPILKLDIKVAFMIGHVQQYILDGLGTCIEATRESMDSSPETDHEKMAQHDEHMEPKGMQDPQSVIIAGGAKVELSQMNGKYSRDAINWTQCYHRPTETDAHRRYTGFPKYFTNFRTKQELRDLTGFAKSGTLVRSKASDAAEQLIPKEVGAIHILRELSTHMPRELIVMADFTIEPDAGIII--AKLKPYHSLDTAAGYKAEGKVADVVSSTGDPWLFIMAMGFRPGAGTSEPTKVRMNQVRQNNKVMFDYDLRTYFEGLQVECDFTRSMPTFKKTYRREGDFAQMESALRKPSGFQLRVPERAPSATIQKWCMGIFGCGRFIQQLFSPKPETQPKITMPQ</Hsp_hseq>
+      <Hsp_midline>GK ASAE    T  + A +  SE++  ++ K+M+ +  +S +LT+NG+G+ F+   +D D++H ++AV+P    + ++CTS+  +F V  GVITAP+S+ + D   V+ +D DPIES  +    S  N  +   EAK A   A  R+ R LA  +E  LVF+ +E++   N  D  +DG SAPFG I+ S L+SD  T G  AT ++H  + A+  G+  +  +    S+    R+  M W +LKLD+KVA  IG + + I DGLGT I  + E+M +S E+DH+K  Q  EH+E   MQ+  S++     K+E  Q+ GK S      T  +  PT+T A  R   FP Y+T+FR+  E+ ++   AK+G  +  KA+  A  +I K++G + I+    +   + + V+  FT EP A + I  A++K Y +LD+A  +KA  ++ ++++ TGD  L +MA+  R GAGT +  KVRM  + Q  K ++  ++ +Y+E LQV+CD+TRS   FK+T R+EGD A+ +SAL KP  F LR    A S  IQK+ +G+F   RFI  LF P+ +  P++T  Q</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|100</Hit_id>
+  <Hit_def>fam18_m2 protein family 18 member 2</Hit_def>
+  <Hit_accession>100</Hit_accession>
+  <Hit_len>584</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>310.071</Hsp_bit-score>
+      <Hsp_score>793</Hsp_score>
+      <Hsp_evalue>6.01689e-100</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>590</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>584</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>197</Hsp_identity>
+      <Hsp_positive>323</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>594</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPWG-GITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESDPDTNGIA-TQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLT-ELITETGDMLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGAANITAKPTQRA</Hsp_qseq>
+      <Hsp_hseq>GKAAFAEEQTATLLENRQIRDSNIWQWSYDKIDVMESDDSDMESENGQYRLFSVANYTLDAFRKVSGIIGSKFAIIRICTSVFCVFRLLPGVITAPMSNCRPEEEVMHSVDDDPINSIFEVFDHTHNNGSIITNDAKEGAFKAM-RVVRILGLKTEDDLLFITMQSFKFKNHIDLGEQGPSGPFGGHTYSKVETDPMTCGNGGTDYEKWQLEACWPAYDHLSLDTKYKTT----ETGGMQFILLMVNLKVAHYLGLLQQWVLDAMGTCMDASSETMFSSHETQHEHVGQATNHMNPHAWDWHQSVITSRGWMVELSQAAGKGSDPETNYTDHWKDETDSIQHRKYITWTQIRTCNNMSNVTRVCHSACLVATKGHPGAVIVIARQLVGLNILRELQTDRPREMVIKADLQIEPVAAIVI--GKIKPYHSMGSMAWYRAEGRHTEELSSQAKPILSMKGDGNHDGAARTFSTHIKVNQLRNNVRGVFNLFMRTYWSGLDMETLPTHMHPSFKRNARHFANCNNLVSAIHKTHHWDQRIPNRAPSAWIVRAAPAVLASARLVDQLWMPVIQSEYHITVSQTFYGG---TWHPSQQG</Hsp_hseq>
+      <Hsp_midline>GK A AEEQ AT  +N Q+  S ++  +Y KI V ESDDS++ +ENG+ R FS     LD F KVS ++     I R+CTSV   F +L GVITAP+S+   ++  +  +D DPI S ++V +++ +NGS+   +AK   + A+ R+ R L + +E++L+F+ +++++  N+ D G+ G S PFG    S +E+DP T G   T  +   ++A +  Y  + LDTKYK+T     +  M++ +L ++LKVA Y+G L + + D +GT ++ S+ETMF+S E+ H+   Q + H+  H      S++      +E  Q  GK S+P T  T+ +   TD++   ++  WT  R+C  +S +  +  +   +  K  PGA+IVI +QL GL I+    + R + M +      EPVA++ I   ++K Y ++ S  +++A  R T EL ++   +LS+      DGA       +++  L   V+G++ + + +YW  L ++   T     FKR  R   +     SA+ K  ++  R  N A S  I +    V ASAR +D L+ P I  +  +T SQ F G    T  P+Q+ </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|145</Hit_id>
+  <Hit_def>fam18_m7 protein family 18 member 7</Hit_def>
+  <Hit_accession>145</Hit_accession>
+  <Hit_len>587</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>288.886</Hsp_bit-score>
+      <Hsp_score>738</Hsp_score>
+      <Hsp_evalue>6.89815e-92</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>579</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>579</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>206</Hsp_identity>
+      <Hsp_positive>331</Hsp_positive>
+      <Hsp_gaps>24</Hsp_gaps>
+      <Hsp_align-len>591</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYM-GTYKIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVV-PWGGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAG-QDGASAPFGNIAKSFLESDPDTNG-IATQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPN--TQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISK----RAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSG-AIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMGA</Hsp_qseq>
+      <Hsp_hseq>GMAGSASEWCGTAEFPAEIRSVNMDLCGFWKLMMLDSRDSMIMTGNGQGHLFSRAVPDLNCFKRFTACIRTTGAITRVCTSVQHLWYVQPGLITIVHTNLFMDESPVQTHDDEPVTTSCHVFNFTCFNATIHTDEAHDAFTAVRVSCVRIDALSLEDKMIFITIESQKSSQDDDEGAEDVRCAYFKAISQSKMETDRSTEGKAATPADNPELMALKVGTEKVSMATRYPTTKSAGMNEAC--PLVHLEMKCANWVGSTERVL-QGFGTRIDRTTETLATSKDTDHER--LEAVLMEPRGLQNHESLVS-HAGKVEVGQPGGNGSDPDQHTNWTQSQKLMLDTIGHRKFGYYTNFRT-QNVSTLTRYA-SATWVDSRGTTGALILWHKQLGAMLILVELTTKEYSHRRKEIVVMATWTIERVN--AIMVDLMHPNRSVDTG-YCKGCIDETEAISSSADPVLHSVALGNRDCGGTSDSTRVRMQQMRDDVHGLFNDPVDSWFEGLNVECEKTRSKWKFRRTAIREGDTANLQSATFRRWWFQLRVWDMAWSGMQWEEWAMGIFG-IRWMMNLFSPLMETDPKITLSNSFKGA</Hsp_hseq>
+      <Hsp_midline>G   SA E   T    A++    + + G +K+M+ +S DS I+T NG+G  FS  V DL+ F + +A +   G ITR+CTSVQ  + V  G+IT   ++ F D++ V+  D +P+ +   V N++  N ++  +EA +A     V   R  A+  E+ ++F+ +E+ +S  ++D G +D   A F  I++S +E+D  T G  AT AD+P + AL  G   + + T+Y +T     +E     ++ L++K A ++G    V+  G GT I+ +TET+ TS ++DH++    +  +E   +QN  SL+  H GK+E  Q GG  S+P+  T  T S  L  DT+   +F Y+T+FR+   VS +   A +  ++  + T GA+I+  KQLG +LI+    +K    R K + V+ T+T E V   AIM   M   R++D+  + K     TE I+ + D +L  +A+  RD  GT D  +VRM  +  +V GL+   V S++E L V+C+ TRSK  F+RT  +EGD A  QSA  + W+F LR  + AWSG   +++ +G+F   R++ NLF P ++ DP++T S  F GA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|298</Hit_id>
+  <Hit_def>fam18_m9 protein family 18 member 9</Hit_def>
+  <Hit_accession>298</Hit_accession>
+  <Hit_len>596</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>255.758</Hsp_bit-score>
+      <Hsp_score>652</Hsp_score>
+      <Hsp_evalue>4.05906e-79</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>573</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>581</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>198</Hsp_identity>
+      <Hsp_positive>308</Hsp_positive>
+      <Hsp_gaps>30</Hsp_gaps>
+      <Hsp_align-len>592</Hsp_align-len>
+      <Hsp_qseq>GKPASAEEQIATGNDNAQMHRSELYMGTY-KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVV--PWGGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNED------AGQDGASAPFGNIAKSFLESDPDTNGIA-TQADHPNVDALYSGYGCIILDTKYKSTLLVLRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFIN--GSTETMFTSWESDHQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFP--YWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNARMKEYRTLDSAMFFKANERLTELITETGD-MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGV----EVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFIDNLFYPRIDPDPRMTCS</Hsp_qseq>
+      <Hsp_hseq>AKAASAQNDCATWLKPAQFRDSDIFMNSFWKINNCPSDDSEIVTNEG-GRLWSQWNANLQVFRKLTAIIADP-AGMTRILTTITCVFAMGVAYITAFVTNMYAQ-SCLQSLDEDDRESSTEVINVSPQDNPLAMDTAKEAISAYGPHVSRLLMLCSEEQLVFVTTDVKHSPTAQDNQAGSNTGEDSI-AVFAAISWTKLEQDQFTVGQGGTLAERWELEALKPASEMVSLDM-HKSMTLSITGGKIYWYM-KLDLRIGCTPGPVQPYIIDGLATCMDFWATTEPIMSERNSNKEHLGEAFERLDNKGVHWKNSLIAPG-GHVELSQMAGKGSEPETQFTDIFRIFTDTMAEEGWPKIYWRNLQ-LENLSGYTWLARDTSDIPSRARGALEILMPHEIFAFMMMHEVTTERPRTMVVLAQFAREPDANNVM--AKIKKYRSLDSMAFFKGEGRVTEIMTSLSDPMLTIGALAQCDAGGISDLTSVHMDQLKNQVKALFNVGQCPTNRSYWIQIDVVIEDTRTKLTKRRTPRKEGIYAYVESGLRHNYHFQMHVPNKGESGCLQRDALKVFGTGRF-DNLFSPRIPSNPHVTVS</Hsp_hseq>
+      <Hsp_midline> K ASA+   AT    AQ   S+++M ++ KI    SDDSEI+T  G GR +S + ++L VF K++A++  P  G+TR+ T++   FA+    ITA +++ +   +C++ +D D  ES  +V N S  +  +  + AK A       + R L + SE  LVFV  +   SP  +D       G+D   A F  I+ + LE D  T G   T A+   ++AL      + LD  +KS  L +    + W M KLDL++ C  G +   I DGL T ++   +TE + +   S+ +   +  E L+   +   +SL+    G +E  Q+ GK SEP TQ T+ F + TDT+A   +P  YW + +    +S    LA+    +  +A     I++  ++   ++MH   ++R + M V+  F  EP A+  +  A++K+YR+LDS  FFK   R+TE++T   D ML++ A+AQ D  G  D   V M  L  +VK L+ V       SYW  + V  + TR+K   +RT RKEG  A  +S L   ++F +   N   SG +Q+  L VF + RF DNLF PRI  +P +T S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|221</Hit_id>
+  <Hit_def>fam9_m7 protein family 9 member 7</Hit_def>
+  <Hit_accession>221</Hit_accession>
+  <Hit_len>340</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>27.7202</Hsp_bit-score>
+      <Hsp_score>60</Hsp_score>
+      <Hsp_evalue>0.228711</Hsp_evalue>
+      <Hsp_query-from>446</Hsp_query-from>
+      <Hsp_query-to>487</Hsp_query-to>
+      <Hsp_hit-from>211</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>13</Hsp_identity>
+      <Hsp_positive>21</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>42</Hsp_align-len>
+      <Hsp_qseq>TGDMLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVH</Hsp_qseq>
+      <Hsp_hseq>TGGRVFVVNAAVSQGGGVADQISEWVHHSHNDVRGIYSTQIH</Hsp_hseq>
+      <Hsp_midline>TG  + V+  A   G G  DQ    +   H +V+G+Y  ++H</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|13</Hit_id>
+  <Hit_def>rnd135 random protein 135</Hit_def>
+  <Hit_accession>13</Hit_accession>
+  <Hit_len>701</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>24.6386</Hsp_bit-score>
+      <Hsp_score>52</Hsp_score>
+      <Hsp_evalue>1.97395</Hsp_evalue>
+      <Hsp_query-from>482</Hsp_query-from>
+      <Hsp_query-to>557</Hsp_query-to>
+      <Hsp_hit-from>331</Hsp_hit-from>
+      <Hsp_hit-to>395</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>20</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>76</Hsp_align-len>
+      <Hsp_qseq>YGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFASARFID</Hsp_qseq>
+      <Hsp_hseq>YGIQKGSILEDAFINQDVTALGSVTSQTHE-----GQSSKALTLPWLPYLRVCNKLTTLCF------YLAAERFID</Hsp_hseq>
+      <Hsp_midline>YG++  S  ED  ++ D T   +   +T        ++  AL  PW  +LR  N   +           A+ RFID</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|214</Hit_id>
+  <Hit_def>fam25_m2 protein family 25 member 2</Hit_def>
+  <Hit_accession>214</Hit_accession>
+  <Hit_len>233</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.7126</Hsp_bit-score>
+      <Hsp_score>47</Hsp_score>
+      <Hsp_evalue>7.59793</Hsp_evalue>
+      <Hsp_query-from>305</Hsp_query-from>
+      <Hsp_query-to>321</Hsp_query-to>
+      <Hsp_hit-from>201</Hsp_hit-from>
+      <Hsp_hit-to>218</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>18</Hsp_align-len>
+      <Hsp_qseq>GHIGKIEQDQVG-GKASE</Hsp_qseq>
+      <Hsp_hseq>GHEGNIEQIQLGTGKPSE</Hsp_hseq>
+      <Hsp_midline>GH G IEQ Q+G GK SE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>73</Statistics_hsp-len>
+      <Statistics_eff-space>50401813</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>2</Iteration_iter-num>
+  <Iteration_query-ID>Query_2</Iteration_query-ID>
+  <Iteration_query-def>pq1 query protein 1</Iteration_query-def>
+  <Iteration_query-len>81</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|74</Hit_id>
+  <Hit_def>rnd209 random protein 209</Hit_def>
+  <Hit_accession>74</Hit_accession>
+  <Hit_len>568</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>26.1794</Hsp_bit-score>
+      <Hsp_score>56</Hsp_score>
+      <Hsp_evalue>0.0274741</Hsp_evalue>
+      <Hsp_query-from>51</Hsp_query-from>
+      <Hsp_query-to>77</Hsp_query-to>
+      <Hsp_hit-from>377</Hsp_hit-from>
+      <Hsp_hit-to>403</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>15</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>27</Hsp_align-len>
+      <Hsp_qseq>IRTKSFPLQVEWPDKQWSPSYVENATC</Hsp_qseq>
+      <Hsp_hseq>IRTVNKGADVEWPLLLWTNNYAQCAHC</Hsp_hseq>
+      <Hsp_midline>IRT +    VEWP   W+ +Y + A C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|203</Hit_id>
+  <Hit_def>rnd114 random protein 114</Hit_def>
+  <Hit_accession>203</Hit_accession>
+  <Hit_len>702</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.0978</Hsp_bit-score>
+      <Hsp_score>48</Hsp_score>
+      <Hsp_evalue>0.273461</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>67</Hsp_query-to>
+      <Hsp_hit-from>430</Hsp_hit-from>
+      <Hsp_hit-to>455</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>10</Hsp_identity>
+      <Hsp_positive>16</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>28</Hsp_align-len>
+      <Hsp_qseq>MVNVMDGSFEEIRTKSFPLQVEWPDKQW</Hsp_qseq>
+      <Hsp_hseq>MVNI--GNFDQSECRGTYMQVEWRGVAW</Hsp_hseq>
+      <Hsp_midline>MVN+  G+F++   +   +QVEW    W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|191</Hit_id>
+  <Hit_def>fam54_m6 protein family 54 member 6</Hit_def>
+  <Hit_accession>191</Hit_accession>
+  <Hit_len>117</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.7866</Hsp_bit-score>
+      <Hsp_score>42</Hsp_score>
+      <Hsp_evalue>1.51884</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>45</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>39</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>21</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>35</Hsp_align-len>
+      <Hsp_qseq>RGADFYEEEIGNLNRPAQPLEVGLLVQRQMVNVMD</Hsp_qseq>
+      <Hsp_hseq>RGHSRHADEIGNY--PRLPI-VGTVIKRGVIETVE</Hsp_hseq>
+      <Hsp_midline>RG   + +EIGN   P  P+ VG +++R ++  ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|229</Hit_id>
+  <Hit_def>fam56_m3 protein family 56 member 3</Hit_def>
+  <Hit_accession>229</Hit_accession>
+  <Hit_len>470</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.4014</Hsp_bit-score>
+      <Hsp_score>41</Hsp_score>
+      <Hsp_evalue>2.97233</Hsp_evalue>
+      <Hsp_query-from>46</Hsp_query-from>
+      <Hsp_query-to>57</Hsp_query-to>
+      <Hsp_hit-from>239</Hsp_hit-from>
+      <Hsp_hit-to>250</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>7</Hsp_identity>
+      <Hsp_positive>9</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>12</Hsp_align-len>
+      <Hsp_qseq>GSFEEIRTKSFP</Hsp_qseq>
+      <Hsp_hseq>GTYYGFRTKSFP</Hsp_hseq>
+      <Hsp_midline>G++   RTKSFP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|292</Hit_id>
+  <Hit_def>rnd205 random protein 205</Hit_def>
+  <Hit_accession>292</Hit_accession>
+  <Hit_len>458</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.0162</Hsp_bit-score>
+      <Hsp_score>40</Hsp_score>
+      <Hsp_evalue>3.53721</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>46</Hsp_query-to>
+      <Hsp_hit-from>193</Hsp_hit-from>
+      <Hsp_hit-to>218</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>27</Hsp_align-len>
+      <Hsp_qseq>IGNLNRPAQPLEVGLLVQRQMVNVMDG</Hsp_qseq>
+      <Hsp_hseq>IDSLNRGAHPFIAKLCVQ-VMAELLHG</Hsp_hseq>
+      <Hsp_midline>I +LNR A P    L VQ  M  ++ G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|228</Hit_id>
+  <Hit_def>rnd293 random protein 293</Hit_def>
+  <Hit_accession>228</Hit_accession>
+  <Hit_len>383</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>19.631</Hsp_bit-score>
+      <Hsp_score>39</Hsp_score>
+      <Hsp_evalue>5.00965</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>25</Hsp_query-to>
+      <Hsp_hit-from>330</Hsp_hit-from>
+      <Hsp_hit-to>347</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>18</Hsp_align-len>
+      <Hsp_qseq>PADRGADFYEEEIGNLNR</Hsp_qseq>
+      <Hsp_hseq>PPDSQAPLYKEKSGSLPR</Hsp_hseq>
+      <Hsp_midline>P D  A  Y+E+ G+L R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>52</Statistics_hsp-len>
+      <Statistics_eff-space>3009881</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>3</Iteration_iter-num>
+  <Iteration_query-ID>Query_3</Iteration_query-ID>
+  <Iteration_query-def>pq2 query protein 2</Iteration_query-def>
+  <Iteration_query-len>242</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|130</Hit_id>
+  <Hit_def>fam33_m7 protein family 33 member 7</Hit_def>
+  <Hit_accession>130</Hit_accession>
+  <Hit_len>235</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>296.975</Hsp_bit-score>
+      <Hsp_score>759</Hsp_score>
+      <Hsp_evalue>1.64926e-104</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>242</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>235</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>155</Hsp_identity>
+      <Hsp_positive>187</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFFFTWRQEPSNSE</Hsp_qseq>
+      <Hsp_hseq>DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFD----KPLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRGQDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ-VLQHTPWLRAGLKS-NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELETKTMTSLHVRRPVYSTAEYYVTWAS-FWTWKQEPSNDE</Hsp_hseq>
+      <Hsp_midline>DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D     PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  GQDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q +LQ+TPWLR GLK+ N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E K MTSL VR PVYS     VTWAS F+TW+QEPSN E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|152</Hit_id>
+  <Hit_def>fam33_m3 protein family 33 member 3</Hit_def>
+  <Hit_accession>152</Hit_accession>
+  <Hit_len>242</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>263.848</Hsp_bit-score>
+      <Hsp_score>673</Hsp_score>
+      <Hsp_evalue>2.09906e-91</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>242</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>242</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>150</Hsp_identity>
+      <Hsp_positive>182</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>249</Hsp_align-len>
+      <Hsp_qseq>DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVL-KTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQD--VKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVT--CLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLV--RHPVYSCPWLQVTWASFFFTWRQEPSNSE</Hsp_qseq>
+      <Hsp_hseq>DGWDTRAKVVRAEKQDTKSVSSGGIAWYAG-IPGELAENLKSLFRDFD----KPLNRGFIPTSEEDIEVTPRTDVEYVIEPFNVFKSKIMWVARAYEGLDMHRGQTTMVHFAGDEALKWALHETTHLKELAFIQFYIDATQGVLQRTKWLKAGLKASENWTNSITQPTWGLATSKDASLGMVTWECLRMNKEEGF-QRAGQCHSGHELETKTMTSLHVPCRRPVYSTGEYYVTWAS-FWTWKQEPSNDE</Hsp_hseq>
+      <Hsp_midline>DGWDTRA+ + AEKQD+K+ SSGGIA+YAG I GE+AEN+KSLF D+D     PLNRGFI T++E +EV  +TD EYV   FNV KS +MW+AR     DM  GQ   V FAG+E LK+ALHE+ HLK+LA+IQFYI+A QG+LQ T WL+ GLKA      S+TQ +  +AT+KD SL +VT  CLRMNKE G+ QRAGQC +GHE+E K MTSL V  R PVYS     VTWAS F+TW+QEPSN E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|289</Hit_id>
+  <Hit_def>fam33_m2 protein family 33 member 2</Hit_def>
+  <Hit_accession>289</Hit_accession>
+  <Hit_len>237</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>143.28</Hsp_bit-score>
+      <Hsp_score>360</Hsp_score>
+      <Hsp_evalue>3.16089e-44</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>231</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>227</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>85</Hsp_identity>
+      <Hsp_positive>132</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>231</Hsp_align-len>
+      <Hsp_qseq>DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEMEQKNMTSLLVRHPVYSCPWLQVTWASFF</Hsp_qseq>
+      <Hsp_hseq>EGWDSKGKIMEAEKQQTESQMSGCLAFYAGAVHGEVAEILRTLWKDY----LKPLNRDYICTTNLNSCVVYTNVLCVSDPFDVFKTKVMWLGSGYEGINMRRGNDVMFAQDWALTHALHTTGHIRSYGKMWWYMDATEGNSRHMPWLRASHKREQWSNGIISNPTFYLATENDAWLGMETFLYMNKNEGFLQRAGQEHSAHECTSKFMQMLTLRRYEFSTLDYWVTWGRFW</Hsp_hseq>
+      <Hsp_midline>+GWD++ + ++AEKQ +++Q SG +AFYAG + GE+AE +++L+ DY      PLNR +I TT     V+ T+   V + F+V K+ +MWL       +MR G DV FA +  L  ALH + H++    + +Y++A +G  ++ PWLR   K +  + G ++  +  +AT  D  L + T L MNK  G+ QRAGQ  + HE   K M  L +R   +S     VTW  F+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|119</Hit_id>
+  <Hit_def>fam46_m3 protein family 46 member 3</Hit_def>
+  <Hit_accession>119</Hit_accession>
+  <Hit_len>605</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.483</Hsp_bit-score>
+      <Hsp_score>49</Hsp_score>
+      <Hsp_evalue>1.72818</Hsp_evalue>
+      <Hsp_query-from>33</Hsp_query-from>
+      <Hsp_query-to>90</Hsp_query-to>
+      <Hsp_hit-from>349</Hsp_hit-from>
+      <Hsp_hit-to>403</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>17</Hsp_identity>
+      <Hsp_positive>25</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>58</Hsp_align-len>
+      <Hsp_qseq>FGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMW</Hsp_qseq>
+      <Hsp_hseq>FISLAECDFSLIDNLNFVCEDVVRAEFYFVSQNATTLCSTDALYI---FLVPKSTLCF</Hsp_hseq>
+      <Hsp_midline>F  +AE   SL  + +F   D +   F   +Q    +  TD  Y+   F V KS L +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|14</Hit_id>
+  <Hit_def>rnd181 random protein 181</Hit_def>
+  <Hit_accession>14</Hit_accession>
+  <Hit_len>633</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.7126</Hsp_bit-score>
+      <Hsp_score>47</Hsp_score>
+      <Hsp_evalue>2.86167</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>83</Hsp_query-to>
+      <Hsp_hit-from>15</Hsp_hit-from>
+      <Hsp_hit-to>33</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>7</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>19</Hsp_align-len>
+      <Hsp_qseq>EWLEVLKTDYEYVYNYFNV</Hsp_qseq>
+      <Hsp_hseq>DWLQIFVTVYTYFVNLFQI</Hsp_hseq>
+      <Hsp_midline>+WL++  T Y Y  N F +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>65</Statistics_hsp-len>
+      <Statistics_eff-space>17680353</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>4</Iteration_iter-num>
+  <Iteration_query-ID>Query_4</Iteration_query-ID>
+  <Iteration_query-def>pq3 query protein 3</Iteration_query-def>
+  <Iteration_query-len>86</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|264</Hit_id>
+  <Hit_def>rnd291 random protein 291</Hit_def>
+  <Hit_accession>264</Hit_accession>
+  <Hit_len>672</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>27.335</Hsp_bit-score>
+      <Hsp_score>59</Hsp_score>
+      <Hsp_evalue>0.0101601</Hsp_evalue>
+      <Hsp_query-from>38</Hsp_query-from>
+      <Hsp_query-to>53</Hsp_query-to>
+      <Hsp_hit-from>217</Hsp_hit-from>
+      <Hsp_hit-to>232</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>16</Hsp_align-len>
+      <Hsp_qseq>NMDGTRWLAMISVKPG</Hsp_qseq>
+      <Hsp_hseq>SMDGLHWYAMLSCFPG</Hsp_hseq>
+      <Hsp_midline>+MDG  W AM+S  PG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|179</Hit_id>
+  <Hit_def>fam36_m5 protein family 36 member 5</Hit_def>
+  <Hit_accession>179</Hit_accession>
+  <Hit_len>529</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.4014</Hsp_bit-score>
+      <Hsp_score>41</Hsp_score>
+      <Hsp_evalue>3.04061</Hsp_evalue>
+      <Hsp_query-from>67</Hsp_query-from>
+      <Hsp_query-to>79</Hsp_query-to>
+      <Hsp_hit-from>375</Hsp_hit-from>
+      <Hsp_hit-to>387</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>6</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>13</Hsp_align-len>
+      <Hsp_qseq>VNVVSVLLPRLRA</Hsp_qseq>
+      <Hsp_hseq>VNIEDMLIPRIRS</Hsp_hseq>
+      <Hsp_midline>VN+  +L+PR+R+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|173</Hit_id>
+  <Hit_def>rnd311 random protein 311</Hit_def>
+  <Hit_accession>173</Hit_accession>
+  <Hit_len>600</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.4014</Hsp_bit-score>
+      <Hsp_score>41</Hsp_score>
+      <Hsp_evalue>3.2457</Hsp_evalue>
+      <Hsp_query-from>50</Hsp_query-from>
+      <Hsp_query-to>58</Hsp_query-to>
+      <Hsp_hit-from>485</Hsp_hit-from>
+      <Hsp_hit-to>493</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>6</Hsp_identity>
+      <Hsp_positive>6</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>9</Hsp_align-len>
+      <Hsp_qseq>VKPGGVWMY</Hsp_qseq>
+      <Hsp_hseq>VNPGNVWGY</Hsp_hseq>
+      <Hsp_midline>V PG VW Y</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|55</Hit_id>
+  <Hit_def>rnd147 random protein 147</Hit_def>
+  <Hit_accession>55</Hit_accession>
+  <Hit_len>726</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.0162</Hsp_bit-score>
+      <Hsp_score>40</Hsp_score>
+      <Hsp_evalue>4.01348</Hsp_evalue>
+      <Hsp_query-from>38</Hsp_query-from>
+      <Hsp_query-to>61</Hsp_query-to>
+      <Hsp_hit-from>89</Hsp_hit-from>
+      <Hsp_hit-to>112</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>24</Hsp_align-len>
+      <Hsp_qseq>NMDGTRWLAMISVKPGGVWMYEKY</Hsp_qseq>
+      <Hsp_hseq>NLDATVWLPSFLVLTEGLISYGLF</Hsp_hseq>
+      <Hsp_midline>N+D T WL    V   G+  Y  +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|190</Hit_id>
+  <Hit_def>rnd342 random protein 342</Hit_def>
+  <Hit_accession>190</Hit_accession>
+  <Hit_len>532</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>19.631</Hsp_bit-score>
+      <Hsp_score>39</Hsp_score>
+      <Hsp_evalue>5.03097</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>54</Hsp_query-to>
+      <Hsp_hit-from>450</Hsp_hit-from>
+      <Hsp_hit-to>488</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>17</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>39</Hsp_align-len>
+      <Hsp_qseq>KKKKKKKKKTSNATSECNMD-----GTRWLAMISVKPGG</Hsp_qseq>
+      <Hsp_hseq>DPKSPVKHAPSTLTSQLDMDVIDDEATHYLQELAINPVG</Hsp_hseq>
+      <Hsp_midline>  K   K   S  TS+ +MD      T +L  +++ P G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|96</Hit_id>
+  <Hit_def>fam8_m4 protein family 8 member 4</Hit_def>
+  <Hit_accession>96</Hit_accession>
+  <Hit_len>361</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>19.2458</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>7.13106</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>41</Hsp_query-to>
+      <Hsp_hit-from>175</Hsp_hit-from>
+      <Hsp_hit-to>215</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>20</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>41</Hsp_align-len>
+      <Hsp_qseq>KKKKKKKKKKKKKKKKKKKKKKKKKKKKKTSNATSECNMDG</Hsp_qseq>
+      <Hsp_hseq>KTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTKFRALDG</Hsp_hseq>
+      <Hsp_midline>K  +K  +K  +K  +K  +K  +K  +KT   T    +DG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|200</Hit_id>
+  <Hit_def>fam3_m3 protein family 3 member 3</Hit_def>
+  <Hit_accession>200</Hit_accession>
+  <Hit_len>107</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.8606</Hsp_bit-score>
+      <Hsp_score>37</Hsp_score>
+      <Hsp_evalue>8.19697</Hsp_evalue>
+      <Hsp_query-from>39</Hsp_query-from>
+      <Hsp_query-to>56</Hsp_query-to>
+      <Hsp_hit-from>39</Hsp_hit-from>
+      <Hsp_hit-to>53</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>18</Hsp_align-len>
+      <Hsp_qseq>MDGTRWLAMISVKPGGVW</Hsp_qseq>
+      <Hsp_hseq>LDGD---APVSVKHGGYW</Hsp_hseq>
+      <Hsp_midline>+DG    A +SVK GG W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>54</Statistics_hsp-len>
+      <Statistics_eff-space>3302048</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>5</Iteration_iter-num>
+  <Iteration_query-ID>Query_5</Iteration_query-ID>
+  <Iteration_query-def>pq4 query protein 4</Iteration_query-def>
+  <Iteration_query-len>553</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|105</Hit_id>
+  <Hit_def>fam6_m2 protein family 6 member 2</Hit_def>
+  <Hit_accession>105</Hit_accession>
+  <Hit_len>551</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>411.379</Hsp_bit-score>
+      <Hsp_score>1056</Hsp_score>
+      <Hsp_evalue>3.91597e-140</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>553</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>551</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>268</Hsp_identity>
+      <Hsp_positive>348</Hsp_positive>
+      <Hsp_gaps>38</Hsp_gaps>
+      <Hsp_align-len>571</Hsp_align-len>
+      <Hsp_qseq>HWRYIGQNHAATCLDPKSGTQGLIIHELQGVKLGADPFMKIHGKVFVSAMLMQQTCLKESLMMSWAWNQRVFMLVERSQPLRPIDALHNANNSTE--YSPDEWFFWQESMIARLLTAEVPPEFICEYHTAPGLTGSL---EGDNGLAQAYKLTRHWGIFNLLQLYKGGCTAAGKPAEQGLFFE-WMHMKQESRFEVDSTDTVGAKVTTPCEREVTFGFKFAYDRKTPSTLKFQTPNQATTILRVMKIIINAHLNDEMTRDRPDCQWRETGVMSVSQA-LFFDIWITSSPVHDQANYVEFTGKNAYNACQPTDFG--MIINLKTNVI---HADYDDEMAIQQTCTLHPGTQFAGIGAIWMYGRMYQTFLMDA-CREGGTWALVGLKKVEIIVYENGILIVEIHSYEE-RWLMQVTMLAMMCEEAHTKNPGCRVEKTDAYELAKSAALYSDGYHEV-GTMLMERWNSGEAYDISRPRSKTARDIHEKTAE---FHWLSDNDASMSGVLTKTEDLVLVTVRTRLEDYNFTFGTHDIEIGGGGKRGDIRDIKLLVASRMPRGDLVILFFQNFSVH</Hsp_qseq>
+      <Hsp_hseq>HWRFVAYRFMVSC-----SALALIIPEEQFVKLAADPPVKQKAKQKVSVLLLQNTKLSQ---MSGGGNGHVFKQV---QPIKWISGRRGPHNSTEEDYVYD-WNYWQESLNVGKLIA-VNPDFIEEYRTAQGLCAIMTVGNNDTGLGAMCLMTYHYGMFDLLIVFAAARTAALHAAEEGMFFETFMKHKAEPRFEVHSTDTDAGHNKSPDERDVSFGFKFNFEIKTPPTYK-STVNDAKTLVVRIKII----LADEITRDKPLCNFPETGKMTLTQMDLWREIWLTTSPPHDVAGNWEFTAKIAVQACDISDFGRELVYALWTNLLIKGYAAESDQEAINQTKP-EKEVQYAGLAAMMKAGRMYNTNLKAAPTAEGGTFGLVGPAKVFIPMNNQGIMLMTIISYFHFRALVQVSMLPMMRENIRSKQPGCRLEKTVMYELYFYAPLYYDGYHEVPGMKLMEPWNSGEAYDVPRPHSKTARDIKEKTAEDYEYRIVSEH-VSMSAVFTRTDALVLLELKTRLDNYNFTFKTDDAEIGGALKRAPMRQLKLLLGSVMPRNNLLILFFEDFTVR</Hsp_hseq>
+      <Hsp_midline>HWR++      +C         LII E Q VKL ADP +K   K  VS +L+Q T L +   MS   N  VF  V   QP++ I      +NSTE  Y  D W +WQES+    L A V P+FI EY TA GL   +     D GL     +T H+G+F+LL ++    TAA   AE+G+FFE +M  K E RFEV STDT      +P ER+V+FGFKF ++ KTP T K  T N A T++  +KII    L DE+TRD+P C + ETG M+++Q  L+ +IW+T+SP HD A   EFT K A  AC  +DFG  ++  L TN++   +A   D+ AI QT       Q+AG+ A+   GRMY T L  A   EGGT+ LVG  KV I +   GI+++ I SY   R L+QV+ML MM E   +K PGCR+EKT  YEL   A LY DGYHEV G  LME WNSGEAYD+ RP SKTARDI EKTAE   +  +S++  SMS V T+T+ LVL+ ++TRL++YNFTF T D EIGG  KR  +R +KLL+ S MPR +L+ILFF++F+V </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|160</Hit_id>
+  <Hit_def>fam6_m0 protein family 6 member 0</Hit_def>
+  <Hit_accession>160</Hit_accession>
+  <Hit_len>554</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>393.275</Hsp_bit-score>
+      <Hsp_score>1009</Hsp_score>
+      <Hsp_evalue>4.60682e-133</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>553</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>554</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>267</Hsp_identity>
+      <Hsp_positive>353</Hsp_positive>
+      <Hsp_gaps>39</Hsp_gaps>
+      <Hsp_align-len>573</Hsp_align-len>
+      <Hsp_qseq>HWRYIGQNHAATCLDPKSGTQGLIIHELQGVKLGADPFMKIHGKVFVSAMLMQQTCLKESLMMSWAWNQRVFMLVERSQPLRPIDALHNANNSTEYS-PDEWFFWQESMIARLLTAEVPPEFIC---EYHTAPGLTGSLE-GDNGLAQAYKLTRHWGIFNLLQLYKGGCTAAGKPAEQGLFFE-WMHMKQESRFEVDSTDTVGAKVTTPCEREVTFG-FKFAY-DRKTPSTLKFQTPNQATTILRVMKIIINAHLNDEMTRDRPDCQWRETGVMSVSQA-LFFDIWITSSPVHDQANYVEFTGKNAYNACQPTDFGMIINLKTNVIHADYDDEMAIQQTCTLHPGTQFAGIGAIWMYGRMYQTFLMDACR-EGGTWALVGLKKVEIIVYENGILIVEIHSYEE-RWLMQVTMLAMMCEEAHTKNP-----GCRVEKTDAYELAKSAALYSDGYHEV-GTMLMERWNSGEAYDISRPRSKTARDIHEKTAEFHWLSDNDASMSGVLTKTEDLVLVTVRTRLEDYNFTFGTHDIEIGGGGKRG---DIRDIKLLVASRMPRGDLVILFFQNFSVH</Hsp_qseq>
+      <Hsp_hseq>HWRFVAYAFMASC----SALEGLVIPEEQGVKLAGDKMVKQHGKQSIDMFILQNTKL--SQLMSNGGNAKV----KQVQPIKPISARRGAHMSTECDYPNQWN-WQESLNLAKGLAEVNPTFIKVEEEYPTALKLQAIMTLGNNGLGAGCVLTRRYGAFDLVNVYAAARTAALHAGEEGMFFDRFMKKKAEPREEVDSTDTDAGHDKSPDER-VHFGHFGGAFVEIKTPPTIKFSCVNDASTLLVRIKIILRASL-DEMTRDKPDCNFPDTGKMTVTQAELYREIWLTTSPPTAVANW-EFTGQYA-QGCDVTEFGLVLALKQLLQKGESDEEIAINQTCQEH-NTQYAGLSTIMDAGRMYNTNLRAACQAEGGTTGIVGPGKVFIPMNEQGIILMTIHSYFRFRALMQPTMLTMMAENAHSKQRVSEPRGCFIEKTVMYELGFTAPVGYDGYKEVPGMKLMEPWNSGEAWDIPRPWSKTARDQKEKTAEYKIVTENE-SISAVFTKTGALVLLELKTHLDDYNFS-KTDDAEIGGAPKRGQGEQGRHLKILGASVMWHGQLLIL-WENFTVR</Hsp_hseq>
+      <Hsp_midline>HWR++     A+C    S  +GL+I E QGVKL  D  +K HGK  +   ++Q T L  S +MS   N +V    ++ QP++PI A   A+ STE   P++W  WQES+      AEV P FI    EY TA  L   +  G+NGL     LTR +G F+L+ +Y    TAA    E+G+FF+ +M  K E R EVDSTDT      +P ER V FG F  A+ + KTP T+KF   N A+T+L  +KII+ A L DEMTRD+PDC + +TG M+V+QA L+ +IW+T+SP    AN+ EFTG+ A   C  T+FG+++ LK  +   + D+E+AI QTC  H  TQ+AG+  I   GRMY T L  AC+ EGGT  +VG  KV I + E GI+++ IHSY   R LMQ TML MM E AH+K       GC +EKT  YEL  +A +  DGY EV G  LME WNSGEA+DI RP SKTARD  EKTAE+  +++N+ S+S V TKT  LVL+ ++T L+DYNF+  T D EIGG  KRG     R +K+L AS M  G L+IL ++NF+V </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|247</Hit_id>
+  <Hit_def>fam57_m2 protein family 57 member 2</Hit_def>
+  <Hit_accession>247</Hit_accession>
+  <Hit_len>466</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>25.7942</Hsp_bit-score>
+      <Hsp_score>55</Hsp_score>
+      <Hsp_evalue>0.923197</Hsp_evalue>
+      <Hsp_query-from>294</Hsp_query-from>
+      <Hsp_query-to>310</Hsp_query-to>
+      <Hsp_hit-from>388</Hsp_hit-from>
+      <Hsp_hit-to>404</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>10</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>17</Hsp_align-len>
+      <Hsp_qseq>GKNAYNACQPTDFGMII</Hsp_qseq>
+      <Hsp_hseq>GDEALKKCHPTDLGMIL</Hsp_hseq>
+      <Hsp_midline>G  A   C PTD GMI+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|194</Hit_id>
+  <Hit_def>fam50_m2 protein family 50 member 2</Hit_def>
+  <Hit_accession>194</Hit_accession>
+  <Hit_len>642</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.8682</Hsp_bit-score>
+      <Hsp_score>50</Hsp_score>
+      <Hsp_evalue>3.53938</Hsp_evalue>
+      <Hsp_query-from>435</Hsp_query-from>
+      <Hsp_query-to>516</Hsp_query-to>
+      <Hsp_hit-from>111</Hsp_hit-from>
+      <Hsp_hit-to>195</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>86</Hsp_align-len>
+      <Hsp_qseq>DGYHEVGTMLME----RWNSGEAYDISRPRSKTARDIHEKTAEFHWLSDNDASMSGVLTKTEDLVLVTVRTRLEDYNFTFGTHDIE</Hsp_qseq>
+      <Hsp_hseq>DGEGTTSVVFMESTSNRSSDGHAYNFCKTNVGRKVTVHKQGTAGYTSCNGEGGSGGPLAYSVDRVIV-IREKLRTYTMKINVRDAQ</Hsp_hseq>
+      <Hsp_midline>DG      + ME    R + G AY+  +        +H++    +   + +    G L  + D V+V +R +L  Y       D +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|3</Hit_id>
+  <Hit_def>fam39_m4 protein family 39 member 4</Hit_def>
+  <Hit_accession>3</Hit_accession>
+  <Hit_len>341</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.0978</Hsp_bit-score>
+      <Hsp_score>48</Hsp_score>
+      <Hsp_evalue>5.6917</Hsp_evalue>
+      <Hsp_query-from>415</Hsp_query-from>
+      <Hsp_query-to>435</Hsp_query-to>
+      <Hsp_hit-from>145</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>21</Hsp_align-len>
+      <Hsp_qseq>GCRVEKTDAYELAKSAALYSD</Hsp_qseq>
+      <Hsp_hseq>GMFVPENDAYMCANSCALFSD</Hsp_hseq>
+      <Hsp_midline>G  V + DAY  A S AL+SD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|183</Hit_id>
+  <Hit_def>rnd263 random protein 263</Hit_def>
+  <Hit_accession>183</Hit_accession>
+  <Hit_len>619</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.7126</Hsp_bit-score>
+      <Hsp_score>47</Hsp_score>
+      <Hsp_evalue>8.814</Hsp_evalue>
+      <Hsp_query-from>112</Hsp_query-from>
+      <Hsp_query-to>135</Hsp_query-to>
+      <Hsp_hit-from>560</Hsp_hit-from>
+      <Hsp_hit-to>583</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>10</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>24</Hsp_align-len>
+      <Hsp_qseq>LLTAEVPPEFICEYHTAPGLTGSL</Hsp_qseq>
+      <Hsp_hseq>LVTAQVPTNFIAAMVTVPQTKGRI</Hsp_hseq>
+      <Hsp_midline>L+TA+VP  FI    T P   G +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>72</Statistics_hsp-len>
+      <Statistics_eff-space>47036509</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>6</Iteration_iter-num>
+  <Iteration_query-ID>Query_6</Iteration_query-ID>
+  <Iteration_query-def>pq5 query protein 5</Iteration_query-def>
+  <Iteration_query-len>445</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|117</Hit_id>
+  <Hit_def>fam37_m3 protein family 37 member 3</Hit_def>
+  <Hit_accession>117</Hit_accession>
+  <Hit_len>448</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>669.463</Hsp_bit-score>
+      <Hsp_score>1726</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>448</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>342</Hsp_identity>
+      <Hsp_positive>373</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>449</Hsp_align-len>
+      <Hsp_qseq>PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENV---KAGMLQEKMGVLQPNLIAIYSTIVIGPEGKASP-LPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>PLKMESELCYQQQQSYSENDFAACVALEPPQKKVDDATGNDIVCHVPCGDLGREDKKNSCGVMQFADKHYDAIDEYASPSDENATLLICRVVVQEAQMSNGENVFADHAGALQEHLNVLQYNMIAIYSPFVVGPEGRASPGLPESRDEWDGPDFSHTLQKSFLHTNNVYDMVQENRQQAKHLYYVEVIPNHLWHAICMKPKGEQEDFMVMTTSGNKNYTIAISAFSTGRELQKWLIPFHSAELQKRKPTELRLFSDAVDFKNVARARSIGQ-REQLPVNLKSPNDSYVTPADIEFGNKKVEEGGGFRIFQFWMRAYALETPGRGGAPTNKNRQLETINKGASFAALLDLGVNTQRAKLFLGEQCAGSFGWISEEDHEAFAGEQEGPVQLIVYILEAFGDVLEKFDGFSANVEFIEYLEQSNCQQNLACSEGLKSLLQKSPESLDWVLAY</Hsp_hseq>
+      <Hsp_midline>PL M SELCYQ QQSYS NDFA  VALEPPQKK DDA GNDIVCHVP G+LGREDKKNSCGVMQFA KHYDAIDEYASPSDE ATLLI RVVV+EAQ+SN ENV    AG LQE + VLQ N+IAIYS  V+GPEG+ASP LPES+  ++GPDFSHTL KSFLHTN+V DMV EN QQAKHL+YVEVIPNHL  A+ MKP+G+QEDFMVMT SGNKNYTI ISAFSTGR+L K+++PF S  LQKRK T LRL  +AVDF NVARA SIGQ REQLPVNLKS N+SYVTPADIEFGNKKV+E GG RIFQF   AYALETPGRG APT KNRQLE  NK  SFAA+L LGV T+RAKLFLGEQC GS+G +SEED EA AGE EGPVQLIVYILEAFGD++EKF+ F+ANVE +EYLEQS CQQNLA S GLKS LQ S ESL  V AY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|276</Hit_id>
+  <Hit_def>fam37_m8 protein family 37 member 8</Hit_def>
+  <Hit_accession>276</Hit_accession>
+  <Hit_len>451</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>552.362</Hsp_bit-score>
+      <Hsp_score>1422</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>451</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>288</Hsp_identity>
+      <Hsp_positive>341</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>452</Hsp_align-len>
+      <Hsp_qseq>LHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWG--NLG--REDKKNSCGVMQFAQKHYDAIDEY--ASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGPEGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQL--PVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>LHMVSEARYFNQQSYSGNDFARNVCLDPPQKKMDDWGGNDRACRVPCFIVDLGHYRCNKKNSCGVLQWAFRTWNAVDPYDFASPTPEPATTLILRVVVLEAQVSFWEYIKAGGIQFRMDPLQIQLSAIYSAIVIGPEGRISPLGNIKLVFEGPDW-HTLDHVFLVTNNRTDMVVENDN-AKRLYWVNVMPNHLCHAVCMKPHADQEDFIVMMYSGNKNYTRAIFAFSSGVDPDRYVLPFRSGQLQKKKSTELRICSDAMSLLNVARATSIWQVRSQLWCSYNLKSYNESYVTPADDEFAPHKMQEAGGKAAFQFNRHAYALETTGRGAASMQMRRQVQDNNKGASYAAVMQLGVNTQKAKMYILEQCIGTHGFVSMNNRNAHAGSNNGWVQLIVWMMECFGQLVQKANVFEANVEPVEVLEQSACQQNLVWSRGLKSILQEDKESLQAMFAY</Hsp_hseq>
+      <Hsp_midline>LHM SE  Y +QQSYSGNDFARNV L+PPQKK DD  GND  C VP    +LG  R +KKNSCGV+Q+A + ++A+D Y  ASP+ EPAT LI+RVVV EAQVS  E +KAG +Q +M  LQ  L AIYS IVIGPEG+ SPL   KL FEGPD+ HTLD  FL TN+ +DMV+END  AK L++V V+PNHLC AV MKP   QEDF+VM YSGNKNYT  I AFS+G D D+Y+LPFRSG LQK+K T LR+C +A+  LNVARATSI Q R QL    NLKS NESYVTPAD EF   K+QEAGG   FQF+RHAYALET GRGAA  Q  RQ++  NK  S+AAV+QLGV T++AK+++ EQCIG++G VS  ++ AHAG N G VQLIV+++E FG L++K NVF ANVEP+E LEQSACQQNL WSRGLKS LQ  KESLQ +FAY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|202</Hit_id>
+  <Hit_def>fam37_m6 protein family 37 member 6</Hit_def>
+  <Hit_accession>202</Hit_accession>
+  <Hit_len>445</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>514.612</Hsp_bit-score>
+      <Hsp_score>1324</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>445</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>270</Hsp_identity>
+      <Hsp_positive>333</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>449</Hsp_align-len>
+      <Hsp_qseq>PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGP-EGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNV---FNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>PLHMESVVHYWDKQSYSLNDNHRDVAFYEVFKRKEDATANQILQRVPCGDVGREQKRNSHGLMQYAEKRFSAL-WYATPSDNYGTLWILKVVVV-AQALDGERMKAGAMQEKVQVLQYMNAAIYTVVVIGPMDGRASPLPESRLGFSAVDFSKTLDHSFSRTEQVTDMVIDDNQQAKHLYYVEVIPNHLCRGICMKMRGQQDDFMIRTEVANKGYSIAHTAFSTGRDVDRYILPNGSGELDKPKPTELHLYSEGLQWMNMARATTIGQQREQLPLNVKSMNYQRSTHTNLEFGNKKVQEAGGPRIFQYLVHAYALYTTHRGAGPTQKNRVLEQNNKWGFSAAILQLAVNTDHAKLFL-EQCIGSFGFIYAQQGNAHDGDNEGWVQLIMW-LDDFKDRLEKFDVQHRFSANVNMVEYLEQSACQQNLAWSRGLHSIIQNSKESLQRVFAY</Hsp_hseq>
+      <Hsp_midline>PLHM S + Y D+QSYS ND  R+VA     K+K+DA  N I+  VP G++GRE K+NS G+MQ+A+K + A+  YA+PSD   TL I++VVV  AQ  + E +KAG +QEK+ VLQ    AIY+ +VIGP +G+ASPLPES+L F   DFS TLD SF  T  V+DMVI+++QQAKHL+YVEVIPNHLC+ + MK RGQQ+DFM+ T   NK Y+I  +AFSTGRD+D+YILP  SG L K K T L L  E + ++N+ARAT+IGQ REQLP+N+KS N    T  ++EFGNKKVQEAGGPRIFQ+  HAYAL T  RGA PTQKNR LEQ NK G  AA+LQL V T+ AKLFL EQCIGS+G +  +   AH G+NEG VQLI++ L+ F D +EKF+V   F+ANV  +EYLEQSACQQNLAWSRGL S +QNSKESLQRVFAY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|149</Hit_id>
+  <Hit_def>fam37_m10 protein family 37 member 10</Hit_def>
+  <Hit_accession>149</Hit_accession>
+  <Hit_len>482</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>455.292</Hsp_bit-score>
+      <Hsp_score>1170</Hsp_score>
+      <Hsp_evalue>5.89663e-160</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>482</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>271</Hsp_identity>
+      <Hsp_positive>336</Hsp_positive>
+      <Hsp_gaps>49</Hsp_gaps>
+      <Hsp_align-len>487</Hsp_align-len>
+      <Hsp_qseq>LHMNSELCYQDQQSYSGNDFAR---NVALEP-PQKKK----DDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGM-LQEKMGVLQPNLIAIYSTIVIGPEG---KASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNH--------------------LCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYV---TPADIEFGNKKVQEAGGPRIFQFDRHAYA---LETPGRGAAPTQKNRQLEQCNK-AGSFAAVLQLGVET---ERAKLFLGEQCIGSYGPVSEEDKEAHAGEN-EGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>IHMESMLCYQDQESYSGSEFANLTNRVALEAKPQRKKCKDKNDATANDKVTHVPNGNIGGEDKKDSIG-LNGEQHHYDALDEWASESNEPGTLVIMHKLVKNAQVSNGCNVKAGVGMQNSMDGQSP-LIAIWSVHVCGPENLGNKKSPLAGSHMEREGPDFSHVMQPLYLHTDNVTQLVIENRQDAQVLYFILVRMNHAAAAAAAAAAAAAAAAAAAAVDKGQYNKPRGQNEDFMVMTYTGNKNYTA-ISIFSTARLL-KWCLPWKSGELEKRRPLELRLCTEGIHFLNVAKATTIAQ-NEPLVWHLKSRHQTYVMGRAPACIEEGNKKVQEAG-IIIYQYDRGAFAAKQIETPGRAAARTRKNRQLEENEEHAASFAALNQLGVQTYDYNRAKLTVGNNGIGSSGYVTEWEREGHAAENREGPMQLIVWILEGFGDLIEKFDVFSKLVQPIEYMEQSACQQDLAWSRGLKSLLQNSHESLRRMFGY</Hsp_hseq>
+      <Hsp_midline>+HM S LCYQDQ+SYSG++FA     VALE  PQ+KK    +DA  ND V HVP GN+G EDKK+S G +   Q HYDA+DE+AS S+EP TL+IM  +VK AQVSN  NVKAG+ +Q  M    P LIAI+S  V GPE    K SPL  S +  EGPDFSH +   +LHT++V+ +VIEN Q A+ L+++ V  NH                    + K    KPRGQ EDFMVMTY+GNKNYT  IS FST R L K+ LP++SG L+KR+   LRLC E + FLNVA+AT+I Q  E L  +LKS +++YV    PA IE GNKKVQEAG   I+Q+DR A+A   +ETPGR AA T+KNRQLE+  + A SFAA+ QLGV+T    RAKL +G   IGS G V+E ++E HA EN EGP+QLIV+ILE FGDLIEKF+VF+  V+P+EY+EQSACQQ+LAWSRGLKS LQNS ESL+R+F Y</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|12</Hit_id>
+  <Hit_def>fam37_m2 protein family 37 member 2</Hit_def>
+  <Hit_accession>12</Hit_accession>
+  <Hit_len>449</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>380.178</Hsp_bit-score>
+      <Hsp_score>975</Hsp_score>
+      <Hsp_evalue>6.2392e-131</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>445</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>449</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>208</Hsp_identity>
+      <Hsp_positive>296</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>452</Hsp_align-len>
+      <Hsp_qseq>LHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGPE--GKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGT-LQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAA-PTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVYILEAFGDLIEKF---NVFNANVEPMEYLEQSACQQNLA-WSRGLKSELQNSKESLQRVFAY</Hsp_qseq>
+      <Hsp_hseq>VHMQTDVGQQDQQ-FMGDQYAFNVGLNPV-RHRDDSDADDIIHHFRHGGMPKDDMKDSCDVLQFTQHHYDGIRDTASKSLPWGSLLELRIVITDAQIPTGNDEFAGAMEENMDRMQEEIILIYSFVLIGPRRRGRASPIPNSHLVFHGYNWSRTLQKSFLHTNNVSDMLIENHQNAKPIYYVNVIGDEHLAEMCVHPHGEKEDSMLWSYTGQHEGTVDISTFSSPKSLDKYIMRWRAQVGMEGMKRTNLRLCSWAVD--NSKHAHSIGEEIEFLSINIKSPDNSYVSMAAIEYGQRKIQNAAGPRISQFDRKHYAMQDPERMAIFPTQENLQVNQQNKAAPWAAIDRIGVNAQDAHLHLAVECRGSFGYVTQEQLFGHAGDNEGEMQLIVYTLEAFGQKTGKFKPIGTYTALIQEIDYVEQSACDQNLAGYYLGLKSIVQDSREHLYRVAAY</Hsp_hseq>
+      <Hsp_midline>+HM +++  QDQQ + G+ +A NV L P  + +DD+  +DI+ H   G + ++D K+SC V+QF Q HYD I + AS S    +LL +R+V+ +AQ+    +  AG ++E M  +Q  +I IYS ++IGP   G+ASP+P S L F G ++S TL KSFLHTN+VSDM+IEN Q AK ++YV VI +     + + P G++ED M+ +Y+G    T+ IS FS+ + LDKYI+ +R+   ++  K TNLRLC  AVD  N   A SIG+  E L +N+KS + SYV+ A IE+G +K+Q A GPRI QFDR  YA++ P R A  PTQ+N Q+ Q NKA  +AA+ ++GV  + A L L  +C GS+G V++E    HAG+NEG +QLIVY LEAFG    KF     + A ++ ++Y+EQSAC QNLA +  GLKS +Q+S+E L RV AY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|235</Hit_id>
+  <Hit_def>rnd173 random protein 173</Hit_def>
+  <Hit_accession>235</Hit_accession>
+  <Hit_len>253</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>24.6386</Hsp_bit-score>
+      <Hsp_score>52</Hsp_score>
+      <Hsp_evalue>1.18851</Hsp_evalue>
+      <Hsp_query-from>347</Hsp_query-from>
+      <Hsp_query-to>408</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>74</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>VETERAKLFLGEQCIGSYGPVSEED----KEAHAGENEG-PVQLIVYILEAFGDLIEKFNVFNANVE</Hsp_qseq>
+      <Hsp_hseq>INARKAKLLEARKLLGSMTDIYEENSLKLEESFSGKGNGDSVKEAAIHLWFFATDFRNFNMLNAVVQ</Hsp_hseq>
+      <Hsp_midline>+   +AKL    + +GS   + EE+    +E+ +G+  G  V+     L  F      FN+ NA V+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|264</Hit_id>
+  <Hit_def>rnd291 random protein 291</Hit_def>
+  <Hit_accession>264</Hit_accession>
+  <Hit_len>672</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>24.2534</Hsp_bit-score>
+      <Hsp_score>51</Hsp_score>
+      <Hsp_evalue>1.81704</Hsp_evalue>
+      <Hsp_query-from>71</Hsp_query-from>
+      <Hsp_query-to>129</Hsp_query-to>
+      <Hsp_hit-from>107</Hsp_hit-from>
+      <Hsp_hit-to>161</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>60</Hsp_align-len>
+      <Hsp_qseq>DAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQ-EKMGVLQPNLIAIYSTIVI</Hsp_qseq>
+      <Hsp_hseq>DLMFEPANPTEAPAAVFKIKMFAEVA-----ENVSAGKLSFPRDGYFKLNVISMGTVKVI</Hsp_hseq>
+      <Hsp_midline>D + E A+P++ PA +  +++  + A     ENV AG L   + G  + N+I++ +  VI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|63</Hit_id>
+  <Hit_def>rnd151 random protein 151</Hit_def>
+  <Hit_accession>63</Hit_accession>
+  <Hit_len>535</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>24.2534</Hsp_bit-score>
+      <Hsp_score>51</Hsp_score>
+      <Hsp_evalue>2.06135</Hsp_evalue>
+      <Hsp_query-from>164</Hsp_query-from>
+      <Hsp_query-to>250</Hsp_query-to>
+      <Hsp_hit-from>255</Hsp_hit-from>
+      <Hsp_hit-to>328</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>21</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>89</Hsp_align-len>
+      <Hsp_qseq>VSDMVIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQ--EDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLC</Hsp_qseq>
+      <Hsp_hseq>IVGMVVRASNFKHYLHLVEVLPNSDC---VVRGRGVQFRRDGKMTTHRFVQTNAMM------------YVSPADSGAVAWHLYKSMRNC</Hsp_hseq>
+      <Hsp_midline>+  MV+       +L  VEV+PN  C   +++ RG Q   D  + T+   +   ++            Y+ P  SG +    Y ++R C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|161</Hit_id>
+  <Hit_def>fam18_m8 protein family 18 member 8</Hit_def>
+  <Hit_accession>161</Hit_accession>
+  <Hit_len>584</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>23.483</Hsp_bit-score>
+      <Hsp_score>49</Hsp_score>
+      <Hsp_evalue>3.18034</Hsp_evalue>
+      <Hsp_query-from>228</Hsp_query-from>
+      <Hsp_query-to>265</Hsp_query-to>
+      <Hsp_hit-from>326</Hsp_hit-from>
+      <Hsp_hit-to>364</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>22</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>41</Hsp_align-len>
+      <Hsp_qseq>DKYILPFRSGTLQKRK---YTNLRLCCEAVDFLNVARATSI</Hsp_qseq>
+      <Hsp_hseq>DSFRLP--TDTMAHRKFPYWTNFRTCQEVSNLTRLAKSATL</Hsp_hseq>
+      <Hsp_midline>D + LP  + T+  RK   +TN R C E  +   +A++ ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|111</Hit_id>
+  <Hit_def>fam52_m2 protein family 52 member 2</Hit_def>
+  <Hit_accession>111</Hit_accession>
+  <Hit_len>550</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.3274</Hsp_bit-score>
+      <Hsp_score>46</Hsp_score>
+      <Hsp_evalue>8.21016</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>28</Hsp_query-to>
+      <Hsp_hit-from>408</Hsp_hit-from>
+      <Hsp_hit-to>431</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>24</Hsp_align-len>
+      <Hsp_qseq>NSELCYQDQQSYSGNDFARNVALE</Hsp_qseq>
+      <Hsp_hseq>NEDLLWEDQTHHSGTTMAAAYAIE</Hsp_hseq>
+      <Hsp_midline>N +L ++DQ  +SG   A   A+E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|224</Hit_id>
+  <Hit_def>fam57_m3 protein family 57 member 3</Hit_def>
+  <Hit_accession>224</Hit_accession>
+  <Hit_len>465</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>22.3274</Hsp_bit-score>
+      <Hsp_score>46</Hsp_score>
+      <Hsp_evalue>8.53497</Hsp_evalue>
+      <Hsp_query-from>173</Hsp_query-from>
+      <Hsp_query-to>194</Hsp_query-to>
+      <Hsp_hit-from>313</Hsp_hit-from>
+      <Hsp_hit-to>334</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>13</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>22</Hsp_align-len>
+      <Hsp_qseq>QQAKHLFYVEVIPNHLCKAVIM</Hsp_qseq>
+      <Hsp_hseq>EQATHSFNAQFLGNHMYKARTM</Hsp_hseq>
+      <Hsp_midline>+QA H F  + + NH+ KA  M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|133</Hit_id>
+  <Hit_def>fam36_m3 protein family 36 member 3</Hit_def>
+  <Hit_accession>133</Hit_accession>
+  <Hit_len>544</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.9422</Hsp_bit-score>
+      <Hsp_score>45</Hsp_score>
+      <Hsp_evalue>9.01429</Hsp_evalue>
+      <Hsp_query-from>140</Hsp_query-from>
+      <Hsp_query-to>172</Hsp_query-to>
+      <Hsp_hit-from>191</Hsp_hit-from>
+      <Hsp_hit-to>223</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>10</Hsp_identity>
+      <Hsp_positive>15</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>33</Hsp_align-len>
+      <Hsp_qseq>ESKLNFEGPDFSHTLDKSFLHTNDVSDMVIEND</Hsp_qseq>
+      <Hsp_hseq>DSTVNLEGPQVKHRRDVVWLQATSALRLQIKLD</Hsp_hseq>
+      <Hsp_midline>+S +N EGP   H  D  +L       + I+ D</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>71</Statistics_hsp-len>
+      <Statistics_eff-space>36685286</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>7</Iteration_iter-num>
+  <Iteration_query-ID>Query_7</Iteration_query-ID>
+  <Iteration_query-def>pq6 query protein 6</Iteration_query-def>
+  <Iteration_query-len>182</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|161</Hit_id>
+  <Hit_def>fam18_m8 protein family 18 member 8</Hit_def>
+  <Hit_accession>161</Hit_accession>
+  <Hit_len>584</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>334.339</Hsp_bit-score>
+      <Hsp_score>856</Hsp_score>
+      <Hsp_evalue>1.52479e-115</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>182</Hsp_query-to>
+      <Hsp_hit-from>113</Hsp_hit-from>
+      <Hsp_hit-to>294</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>169</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>182</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPKQM</Hsp_qseq>
+      <Hsp_hseq>DPLESSTDVFNFSPQNGTIITNEAKEAGFSAVRVSRVLALKTEDQLVFITPESQHSPNENDAGEDGGSAPFGGISQSKLESDPSTEGQGATPAEHPELDALKPGFEMLSTDSRYKSTRTGGINWPILKLDLKVACYIGPLNQYILDAFGTCIDATTETMFTSKETDHEHLGQASEHLEPKGM</Hsp_hseq>
+      <Hsp_midline>DP+ESSTDVFNFSP+NG+IITNEAKEAGFSAVRVSR+LA KTEDQLVF T ES HSPN+NDAGEDGGSAPFG ISQSKLESD STEGQG TPAEHPELDALKPGFEMLS DSRYKSTRTGG+NWPILKLDLKVACYIGPL QYILDA GTCIDATT TMFTSKETDHEHLGQAS H+EPK M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|113</Hit_id>
+  <Hit_def>fam18_m0 protein family 18 member 0</Hit_def>
+  <Hit_accession>113</Hit_accession>
+  <Hit_len>640</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>236.498</Hsp_bit-score>
+      <Hsp_score>602</Hsp_score>
+      <Hsp_evalue>4.94774e-77</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>180</Hsp_query-to>
+      <Hsp_hit-from>169</Hsp_hit-from>
+      <Hsp_hit-to>348</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>180</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPK</Hsp_qseq>
+      <Hsp_hseq>DPIESKTNVFNFFAQEGTIITVEAKEGGFSATRVSRRVACKTEDQLWWVTMYTSHSENDNDAGEEASGAPYGAISQSTLESDPSTYGQGAMAAEHPDMMAMRVGFQMLSLWIRYKSVRQAGMNLPLLHLDLKVLCYIANLPEYILEALGTCIDATTQQMFSSKRTQPDHLAQASMHLEPK</Hsp_hseq>
+      <Hsp_midline>DPIES T+VFNF  + G+IIT EAKE GFSA RVSR +A KTEDQL + TM + HS NDNDAGE+   AP+GAISQS LESD ST GQG   AEHP++ A++ GF+MLSL  RYKS R  GMN P+L LDLKV CYI  L +YIL+ALGTCIDATT  MF+SK T  +HL QAS H+EPK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|193</Hit_id>
+  <Hit_def>fam18_m6 protein family 18 member 6</Hit_def>
+  <Hit_accession>193</Hit_accession>
+  <Hit_len>586</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>228.409</Hsp_bit-score>
+      <Hsp_score>581</Hsp_score>
+      <Hsp_evalue>2.28498e-74</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>180</Hsp_query-to>
+      <Hsp_hit-from>115</Hsp_hit-from>
+      <Hsp_hit-to>294</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>135</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>180</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPK</Hsp_qseq>
+      <Hsp_hseq>DRIESSTDIFNWSPDGGTMRTWEAKYGGFSKVRVSLLVALKTEQQLMWITCNSFHTKNENDGGEDGASAPRGAISQSKLESNEWTNGTYATEAEHPHIPGLKPGFEMLWLDSRYKSFSVGGMNWPIIKLDIKVGCFAGPIQYWILDAIARCVEDPWETMWTNKETHHEHLAQASLPLENR</Hsp_hseq>
+      <Hsp_midline>D IESSTD+FN+SP+ G++ T EAK  GFS VRVS L+A KTE QL++ T  SFH+ N+ND GEDG SAP GAISQSKLES+  T G   T AEHP +  LKPGFEML LDSRYKS   GGMNWPI+KLD+KV C+ GP+Q +ILDA+  C++    TM+T+KET HEHL QAS  +E +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|176</Hit_id>
+  <Hit_def>fam18_m3 protein family 18 member 3</Hit_def>
+  <Hit_accession>176</Hit_accession>
+  <Hit_len>587</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>225.328</Hsp_bit-score>
+      <Hsp_score>573</Hsp_score>
+      <Hsp_evalue>3.36589e-73</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>182</Hsp_query-to>
+      <Hsp_hit-from>112</Hsp_hit-from>
+      <Hsp_hit-to>293</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>182</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPKQM</Hsp_qseq>
+      <Hsp_hseq>DPIESSTEGFQESHQNQYLITLEAKEAAMTAPRMHRALAATTEQQLVFITMESFHQENENDGREDGGSAPFGAISGSHLDSDQSTEGEGATPSEHDELIAMKPGFDLLTKNHYPGSSRTGGMNWPILKLDIKVAFMIGHVQQYILDGLGTCIEATRESMDSSPETDHEKMAQHDEHMEPKGM</Hsp_hseq>
+      <Hsp_midline>DPIESST+ F  S +N  +IT EAKEA  +A R+ R LA  TE QLVF TMESFH  N+ND  EDGGSAPFGAIS S L+SD STEG+G TP+EH EL A+KPGF++L+ +    S+RTGGMNWPILKLD+KVA  IG +QQYILD LGTCI+AT  +M +S ETDHE + Q   H+EPK M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|100</Hit_id>
+  <Hit_def>fam18_m2 protein family 18 member 2</Hit_def>
+  <Hit_accession>100</Hit_accession>
+  <Hit_len>584</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.438</Hsp_bit-score>
+      <Hsp_score>498</Hsp_score>
+      <Hsp_evalue>3.17752e-62</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>179</Hsp_query-to>
+      <Hsp_hit-from>113</Hsp_hit-from>
+      <Hsp_hit-to>291</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>96</Hsp_identity>
+      <Hsp_positive>129</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>179</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEP</Hsp_qseq>
+      <Hsp_hseq>DPINSIFEVFDHTHNNGSIITNDAKEGAFKAMRVVRILGLKTEDDLLFITMQSFKFKNHIDLGEQGPSGPFGGHTYSKVETDPMTCGNGGTDYEKWQLEACWPAYDHLSLDTKYKTTETGGMQFILLMVNLKVAHYLGLLQQWVLDAMGTCMDASSETMFSSHETQHEHVGQATNHMNP</Hsp_hseq>
+      <Hsp_midline>DPI S  +VF+ +  NGSIITN+AKE  F A+RV R+L  KTED L+F TM+SF   N  D GE G S PFG  + SK+E+D  T G G T  E  +L+A  P ++ LSLD++YK+T TGGM + +L ++LKVA Y+G LQQ++LDA+GTC+DA++ TMF+S ET HEH+GQA+ H+ P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|145</Hit_id>
+  <Hit_def>fam18_m7 protein family 18 member 7</Hit_def>
+  <Hit_accession>145</Hit_accession>
+  <Hit_len>587</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>145.206</Hsp_bit-score>
+      <Hsp_score>365</Hsp_score>
+      <Hsp_evalue>5.7659e-43</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>180</Hsp_query-to>
+      <Hsp_hit-from>113</Hsp_hit-from>
+      <Hsp_hit-to>293</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>87</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>185</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVS--RLLANKTEDQLVFTTMESFHSPNDNDAG-EDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTRTGGMN--WPILKLDLKVACYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQASTHVEPK</Hsp_qseq>
+      <Hsp_hseq>EPVTTSCHVFNFTCFNATIHTDEAHDA-FTAVRVSCVRIDALSLEDKMIFITIESQKSSQDDDEGAEDVRCAYFKAISQSKMETDRSTEGKAATPADNPELMALKVGTEKVSMATRYPTTKSAGMNEACPLVHLEMKCANWVGSTER-VLQGFGTRIDRTTETLATSKDTDHERL--EAVLMEPR</Hsp_hseq>
+      <Hsp_midline>+P+ +S  VFNF+  N +I T+EA +A F+AVRVS  R+ A   ED+++F T+ES  S  D+D G ED   A F AISQSK+E+D STEG+  TPA++PEL ALK G E +S+ +RY +T++ GMN   P++ L++K A ++G  ++ +L   GT ID TT T+ TSK+TDHE L   +  +EP+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|298</Hit_id>
+  <Hit_def>fam18_m9 protein family 18 member 9</Hit_def>
+  <Hit_accession>298</Hit_accession>
+  <Hit_len>596</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>136.346</Hsp_bit-score>
+      <Hsp_score>342</Hsp_score>
+      <Hsp_evalue>9.20005e-40</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>180</Hsp_query-to>
+      <Hsp_hit-from>111</Hsp_hit-from>
+      <Hsp_hit-to>300</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>89</Hsp_identity>
+      <Hsp_positive>116</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>191</Hsp_align-len>
+      <Hsp_qseq>DPIESSTDVFNFSPENGSIITNEAKEAGFSAV--RVSRLLANKTEDQLVFTTMESFHSP--NDNDAGEDGGS---APFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKSTR--TGGMNWPILKLDLKVACYIGPLQQYILDALGTCID--ATTWTMFTSKETDHEHLGQASTHVEPK</Hsp_qseq>
+      <Hsp_hseq>DDRESSTEVINVSPQDNPLAMDTAKEA-ISAYGPHVSRLLMLCSEEQLVFVTTDVKHSPTAQDNQAGSNTGEDSIAVFAAISWTKLEQDQFTVGQGGTLAERWELEALKPASEMVSLDMHKSMTLSITGGKIYWYMKLDLRIGCTPGPVQPYIIDGLATCMDFWATTEPIMSERNSNKEHLGEAFERLDNK</Hsp_hseq>
+      <Hsp_midline>D  ESST+V N SP++  +  + AKEA  SA    VSRLL   +E+QLVF T +  HSP   DN AG + G    A F AIS +KLE D  T GQG T AE  EL+ALKP  EM+SLD     T   TGG  +  +KLDL++ C  GP+Q YI+D L TC+D  ATT  + + + ++ EHLG+A   ++ K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|244</Hit_id>
+  <Hit_def>fam36_m11 protein family 36 member 11</Hit_def>
+  <Hit_accession>244</Hit_accession>
+  <Hit_len>554</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.9422</Hsp_bit-score>
+      <Hsp_score>45</Hsp_score>
+      <Hsp_evalue>3.00522</Hsp_evalue>
+      <Hsp_query-from>83</Hsp_query-from>
+      <Hsp_query-to>113</Hsp_query-to>
+      <Hsp_hit-from>136</Hsp_hit-from>
+      <Hsp_hit-to>166</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>16</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>31</Hsp_align-len>
+      <Hsp_qseq>GSTEGQGKTPAEHPELDALKPGFEMLSLDSR</Hsp_qseq>
+      <Hsp_hseq>GSRKNLALGPGKHPGLNHVKGIREQNYLDSR</Hsp_hseq>
+      <Hsp_midline>GS +     P +HP L+ +K   E   LDSR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|108</Hit_id>
+  <Hit_def>fam36_m7 protein family 36 member 7</Hit_def>
+  <Hit_accession>108</Hit_accession>
+  <Hit_len>515</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.1718</Hsp_bit-score>
+      <Hsp_score>43</Hsp_score>
+      <Hsp_evalue>5.41982</Hsp_evalue>
+      <Hsp_query-from>83</Hsp_query-from>
+      <Hsp_query-to>113</Hsp_query-to>
+      <Hsp_hit-from>134</Hsp_hit-from>
+      <Hsp_hit-to>164</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>12</Hsp_identity>
+      <Hsp_positive>16</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>31</Hsp_align-len>
+      <Hsp_qseq>GSTEGQGKTPAEHPELDALKPGFEMLSLDSR</Hsp_qseq>
+      <Hsp_hseq>GSRKNLALGPGKHPGLNHVKGIREENYLDSR</Hsp_hseq>
+      <Hsp_midline>GS +     P +HP L+ +K   E   LDSR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|50</Hit_id>
+  <Hit_def>fam9_m6 protein family 9 member 6</Hit_def>
+  <Hit_accession>50</Hit_accession>
+  <Hit_len>332</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.7866</Hsp_bit-score>
+      <Hsp_score>42</Hsp_score>
+      <Hsp_evalue>7.51851</Hsp_evalue>
+      <Hsp_query-from>151</Hsp_query-from>
+      <Hsp_query-to>170</Hsp_query-to>
+      <Hsp_hit-from>113</Hsp_hit-from>
+      <Hsp_hit-to>132</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>7</Hsp_identity>
+      <Hsp_positive>11</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>20</Hsp_align-len>
+      <Hsp_qseq>CIDATTWTMFTSKETDHEHL</Hsp_qseq>
+      <Hsp_hseq>CADGKSMTVYNSENTSQTHL</Hsp_hseq>
+      <Hsp_midline>C D  + T++ S+ T   HL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>63</Statistics_hsp-len>
+      <Statistics_eff-space>11958191</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+<Iteration>
+  <Iteration_iter-num>8</Iteration_iter-num>
+  <Iteration_query-ID>Query_8</Iteration_query-ID>
+  <Iteration_query-def>pq7 query protein 7</Iteration_query-def>
+  <Iteration_query-len>76</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|277</Hit_id>
+  <Hit_def>fam56_m5 protein family 56 member 5</Hit_def>
+  <Hit_accession>277</Hit_accession>
+  <Hit_len>469</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>21.1718</Hsp_bit-score>
+      <Hsp_score>43</Hsp_score>
+      <Hsp_evalue>1.09476</Hsp_evalue>
+      <Hsp_query-from>37</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>129</Hsp_hit-from>
+      <Hsp_hit-to>158</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>9</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>30</Hsp_align-len>
+      <Hsp_qseq>SPHYEFREIVELTAAAWLESRERSNCEAPV</Hsp_qseq>
+      <Hsp_hseq>SPRAQFREVNELWPTTYFNFQKYGNIRGAV</Hsp_hseq>
+      <Hsp_midline>SP  +FRE+ EL    +   ++  N    V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|179</Hit_id>
+  <Hit_def>fam36_m5 protein family 36 member 5</Hit_def>
+  <Hit_accession>179</Hit_accession>
+  <Hit_len>529</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>20.4014</Hsp_bit-score>
+      <Hsp_score>41</Hsp_score>
+      <Hsp_evalue>2.6469</Hsp_evalue>
+      <Hsp_query-from>34</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>320</Hsp_hit-from>
+      <Hsp_hit-to>345</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>11</Hsp_identity>
+      <Hsp_positive>15</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>30</Hsp_align-len>
+      <Hsp_qseq>AISSPHYEFREIVELTAAAWLESRERSNCE</Hsp_qseq>
+      <Hsp_hseq>GLMSGSYEYRGIVEVAGM----NNERVFCE</Hsp_hseq>
+      <Hsp_midline> + S  YE+R IVE+       + ER  CE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|48</Hit_id>
+  <Hit_def>rnd59 random protein 59</Hit_def>
+  <Hit_accession>48</Hit_accession>
+  <Hit_len>650</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>19.2458</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>5.58325</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>47</Hsp_query-to>
+      <Hsp_hit-from>143</Hsp_hit-from>
+      <Hsp_hit-to>164</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>8</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>22</Hsp_align-len>
+      <Hsp_qseq>AISLAISLAISSPHYEFREIVE</Hsp_qseq>
+      <Hsp_hseq>AISIDNLMSYDTQSFAFREMVE</Hsp_hseq>
+      <Hsp_midline>AIS+   ++  +  + FRE+VE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gnl|BL_ORD_ID|169</Hit_id>
+  <Hit_def>rnd241 random protein 241</Hit_def>
+  <Hit_accession>169</Hit_accession>
+  <Hit_len>302</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>18.8606</Hsp_bit-score>
+      <Hsp_score>37</Hsp_score>
+      <Hsp_evalue>6.86467</Hsp_evalue>
+      <Hsp_query-from>47</Hsp_query-from>
+      <Hsp_query-to>72</Hsp_query-to>
+      <Hsp_hit-from>187</Hsp_hit-from>
+      <Hsp_hit-to>215</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>10</Hsp_identity>
+      <Hsp_positive>14</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>29</Hsp_align-len>
+      <Hsp_qseq>ELTAAAWLESRERSNCEAPVLPN---IEC</Hsp_qseq>
+      <Hsp_hseq>ELTADAWTEGASDDGMKSNTHPSSGAIDC</Hsp_hseq>
+      <Hsp_midline>ELTA AW E       ++   P+   I+C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>300</Statistics_db-num>
+      <Statistics_db-len>119389</Statistics_db-len>
+      <Statistics_hsp-len>48</Statistics_hsp-len>
+      <Statistics_eff-space>2939692</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

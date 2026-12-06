@@ -1,0 +1,905 @@
+/* cblast: makeblastdb -- build an NCBI BLAST database (format version 4)
+ *
+ * The files written are byte-for-byte what NCBI's makeblastdb produces for
+ * the same input with -blastdb_version 4 (apart from the creation date), so
+ * databases are interchangeable between cblast and NCBI BLAST+.
+ * ISAM id indexes (.pni/.psi/...) are not written; they are only needed for
+ * looking sequences up by accession, not for searching.
+ */
+#define _POSIX_C_SOURCE 200809L
+#include "fasta.h"
+#include "ncbi_random.h"
+#include "seqid.h"
+#include "util.h"
+
+#include <algo/blast/core/blast_encoding.h>
+
+#include <ctype.h>
+#include <stdlib.h>
+#include <string.h>
+#include <strings.h>
+#include <time.h>
+
+/* ------------------------------------------------------------------ */
+/* nucleotide packing (port of WriteDB_Ncbi4naToBinary)                */
+/* ------------------------------------------------------------------ */
+
+typedef struct {
+    int start, end, value;
+} AmbRegion;
+
+typedef struct {
+    int size;
+    NcbiRandom rnd;
+    AmbRegion* regions;
+    int n, cap;
+} AmbBuilder;
+
+static const int kLog2[16] = {-1, 0, 1, -1, 2, -1, -1, -1,
+                              3,  -1, -1, -1, -1, -1, -1, -1};
+
+static void amb_add(AmbBuilder* a, int value, int offset)
+{
+    if (a->n) {
+        AmbRegion* r = &a->regions[a->n - 1];
+        if (value == r->value && offset == r->end && r->end - r->start < 0xFFF) {
+            r->end++;
+            return;
+        }
+    }
+    if (a->n == a->cap) {
+        a->cap = a->cap ? a->cap * 2 : 16;
+        a->regions = xrealloc(a->regions, a->cap * sizeof *a->regions);
+    }
+    a->regions[a->n].start = offset;
+    a->regions[a->n].end = offset + 1;
+    a->regions[a->n].value = value;
+    a->n++;
+}
+
+static int amb_random(AmbBuilder* a, int value)
+{
+    if (value == 0xF || value == 0) return (int)(ncbi_random_get(&a->rnd) & 3);
+    int bits = (value & 1) + ((value >> 1) & 1) + ((value >> 2) & 1) +
+               ((value >> 3) & 1);
+    int pick = (int)(ncbi_random_get(&a->rnd) % (uint32_t)bits);
+    for (int i = 0; i < 4; i++) {
+        if (!(value & (1 << i))) continue;
+        if (!pick) return i;
+        pick--;
+    }
+    return 0;
+}
+
+static int amb_check(AmbBuilder* a, int data, int offset)
+{
+    if (offset >= a->size) return 0;
+    int rv = kLog2[data & 0xF];
+    if (rv != -1) return rv;
+    amb_add(a, data, offset);
+    return amb_random(a, data);
+}
+
+/* na4: one NCBI4NA code per base (0 = gap). Appends packed bases to seq and
+   the ambiguity record (possibly empty) to amb. */
+static void pack_nucleotide(const unsigned char* na4, int len, Buf* seq, Buf* amb)
+{
+    AmbBuilder a = {0};
+    a.size = len;
+    ncbi_random_seed(&a.rnd, (uint32_t)len);
+
+    int inp_bytes = (len + 1) / 2;
+    int blast_bytes = len / 4 + 1;
+    size_t base = seq->len;
+    buf_reserve(seq, (size_t)blast_bytes);
+    memset(seq->data + base, 0, (size_t)blast_bytes);
+    unsigned char* out = seq->data + base;
+
+    for (int i = 0; i < inp_bytes; i++) {
+        int b1 = na4[2 * i];
+        int b2 = (2 * i + 1 < len) ? na4[2 * i + 1] : 0;
+        int c1 = kLog2[b1], c2 = kLog2[b2];
+        int half;
+        if (c1 >= 0 && c2 >= 0) {
+            half = (c1 << 2) | c2;
+        } else {
+            if (!b1) b1 = 0xF; /* gap -> N */
+            if (!b2 && (i * 2 + 1) < len) b2 = 0xF;
+            half = amb_check(&a, b1, i * 2) << 2;
+            half |= amb_check(&a, b2, i * 2 + 1);
+        }
+        out[i / 2] |= (unsigned char)((i & 1) ? half : (half << 4));
+    }
+    out[blast_bytes - 1] &= (unsigned char)(255 - 3);
+    out[blast_bytes - 1] |= (unsigned char)(len & 3);
+    seq->len += (size_t)blast_bytes;
+
+    if (a.n) {
+        int new_format = len > 0xFFFFFF;
+        for (int i = 0; i < a.n && !new_format; i++)
+            if (a.regions[i].end - a.regions[i].start > 0xF) new_format = 1;
+        buf_put_be32(amb, new_format ? (0x80000000u | (uint32_t)(a.n * 2))
+                                     : (uint32_t)a.n);
+        for (int i = 0; i < a.n; i++) {
+            AmbRegion* r = &a.regions[i];
+            int lm1 = r->end - r->start - 1;
+            if (new_format) {
+                unsigned char w[4] = {(unsigned char)((r->value << 4) | (lm1 >> 8)),
+                                      (unsigned char)(lm1 & 0xFF), 0, 0};
+                buf_put(amb, w, 4);
+                buf_put_be32(amb, (uint32_t)r->start);
+            } else {
+                unsigned char w[4] = {(unsigned char)((r->value << 4) | lm1),
+                                      (unsigned char)((r->start >> 16) & 0xFF),
+                                      (unsigned char)((r->start >> 8) & 0xFF),
+                                      (unsigned char)(r->start & 0xFF)};
+                buf_put(amb, w, 4);
+            }
+        }
+    } else if (len <= 2) {
+        /* NCBI keeps such short sequences as ncbi4na, which always gets an
+           ambiguity header, even an empty one */
+        buf_put_be32(amb, 0);
+    }
+    free(a.regions);
+}
+
+/* ------------------------------------------------------------------ */
+/* volume writer                                                       */
+/* ------------------------------------------------------------------ */
+
+typedef struct {
+    int64_t id;
+    int oid;
+} IdOid;
+
+typedef struct {
+    int is_prot;
+    char* out;       /* database name */
+    char* title;
+    char* date;
+    uint64_t max_file;
+    /* current volume */
+    int vol_index;
+    FILE *fhdr, *fseq;
+    uint64_t hdr_size, seq_size;
+    uint32_t* hdr_off;
+    uint32_t* seq_off;
+    uint32_t* amb_off;
+    int noids, cap;
+    uint64_t vol_letters;
+    int vol_max;
+    /* id indices of the current volume (with -parse_seqids) */
+    int index;
+    char** srecs;          /* string index records "key\002oid\n" */
+    size_t nsrec, srec_cap;
+    uint64_t sdata;        /* their total size */
+    size_t oid_first_srec; /* first record of the current OID */
+    IdOid* gis;
+    size_t ngi, gi_cap;
+    int32_t* og;           /* first gi per OID, or -1 */
+    /* totals */
+    int total_oids;
+    uint64_t total_letters;
+    StrList vol_names;
+} DbWriter;
+
+/* files to delete if makeblastdb exits before finishing */
+static StrList g_partial;
+static int g_finished;
+
+static void remove_partial(void)
+{
+    if (g_finished) return;
+    for (int i = 0; i < g_partial.n; i++) remove(g_partial.items[i]);
+}
+
+static char* vol_name(DbWriter* w, int index)
+{
+    size_t n = strlen(w->out) + 8;
+    char* s = xmalloc(n);
+    snprintf(s, n, "%s.%02d", w->out, index);
+    return s;
+}
+
+static char* with_ext(const char* base, const char* ext)
+{
+    size_t n = strlen(base) + strlen(ext) + 2;
+    char* s = xmalloc(n);
+    snprintf(s, n, "%s.%s", base, ext);
+    return s;
+}
+
+static FILE* xfopen_w(const char* path)
+{
+    strlist_add(&g_partial, xstrdup(path));
+    FILE* f = fopen(path, "wb");
+    if (!f) die("cannot create '%s'", path);
+    return f;
+}
+
+static void vol_open(DbWriter* w)
+{
+    char* base = vol_name(w, w->vol_index);
+    char* p = with_ext(base, w->is_prot ? "phr" : "nhr");
+    w->fhdr = xfopen_w(p);
+    free(p);
+    p = with_ext(base, w->is_prot ? "psq" : "nsq");
+    w->fseq = xfopen_w(p);
+    free(p);
+    strlist_add(&w->vol_names, base);
+    /* both sequence formats start with a NUL byte */
+    fputc(0, w->fseq);
+    w->seq_size = 1;
+    w->hdr_size = 0;
+    w->noids = 0;
+    w->vol_letters = 0;
+    w->vol_max = 0;
+    w->nsrec = 0;
+    w->sdata = 0;
+    w->oid_first_srec = 0;
+    w->ngi = 0;
+}
+
+static void put_string(Buf* b, const char* s, int pad)
+{
+    size_t n = strlen(s);
+    size_t total = n;
+    if (pad) { /* the create date is NUL-padded to end on a multiple of 8 */
+        size_t end = b->len + 4 + n;
+        total += (8 - end % 8) % 8;
+    }
+    buf_put_be32(b, (uint32_t)total);
+    buf_put(b, s, n);
+    for (size_t i = n; i < total; i++) buf_putc(b, 0);
+}
+
+/* ------------------------------------------------------------------ */
+/* id indices (CWriteDB_IsamIndex, CWriteDB_GiIndex)                    */
+/* ------------------------------------------------------------------ */
+
+enum { kStringPage = 64, kNumericPage = 256, kMaxStringLine = 4096 };
+
+static void buf_put_be64(Buf* b, uint64_t v)
+{
+    buf_put_be32(b, (uint32_t)(v >> 32));
+    buf_put_be32(b, (uint32_t)v);
+}
+
+static void write_file(const char* base, const char* ext, const Buf* b)
+{
+    char* p = with_ext(base, ext);
+    FILE* f = xfopen_w(p);
+    if (fwrite(b->data, 1, b->len, f) != b->len || fclose(f) != 0) die("error writing '%s'", p);
+    free(p);
+}
+
+static void isam_header(Buf* b, int type, uint64_t data_size, size_t terms, int page,
+                        int max_line)
+{
+    buf_put_be32(b, 1); /* ISAM version */
+    buf_put_be32(b, (uint32_t)type);
+    buf_put_be32(b, (uint32_t)data_size);
+    buf_put_be32(b, (uint32_t)terms);
+    buf_put_be32(b, (uint32_t)((terms + (size_t)page - 1) / (size_t)page));
+    buf_put_be32(b, (uint32_t)page);
+    buf_put_be32(b, (uint32_t)max_line);
+    buf_put_be32(b, 0); /* not sparse */
+    buf_put_be32(b, 0);
+}
+
+static int cmp_srec(const void* a, const void* b)
+{
+    return strcmp(*(char* const*)a, *(char* const*)b);
+}
+
+static void write_string_index(DbWriter* w, const char* base)
+{
+    if (!w->nsrec) return;
+    qsort(w->srecs, w->nsrec, sizeof *w->srecs, cmp_srec);
+    size_t count = w->nsrec, nsamples = (count + kStringPage - 1) / kStringPage;
+    Buf idx = {0}, data = {0}, keys = {0};
+    uint32_t* key_off = xmalloc((nsamples + 1) * sizeof *key_off);
+    size_t nkey = 0, out = 0;
+    isam_header(&idx, 2, w->sdata, count, kStringPage, kMaxStringLine);
+    for (size_t i = 0; i < count; i++) {
+        if (i && !strcmp(w->srecs[i], w->srecs[i - 1])) continue;
+        size_t n = strlen(w->srecs[i]);
+        if ((out & (kStringPage - 1)) == 0) {
+            buf_put_be32(&idx, (uint32_t)data.len);
+            key_off[nkey++] = (uint32_t)keys.len;
+            buf_put(&keys, w->srecs[i], n - 1); /* without the newline */
+            buf_putc(&keys, 0);
+        }
+        out++;
+        buf_put(&data, w->srecs[i], n);
+    }
+    buf_put_be32(&idx, (uint32_t)data.len);
+    key_off[nkey++] = (uint32_t)keys.len;
+    uint32_t start = 36 + (uint32_t)(nsamples + 1) * 8;
+    for (size_t i = 0; i < nkey; i++) buf_put_be32(&idx, key_off[i] + start);
+    buf_put(&idx, keys.data, keys.len);
+    write_file(base, w->is_prot ? "psi" : "nsi", &idx);
+    write_file(base, w->is_prot ? "psd" : "nsd", &data);
+    free(key_off);
+    buf_free(&idx);
+    buf_free(&data);
+    buf_free(&keys);
+}
+
+static int cmp_idoid(const void* a, const void* b)
+{
+    const IdOid *x = a, *y = b;
+    if (x->id != y->id) return x->id < y->id ? -1 : 1;
+    return (x->oid > y->oid) - (x->oid < y->oid);
+}
+
+/* (NCBI 2.17 writes no trace-id index, so only gi indices use this) */
+static void write_numeric_index(DbWriter* w, const char* base, IdOid* v, size_t n,
+                                int int8, const char* ext_i, const char* ext_d)
+{
+    if (!n) return;
+    qsort(v, n, sizeof *v, cmp_idoid);
+    Buf idx = {0}, data = {0};
+    size_t row = 0;
+    isam_header(&idx, int8 ? 5 : 0, (uint64_t)n * (int8 ? 12 : 8), n, kNumericPage, 0);
+    for (size_t i = 0; i < n; i++) {
+        if (i && !cmp_idoid(&v[i], &v[i - 1])) continue;
+        if ((row & (kNumericPage - 1)) == 0) {
+            if (int8) buf_put_be64(&idx, (uint64_t)v[i].id);
+            else buf_put_be32(&idx, (uint32_t)v[i].id);
+            buf_put_be32(&idx, (uint32_t)v[i].oid);
+        }
+        if (int8) buf_put_be64(&data, (uint64_t)v[i].id);
+        else buf_put_be32(&data, (uint32_t)v[i].id);
+        buf_put_be32(&data, (uint32_t)v[i].oid);
+        row++;
+    }
+    if (int8) buf_put_be64(&idx, UINT64_MAX);
+    else buf_put_be32(&idx, UINT32_MAX);
+    buf_put_be32(&idx, 0);
+    char ei[4] = {w->is_prot ? 'p' : 'n', ext_i[0], ext_i[1], 0};
+    char ed[4] = {w->is_prot ? 'p' : 'n', ext_d[0], ext_d[1], 0};
+    write_file(base, ei, &idx);
+    write_file(base, ed, &data);
+    buf_free(&idx);
+    buf_free(&data);
+}
+
+static void write_indices(DbWriter* w, const char* base)
+{
+    write_string_index(w, base);
+    write_numeric_index(w, base, w->gis, w->ngi, 0, "ni", "nd");
+    /* OID -> gi table */
+    Buf b = {0};
+    buf_put_be32(&b, 1);
+    buf_put_be32(&b, 0);
+    buf_put_be32(&b, 4);
+    buf_put_be32(&b, (uint32_t)w->noids);
+    for (int i = 0; i < 4; i++) buf_put_be32(&b, 0);
+    for (int i = 0; i < w->noids; i++) buf_put_be32(&b, (uint32_t)w->og[i]);
+    write_file(base, w->is_prot ? "pog" : "nog", &b);
+    buf_free(&b);
+}
+
+static void push_idoid(IdOid** v, size_t* n, size_t* cap, int64_t id, int oid)
+{
+    if (*n == *cap) {
+        *cap = *cap ? *cap * 2 : 256;
+        *v = xrealloc(*v, *cap * sizeof **v);
+    }
+    (*v)[*n].id = id;
+    (*v)[*n].oid = oid;
+    (*n)++;
+}
+
+/* add the ids of a record (all its deflines) to the indices */
+static void index_ids(DbWriter* w, const DeflineSet* ds, int oid)
+{
+    int64_t first_gi = -1;
+    StrList keys = {0};
+    Buf rec = {0};
+    char num[24];
+    snprintf(num, sizeof num, "%d", oid);
+    w->oid_first_srec = w->nsrec;
+    for (int d = 0; d < ds->n; d++) {
+        for (int k = 0; k < ds->lines[d].nids; k++) {
+            const SeqId* id = &ds->lines[d].ids[k];
+            if (id->type == SID_GI) {
+                push_idoid(&w->gis, &w->ngi, &w->gi_cap, id->num, oid);
+                if (first_gi < 0) first_gi = id->num;
+            }
+            seqid_index_keys(id, 0, &keys);
+            for (int j = 0; j < keys.n; j++) {
+                rec.len = 0;
+                buf_put(&rec, keys.items[j], strlen(keys.items[j]));
+                buf_putc(&rec, 2);
+                buf_put(&rec, num, strlen(num));
+                buf_putc(&rec, '\n');
+                buf_putc(&rec, 0);
+                int dup = 0;
+                for (size_t r = w->oid_first_srec; r < w->nsrec && !dup; r++)
+                    dup = !strcmp(w->srecs[r], (char*)rec.data);
+                if (dup) continue;
+                if (w->nsrec == w->srec_cap) {
+                    w->srec_cap = w->srec_cap ? w->srec_cap * 2 : 1024;
+                    w->srecs = xrealloc(w->srecs, w->srec_cap * sizeof *w->srecs);
+                }
+                w->srecs[w->nsrec++] = xstrdup((char*)rec.data);
+                w->sdata += rec.len - 1;
+            }
+            strlist_free(&keys);
+        }
+    }
+    w->og[oid] = (int32_t)first_gi;
+    buf_free(&rec);
+}
+
+static void free_index_records(DbWriter* w)
+{
+    for (size_t i = 0; i < w->nsrec; i++) free(w->srecs[i]);
+    w->nsrec = 0;
+}
+
+static void vol_close(DbWriter* w)
+{
+    /* final offsets */
+    if (w->noids + 1 > w->cap) {
+        w->cap = w->noids + 1;
+        w->hdr_off = xrealloc(w->hdr_off, w->cap * sizeof(uint32_t));
+        w->seq_off = xrealloc(w->seq_off, w->cap * sizeof(uint32_t));
+        w->amb_off = xrealloc(w->amb_off, w->cap * sizeof(uint32_t));
+    }
+    w->hdr_off[w->noids] = (uint32_t)w->hdr_size;
+    w->seq_off[w->noids] = (uint32_t)w->seq_size;
+    w->amb_off[w->noids] = (uint32_t)w->seq_size;
+
+    if (fclose(w->fhdr) != 0 || fclose(w->fseq) != 0)
+        die("error writing database files (disk full?)");
+
+    Buf b = {0};
+    buf_put_be32(&b, 4);
+    buf_put_be32(&b, w->is_prot ? 1 : 0);
+    put_string(&b, w->title, 0);
+    put_string(&b, w->date, 1);
+    buf_put_be32(&b, (uint32_t)w->noids);
+    buf_put_le64(&b, w->vol_letters);
+    buf_put_be32(&b, (uint32_t)w->vol_max);
+    for (int i = 0; i <= w->noids; i++) buf_put_be32(&b, w->hdr_off[i]);
+    for (int i = 0; i <= w->noids; i++) buf_put_be32(&b, w->seq_off[i]);
+    if (!w->is_prot)
+        for (int i = 0; i <= w->noids; i++) buf_put_be32(&b, w->amb_off[i]);
+
+    char* p = with_ext(w->vol_names.items[w->vol_names.n - 1], w->is_prot ? "pin" : "nin");
+    FILE* f = xfopen_w(p);
+    if (fwrite(b.data, 1, b.len, f) != b.len || fclose(f) != 0)
+        die("error writing '%s'", p);
+    free(p);
+    buf_free(&b);
+    if (w->index) {
+        write_indices(w, w->vol_names.items[w->vol_names.n - 1]);
+        free_index_records(w);
+    }
+    w->vol_index++;
+}
+
+/* does a record fit in the current volume? */
+static int writer_fits(const DbWriter* w, size_t hdr_len, const Buf* seq, const Buf* amb,
+                       const DeflineSet* ds)
+{
+    uint64_t idx_size = 12ull * (uint64_t)(w->noids + 1);
+    uint64_t seq_bytes = seq->len + amb->len + (w->is_prot ? 1 : 0);
+    if (w->noids == 0) return 1;
+    if (!(idx_size < w->max_file - 12 && w->hdr_size + hdr_len < w->max_file &&
+          w->seq_size + seq_bytes < w->max_file))
+        return 0;
+    if (w->index) { /* CWriteDB_IsamIndex::CanFit, 1024 bytes per string key */
+        uint64_t num = 0;
+        for (int d = 0; d < ds->n; d++) num += (uint64_t)ds->lines[d].nids;
+        if (!(w->sdata + (num + 1) * 1024 < w->max_file &&
+              8 * (uint64_t)w->ngi + (num + 1) * 8 < w->max_file))
+            return 0;
+    }
+    return 1;
+}
+
+static void writer_next_volume(DbWriter* w)
+{
+    vol_close(w);
+    vol_open(w);
+}
+
+static void writer_add(DbWriter* w, const Buf* hdr, const Buf* seq, const Buf* amb,
+                       int length, const DeflineSet* ds)
+{
+    if (w->noids + 1 >= w->cap) {
+        w->cap = w->cap ? w->cap * 2 : 1024;
+        w->hdr_off = xrealloc(w->hdr_off, w->cap * sizeof(uint32_t));
+        w->seq_off = xrealloc(w->seq_off, w->cap * sizeof(uint32_t));
+        w->amb_off = xrealloc(w->amb_off, w->cap * sizeof(uint32_t));
+        w->og = xrealloc(w->og, w->cap * sizeof(int32_t));
+    }
+    w->hdr_off[w->noids] = (uint32_t)w->hdr_size;
+    w->seq_off[w->noids] = (uint32_t)w->seq_size;
+    w->amb_off[w->noids] = (uint32_t)(w->seq_size + seq->len);
+    if (w->index) index_ids(w, ds, w->noids);
+
+    if (fwrite(hdr->data, 1, hdr->len, w->fhdr) != hdr->len ||
+        fwrite(seq->data, 1, seq->len, w->fseq) != seq->len ||
+        (amb->len && fwrite(amb->data, 1, amb->len, w->fseq) != amb->len))
+        die("error writing database files (disk full?)");
+    if (w->is_prot) fputc(0, w->fseq);
+    w->hdr_size += hdr->len;
+    w->seq_size += seq->len + amb->len + (w->is_prot ? 1 : 0);
+    w->noids++;
+    w->total_oids++;
+    w->vol_letters += (uint64_t)length;
+    w->total_letters += (uint64_t)length;
+    if (length > w->vol_max) w->vol_max = length;
+}
+
+static void rename_ext(const char* from_base, const char* to_base, const char* ext)
+{
+    char* a = with_ext(from_base, ext);
+    char* b = with_ext(to_base, ext);
+    if (rename(a, b) != 0) die("cannot rename '%s' to '%s'", a, b);
+    free(a);
+    free(b);
+}
+
+static void writer_finish(DbWriter* w)
+{
+    vol_close(w);
+    const char* exts_p[] = {"pin", "phr", "psq"};
+    const char* exts_n[] = {"nin", "nhr", "nsq"};
+    const char** exts = w->is_prot ? exts_p : exts_n;
+    char* alias = with_ext(w->out, w->is_prot ? "pal" : "nal");
+    static const char* kIndexExt[] = {"og", "si", "sd", "ni", "nd"};
+    if (w->vol_names.n == 1) {
+        for (int i = 0; i < 3; i++) rename_ext(w->vol_names.items[0], w->out, exts[i]);
+        for (int i = 0; i < 5; i++) {
+            char e[4] = {w->is_prot ? 'p' : 'n', kIndexExt[i][0], kIndexExt[i][1], 0};
+            char* from = with_ext(w->vol_names.items[0], e);
+            char* to = with_ext(w->out, e);
+            if (file_exists(from)) rename_ext(w->vol_names.items[0], w->out, e);
+            else remove(to); /* stale index of an earlier database */
+            free(from);
+            free(to);
+        }
+        remove(alias);
+    } else {
+        FILE* f = xfopen_w(alias);
+        fprintf(f, "#\n# Alias file created: %s\n#\nTITLE %s\nDBLIST", w->date, w->title);
+        for (int i = 0; i < w->vol_names.n; i++) {
+            const char* nm = pf_last_dir_sep(w->vol_names.items[i]);
+            fprintf(f, " %s", nm ? nm + 1 : w->vol_names.items[i]);
+        }
+        fprintf(f, "\n");
+        if (fclose(f) != 0) die("error writing '%s'", alias);
+    }
+    free(alias);
+}
+
+/* "Dec 3, 2026  2:25 PM" */
+static char* blastdb_date(void)
+{
+    static const char* mon[] = {"Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                                "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
+    time_t t = time(NULL);
+    struct tm tm;
+    pf_localtime(t, &tm);
+    int h = tm.tm_hour % 12;
+    if (h == 0) h = 12;
+    char buf[64];
+    snprintf(buf, sizeof buf, "%s %d, %d  %d:%02d %s", mon[tm.tm_mon], tm.tm_mday,
+             tm.tm_year + 1900, h, tm.tm_min, tm.tm_hour < 12 ? "AM" : "PM");
+    return xstrdup(buf);
+}
+
+/* ------------------------------------------------------------------ */
+/* deflines                                                            */
+/* ------------------------------------------------------------------ */
+
+static void build_deflines(const char* defline, int oid, int is_prot, int parse_seqids,
+                           int has_taxid, int64_t taxid, DeflineSet* out)
+{
+    memset(out, 0, sizeof *out);
+    if (!parse_seqids) {
+        out->n = 1;
+        out->lines = xcalloc(1, sizeof(Defline));
+        Defline* d = &out->lines[0];
+        d->title = xstrdup(defline);
+        for (char* p = d->title; *p; p++)
+            if (*p == 1) *p = ' ';
+        d->nids = 1;
+        d->ids = xcalloc(1, sizeof(SeqId));
+        d->ids[0].type = SID_GENERAL;
+        d->ids[0].db = xstrdup("BL_ORD_ID");
+        d->ids[0].is_num = 1;
+        d->ids[0].num = oid;
+        d->has_taxid = has_taxid;
+        d->taxid = taxid;
+        return;
+    }
+    /* split on Ctrl-A into separate deflines */
+    const char* s = defline;
+    for (;;) {
+        const char* e = strchr(s, 1);
+        size_t n = e ? (size_t)(e - s) : strlen(s);
+        char* part = xstrndup(s, n);
+        char* p = part;
+        while (*p && isspace((unsigned char)*p)) p++;
+        char* q = p;
+        while (*q && !isspace((unsigned char)*q)) q++;
+        char* token = xstrndup(p, (size_t)(q - p));
+        while (*q && isspace((unsigned char)*q)) q++;
+
+        out->lines = xrealloc(out->lines, (out->n + 1) * sizeof(Defline));
+        Defline* d = &out->lines[out->n++];
+        memset(d, 0, sizeof *d);
+        if (*token) {
+            d->nids = seqid_parse_fasta(token, is_prot, &d->ids);
+        } else {
+            d->nids = 1;
+            d->ids = xcalloc(1, sizeof(SeqId));
+            d->ids[0].type = SID_GENERAL;
+            d->ids[0].db = xstrdup("BL_ORD_ID");
+            d->ids[0].is_num = 1;
+            d->ids[0].num = oid;
+        }
+        d->title = xstrdup(q); /* NCBI writes an empty title too */
+        d->has_taxid = has_taxid;
+        d->taxid = taxid;
+        free(token);
+        free(part);
+        if (!e) break;
+        s = e + 1;
+    }
+}
+
+/* ------------------------------------------------------------------ */
+/* main                                                                */
+/* ------------------------------------------------------------------ */
+
+/* ------------------------------------------------------------------ */
+/* duplicate id detection (-parse_seqids), case-insensitive like NCBI  */
+/* ------------------------------------------------------------------ */
+
+typedef struct {
+    char** slots;
+    size_t cap, n;
+} IdSet;
+
+static uint64_t hash_str(const char* s)
+{
+    uint64_t h = 1469598103934665603ull;
+    for (; *s; s++) h = (h ^ (unsigned char)*s) * 1099511628211ull;
+    return h;
+}
+
+/* returns 0 if key was new (takes ownership), 1 if already present */
+static int idset_add(IdSet* set, char* key)
+{
+    if ((set->n + 1) * 2 > set->cap) {
+        size_t ncap = set->cap ? set->cap * 2 : 1024;
+        char** ns = xcalloc(ncap, sizeof *ns);
+        for (size_t i = 0; i < set->cap; i++) {
+            if (!set->slots[i]) continue;
+            size_t j = hash_str(set->slots[i]) & (ncap - 1);
+            while (ns[j]) j = (j + 1) & (ncap - 1);
+            ns[j] = set->slots[i];
+        }
+        free(set->slots);
+        set->slots = ns;
+        set->cap = ncap;
+    }
+    size_t j = hash_str(key) & (set->cap - 1);
+    while (set->slots[j]) {
+        if (!strcmp(set->slots[j], key)) return 1;
+        j = (j + 1) & (set->cap - 1);
+    }
+    set->slots[j] = key;
+    set->n++;
+    return 0;
+}
+
+static void idset_free(IdSet* set)
+{
+    for (size_t i = 0; i < set->cap; i++) free(set->slots[i]);
+    free(set->slots);
+}
+
+static void check_duplicates(IdSet* set, const DeflineSet* ds)
+{
+    for (int i = 0; i < ds->n; i++) {
+        for (int k = 0; k < ds->lines[i].nids; k++) {
+            Buf b = {0};
+            seqid_fasta_string(&ds->lines[i].ids[k], &b);
+            buf_putc(&b, 0);
+            char* key = (char*)b.data;
+            for (char* c = key; *c; c++) *c = (char)toupper((unsigned char)*c);
+            if (idset_add(set, key))
+                die("duplicate sequence id '%s' (ids must be unique with "
+                    "-parse_seqids)", key);
+        }
+    }
+}
+
+static void usage(void)
+{
+    fprintf(stderr,
+            "usage: makeblastdb -in FILE -dbtype nucl|prot [-out NAME] [-title TEXT]\n"
+            "                   [-parse_seqids] [-taxid N] [-max_file_sz BYTES]\n"
+            "  Builds a BLAST database (format version 4) from FASTA.\n"
+            "  -in -  reads FASTA from standard input.\n");
+    exit(1);
+}
+
+static uint64_t parse_size(const char* s)
+{
+    char* end;
+    double v = strtod(s, &end);
+    while (*end == ' ') end++;
+    double mult = 1;
+    if (!strcasecmp(end, "GB") || !strcasecmp(end, "G")) mult = 1e9;
+    else if (!strcasecmp(end, "MB") || !strcasecmp(end, "M")) mult = 1e6;
+    else if (!strcasecmp(end, "KB") || !strcasecmp(end, "K")) mult = 1e3;
+    else if (!strcasecmp(end, "GiB")) mult = 1073741824.0;
+    else if (!strcasecmp(end, "MiB")) mult = 1048576.0;
+    else if (*end && strcasecmp(end, "B")) die("bad size '%s'", s);
+    uint64_t r = (uint64_t)(v * mult);
+    if (r >= 0x100000000ull) die("-max_file_sz must be < 4 GiB");
+    if (r < 4096) die("-max_file_sz is too small");
+    return r;
+}
+
+int makeblastdb_main(int argc, char** argv)
+{
+    const char *in = NULL, *dbtype = NULL, *out = NULL, *title = NULL;
+    int parse_seqids = 0, has_taxid = 0;
+    int64_t taxid = 0;
+    uint64_t max_file = 3000000000ull;
+
+    for (int i = 1; i < argc; i++) {
+        const char* a = argv[i];
+        const char* v = (i + 1 < argc) ? argv[i + 1] : NULL;
+        if (!strcmp(a, "-in") && v) { in = v; i++; }
+        else if (!strcmp(a, "-dbtype") && v) { dbtype = v; i++; }
+        else if (!strcmp(a, "-out") && v) { out = v; i++; }
+        else if (!strcmp(a, "-title") && v) { title = v; i++; }
+        else if (!strcmp(a, "-parse_seqids")) parse_seqids = 1;
+        else if (!strcmp(a, "-taxid") && v) { taxid = strtoll(v, NULL, 10); has_taxid = 1; i++; }
+        else if (!strcmp(a, "-max_file_sz") && v) { max_file = parse_size(v); i++; }
+        else if (!strcmp(a, "-blastdb_version") && v) {
+            if (strcmp(v, "4") != 0)
+                warn("only BLAST database version 4 is written; ignoring -blastdb_version %s", v);
+            i++;
+        }
+        else if (!strcmp(a, "-h") || !strcmp(a, "-help") || !strcmp(a, "--help")) usage();
+        else if (!strcmp(a, "-version")) {
+            printf("makeblastdb: cblast " CBLAST_VERSION " (NCBI BLAST+ 2.17.0 core)\n");
+            exit(0);
+        }
+        else die("unknown or incomplete argument '%s' (see -help)", a);
+    }
+    if (!in || !dbtype) usage();
+    int is_prot;
+    if (!strcmp(dbtype, "prot")) is_prot = 1;
+    else if (!strcmp(dbtype, "nucl")) is_prot = 0;
+    else die("-dbtype must be 'nucl' or 'prot'");
+    if (!out) {
+        if (!strcmp(in, "-")) die("-out is required when reading standard input");
+        out = in;
+    }
+    if (!title) title = (!strcmp(in, "-")) ? out : in;
+
+    atexit(remove_partial);
+    DbWriter w = {0};
+    w.is_prot = is_prot;
+    w.out = xstrdup(out);
+    w.title = xstrdup(title);
+    w.date = blastdb_date();
+    w.max_file = max_file;
+    w.index = parse_seqids;
+    vol_open(&w);
+
+    FastaReader fr;
+    FastaRecord rec = {0};
+    fasta_open(&fr, in);
+    Buf hdr = {0}, seq = {0}, amb = {0};
+    unsigned char* na4 = NULL;
+    size_t na4_cap = 0;
+    long skipped = 0;
+    IdSet ids_seen = {0};
+
+    while (fasta_next(&fr, &rec)) {
+        if (rec.len == 0) {
+            skipped++;
+            continue;
+        }
+        if (rec.len > 0x7FFFFFFF) die("sequence '%s' is too long", rec.defline);
+        int len = (int)rec.len;
+        hdr.len = seq.len = amb.len = 0;
+        if (is_prot) {
+            buf_reserve(&seq, rec.len);
+            for (size_t i = 0; i < rec.len; i++) {
+                unsigned char c = (unsigned char)rec.seq[i];
+                unsigned char code;
+                if (c == '-') code = 0;
+                else {
+                    code = AMINOACID_TO_NCBISTDAA[c];
+                    if (code == 0) {
+                        warn("invalid residue '%c' in '%s'; using X", c, rec.defline);
+                        code = AMINOACID_TO_NCBISTDAA['X'];
+                    }
+                }
+                seq.data[seq.len++] = code;
+            }
+        } else {
+            if (rec.len > na4_cap) {
+                na4_cap = rec.len;
+                na4 = xrealloc(na4, na4_cap);
+            }
+            for (size_t i = 0; i < rec.len; i++) {
+                unsigned char c = (unsigned char)rec.seq[i];
+                if (c == 'U') c = 'T';
+                unsigned char code;
+                if (c == '-') code = 0;
+                else {
+                    code = IUPACNA_TO_NCBI4NA[c];
+                    if (code == 0) {
+                        warn("invalid base '%c' in '%s'; using N", c, rec.defline);
+                        code = 0xF;
+                    }
+                }
+                na4[i] = code;
+            }
+            pack_nucleotide(na4, len, &seq, &amb);
+        }
+        /* BL_ORD_ID ids hold the OID within the volume: like WriteDB, build
+           the header for the current volume and rebuild it if the record
+           has to go to a new one */
+        DeflineSet ds;
+        build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
+        hdr.len = 0;
+        defline_set_encode(&ds, &hdr);
+        if (!writer_fits(&w, hdr.len, &seq, &amb, &ds)) {
+            writer_next_volume(&w);
+            defline_set_free(&ds);
+            build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
+            hdr.len = 0;
+            defline_set_encode(&ds, &hdr);
+        }
+        if (parse_seqids) check_duplicates(&ids_seen, &ds);
+        writer_add(&w, &hdr, &seq, &amb, len, &ds);
+        defline_set_free(&ds);
+    }
+    fasta_close(&fr);
+    fasta_record_free(&rec);
+    if (w.total_oids == 0) die("no sequences found in '%s'", in);
+    writer_finish(&w);
+    g_finished = 1;
+
+    printf("Created %s BLAST database '%s' (format version 4)\n",
+           is_prot ? "protein" : "nucleotide", out);
+    printf("  title: %s\n  sequences: %d\n  letters: %llu\n  volumes: %d\n", title,
+           w.total_oids, (unsigned long long)w.total_letters, w.vol_names.n);
+    if (skipped) printf("  skipped %ld empty sequence(s)\n", skipped);
+
+    buf_free(&hdr);
+    buf_free(&seq);
+    buf_free(&amb);
+    free(na4);
+    idset_free(&ids_seen);
+    free(w.hdr_off);
+    free(w.seq_off);
+    free(w.amb_off);
+    free(w.og);
+    free(w.srecs);
+    free(w.gis);
+    strlist_free(&w.vol_names);
+    free(w.out);
+    free(w.title);
+    free(w.date);
+    return 0;
+}

@@ -1,0 +1,3753 @@
+BLASTP 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: mix.fa
+           48 sequences; 18,054 total letters
+
+
+
+Query= rnd170 random protein 170
+
+Length=350
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+AAB00026.1 genbank 26                                                 20.8    2.8  
+XP_000032.1 gi ref 32                                                 20.0    4.1  
+1XY6_A pdb 36                                                         19.6    6.1  
+AAC00007.1 gb second 7                                                19.6    6.4  
+P00041.2 swiss 41                                                     18.9    11   
+P00017.2 swiss 17                                                     18.5    13   
+NP_000039.1 refseq 39                                                 18.5    14   
+CAA00027.3 embl 27                                                    18.5    15   
+XP_000008.1 gi ref 8                                                  18.1    19   
+XP_000016.1 gi ref 16                                                 17.7    21   
+CAA00011.3 embl 11                                                    17.7    22   
+XP_000040.1 gi ref 40                                                 17.7    22   
+P00025.2 swiss 25                                                     17.7    24   
+CAA00019.3 embl 19                                                    16.9    32   
+mydb:id45 general 45                                                  17.3    33   
+AAB00018.1 genbank 18                                                 16.9    40   
+NP_000047.1 refseq 47                                                 16.5    47   
+NP_000023.1 refseq 23                                                 16.5    47   
+mydb:id13 general 13                                                  16.9    48   
+mydb:id37 general 37                                                  16.5    57   
+loc46 local 46                                                        15.8    84   
+CAA00003.3 embl 3                                                     15.8    89   
+loc14 local 14                                                        15.8    94   
+NP_000015.1 refseq 15                                                 15.8    100  
+3XY0_A pdb 20                                                         15.4    110  
+P00009.2 swiss 9                                                      15.4    123  
+AAB00034.1 genbank 34                                                 15.0    137  
+loc38 local 38                                                        15.0    161  
+loc22 local 22                                                        14.6    185  
+loc30 local 30                                                        14.2    244  
+4XY2_A pdb 12                                                         14.2    289  
+AAB00002.1 genbank 2                                                  14.2    321  
+mydb:id21 general 21                                                  13.9    391  
+9XY4_A pdb 44                                                         12.7    786  
+CAA00035.3 embl 35                                                    12.7    858  
+NP_000031.1 refseq 31                                                 12.3    1123 
+P00033.2 swiss 33                                                     11.9    1315 
+XP_000024.1 gi ref 24                                                 11.9    1543 
+mydb:id29 general 29                                                  11.5    2003 
+
+
+>AAB00026.1 genbank 26
+Length=764
+
+ Score = 20.8 bits (42),  Expect = 2.8, Method: Compositional matrix adjust.
+ Identities = 8/11 (73%), Positives = 10/11 (91%), Gaps = 0/11 (0%)
+
+Query  332  GVTTIEDIIKS  342
+            GVTTI+D +KS
+Sbjct  160  GVTTIDDALKS  170
+
+
+ Score = 18.9 bits (37),  Expect = 12, Method: Compositional matrix adjust.
+ Identities = 16/59 (27%), Positives = 24/59 (41%), Gaps = 0/59 (0%)
+
+Query  273  AGESRRQMNIQEKLPETSVTPATAEAGPNRVRTGSEIIDSRDKREQSDDNKPHHATNHE  331
+            A ES   +  + K     +TP  A+   +   +  E  DSRD R  +    P    +HE
+Sbjct  224  AYESFAHLYARNKYGTERITPGPADNCGDMELSPFESSDSRDARAGAYAINPGVFLHHE  282
+
+
+ Score = 14.6 bits (26),  Expect = 226, Method: Compositional matrix adjust.
+ Identities = 7/16 (44%), Positives = 8/16 (50%), Gaps = 0/16 (0%)
+
+Query  132  FDPKWKMIKKYKTEKA  147
+            F P   + K Y  EKA
+Sbjct  559  FLPAAAIKKAYCMEKA  574
+
+
+ Score = 13.9 bits (24),  Expect = 359, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 10/16 (63%), Gaps = 0/16 (0%)
+
+Query  303  VRTGSEIIDSRDKREQ  318
+            V+TGS+ +  ++   Q
+Sbjct  103  VKTGSKQVTGKENDGQ  118
+
+
+ Score = 13.5 bits (23),  Expect = 502, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 5/10 (50%), Gaps = 0/10 (0%)
+
+Query  109  KEFQSPKEYD  118
+            K F   K YD
+Sbjct  169  KSFLEQKMYD  178
+
+
+ Score = 13.1 bits (22),  Expect = 678, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  140  KKYKTEK  146
+             KY TE+
+Sbjct  235  NKYGTER  241
+
+
+ Score = 12.3 bits (20),  Expect = 1016, Method: Compositional matrix adjust.
+ Identities = 5/9 (56%), Positives = 7/9 (78%), Gaps = 1/9 (11%)
+
+Query  158  PTGD-AVSC  165
+            P G+ AV+C
+Sbjct  640  PAGEYAVAC  648
+
+
+ Score = 12.3 bits (20),  Expect = 1079, Method: Compositional matrix adjust.
+ Identities = 3/8 (38%), Positives = 6/8 (75%), Gaps = 0/8 (0%)
+
+Query  342  SVKAVEFP  349
+            S+K  ++P
+Sbjct  465  SIKNSQYP  472
+
+
+ Score = 11.9 bits (19),  Expect = 1535, Method: Compositional matrix adjust.
+ Identities = 8/32 (25%), Positives = 13/32 (41%), Gaps = 7/32 (22%)
+
+Query  291  VTPATAEAGPNRVRTGSEIIDSRDKREQSDDN  322
+            + P   EA   ++R G +  D+       D N
+Sbjct  425  IGPGAEEAKGIQIRAGYDAGDN-------DTN  449
+
+
+ Score = 11.5 bits (18),  Expect = 2146, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  223  DVTENPF  229
+            D+  +PF
+Sbjct  252  DMELSPF  258
+
+
+ Score = 11.2 bits (17),  Expect = 2900, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  177  VVKPPK  182
+            V  PP+
+Sbjct  646  VACPPR  651
+
+
+ Score = 11.2 bits (17),  Expect = 2950, Method: Compositional matrix adjust.
+ Identities = 6/28 (21%), Positives = 11/28 (39%), Gaps = 2/28 (7%)
+
+Query  240  NER--GRECYCTQRKAEKFTEESRQSHP  265
+            N+R    E +C +   +    +S    P
+Sbjct  400  NDRAGAGELFCIKDFMDLLVFDSLHIGP  427
+
+
+ Score = 10.8 bits (16),  Expect = 3626, Method: Compositional matrix adjust.
+ Identities = 9/34 (26%), Positives = 13/34 (38%), Gaps = 5/34 (15%)
+
+Query  28  CQLCKAALTGVETGSVLPLILVNVGADTFDEPIG  61
+            QL + A T   T   L  ++V       + P G
+Sbjct  43  LQLLEFARTSAHTEVALIEVMV-----INEHPSG  71
+
+
+ Score = 10.4 bits (15),  Expect = 4019, Method: Compositional matrix adjust.
+ Identities = 4/12 (33%), Positives = 6/12 (50%), Gaps = 3/12 (25%)
+
+Query  136  WKMI---KKYKT  144
+            W +    K Y+T
+Sbjct  619  WNLSIGDKGYRT  630
+
+
+ Score = 10.0 bits (14),  Expect = 5291, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  86   FHR  88
+            F+R
+Sbjct  531  FYR  533
+
+
+ Score = 10.0 bits (14),  Expect = 5383, Method: Compositional matrix adjust.
+ Identities = 5/27 (19%), Positives = 11/27 (41%), Gaps = 1/27 (4%)
+
+Query  323  KPHHATNHEGVTTIE-DIIKSVKAVEF  348
+            KP+   ++     I  D + S   + +
+Sbjct  333  KPYDVADNSNNGMINGDAMNSFDKITY  359
+
+
+ Score = 10.0 bits (14),  Expect = 6447, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 3/6 (50%), Gaps = 0/6 (0%)
+
+Query  178  VKPPKV  183
+            V P  V
+Sbjct  301  VSPTAV  306
+
+
+ Score = 10.0 bits (14),  Expect = 6673, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  96   IARPSR  101
+            +A P R
+Sbjct  646  VACPPR  651
+
+
+ Score =  9.6 bits (13),  Expect = 7026, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  234  FFQ  236
+             FQ
+Sbjct  328  LFQ  330
+
+
+ Score =  9.6 bits (13),  Expect = 7271, Method: Compositional matrix adjust.
+ Identities = 3/9 (33%), Positives = 4/9 (44%), Gaps = 0/9 (0%)
+
+Query  198  TFKGCKAAE  206
+            TF   +  E
+Sbjct  666  TFSRARRGE  674
+
+
+ Score =  9.6 bits (13),  Expect = 8061, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  132  FD  133
+            FD
+Sbjct  100  FD  101
+
+
+ Score =  9.6 bits (13),  Expect = 8414, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  164  SC  165
+            SC
+Sbjct  509  SC  510
+
+
+ Score =  9.2 bits (12),  Expect = 9408, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  155  DGA  157
+            DG 
+Sbjct  221  DGG  223
+
+
+ Score =  9.2 bits (12),  Expect = 10520, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  77   YIQ  79
+            Y++
+Sbjct  688  YVE  690
+
+
+ Score =  9.2 bits (12),  Expect = 10981, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 2/4 (50%), Gaps = 0/4 (0%)
+
+Query  175  AYVV  178
+             Y V
+Sbjct  549  GYTV  552
+
+
+ Score =  8.8 bits (11),  Expect = 12278, Method: Compositional matrix adjust.
+ Identities = 3/5 (60%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  221  NYDVT  225
+            N D T
+Sbjct  79   NQDPT  83
+
+
+>XP_000032.1 gi ref 32
+Length=444
+
+ Score = 20.0 bits (40),  Expect = 4.1, Method: Compositional matrix adjust.
+ Identities = 7/21 (33%), Positives = 11/21 (52%), Gaps = 0/21 (0%)
+
+Query  233  GFFQGVVNERGRECYCTQRKA  253
+            G   G VN+R + C+  +  A
+Sbjct  328  GVHNGGVNQRAQNCFLNRHLA  348
+
+
+ Score = 16.2 bits (30),  Expect = 75, Method: Compositional matrix adjust.
+ Identities = 3/9 (33%), Positives = 7/9 (78%), Gaps = 0/9 (0%)
+
+Query  230  CGFGFFQGV  238
+            CG+G+ + +
+Sbjct  209  CGYGYVEAI  217
+
+
+ Score = 15.8 bits (29),  Expect = 101, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 6/7 (86%), Gaps = 0/7 (0%)
+
+Query  170  PREECAY  176
+            P++ CAY
+Sbjct  407  PKDLCAY  413
+
+
+ Score = 13.1 bits (22),  Expect = 705, Method: Compositional matrix adjust.
+ Identities = 4/14 (29%), Positives = 7/14 (50%), Gaps = 0/14 (0%)
+
+Query  26   QRCQLCKAALTGVE  39
+            Q C L +    G++
+Sbjct  339  QNCFLNRHLAPGID  352
+
+
+ Score = 12.3 bits (20),  Expect = 1096, Method: Compositional matrix adjust.
+ Identities = 7/24 (29%), Positives = 11/24 (46%), Gaps = 3/24 (13%)
+
+Query  221  NYDVTENPF---CGFGFFQGVVNE  241
+            N+   E P      F  F+G V++
+Sbjct  225  NFQFVELPLNHSYSFQVFKGGVSQ  248
+
+
+ Score = 11.9 bits (19),  Expect = 1563, Method: Compositional matrix adjust.
+ Identities = 11/32 (34%), Positives = 15/32 (47%), Gaps = 6/32 (19%)
+
+Query  56  FDEPIGLK-GCSGDYMSVA-----GEKYIQSD  81
+           F E  G+K G S  +M +      G K  Q+D
+Sbjct  44  FYEQGGMKIGLSRKFMFLLERAQFGSKNDQAD  75
+
+
+ Score = 11.2 bits (17),  Expect = 2604, Method: Compositional matrix adjust.
+ Identities = 11/31 (35%), Positives = 15/31 (48%), Gaps = 6/31 (19%)
+
+Query  175  AYVVKPP-KVCTSDVKMNIPITQETF--KGC  202
+            AYV   P +V  SDV   +   + +F   GC
+Sbjct  182  AYVYAFPCRVKLSDV---LHRNKGSFGSAGC  209
+
+
+ Score = 10.0 bits (14),  Expect = 6513, Method: Compositional matrix adjust.
+ Identities = 2/6 (33%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  275  ESRRQM  280
+            E+R+ +
+Sbjct  436  EARKSV  441
+
+
+ Score =  9.2 bits (12),  Expect = 9045, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  243  GRE  245
+            G+E
+Sbjct  404  GKE  406
+
+
+ Score =  9.2 bits (12),  Expect = 10034, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  158  PTG  160
+            P G
+Sbjct  317  PDG  319
+
+
+ Score =  8.8 bits (11),  Expect = 13461, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  95  YIA  97
+           Y++
+Sbjct  32  YVS  34
+
+
+>1XY6_A pdb 36
+Length=545
+
+ Score = 19.6 bits (39),  Expect = 6.1, Method: Compositional matrix adjust.
+ Identities = 9/30 (30%), Positives = 16/30 (53%), Gaps = 0/30 (0%)
+
+Query  200  KGCKAAESSQVMPDSQVRFCSNYDVTENPF  229
+            K  +A    + +  S+V  CS+ ++TE  F
+Sbjct  410  KAERATSDIKAVDGSKVDLCSHRELTETIF  439
+
+
+ Score = 13.5 bits (23),  Expect = 449, Method: Compositional matrix adjust.
+ Identities = 13/62 (21%), Positives = 22/62 (35%), Gaps = 6/62 (10%)
+
+Query  134  PKWKMIKKYKTEKAAVYNPTCDGAPTGDAV-----SCRVAAPREECAYVVKPPKVCT-SD  187
+            P W ++         V  P     P  + V     +CR+   R      +KP    T +D
+Sbjct  11   PCWVLLGLRDGNPGRVLPPRLVRRPIAENVLFVYTTCRIDGERGIQPQHLKPAMAMTFND  70
+
+Query  188  VK  189
+            ++
+Sbjct  71   IR  72
+
+
+ Score = 11.9 bits (19),  Expect = 1568, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 6/7 (86%), Gaps = 0/7 (0%)
+
+Query  173  ECAYVVK  179
+            E A+V++
+Sbjct  504  EDAFVIR  510
+
+
+ Score = 11.5 bits (18),  Expect = 1785, Method: Compositional matrix adjust.
+ Identities = 2/5 (40%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  103  LRNAW  107
+            +R  W
+Sbjct  370  MRRTW  374
+
+
+ Score = 11.5 bits (18),  Expect = 2121, Method: Compositional matrix adjust.
+ Identities = 5/15 (33%), Positives = 7/15 (47%), Gaps = 0/15 (0%)
+
+Query  143  KTEKAAVYNPTCDGA  157
+            K E+A       DG+
+Sbjct  410  KAERATSDIKAVDGS  424
+
+
+ Score = 10.8 bits (16),  Expect = 3182, Method: Compositional matrix adjust.
+ Identities = 7/17 (41%), Positives = 9/17 (53%), Gaps = 1/17 (6%)
+
+Query  43   VLPLILVNVGADTFDEP  59
+            +L  I  N G  T +EP
+Sbjct  195  MLGAICANGGKKT-EEP  210
+
+
+ Score = 10.4 bits (15),  Expect = 4050, Method: Compositional matrix adjust.
+ Identities = 11/35 (31%), Positives = 14/35 (40%), Gaps = 10/35 (29%)
+
+Query  231  GFGFFQGVVNER------GRECYCTQRKAEKFTEE  259
+            G GF Q V  ++      G  C    +K    TEE
+Sbjct  179  GTGFRQAVAGKQHPPEMLGAICANGGKK----TEE  209
+
+
+ Score = 10.4 bits (15),  Expect = 4531, Method: Compositional matrix adjust.
+ Identities = 5/12 (42%), Positives = 6/12 (50%), Gaps = 5/12 (42%)
+
+Query  330  HEGVTTIEDIIK  341
+            H G     DI+K
+Sbjct  123  HLG-----DIVK  129
+
+
+ Score = 10.4 bits (15),  Expect = 4897, Method: Compositional matrix adjust.
+ Identities = 7/30 (23%), Positives = 11/30 (37%), Gaps = 4/30 (13%)
+
+Query  131  VFDPKWKMIKKYKTEKAAVYNPTCDGAPTG  160
+            V +  W  +  +  E A +   T    P G
+Sbjct  217  VHEQNWVGVVSFGLENALLKFYT----PRG  242
+
+
+ Score =  9.6 bits (13),  Expect = 7218, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  44  LPLI  47
+           +P I
+Sbjct  79  VPFI  82
+
+
+ Score =  9.6 bits (13),  Expect = 8143, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  54   DTF  56
+            D F
+Sbjct  505  DAF  507
+
+
+ Score =  8.8 bits (11),  Expect = 12106, Method: Compositional matrix adjust.
+ Identities = 6/27 (22%), Positives = 11/27 (41%), Gaps = 0/27 (0%)
+
+Query  171  REECAYVVKPPKVCTSDVKMNIPITQE  197
+            R+  A    PP++  +        T+E
+Sbjct  183  RQAVAGKQHPPEMLGAICANGGKKTEE  209
+
+
+ Score =  8.8 bits (11),  Expect = 12423, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  174  CAY  176
+            C +
+Sbjct  541  CKF  543
+
+
+ Score =  6.5 bits (5),  Expect = 68983, Method: Compositional matrix adjust.
+ Identities = 2/15 (13%), Positives = 6/15 (40%), Gaps = 0/15 (0%)
+
+Query  43   VLPLILVNVGADTFD  57
+             +  +      DT++
+Sbjct  388  NIVAVPTTGALDTYN  402
+
+
+>AAC00007.1 gb second 7
+Length=777
+
+ Score = 19.6 bits (39),  Expect = 6.4, Method: Compositional matrix adjust.
+ Identities = 10/46 (22%), Positives = 22/46 (48%), Gaps = 2/46 (4%)
+
+Query  50   NVGADTFDEPIGLKGCSGDYMSVAGEKYIQSDSSSAFHRLTSKLGY  95
+            ++G   FD  +G  G      +VA  K+++   +   +   ++LG+
+Sbjct  179  HIGGGIFDYGLGQDGLIQKESTVA--KFVEHAHTGWLYVSVTQLGH  222
+
+
+ Score = 18.5 bits (36),  Expect = 14, Method: Compositional matrix adjust.
+ Identities = 29/102 (28%), Positives = 39/102 (38%), Gaps = 14/102 (14%)
+
+Query  202  CKAAESSQVMPDSQV-RFCSNYDVTENP--FCGFGFFQGVVNERGRECYCTQRKAEKFTE  258
+            C     S   PD  V R C ++++ E+     G G F   + + G      +    KF E
+Sbjct  149  CLYHVESLADPDKWVERLCRDWEMFESQGRHIGGGIFDYGLGQDG--LIQKESTVAKFVE  206
+
+Query  259  ESRQSHPDSPWVLYAGESRRQMNIQEKL-PETSVTPATAEAG  299
+                 H  + W LY   S  Q+  Q KL  E  V    AE G
+Sbjct  207  -----HAHTGW-LYV--SVTQLGHQPKLDEEYMVGFGLAEVG  240
+
+
+ Score = 17.3 bits (33),  Expect = 30, Method: Compositional matrix adjust.
+ Identities = 8/36 (22%), Positives = 14/36 (39%), Gaps = 0/36 (0%)
+
+Query  229  FCGFGFFQGVVNERGRECYCTQRKAEKFTEESRQSH  264
+              GFG  + +   +G      +        +S+QSH
+Sbjct  38   LSGFGVAKSLTENKGEPANTREIYTPHMEVKSKQSH  73
+
+
+ Score = 15.8 bits (29),  Expect = 100, Method: Compositional matrix adjust.
+ Identities = 8/33 (24%), Positives = 16/33 (48%), Gaps = 8/33 (24%)
+
+Query  126  QGRMCV--------FDPKWKMIKKYKTEKAAVY  150
+            QGR CV         +P+++ + K+   + + Y
+Sbjct  677  QGRSCVELLVEGGDIEPEFQYLWKFAPFRRSAY  709
+
+
+ Score = 13.5 bits (23),  Expect = 438, Method: Compositional matrix adjust.
+ Identities = 8/40 (20%), Positives = 16/40 (40%), Gaps = 1/40 (3%)
+
+Query  150  YNPTCDGAPTGDAVSCRVAAPREECAYVVKPPKVCTSDVK  189
+            Y P C  +  GD     +   R+    +   P++   D++
+Sbjct  267  YIPYCVFSHFGDRFG-HLGEDRKSLQAIKLVPQIKARDMR  305
+
+
+ Score = 13.1 bits (22),  Expect = 661, Method: Compositional matrix adjust.
+ Identities = 4/9 (44%), Positives = 6/9 (67%), Gaps = 0/9 (0%)
+
+Query  118  DQGKFPQIQ  126
+            D GKF  ++
+Sbjct  469  DIGKFMALE  477
+
+
+ Score = 12.3 bits (20),  Expect = 1166, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  130  CVF  132
+            CVF
+Sbjct  271  CVF  273
+
+
+ Score = 12.3 bits (20),  Expect = 1271, Method: Compositional matrix adjust.
+ Identities = 5/8 (63%), Positives = 6/8 (75%), Gaps = 1/8 (13%)
+
+Query  132  FDPKWKMI  139
+            FD +W MI
+Sbjct  647  FD-QWCMI  653
+
+
+ Score = 11.5 bits (18),  Expect = 1808, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 6/11 (55%), Gaps = 0/11 (0%)
+
+Query  153  TCDGAPTGDAV  163
+            TC  + T D +
+Sbjct  348  TCVLSITADLL  358
+
+
+ Score = 11.5 bits (18),  Expect = 1839, Method: Compositional matrix adjust.
+ Identities = 12/49 (24%), Positives = 22/49 (45%), Gaps = 16/49 (33%)
+
+Query  243  GRECYCTQRKAEKFTEESRQSHPDSPWVLYAGESRRQMNIQEKLPETSV  291
+            GR     QR   + +E SR+ H          ++ R  ++  +LP+ +V
+Sbjct  99   GR-----QRNFGR-SEPSRKKH----------DNERYNSLDRRLPKNAV  131
+
+
+ Score = 10.8 bits (16),  Expect = 3385, Method: Compositional matrix adjust.
+ Identities = 3/8 (38%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  87   HRLTSKLG  94
+            +RL +  G
+Sbjct  709  YRLPAIFG  716
+
+
+ Score = 10.0 bits (14),  Expect = 5571, Method: Compositional matrix adjust.
+ Identities = 6/35 (17%), Positives = 13/35 (37%), Gaps = 3/35 (9%)
+
+Query  70   MSVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLR  104
+            + V  + YI       F     + G++    + L+
+Sbjct  260  LLVCIQNYI---PYCVFSHFGDRFGHLGEDRKSLQ  291
+
+
+ Score = 10.0 bits (14),  Expect = 6019, Method: Compositional matrix adjust.
+ Identities = 2/5 (40%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  183  VCTSD  187
+            VC  +
+Sbjct  262  VCIQN  266
+
+
+ Score = 10.0 bits (14),  Expect = 6019, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  122  FP  123
+            FP
+Sbjct  490  FP  491
+
+
+ Score = 10.0 bits (14),  Expect = 6176, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  302  RVRT  305
+            ++RT
+Sbjct  370  QIRT  373
+
+
+ Score =  9.6 bits (13),  Expect = 7590, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 3/7 (43%), Gaps = 0/7 (0%)
+
+Query  150  YNPTCDG  156
+            Y    DG
+Sbjct  187  YGLGQDG  193
+
+
+ Score =  9.6 bits (13),  Expect = 8270, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  336  IEDI  339
+             ED+
+Sbjct  479  FEDM  482
+
+
+ Score =  9.2 bits (12),  Expect = 9736, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  56   FDE  58
+             DE
+Sbjct  226  LDE  228
+
+
+ Score =  9.2 bits (12),  Expect = 9736, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  266  DSP  268
+            D P
+Sbjct  594  DMP  596
+
+
+>P00041.2 swiss 41
+Length=405
+
+ Score = 18.9 bits (37),  Expect = 11, Method: Compositional matrix adjust.
+ Identities = 11/32 (34%), Positives = 17/32 (53%), Gaps = 5/32 (16%)
+
+Query  19   GLMRFSMQRCQL--CKAALTG---VETGSVLP  45
+            G  R+  ++  L   + AL+G   +ETG  LP
+Sbjct  213  GFRRWDTEKVALDIFRIALSGTMPIETGPALP  244
+
+
+ Score = 12.3 bits (20),  Expect = 1029, Method: Compositional matrix adjust.
+ Identities = 6/16 (38%), Positives = 7/16 (44%), Gaps = 0/16 (0%)
+
+Query  248  CTQRKAEKFTEESRQS  263
+             TQR      E  R+S
+Sbjct  276  LTQRSINMSQELFRES  291
+
+
+ Score = 10.8 bits (16),  Expect = 3373, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  107  WEKE  110
+            W+ E
+Sbjct  217  WDTE  220
+
+
+ Score = 10.8 bits (16),  Expect = 3647, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  322  NKPH  325
+            + PH
+Sbjct  364  DGPH  367
+
+
+ Score = 10.0 bits (14),  Expect = 5575, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  302  RVR  304
+            R+R
+Sbjct  80   RIR  82
+
+
+ Score =  9.6 bits (13),  Expect = 7548, Method: Compositional matrix adjust.
+ Identities = 3/8 (38%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  185  TSDVKMNI  192
+            ++DV   I
+Sbjct  74   SADVFQRI  81
+
+
+ Score =  9.6 bits (13),  Expect = 7746, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 3/7 (43%), Gaps = 0/7 (0%)
+
+Query  313  RDKREQS  319
+            RD    S
+Sbjct  187  RDSNTDS  193
+
+
+ Score =  9.6 bits (13),  Expect = 8160, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  338  DII  340
+            D+I
+Sbjct  132  DMI  134
+
+
+ Score =  8.8 bits (11),  Expect = 13135, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  326  HAT  328
+            H T
+Sbjct  148  HRT  150
+
+
+>P00017.2 swiss 17
+Length=490
+
+ Score = 18.5 bits (36),  Expect = 13, Method: Compositional matrix adjust.
+ Identities = 7/24 (29%), Positives = 14/24 (58%), Gaps = 3/24 (13%)
+
+Query  238  VVNERGREC---YCTQRKAEKFTE  258
+            +V E+ ++C    C ++  + FTE
+Sbjct  458  IVGEKLKQCKWTACPKKNGQMFTE  481
+
+
+ Score = 14.6 bits (26),  Expect = 193, Method: Compositional matrix adjust.
+ Identities = 5/8 (63%), Positives = 6/8 (75%), Gaps = 0/8 (0%)
+
+Query  44  LPLILVNV  51
+            PL L+NV
+Sbjct  86  FPLCLLNV  93
+
+
+ Score = 14.6 bits (26),  Expect = 224, Method: Compositional matrix adjust.
+ Identities = 4/16 (25%), Positives = 9/16 (56%), Gaps = 0/16 (0%)
+
+Query  257  TEESRQSHPDSPWVLY  272
+            T+E +Q    + W++ 
+Sbjct  334  TDECKQGFLGNIWLIL  349
+
+
+ Score = 14.2 bits (25),  Expect = 259, Method: Compositional matrix adjust.
+ Identities = 4/5 (80%), Positives = 5/5 (100%), Gaps = 0/5 (0%)
+
+Query  122  FPQIQ  126
+            FP+IQ
+Sbjct  421  FPEIQ  425
+
+
+ Score = 14.2 bits (25),  Expect = 278, Method: Compositional matrix adjust.
+ Identities = 6/11 (55%), Positives = 7/11 (64%), Gaps = 0/11 (0%)
+
+Query  91   SKLGYIARPSR  101
+            S L + ARPS 
+Sbjct  197  SLLRFNARPSH  207
+
+
+ Score = 13.5 bits (23),  Expect = 455, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  155  DGAPTG  160
+            DG P G
+Sbjct  222  DGYPIG  227
+
+
+ Score = 13.1 bits (22),  Expect = 707, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 4/7 (57%), Gaps = 0/7 (0%)
+
+Query  321  DNKPHHA  327
+            DN   HA
+Sbjct  363  DNSGEHA  369
+
+
+ Score = 12.7 bits (21),  Expect = 965, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  92   KLGYIARP  99
+            KLG+   P
+Sbjct  121  KLGFRISP  128
+
+
+ Score = 11.9 bits (19),  Expect = 1607, Method: Compositional matrix adjust.
+ Identities = 13/56 (23%), Positives = 22/56 (39%), Gaps = 0/56 (0%)
+
+Query  5    VRESIQPFWKTISRGLMRFSMQRCQLCKAALTGVETGSVLPLILVNVGADTFDEPI  60
+            +RE+      T S    +FS     +  A   G++T       L N+     ++PI
+Sbjct  299  IRETAGTSLDTASGDGGQFSNLVFPVTCALPIGMQTDECKQGFLGNIWLILLEKPI  354
+
+
+ Score = 11.2 bits (17),  Expect = 2916, Method: Compositional matrix adjust.
+ Identities = 6/13 (46%), Positives = 6/13 (46%), Gaps = 0/13 (0%)
+
+Query  53   ADTFDEPIGLKGC  65
+            ADT      LK C
+Sbjct  454  ADTVIVGEKLKQC  466
+
+
+ Score = 10.0 bits (14),  Expect = 5870, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 4/11 (36%), Gaps = 0/11 (0%)
+
+Query  312  SRDKREQSDDN  322
+            S   R   D N
+Sbjct  408  SSAMRTVDDKN  418
+
+
+ Score =  9.6 bits (13),  Expect = 7605, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  174  CAY  176
+            CA 
+Sbjct  326  CAL  328
+
+
+ Score =  8.8 bits (11),  Expect = 13677, Method: Compositional matrix adjust.
+ Identities = 1/2 (50%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  165  CR  166
+            C+
+Sbjct  337  CK  338
+
+
+>NP_000039.1 refseq 39
+ AAC00039.1 gb second 39
+Length=409
+
+ Score = 18.5 bits (36),  Expect = 14, Method: Compositional matrix adjust.
+ Identities = 6/14 (43%), Positives = 8/14 (57%), Gaps = 0/14 (0%)
+
+Query  233  GFFQGVVNERGREC  246
+            G  QG+ NE   +C
+Sbjct  138  GAMQGLFNETSNDC  151
+
+
+ Score = 16.5 bits (31),  Expect = 50, Method: Compositional matrix adjust.
+ Identities = 11/43 (26%), Positives = 17/43 (40%), Gaps = 6/43 (14%)
+
+Query  184  CTSDVKMNIPI-TQETFKGCKAAESSQVM-----PDSQVRFCS  220
+            C   + M I I    T +GC       V        +Q+R+C+
+Sbjct  151  CVQGLNMFIGIGVLLTVEGCITTGDVNVFNGTRGKSTQLRYCT  193
+
+
+ Score = 16.2 bits (30),  Expect = 65, Method: Compositional matrix adjust.
+ Identities = 10/35 (29%), Positives = 16/35 (46%), Gaps = 6/35 (17%)
+
+Query  104  RNAWEKEFQSPKEYDQGKF----PQIQGRMCVFDP  134
+            R+ ++ E    ++Y  G F     Q+    CV DP
+Sbjct  338  RHTYQSENAHKRQY--GAFFILKQQVPAFRCVIDP  370
+
+
+ Score = 14.2 bits (25),  Expect = 314, Method: Compositional matrix adjust.
+ Identities = 11/38 (29%), Positives = 19/38 (50%), Gaps = 2/38 (5%)
+
+Query  43  VLPLIL-VNVGADTFDEPIGLKGCSGDYMSVAGEKYIQ  79
+           +LP I+ + +G    D+P+  K      +S AG+   Q
+Sbjct  63  ILPAIVGIKLGEGQDDQPVNSKKII-QTVSGAGKAATQ  99
+
+
+ Score = 13.9 bits (24),  Expect = 348, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 8/16 (50%), Gaps = 0/16 (0%)
+
+Query  235  FQGVVNERGRECYCTQ  250
+            F G   +  +  YCT+
+Sbjct  179  FNGTRGKSTQLRYCTK  194
+
+
+ Score = 12.3 bits (20),  Expect = 1172, Method: Compositional matrix adjust.
+ Identities = 7/30 (23%), Positives = 13/30 (43%), Gaps = 0/30 (0%)
+
+Query  49   VNVGADTFDEPIGLKGCSGDYMSVAGEKYI  78
+            VNV   T  +   L+ C+     +   K++
+Sbjct  176  VNVFNGTRGKSTQLRYCTKAVFVLTLIKFV  205
+
+
+ Score = 12.3 bits (20),  Expect = 1224, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 3/7 (43%), Gaps = 0/7 (0%)
+
+Query  132  FDPKWKM  138
+             D KW  
+Sbjct  23   LDAKWLT  29
+
+
+ Score = 11.2 bits (17),  Expect = 2647, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  159  TGDA  162
+            TGD 
+Sbjct  173  TGDV  176
+
+
+ Score = 11.2 bits (17),  Expect = 2862, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  68  DYM  70
+           DY+
+Sbjct  33  DYL  35
+
+
+ Score =  9.6 bits (13),  Expect = 7165, Method: Compositional matrix adjust.
+ Identities = 5/14 (36%), Positives = 6/14 (43%), Gaps = 0/14 (0%)
+
+Query  288  ETSVTPATAEAGPN  301
+            ET+ T       PN
+Sbjct  315  ETTGTWVHQGLEPN  328
+
+
+ Score =  9.2 bits (12),  Expect = 9452, Method: Compositional matrix adjust.
+ Identities = 2/5 (40%), Positives = 5/5 (100%), Gaps = 0/5 (0%)
+
+Query  79   QSDSS  83
+            QS+++
+Sbjct  342  QSENA  346
+
+
+ Score =  9.2 bits (12),  Expect = 10218, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  148  AVY  150
+            AV+
+Sbjct  195  AVF  197
+
+
+ Score =  9.2 bits (12),  Expect = 10856, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  225  TEN  227
+            +EN
+Sbjct  343  SEN  345
+
+
+>CAA00027.3 embl 27
+ NP_000027.2 second 27
+Length=526
+
+ Score = 18.5 bits (36),  Expect = 15, Method: Compositional matrix adjust.
+ Identities = 8/14 (57%), Positives = 9/14 (64%), Gaps = 1/14 (7%)
+
+Query  265  PDSPW-VLYAGESR  277
+            PD PW  +YA  SR
+Sbjct  472  PDPPWDEIYASVSR  485
+
+
+ Score = 16.2 bits (30),  Expect = 79, Method: Compositional matrix adjust.
+ Identities = 4/9 (44%), Positives = 5/9 (56%), Gaps = 0/9 (0%)
+
+Query  229  FCGFGFFQG  237
+            +C  GF  G
+Sbjct  6    YCNLGFHFG  14
+
+
+ Score = 15.0 bits (27),  Expect = 163, Method: Compositional matrix adjust.
+ Identities = 7/26 (27%), Positives = 14/26 (54%), Gaps = 3/26 (12%)
+
+Query  1    NEVKVRESIQP---FWKTISRGLMRF  23
+            N V+ R+++      W+ I++   RF
+Sbjct  290  NAVRGRQALLGGYYLWEPINQAYGRF  315
+
+
+ Score = 13.1 bits (22),  Expect = 586, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  325  HHATNHEG  332
+            H A + EG
+Sbjct  462  HSAESQEG  469
+
+
+ Score = 12.7 bits (21),  Expect = 864, Method: Compositional matrix adjust.
+ Identities = 8/28 (29%), Positives = 12/28 (43%), Gaps = 2/28 (7%)
+
+Query  140  KKYKTEK--AAVYNPTCDGAPTGDAVSC  165
+            KK K E+  +  Y P  +      A+ C
+Sbjct  156  KKQKNEEITSEFYTPIKETLIKMTAIKC  183
+
+
+ Score = 11.9 bits (19),  Expect = 1665, Method: Compositional matrix adjust.
+ Identities = 13/69 (19%), Positives = 25/69 (36%), Gaps = 18/69 (26%)
+
+Query  4    KVRESIQPFWKTISRGLMRFSMQRCQLCKAALTGVETGSVL--------------PLILV  49
+            K  E    F+  I   L++ +  +C+  +AA+ G +   ++                 LV
+Sbjct  159  KNEEITSEFYTPIKETLIKMTAIKCEHWRAAVNGNDKSKIIVKGEKSRSRPENDPETDLV  218
+
+Query  50   ----NVGAD  54
+                N G +
+Sbjct  219  EDNTNFGLN  227
+
+
+ Score = 11.5 bits (18),  Expect = 2120, Method: Compositional matrix adjust.
+ Identities = 2/5 (40%), Positives = 4/5 (80%), Gaps = 0/5 (0%)
+
+Query  346  VEFPT  350
+            ++ PT
+Sbjct  235  IQLPT  239
+
+
+ Score = 11.2 bits (17),  Expect = 2413, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  77   YIQS  80
+            +IQS
+Sbjct  444  FIQS  447
+
+
+ Score = 10.4 bits (15),  Expect = 4982, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 5/7 (71%), Gaps = 1/7 (14%)
+
+Query  223  DVTENPF  229
+            D+ E PF
+Sbjct  282  DLVE-PF  287
+
+
+ Score = 10.0 bits (14),  Expect = 5920, Method: Compositional matrix adjust.
+ Identities = 8/39 (21%), Positives = 12/39 (31%), Gaps = 0/39 (0%)
+
+Query  133  DPKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPR  171
+            DP W  I    +   A        +   +A +     PR
+Sbjct  473  DPPWDEIYASVSRLRASEKVFSSTSVIMNAGASFALTPR  511
+
+
+ Score =  9.6 bits (13),  Expect = 6855, Method: Compositional matrix adjust.
+ Identities = 2/8 (25%), Positives = 4/8 (50%), Gaps = 0/8 (0%)
+
+Query  343  VKAVEFPT  350
+            +   + PT
+Sbjct  453  INGNKLPT  460
+
+
+ Score =  9.6 bits (13),  Expect = 8287, Method: Compositional matrix adjust.
+ Identities = 10/40 (25%), Positives = 15/40 (38%), Gaps = 8/40 (20%)
+
+Query  134  PKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPREE  173
+            P+  MI K  + K  +     +GA T           RE+
+Sbjct  385  PRKAMITKITSVKEMLAFKVDEGAGTKYG--------RED  416
+
+
+ Score =  9.2 bits (12),  Expect = 9932, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  118  DQG  120
+            D G
+Sbjct  148  DDG  150
+
+
+>XP_000008.1 gi ref 8
+Length=793
+
+ Score = 18.1 bits (35),  Expect = 19, Method: Compositional matrix adjust.
+ Identities = 11/41 (27%), Positives = 19/41 (46%), Gaps = 7/41 (17%)
+
+Query  27   RCQLCKAALTGVETGSVLPLILVNVGADTFDEPIGLKGCSG  67
+            R  + K+AL       ++P+ L + G   F+E   + G  G
+Sbjct  642  RLHVKKSAL-------IMPMRLESKGEQGFEESHAMDGTQG  675
+
+
+ Score = 16.2 bits (30),  Expect = 65, Method: Compositional matrix adjust.
+ Identities = 7/12 (58%), Positives = 7/12 (58%), Gaps = 0/12 (0%)
+
+Query  263  SHPDSPWVLYAG  274
+            S P SP  L AG
+Sbjct  611  SQPQSPLFLDAG  622
+
+
+ Score = 15.0 bits (27),  Expect = 155, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 7/7 (100%), Gaps = 0/7 (0%)
+
+Query  57  DEPIGLK  63
+           +EP+GL+
+Sbjct  65  EEPVGLE  71
+
+
+ Score = 15.0 bits (27),  Expect = 169, Method: Compositional matrix adjust.
+ Identities = 16/73 (22%), Positives = 28/73 (38%), Gaps = 7/73 (10%)
+
+Query  68   DYMSVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLRNA-------WEKEFQSPKEYDQG  120
+            ++ S AGE    + +S     +   +G++ R     + A       WE   Q        
+Sbjct  257  EHYSKAGETSFDNLASPEGSHVPVSIGWVWRNGYTDKGALGGLCAEWEYGGQLAATNKLI  316
+
+Query  121  KFPQIQGRMCVFD  133
+            +   IQG++ V D
+Sbjct  317  RTRLIQGKLQVED  329
+
+
+ Score = 13.9 bits (24),  Expect = 369, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  98   RPSRLL  103
+            RP R+L
+Sbjct  130  RPKRIL  135
+
+
+ Score = 13.5 bits (23),  Expect = 442, Method: Compositional matrix adjust.
+ Identities = 6/17 (35%), Positives = 9/17 (53%), Gaps = 0/17 (0%)
+
+Query  183  VCTSDVKMNIPITQETF  199
+            V  S +  +IP  + TF
+Sbjct  398  VNCSKLFQSIPADKNTF  414
+
+
+ Score = 13.1 bits (22),  Expect = 617, Method: Compositional matrix adjust.
+ Identities = 3/11 (27%), Positives = 6/11 (55%), Gaps = 0/11 (0%)
+
+Query  209  QVMPDSQVRFC  219
+            +++P     FC
+Sbjct  133  RILPVETAFFC  143
+
+
+ Score = 13.1 bits (22),  Expect = 639, Method: Compositional matrix adjust.
+ Identities = 5/9 (56%), Positives = 5/9 (56%), Gaps = 0/9 (0%)
+
+Query  112  QSPKEYDQG  120
+            QSP   D G
+Sbjct  614  QSPLFLDAG  622
+
+
+ Score = 13.1 bits (22),  Expect = 702, Method: Compositional matrix adjust.
+ Identities = 6/19 (32%), Positives = 9/19 (47%), Gaps = 0/19 (0%)
+
+Query  97   ARPSRLLRNAWEKEFQSPK  115
+            A P  +LR   ++    PK
+Sbjct  114  ANPGYILRTNPDEPENRPK  132
+
+
+ Score = 12.7 bits (21),  Expect = 772, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 7/16 (44%), Gaps = 0/16 (0%)
+
+Query  160  GDAVSCRVAAPREECA  175
+            GD +       R+E A
+Sbjct  710  GDGLRNMSGTLRQEIA  725
+
+
+ Score = 12.7 bits (21),  Expect = 965, Method: Compositional matrix adjust.
+ Identities = 10/27 (37%), Positives = 14/27 (52%), Gaps = 2/27 (7%)
+
+Query  68   DYMSVAGEKYIQSDSSSAFHRLTSKLG  94
+            DY+ V  E Y ++  +S F  L S  G
+Sbjct  251  DYL-VPPEHYSKAGETS-FDNLASPEG  275
+
+
+ Score = 12.7 bits (21),  Expect = 991, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  261  RQSHPDSP  268
+            RQ   D+P
+Sbjct  165  RQPQLDNP  172
+
+
+ Score = 11.9 bits (19),  Expect = 1688, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 5/11 (45%), Gaps = 0/11 (0%)
+
+Query  106  AWEKEFQSPKE  116
+            +W     SP E
+Sbjct  374  SWAPLQSSPAE  384
+
+
+ Score = 11.2 bits (17),  Expect = 2875, Method: Compositional matrix adjust.
+ Identities = 3/8 (38%), Positives = 4/8 (50%), Gaps = 0/8 (0%)
+
+Query  120  GKFPQIQG  127
+            G F  + G
+Sbjct  342  GAFNDLLG  349
+
+
+ Score = 10.4 bits (15),  Expect = 3985, Method: Compositional matrix adjust.
+ Identities = 3/10 (30%), Positives = 6/10 (60%), Gaps = 0/10 (0%)
+
+Query  275  ESRRQMNIQE  284
+            ES+ +   +E
+Sbjct  657  ESKGEQGFEE  666
+
+
+ Score = 10.4 bits (15),  Expect = 4898, Method: Compositional matrix adjust.
+ Identities = 3/11 (27%), Positives = 4/11 (36%), Gaps = 0/11 (0%)
+
+Query  218  FCSNYDVTENP  228
+            F    +   NP
+Sbjct  106  FIPGREAEANP  116
+
+
+ Score = 10.4 bits (15),  Expect = 4898, Method: Compositional matrix adjust.
+ Identities = 6/27 (22%), Positives = 11/27 (41%), Gaps = 0/27 (0%)
+
+Query  136  WKMIKKYKTEKAAVYNPTCDGAPTGDA  162
+            W M  +  T++A +          G+A
+Sbjct  578  WLMFGRCLTKRAILVIRGGLVFLVGNA  604
+
+
+ Score =  9.6 bits (13),  Expect = 7655, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  91   SKL  93
+            SKL
+Sbjct  401  SKL  403
+
+
+ Score =  9.6 bits (13),  Expect = 8486, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  113  SPK  115
+            +PK
+Sbjct  93   APK  95
+
+
+ Score =  8.5 bits (10),  Expect = 16435, Method: Compositional matrix adjust.
+ Identities = 9/45 (20%), Positives = 17/45 (38%), Gaps = 0/45 (0%)
+
+Query  288  ETSVTPATAEAGPNRVRTGSEIIDSRDKREQSDDNKPHHATNHEG  332
+            ET+    T    PN     +    + +++ Q D+   H    + G
+Sbjct  138  ETAFFCKTGGLIPNNAANVNNNDLNVNRQPQLDNPLQHFELQYGG  182
+
+
+>XP_000016.1 gi ref 16
+Length=496
+
+ Score = 17.7 bits (34),  Expect = 21, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 9/15 (60%), Gaps = 0/15 (0%)
+
+Query  229  FCGFGFFQGVVNERG  243
+            F G GF  G+++  G
+Sbjct  36   FAGSGFPHGIISMYG  50
+
+
+ Score = 16.9 bits (32),  Expect = 45, Method: Compositional matrix adjust.
+ Identities = 7/13 (54%), Positives = 8/13 (62%), Gaps = 0/13 (0%)
+
+Query  92   KLGYIARPSRLLR  104
+            +LG I    RLLR
+Sbjct  322  QLGIILDDVRLLR  334
+
+
+ Score = 16.2 bits (30),  Expect = 74, Method: Compositional matrix adjust.
+ Identities = 17/73 (23%), Positives = 28/73 (38%), Gaps = 3/73 (4%)
+
+Query  247  YCTQRKAEKFTEESRQSHPDSPWVLYAGESRRQMNI--QEKLPETSVTPATAEAGPNRVR  304
+            + + R AEK  +       D   +L  GE    +    Q+  P   V  AT ++G +R+ 
+Sbjct  309  WTSLRAAEKTADMQLGIILDDVRLLRVGEEDMTLQYMGQKTGPRDGVR-ATGDSGTDRID  367
+
+Query  305  TGSEIIDSRDKRE  317
+                + D     E
+Sbjct  368  KSDSVDDLHQWHE  380
+
+
+ Score = 13.1 bits (22),  Expect = 745, Method: Compositional matrix adjust.
+ Identities = 7/23 (30%), Positives = 12/23 (52%), Gaps = 2/23 (9%)
+
+Query  19  GLM--RFSMQRCQLCKAALTGVE  39
+           GLM  RF++   Q     + G++
+Sbjct  54  GLMHSRFTVLGYQARFRGMQGIQ  76
+
+
+ Score = 12.3 bits (20),  Expect = 1017, Method: Compositional matrix adjust.
+ Identities = 21/93 (23%), Positives = 27/93 (29%), Gaps = 9/93 (10%)
+
+Query  157  APTGDAVSCRVAAPREECAYVVKPPKVCTSDVKMNIPITQETFKGCKAAESSQVMPDSQV  216
+            AP   A + R A  +  C Y    P  C       IP     F G         M    +
+Sbjct  1    APMNRATAVREAVMQPPCTY----PGECHDKKSQKIP---GMFAGSGFPHGIISMYGDHL  53
+
+Query  217  RFCSNYDVTENPFCGFGFFQGVVNE--RGRECY  247
+                +          F   QG+  E  RG E +
+Sbjct  54   GLMHSRFTVLGYQARFRGMQGIQFELPRGGENF  86
+
+
+ Score = 11.9 bits (19),  Expect = 1526, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  297  EAGPNR  302
+            E+G N+
+Sbjct  194  ESGDNK  199
+
+
+ Score = 11.2 bits (17),  Expect = 2584, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  313  RDKREQ  318
+             DK+ Q
+Sbjct  25   HDKKSQ  30
+
+
+ Score = 10.4 bits (15),  Expect = 4730, Method: Compositional matrix adjust.
+ Identities = 2/7 (29%), Positives = 6/7 (86%), Gaps = 0/7 (0%)
+
+Query  251  RKAEKFT  257
+            +++ +FT
+Sbjct  236  QQSHEFT  242
+
+
+ Score = 10.0 bits (14),  Expect = 5972, Method: Compositional matrix adjust.
+ Identities = 2/5 (40%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  135  KWKMI  139
+            +W  I
+Sbjct  377  QWHEI  381
+
+
+ Score =  9.2 bits (12),  Expect = 10647, Method: Compositional matrix adjust.
+ Identities = 37/165 (22%), Positives = 55/165 (33%), Gaps = 33/165 (20%)
+
+Query  187  DVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVT----ENPFCGFGFFQG-----  237
+            D K         FKG    +S +   + ++   S++  T    E    G G + G     
+Sbjct  223  DAK-----KANLFKGRATQQSHEFTINRKMTDKSHHRRTFFLAEEFLWGLGTWAGSRADY  277
+
+Query  238  ---VVNERGRECYCTQRKAEKFTEESRQSHPDSPWV-LYAGESRRQMNIQEKLPETSVTP  293
+               V ++       T R   + T+E   +H    W  L A E    M +   L +  +  
+Sbjct  278  TDDVHHQHIHTVVQTFRVGHEITKE---THNAITWTSLRAAEKTADMQLGIILDDVRLLR  334
+
+Query  294  ATAE----------AGP-NRVR-TGSEIIDSRDKREQSDDNKPHH  326
+               E           GP + VR TG    D  DK +  DD    H
+Sbjct  335  VGEEDMTLQYMGQKTGPRDGVRATGDSGTDRIDKSDSVDDLHQWH  379
+
+
+ Score =  9.2 bits (12),  Expect = 10927, Method: Compositional matrix adjust.
+ Identities = 4/13 (31%), Positives = 5/13 (38%), Gaps = 0/13 (0%)
+
+Query  262  QSHPDSPWVLYAG  274
+            Q H  +    Y G
+Sbjct  479  QEHLKARVKKYLG  491
+
+
+ Score =  8.8 bits (11),  Expect = 13441, Method: Compositional matrix adjust.
+ Identities = 17/70 (24%), Positives = 26/70 (37%), Gaps = 18/70 (26%)
+
+Query  257  TEESRQSHPDSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGPNRVRTGS--EIIDSRD  314
+            T+E+           Y  +    + +Q+    T V        PNR  T    EI+    
+Sbjct  147  TKEN----------FYLTQGAGLVGLQQTWVWT-VNLTQTHDFPNRKITQYCLEIL----  191
+
+Query  315  KREQSDDNKP  324
+             + +S DNKP
+Sbjct  192  -KHESGDNKP  200
+
+
+>CAA00011.3 embl 11
+ NP_000011.2 second 11
+Length=678
+
+ Score = 17.7 bits (34),  Expect = 22, Method: Compositional matrix adjust.
+ Identities = 7/13 (54%), Positives = 8/13 (62%), Gaps = 0/13 (0%)
+
+Query  52  GADTFDEPIGLKG  64
+           G  TFD  +GL G
+Sbjct  62  GELTFDPVVGLSG  74
+
+
+ Score = 16.9 bits (32),  Expect = 48, Method: Compositional matrix adjust.
+ Identities = 7/27 (26%), Positives = 16/27 (59%), Gaps = 0/27 (0%)
+
+Query  307  SEIIDSRDKREQSDDNKPHHATNHEGV  333
+            S I+++  ++ +S  + PH   + EG+
+Sbjct  302  SFILETMIRQVESLGHVPHFDEDVEGI  328
+
+
+ Score = 15.4 bits (28),  Expect = 114, Method: Compositional matrix adjust.
+ Identities = 14/61 (23%), Positives = 23/61 (38%), Gaps = 4/61 (7%)
+
+Query  75   EKYIQSDSSSAFHRLTSKLGYIARPSRLLRNAWEKEFQSPKEYDQGKFPQIQGRMCVFDP  134
+              ++QS       R    LG++      +   W++     K+   GK PQ+  R    D 
+Sbjct  297  HNHLQSFILETMIRQVESLGHVPHFDEDVEGIWKR---ISKDGGMGK-PQVFSRSMFNDH  352
+
+Query  135  K  135
+            K
+Sbjct  353  K  353
+
+
+ Score = 14.2 bits (25),  Expect = 256, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  198  TFKGCKA  204
+            TF  CK+
+Sbjct  600  TFNSCKS  606
+
+
+ Score = 14.2 bits (25),  Expect = 301, Method: Compositional matrix adjust.
+ Identities = 12/47 (26%), Positives = 21/47 (45%), Gaps = 2/47 (4%)
+
+Query  186  SDVKMNIPITQ-ETFKGCKAAESSQVMPDSQVRFCSNYDVTENPFCG  231
+            S VK  +P+   ET     A++S +  P +   +  N  + +   CG
+Sbjct  420  SPVKSFLPVVNMETLMYRSASDSMRTQPINNAVY-GNQGLGQEIACG  465
+
+
+ Score = 14.2 bits (25),  Expect = 320, Method: Compositional matrix adjust.
+ Identities = 8/20 (40%), Positives = 12/20 (60%), Gaps = 1/20 (5%)
+
+Query  221  NYDVT-ENPFCGFGFFQGVV  239
+            +YD++ + P C    F GVV
+Sbjct  226  DYDLSYKFPQCRKFAFHGVV  245
+
+
+ Score = 13.9 bits (24),  Expect = 355, Method: Compositional matrix adjust.
+ Identities = 3/13 (23%), Positives = 9/13 (69%), Gaps = 0/13 (0%)
+
+Query  39   ETGSVLPLILVNV  51
+            +TG  +P+ ++ +
+Sbjct  502  DTGPFIPMHMILI  514
+
+
+ Score = 13.1 bits (22),  Expect = 659, Method: Compositional matrix adjust.
+ Identities = 13/59 (22%), Positives = 22/59 (37%), Gaps = 2/59 (3%)
+
+Query  172  EECAYVVKPPKVCTSDVKMNIPITQE-TFKGCKAAESSQVMPDSQVRFCSNYDVTENPF  229
+            E   YV+   K+   D+    P  ++  F G     S  V+ D+ +   +    T   F
+Sbjct  214  EAVNYVITKLKL-DYDLSYKFPQCRKFAFHGVVELGSISVVDDAFIVVLTQVSDTNGSF  271
+
+
+ Score = 11.5 bits (18),  Expect = 1917, Method: Compositional matrix adjust.
+ Identities = 7/30 (23%), Positives = 11/30 (37%), Gaps = 0/30 (0%)
+
+Query  87   HRLTSKLGYIARPSRLLRNAWEKEFQSPKE  116
+             R+    GY A     + N       +PK+
+Sbjct  32   QRMNELKGYFAVQLYSVENFRTDAEGAPKD  61
+
+
+ Score = 11.5 bits (18),  Expect = 2163, Method: Compositional matrix adjust.
+ Identities = 2/8 (25%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  245  ECYCTQRK  252
+            +C+   R+
+Sbjct  564  DCWADARE  571
+
+
+ Score = 11.2 bits (17),  Expect = 2705, Method: Compositional matrix adjust.
+ Identities = 4/15 (27%), Positives = 8/15 (53%), Gaps = 0/15 (0%)
+
+Query  44   LPLILVNVGADTFDE  58
+            LP+  +     T+D+
+Sbjct  364  LPVSHLRALGVTYDQ  378
+
+
+ Score = 10.0 bits (14),  Expect = 5717, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  275  ESR  277
+            ESR
+Sbjct  531  ESR  533
+
+
+ Score =  9.6 bits (13),  Expect = 8565, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  219  CS  220
+            CS
+Sbjct  419  CS  420
+
+
+ Score =  9.2 bits (12),  Expect = 9175, Method: Compositional matrix adjust.
+ Identities = 2/6 (33%), Positives = 3/6 (50%), Gaps = 0/6 (0%)
+
+Query  179  KPPKVC  184
+            KP  + 
+Sbjct  184  KPANLA  189
+
+
+ Score =  9.2 bits (12),  Expect = 9415, Method: Compositional matrix adjust.
+ Identities = 3/14 (21%), Positives = 6/14 (43%), Gaps = 0/14 (0%)
+
+Query  253  AEKFTEESRQSHPD  266
+             E F  ++  +  D
+Sbjct  48   VENFRTDAEGAPKD  61
+
+
+ Score =  8.8 bits (11),  Expect = 13862, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  77   YIQ  79
+            Y++
+Sbjct  470  YVR  472
+
+
+>XP_000040.1 gi ref 40
+Length=396
+
+ Score = 17.7 bits (34),  Expect = 22, Method: Compositional matrix adjust.
+ Identities = 9/34 (26%), Positives = 17/34 (50%), Gaps = 1/34 (3%)
+
+Query  50   NVGADTFDEPIGLKGCSGDYMSVAGEKYIQSDSS  83
+            N+G + F++P  +     DY+ +A       D+S
+Sbjct  96   NLG-NNFNKPGSMDTGDMDYLPIADVDSFMEDNS  128
+
+
+ Score = 15.4 bits (28),  Expect = 107, Method: Compositional matrix adjust.
+ Identities = 5/9 (56%), Positives = 6/9 (67%), Gaps = 0/9 (0%)
+
+Query  248  CTQRKAEKF  256
+             TQR+ E F
+Sbjct  175  ITQRQTENF  183
+
+
+ Score = 15.4 bits (28),  Expect = 131, Method: Compositional matrix adjust.
+ Identities = 5/14 (36%), Positives = 8/14 (57%), Gaps = 0/14 (0%)
+
+Query  52   GADTFDEPIGLKGC  65
+            GA+ FD+ +   G 
+Sbjct  382  GANPFDKVLSTNGI  395
+
+
+ Score = 15.0 bits (27),  Expect = 142, Method: Compositional matrix adjust.
+ Identities = 7/22 (32%), Positives = 13/22 (59%), Gaps = 0/22 (0%)
+
+Query  327  ATNHEGVTTIEDIIKSVKAVEF  348
+            A +H+   +   I+KSV A+ +
+Sbjct  52   ANDHQLGASNLLIVKSVSALIY  73
+
+
+ Score = 13.9 bits (24),  Expect = 324, Method: Compositional matrix adjust.
+ Identities = 11/36 (31%), Positives = 15/36 (42%), Gaps = 6/36 (17%)
+
+Query  266  DSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGPN  301
+            D+P  L+ G+S      Q    +  V  AT   G N
+Sbjct  355  DTPKQLFYGKS------QSSTRDPPVNNATTGRGAN  384
+
+
+ Score = 13.9 bits (24),  Expect = 360, Method: Compositional matrix adjust.
+ Identities = 11/39 (28%), Positives = 17/39 (44%), Gaps = 1/39 (3%)
+
+Query  69   YMSVAGEKYIQSDSSSAFHRL-TSKLGYIARPSRLLRNA  106
+            YM    E    +D  +  H+L  S L  +   S L+ +A
+Sbjct  37   YMKFMTEHKRLTDYGANDHQLGASNLLIVKSVSALIYSA  75
+
+
+ Score = 13.9 bits (24),  Expect = 406, Method: Compositional matrix adjust.
+ Identities = 11/47 (23%), Positives = 23/47 (49%), Gaps = 6/47 (13%)
+
+Query  6    RESIQPFWKTISRGLMRFSMQRCQLCKAALTGVETGSVLP---LILV  49
+            R ++   W+ I+  +    + RCQ+       + +G+ LP   ++LV
+Sbjct  221  RRTMFRHWQDITEKVA-LDVFRCQVT--GTDPIVSGTALPFDKVVLV  264
+
+
+ Score = 13.1 bits (22),  Expect = 570, Method: Compositional matrix adjust.
+ Identities = 7/22 (32%), Positives = 8/22 (36%), Gaps = 0/22 (0%)
+
+Query  248  CTQRKAEKFTEESRQSHPDSPW  269
+             TQR      E   +S   S W
+Sbjct  288  LTQRSINMSREHFHESRYASCW  309
+
+
+ Score = 11.5 bits (18),  Expect = 2076, Method: Compositional matrix adjust.
+ Identities = 12/43 (28%), Positives = 19/43 (44%), Gaps = 6/43 (14%)
+
+Query  38   VETGSV--LPLILVNVGADTFDEPIGLKGCSGDYMSVAGEKYI  78
+            ++TG +  LP+  V    D+F E     G   D +    +K I
+Sbjct  107  MDTGDMDYLPIADV----DSFMEDNSRHGEKQDLIWWVWQKNI  145
+
+
+ Score = 11.5 bits (18),  Expect = 2076, Method: Compositional matrix adjust.
+ Identities = 9/33 (27%), Positives = 14/33 (42%), Gaps = 0/33 (0%)
+
+Query  14   KTISRGLMRFSMQRCQLCKAALTGVETGSVLPL  46
+            KT+S     F+M         +T  +T + L L
+Sbjct  154  KTMSIMWDTFTMSGTWREVTPITQRQTENFLTL  186
+
+
+ Score = 10.4 bits (15),  Expect = 4046, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 4/7 (57%), Gaps = 0/7 (0%)
+
+Query  331  EGVTTIE  337
+            E   T+E
+Sbjct  181  ENFLTLE  187
+
+
+ Score = 10.0 bits (14),  Expect = 6239, Method: Compositional matrix adjust.
+ Identities = 2/13 (15%), Positives = 5/13 (38%), Gaps = 0/13 (0%)
+
+Query  96   IARPSRLLRNAWE  108
+            +    R +   W+
+Sbjct  217  VGLKRRTMFRHWQ  229
+
+
+ Score =  9.2 bits (12),  Expect = 11640, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  327  ATN  329
+            +TN
+Sbjct  391  STN  393
+
+
+>P00025.2 swiss 25
+Length=320
+
+ Score = 17.7 bits (34),  Expect = 24, Method: Compositional matrix adjust.
+ Identities = 13/56 (23%), Positives = 23/56 (41%), Gaps = 3/56 (5%)
+
+Query  219  CSNYDVTENPFCGFGFFQGVVNERGRECYCTQRKAEKFTEESRQSHPDSPWVLYAG  274
+            C++++   N + G  F  G    RG          E+ T ++      SP ++Y G
+Sbjct  88   CNHFEAESNMWDGTCFSHGT---RGARMLTWSHADERDTGQTCDDLRSSPQMVYEG  140
+
+
+ Score = 16.5 bits (31),  Expect = 47, Method: Compositional matrix adjust.
+ Identities = 8/26 (31%), Positives = 12/26 (46%), Gaps = 0/26 (0%)
+
+Query  311  DSRDKREQSDDNKPHHATNHEGVTTI  336
+            D RD  +  DD +      +EG+ T 
+Sbjct  119  DERDTGQTCDDLRSSPQMVYEGLATF  144
+
+
+ Score = 12.7 bits (21),  Expect = 793, Method: Compositional matrix adjust.
+ Identities = 3/10 (30%), Positives = 6/10 (60%), Gaps = 0/10 (0%)
+
+Query  270  VLYAGESRRQ  279
+            ++Y G+ R  
+Sbjct  173  IVYFGQWRHN  182
+
+
+ Score = 12.7 bits (21),  Expect = 793, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 6/16 (38%), Gaps = 0/16 (0%)
+
+Query  311  DSRDKREQSDDNKPHH  326
+            D R    +  D   HH
+Sbjct  276  DKRALSRERGDRILHH  291
+
+
+ Score = 11.9 bits (19),  Expect = 1422, Method: Compositional matrix adjust.
+ Identities = 5/30 (17%), Positives = 12/30 (40%), Gaps = 0/30 (0%)
+
+Query  79   QSDSSSAFHRLTSKLGYIARPSRLLRNAWE  108
+             +D   + HR    L +  + +    + W+
+Sbjct  291  HNDVLLSTHRREINLVHYQKNTLQFYHHWD  320
+
+
+ Score =  8.8 bits (11),  Expect = 13075, Method: Compositional matrix adjust.
+ Identities = 3/20 (15%), Positives = 8/20 (40%), Gaps = 0/20 (0%)
+
+Query  280  MNIQEKLPETSVTPATAEAG  299
+            +N+     ++  +    E G
+Sbjct  34   LNVDACYAKSKESMERTETG  53
+
+
+>CAA00019.3 embl 19
+ NP_000019.2 second 19
+Length=133
+
+ Score = 16.9 bits (32),  Expect = 32, Method: Compositional matrix adjust.
+ Identities = 11/31 (35%), Positives = 14/31 (45%), Gaps = 3/31 (10%)
+
+Query  171  REECAYVVKPPKVCTSDVKMNIPITQETFKG  201
+            R    +VV      T+D+  N   TQ TF G
+Sbjct  33   RRGFCFVVFDAAEYTADIPAN---TQSTFAG  60
+
+
+ Score = 14.2 bits (25),  Expect = 253, Method: Compositional matrix adjust.
+ Identities = 7/30 (23%), Positives = 15/30 (50%), Gaps = 0/30 (0%)
+
+Query  204  AAESSQVMPDSQVRFCSNYDVTENPFCGFG  233
+            AAE +  +P +     + YD+ +  +  +G
+Sbjct  43   AAEYTADIPANTQSTFAGYDIDQLQYEDWG  72
+
+
+ Score = 12.7 bits (21),  Expect = 895, Method: Compositional matrix adjust.
+ Identities = 3/15 (20%), Positives = 8/15 (53%), Gaps = 0/15 (0%)
+
+Query  161  DAVSCRVAAPREECA  175
+            D+V  ++   ++ C 
+Sbjct  2    DSVITKLVIEKDHCG  16
+
+
+>mydb:id45 general 45
+Length=466
+
+ Score = 17.3 bits (33),  Expect = 33, Method: Compositional matrix adjust.
+ Identities = 11/36 (31%), Positives = 18/36 (50%), Gaps = 6/36 (17%)
+
+Query  235  FQGVVNERGRE----CYCTQRK--AEKFTEESRQSH  264
+            F+  +N  GR+     Y +++     K TE  RQ+H
+Sbjct  357  FEFPINSYGRQEVRAVYLSRQYVYGRKVTENLRQNH  392
+
+
+ Score = 16.5 bits (31),  Expect = 48, Method: Compositional matrix adjust.
+ Identities = 7/16 (44%), Positives = 11/16 (69%), Gaps = 0/16 (0%)
+
+Query  203  KAAESSQVMPDSQVRF  218
+            + AES++V P   V+F
+Sbjct  120  RQAESTEVDPSLVVQF  135
+
+
+ Score = 15.8 bits (29),  Expect = 85, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 10/15 (67%), Gaps = 0/15 (0%)
+
+Query  336  IEDIIKSVKAVEFPT  350
+            ++DI++S  A   PT
+Sbjct  172  VDDILESRTAEVIPT  186
+
+
+ Score = 15.4 bits (28),  Expect = 124, Method: Compositional matrix adjust.
+ Identities = 18/85 (21%), Positives = 32/85 (38%), Gaps = 13/85 (15%)
+
+Query  184  CTSDVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVTENPFCGFGFFQGVVNERG  243
+            C   V ++ P  ++       + +++V+P   VR   N+     P  G      + +E+ 
+Sbjct  157  CILKVSISYPSDRQYVDDILESRTAEVIPTGLVRTALNF-----PGAGSNSLPNLHSEKS  211
+
+Query  244  RECYCTQRKAEKFTEESRQSHPDSP  268
+               Y    K  KFT +      D P
+Sbjct  212  AMTYF---KLVKFTIDE-----DDP  228
+
+
+ Score = 13.1 bits (22),  Expect = 615, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 6/10 (60%), Gaps = 0/10 (0%)
+
+Query  40   TGSVLPLILV  49
+            T  V+P  LV
+Sbjct  180  TAEVIPTGLV  189
+
+
+ Score = 13.1 bits (22),  Expect = 631, Method: Compositional matrix adjust.
+ Identities = 5/18 (28%), Positives = 7/18 (39%), Gaps = 0/18 (0%)
+
+Query  53   ADTFDEPIGLKGCSGDYM  70
+            AD F   +      GD +
+Sbjct  435  ADAFSTDVEANTSKGDRL  452
+
+
+ Score = 12.3 bits (20),  Expect = 1033, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 6/8 (75%), Gaps = 0/8 (0%)
+
+Query  310  IDSRDKRE  317
+            ID R++ E
+Sbjct  94   IDGRNQIE  101
+
+
+ Score = 12.3 bits (20),  Expect = 1126, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  153  TCDGAPTG  160
+            T +  PTG
+Sbjct  180  TAEVIPTG  187
+
+
+ Score = 12.3 bits (20),  Expect = 1176, Method: Compositional matrix adjust.
+ Identities = 5/21 (24%), Positives = 11/21 (52%), Gaps = 0/21 (0%)
+
+Query  317  EQSDDNKPHHATNHEGVTTIE  337
+            ++ D N+   A +   + T+E
+Sbjct  224  DEDDPNQKKVAGSVSALLTVE  244
+
+
+ Score = 11.9 bits (19),  Expect = 1460, Method: Compositional matrix adjust.
+ Identities = 5/12 (42%), Positives = 6/12 (50%), Gaps = 0/12 (0%)
+
+Query  53   ADTFDEPIGLKG  64
+            A  F+ PI   G
+Sbjct  354  AQPFEFPINSYG  365
+
+
+ Score = 11.5 bits (18),  Expect = 1735, Method: Compositional matrix adjust.
+ Identities = 3/11 (27%), Positives = 7/11 (64%), Gaps = 0/11 (0%)
+
+Query  57   DEPIGLKGCSG  67
+            ++P  L+G + 
+Sbjct  274  EDPNTLRGTAA  284
+
+
+ Score = 10.8 bits (16),  Expect = 3587, Method: Compositional matrix adjust.
+ Identities = 9/29 (31%), Positives = 13/29 (45%), Gaps = 5/29 (17%)
+
+Query  231  GFGFFQGVV----NERGRECYCTQRKAEK  255
+            GF    GV+     E G +   T+  A+K
+Sbjct  324  GFLGMDGVICVECTESGEKVNMTE-NAQK  351
+
+
+ Score = 10.0 bits (14),  Expect = 5431, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 7/10 (70%), Gaps = 1/10 (10%)
+
+Query  184  CT-SDVKMNI  192
+            CT S  K+N+
+Sbjct  336  CTESGEKVNM  345
+
+
+ Score =  9.6 bits (13),  Expect = 7477, Method: Compositional matrix adjust.
+ Identities = 5/20 (25%), Positives = 8/20 (40%), Gaps = 2/20 (10%)
+
+Query  231  GFGFFQGVVNERGRECYCTQ  250
+            GF   +G +   G    C +
+Sbjct  318  GFLMDKGFLGMDG--VICVE  335
+
+
+ Score =  9.2 bits (12),  Expect = 9773, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  155  DGA  157
+            DG 
+Sbjct  329  DGV  331
+
+
+ Score =  9.2 bits (12),  Expect = 10934, Method: Compositional matrix adjust.
+ Identities = 1/4 (25%), Positives = 2/4 (50%), Gaps = 0/4 (0%)
+
+Query  245  ECYC  248
+             C+ 
+Sbjct  268  RCFL  271
+
+
+ Score =  8.8 bits (11),  Expect = 11920, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  215  QVR  217
+            +VR
+Sbjct  368  EVR  370
+
+
+>AAB00018.1 genbank 18
+Length=481
+
+ Score = 16.9 bits (32),  Expect = 40, Method: Compositional matrix adjust.
+ Identities = 7/22 (32%), Positives = 12/22 (55%), Gaps = 0/22 (0%)
+
+Query  99   PSRLLRNAWEKEFQSPKEYDQG  120
+            P R L++ W+ E    ++ D G
+Sbjct  1    PVRSLKDIWKGEETILEDKDMG  22
+
+
+ Score = 15.8 bits (29),  Expect = 90, Method: Compositional matrix adjust.
+ Identities = 10/34 (29%), Positives = 17/34 (50%), Gaps = 5/34 (15%)
+
+Query  111  FQSPKEYDQGKFPQIQGRM---CVFDPKWKMIKK  141
+            F+ P++   GK  Q++ +      F  KW  +KK
+Sbjct  223  FEFPRQQPDGKATQLRAKTPQGITF--KWCAVKK  254
+
+
+ Score = 14.6 bits (26),  Expect = 216, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 6/7 (86%), Gaps = 0/7 (0%)
+
+Query  278  RQMNIQE  284
+            RQ+ +QE
+Sbjct  442  RQLQLQE  448
+
+
+ Score = 14.6 bits (26),  Expect = 240, Method: Compositional matrix adjust.
+ Identities = 5/7 (71%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  269  WVLYAGE  275
+            WV  AGE
+Sbjct  301  WVAEAGE  307
+
+
+ Score = 13.5 bits (23),  Expect = 443, Method: Compositional matrix adjust.
+ Identities = 15/46 (33%), Positives = 20/46 (43%), Gaps = 9/46 (20%)
+
+Query  158  PTGDAVSCRVAAPR----EECAYVVKPPKVC-TSDVKMNIPITQET  198
+            P G A   R   P+    + CA  VK  K+  T D K+    +QE 
+Sbjct  230  PDGKATQLRAKTPQGITFKWCA--VK--KIAFTHDDKLGDKFSQEA  271
+
+
+ Score = 13.5 bits (23),  Expect = 487, Method: Compositional matrix adjust.
+ Identities = 5/17 (29%), Positives = 6/17 (35%), Gaps = 0/17 (0%)
+
+Query  152  PTCDGAPTGDAVSCRVA  168
+            P     P G A   + A
+Sbjct  167  PLLSSEPVGIATVLKAA  183
+
+
+ Score = 13.5 bits (23),  Expect = 504, Method: Compositional matrix adjust.
+ Identities = 3/5 (60%), Positives = 5/5 (100%), Gaps = 0/5 (0%)
+
+Query  58   EPIGL  62
+            EP+G+
+Sbjct  172  EPVGI  176
+
+
+ Score = 11.2 bits (17),  Expect = 2411, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 4/7 (57%), Gaps = 0/7 (0%)
+
+Query  115  KEYDQGK  121
+            K Y  GK
+Sbjct  158  KAYLDGK  164
+
+
+ Score = 10.4 bits (15),  Expect = 4376, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  150  YNPT  153
+            + PT
+Sbjct  110  FGPT  113
+
+
+ Score = 10.4 bits (15),  Expect = 5112, Method: Compositional matrix adjust.
+ Identities = 2/6 (33%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  68   DYMSVA  73
+            +YM + 
+Sbjct  139  NYMRMG  144
+
+
+ Score = 10.0 bits (14),  Expect = 5525, Method: Compositional matrix adjust.
+ Identities = 6/27 (22%), Positives = 9/27 (33%), Gaps = 0/27 (0%)
+
+Query  136  WKMIKKYKTEKAAVYNPTCDGAPTGDA  162
+            WK  +    +K   +     G P   A
+Sbjct  9    WKGEETILEDKDMGFQHWWLGHPISGA  35
+
+
+ Score =  9.6 bits (13),  Expect = 7160, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  214  SQV  216
+            SQV
+Sbjct  477  SQV  479
+
+
+ Score =  8.8 bits (11),  Expect = 13799, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  317  EQS  319
+            EQ+
+Sbjct  184  EQA  186
+
+
+>NP_000047.1 refseq 47
+ AAC00047.1 gb second 47
+Length=167
+
+ Score = 16.5 bits (31),  Expect = 47, Method: Compositional matrix adjust.
+ Identities = 6/9 (67%), Positives = 6/9 (67%), Gaps = 0/9 (0%)
+
+Query  179  KPPKVCTSD  187
+            KPP   TSD
+Sbjct  6    KPPVTTTSD  14
+
+
+ Score = 12.3 bits (20),  Expect = 1212, Method: Compositional matrix adjust.
+ Identities = 5/14 (36%), Positives = 6/14 (43%), Gaps = 0/14 (0%)
+
+Query  287  PETSVTPATAEAGP  300
+            P T +T A     P
+Sbjct  154  PATDLTVAATGGQP  167
+
+
+ Score = 10.8 bits (16),  Expect = 3082, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  215  QVRF  218
+            ++RF
+Sbjct  82   RIRF  85
+
+
+ Score =  9.2 bits (12),  Expect = 10113, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  190  MNI  192
+            +N+
+Sbjct  144  LNV  146
+
+
+ Score =  6.5 bits (5),  Expect = 71994, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  33   AAL  35
+             +L
+Sbjct  130  ISL  132
+
+
+>NP_000023.1 refseq 23
+ AAC00023.1 gb second 23
+Length=517
+
+ Score = 16.5 bits (31),  Expect = 47, Method: Compositional matrix adjust.
+ Identities = 9/49 (18%), Positives = 18/49 (37%), Gaps = 0/49 (0%)
+
+Query  265  PDSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGPNRVRTGSEIIDSR  313
+            P  P +++     + MN + +     + P T   G        +  D+R
+Sbjct  346  PKRPTIVFGAPLDKAMNQRARSVHAQLKPQTKVLGIEMPENKKKYADTR  394
+
+
+ Score = 15.8 bits (29),  Expect = 94, Method: Compositional matrix adjust.
+ Identities = 18/77 (23%), Positives = 32/77 (42%), Gaps = 10/77 (13%)
+
+Query  230  CGFGFFQGVVNERGRE----CYCTQRKAEKFTEESRQSHPDSPWVLYAGESRRQMNIQEK  285
+            CG     G V+ R R+    C  T++   +F+        D+   L  G S+  +N +  
+Sbjct  177  CGKDGGPGTVDGRARKNWEWCIRTRKGLAEFS-----CFADTLQFLSHG-SQVDLNSERM  230
+
+Query  286  LPETSVTPATAEAGPNR  302
+             PE ++   +    P+R
+Sbjct  231  TPEVNIAFESHLLKPDR  247
+
+
+ Score = 15.4 bits (28),  Expect = 111, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 9/15 (60%), Gaps = 0/15 (0%)
+
+Query  315  KREQSDDNKPHHATN  329
+            +R  +  NKP  A+N
+Sbjct  479  RRSSTGINKPAAASN  493
+
+
+ Score = 15.4 bits (28),  Expect = 141, Method: Compositional matrix adjust.
+ Identities = 13/48 (27%), Positives = 21/48 (44%), Gaps = 8/48 (17%)
+
+Query  71   SVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLRNAWEKEFQSPKEYD  118
+            SV G+K   S    +F ++ +K      P  L  N  +   Q P ++D
+Sbjct  94   SVTGQK---SGFMGSFQKIKNK-----EPMYLELNDRKHGMQRPLDFD  133
+
+
+ Score = 14.6 bits (26),  Expect = 228, Method: Compositional matrix adjust.
+ Identities = 5/19 (26%), Positives = 10/19 (53%), Gaps = 0/19 (0%)
+
+Query  180  PPKVCTSDVKMNIPITQET  198
+            P KV      + +P+ ++T
+Sbjct  75   PEKVTVEHNAVEVPVFEKT  93
+
+
+ Score = 13.9 bits (24),  Expect = 343, Method: Compositional matrix adjust.
+ Identities = 6/16 (38%), Positives = 9/16 (56%), Gaps = 2/16 (13%)
+
+Query  51   VGADTFDEPIGLKGCS  66
+            +G D F E  G++  S
+Sbjct  258  LGTDPFSE--GMRSAS  271
+
+
+ Score = 13.5 bits (23),  Expect = 448, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 7/11 (64%), Gaps = 0/11 (0%)
+
+Query  234  FFQGVVNERGR  244
+            +F+   N +GR
+Sbjct  302  YFRHKCNMKGR  312
+
+
+ Score = 13.5 bits (23),  Expect = 532, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 8/11 (73%), Gaps = 0/11 (0%)
+
+Query  43   VLPLILVNVGA  53
+            +LP   +++GA
+Sbjct  278  ILPGRTLSIGA  288
+
+
+ Score = 12.3 bits (20),  Expect = 1129, Method: Compositional matrix adjust.
+ Identities = 4/12 (33%), Positives = 5/12 (42%), Gaps = 0/12 (0%)
+
+Query  169  APREECAYVVKP  180
+             PR     + KP
+Sbjct  477  GPRRSSTGINKP  488
+
+
+ Score = 11.5 bits (18),  Expect = 1768, Method: Compositional matrix adjust.
+ Identities = 6/25 (24%), Positives = 13/25 (52%), Gaps = 0/25 (0%)
+
+Query  82   SSSAFHRLTSKLGYIARPSRLLRNA  106
+            +S+   R ++ +   A  S  ++NA
+Sbjct  474  TSNGPRRSSTGINKPAAASNTIKNA  498
+
+
+ Score = 11.5 bits (18),  Expect = 2138, Method: Compositional matrix adjust.
+ Identities = 5/27 (19%), Positives = 14/27 (52%), Gaps = 0/27 (0%)
+
+Query  186  SDVKMNIPITQETFKGCKAAESSQVMP  212
+            SD+    P  + + +  +  ++S ++P
+Sbjct  320  SDLSPTNPPIRSSDQLHEIGDASIILP  346
+
+
+ Score = 11.2 bits (17),  Expect = 2968, Method: Compositional matrix adjust.
+ Identities = 8/29 (28%), Positives = 11/29 (38%), Gaps = 3/29 (10%)
+
+Query  106  AWEKEFQSPKEYDQGKFPQIQGRMCVFDP  134
+            A+E     P   D+G    +   M   DP
+Sbjct  237  AFESHLLKP---DRGIERIVYEEMLGTDP  262
+
+
+ Score = 10.8 bits (16),  Expect = 3321, Method: Compositional matrix adjust.
+ Identities = 16/65 (25%), Positives = 21/65 (32%), Gaps = 14/65 (22%)
+
+Query  167  VAAPREECAYVVKPPKVCTSDVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVTE  226
+            V+  RE CA  +   KV          I   T    KAA     +  S +R   N  +  
+Sbjct  11   VSNNREVCAMFLVDQKV----------IAHLTDNWEKAAP----LATSDIRVSGNAQLEA  56
+
+Query  227  NPFCG  231
+                G
+Sbjct  57   RELSG  61
+
+
+ Score = 10.4 bits (15),  Expect = 4649, Method: Compositional matrix adjust.
+ Identities = 4/18 (22%), Positives = 7/18 (39%), Gaps = 0/18 (0%)
+
+Query  189  KMNIPITQETFKGCKAAE  206
+            ++NI       K  +  E
+Sbjct  233  EVNIAFESHLLKPDRGIE  250
+
+
+ Score = 10.0 bits (14),  Expect = 5621, Method: Compositional matrix adjust.
+ Identities = 6/20 (30%), Positives = 7/20 (35%), Gaps = 2/20 (10%)
+
+Query  82   SSSAFHRLTSKLGYIARPSR  101
+            SS   H +      I  P R
+Sbjct  331  SSDQLHEIGD--ASIILPKR  348
+
+
+ Score = 10.0 bits (14),  Expect = 5670, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  36   TGV  38
+            TG+
+Sbjct  483  TGI  485
+
+
+ Score =  9.6 bits (13),  Expect = 7157, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 3/6 (50%), Gaps = 0/6 (0%)
+
+Query  211  MPDSQV  216
+            MP   V
+Sbjct  505  MPQPGV  510
+
+
+ Score =  9.2 bits (12),  Expect = 10643, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  300  PNR  302
+            P R
+Sbjct  280  PGR  282
+
+
+ Score =  9.2 bits (12),  Expect = 11208, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  41   GSV  43
+            G+V
+Sbjct  184  GTV  186
+
+
+ Score =  8.5 bits (10),  Expect = 17703, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  180  PPK  182
+            P K
+Sbjct  443  PAK  445
+
+
+>mydb:id13 general 13
+Length=701
+
+ Score = 16.9 bits (32),  Expect = 48, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  180  PPKVCTSD  187
+            PP +C  D
+Sbjct  508  PPDICNDD  515
+
+
+ Score = 16.5 bits (31),  Expect = 56, Method: Compositional matrix adjust.
+ Identities = 5/8 (63%), Positives = 7/8 (88%), Gaps = 0/8 (0%)
+
+Query  326  HATNHEGV  333
+            +AT HEG+
+Sbjct  424  YATRHEGL  431
+
+
+ Score = 16.2 bits (30),  Expect = 74, Method: Compositional matrix adjust.
+ Identities = 5/14 (36%), Positives = 9/14 (64%), Gaps = 0/14 (0%)
+
+Query  37   GVETGSVLPLILVN  50
+            G++ GS+L    +N
+Sbjct  332  GIQKGSILEDAFIN  345
+
+
+ Score = 14.2 bits (25),  Expect = 258, Method: Compositional matrix adjust.
+ Identities = 16/63 (25%), Positives = 23/63 (37%), Gaps = 12/63 (19%)
+
+Query  65   CSGDYMSVAGEKYIQSDSSSAFHRLTSKLGYIARPSRLLRNAWEKEFQSPKEYDQGKFPQ  124
+             + D+ S A  KY  S S +  H      G + +  +L  N     F   K Y       
+Sbjct  406  LNADFNSAAENKYWLSLSYATRHE-----GLLIKYGQLYGNLSFAAFFHSKAY-------  453
+
+Query  125  IQG  127
+            I+G
+Sbjct  454  IRG  456
+
+
+ Score = 14.2 bits (25),  Expect = 277, Method: Compositional matrix adjust.
+ Identities = 8/25 (32%), Positives = 12/25 (48%), Gaps = 2/25 (8%)
+
+Query  136  WKMIKKYKTEKAAVYNPTCDGAPTG  160
+            W++    K ++   Y  TC G P G
+Sbjct  679  WRLQFTVKGDEGG-YTITC-GRPAG  701
+
+
+ Score = 14.2 bits (25),  Expect = 329, Method: Compositional matrix adjust.
+ Identities = 4/13 (31%), Positives = 8/13 (62%), Gaps = 0/13 (0%)
+
+Query  28  CQLCKAALTGVET  40
+           C++     TG++T
+Sbjct  41  CRIIALLRTGLDT  53
+
+
+ Score = 13.9 bits (24),  Expect = 394, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 7/15 (47%), Gaps = 0/15 (0%)
+
+Query  231  GFGFFQGVVNERGRE  245
+            G G     +N  GRE
+Sbjct  657  GLGKMGEGLNGSGRE  671
+
+
+ Score = 13.1 bits (22),  Expect = 689, Method: Compositional matrix adjust.
+ Identities = 8/20 (40%), Positives = 12/20 (60%), Gaps = 3/20 (15%)
+
+Query  181  PKVCT---SDVKMNIPITQE  197
+            PK+ T   SDV  ++  TQ+
+Sbjct  605  PKLLTLLMSDVIGSLTPTQK  624
+
+
+ Score = 12.7 bits (21),  Expect = 939, Method: Compositional matrix adjust.
+ Identities = 5/13 (38%), Positives = 6/13 (46%), Gaps = 0/13 (0%)
+
+Query  62   LKGCSGDYMSVAG  74
+            +KG  G Y    G
+Sbjct  685  VKGDEGGYTITCG  697
+
+
+ Score = 11.9 bits (19),  Expect = 1313, Method: Compositional matrix adjust.
+ Identities = 11/39 (28%), Positives = 14/39 (36%), Gaps = 1/39 (3%)
+
+Query  120  GKFPQIQGRMCVFD-PKWKMIKKYKTEKAAVYNPTCDGA  157
+            G     Q  M + D PK     K +    AV   + DG 
+Sbjct  617  GSLTPTQKFMIIIDGPKVLTSGKRQRFPEAVQMYSLDGG  655
+
+
+ Score = 11.9 bits (19),  Expect = 1419, Method: Compositional matrix adjust.
+ Identities = 6/14 (43%), Positives = 7/14 (50%), Gaps = 3/14 (21%)
+
+Query  114  PKEYDQGK---FPQ  124
+            PK    GK   FP+
+Sbjct  632  PKVLTSGKRQRFPE  645
+
+
+ Score = 11.2 bits (17),  Expect = 2659, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  48   LVNV  51
+            L+NV
+Sbjct  459  LLNV  462
+
+
+ Score = 10.8 bits (16),  Expect = 3186, Method: Compositional matrix adjust.
+ Identities = 4/14 (29%), Positives = 5/14 (36%), Gaps = 0/14 (0%)
+
+Query  320  DDNKPHHATNHEGV  333
+            DD      TN   +
+Sbjct  587  DDLADGSGTNWSAI  600
+
+
+ Score = 10.8 bits (16),  Expect = 3687, Method: Compositional matrix adjust.
+ Identities = 4/12 (33%), Positives = 6/12 (50%), Gaps = 0/12 (0%)
+
+Query  36  TGVETGSVLPLI  47
+           TG+      PL+
+Sbjct  7   TGMSDKIAPPLV  18
+
+
+ Score = 10.0 bits (14),  Expect = 5337, Method: Compositional matrix adjust.
+ Identities = 6/17 (35%), Positives = 8/17 (47%), Gaps = 5/17 (29%)
+
+Query  313  RD-----KREQSDDNKP  324
+            RD     + E SD + P
+Sbjct  493  RDFHASVEHEISDTHPP  509
+
+
+ Score = 10.0 bits (14),  Expect = 6504, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  122  FPQ  124
+             PQ
+Sbjct  279  LPQ  281
+
+
+ Score =  9.6 bits (13),  Expect = 7463, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  69   YMS  71
+            +MS
+Sbjct  215  FMS  217
+
+
+ Score =  9.6 bits (13),  Expect = 8863, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  331  EGV  333
+            EG+
+Sbjct  663  EGL  665
+
+
+ Score =  8.8 bits (11),  Expect = 11872, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  52   GAD  54
+            GA+
+Sbjct  561  GAN  563
+
+
+ Score =  8.8 bits (11),  Expect = 14343, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  326  HAT  328
+            +AT
+Sbjct  93   YAT  95
+
+
+>mydb:id37 general 37
+Length=372
+
+ Score = 16.5 bits (31),  Expect = 57, Method: Compositional matrix adjust.
+ Identities = 12/47 (26%), Positives = 20/47 (43%), Gaps = 4/47 (9%)
+
+Query  230  CGFGFFQGVVNERGRECYCTQRKAEKFTEESRQSHPDSPW---VLYA  273
+             G   +  +V ++ R C   Q+K + F  E   +   S W   +LY 
+Sbjct  233  AGIHIYTHIV-QKQRSCPLQQKKFDCFLTELAVARCLSVWNNNLLYV  278
+
+
+ Score = 14.6 bits (26),  Expect = 206, Method: Compositional matrix adjust.
+ Identities = 5/15 (33%), Positives = 8/15 (53%), Gaps = 0/15 (0%)
+
+Query  99   PSRLLRNAWEKEFQS  113
+            P R+LR      F++
+Sbjct  346  PDRILRGMTTGPFKA  360
+
+
+ Score = 14.6 bits (26),  Expect = 232, Method: Compositional matrix adjust.
+ Identities = 13/59 (22%), Positives = 21/59 (36%), Gaps = 4/59 (7%)
+
+Query  187  DVKMNIPITQETFKGCKAAESSQVMPDSQVRFCSNYDVT----ENPFCGFGFFQGVVNE  241
+            D   N+    +   G   ++ + V+P  +  F S   V     E P C        VN+
+Sbjct  96   DFVRNVNFAVKNLSGLATSQDTDVVPGCKTEFASELIVRLMNREVPNCDDLTGLKQVNK  154
+
+
+ Score = 13.9 bits (24),  Expect = 353, Method: Compositional matrix adjust.
+ Identities = 9/25 (36%), Positives = 12/25 (48%), Gaps = 0/25 (0%)
+
+Query  39   ETGSVLPLILVNVGADTFDEPIGLK  63
+            E  S L + L+N      D+  GLK
+Sbjct  126  EFASELIVRLMNREVPNCDDLTGLK  150
+
+
+ Score = 13.5 bits (23),  Expect = 504, Method: Compositional matrix adjust.
+ Identities = 6/25 (24%), Positives = 10/25 (40%), Gaps = 0/25 (0%)
+
+Query  272  YAGESRRQMNIQEKLPETSVTPATA  296
+            + GE ++   +  K P       TA
+Sbjct  58   FRGEQKKNTVLITKCPPVRYMQVTA  82
+
+
+ Score = 11.9 bits (19),  Expect = 1612, Method: Compositional matrix adjust.
+ Identities = 5/18 (28%), Positives = 7/18 (39%), Gaps = 0/18 (0%)
+
+Query  160  GDAVSCRVAAPREECAYV  177
+            GD     +   RE+   V
+Sbjct  38   GDGEGTDLNPTREDTTAV  55
+
+
+ Score = 11.2 bits (17),  Expect = 2714, Method: Compositional matrix adjust.
+ Identities = 3/11 (27%), Positives = 6/11 (55%), Gaps = 0/11 (0%)
+
+Query  164  SCRVAAPREEC  174
+            SC +   + +C
+Sbjct  247  SCPLQQKKFDC  257
+
+
+ Score = 10.0 bits (14),  Expect = 5479, Method: Compositional matrix adjust.
+ Identities = 4/21 (19%), Positives = 9/21 (43%), Gaps = 0/21 (0%)
+
+Query  198  TFKGCKAAESSQVMPDSQVRF  218
+             F+G +   +  +     VR+
+Sbjct  57   NFRGEQKKNTVLITKCPPVRY  77
+
+
+ Score =  9.2 bits (12),  Expect = 11351, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  217  RFC  219
+            R C
+Sbjct  246  RSC  248
+
+
+ Score =  8.8 bits (11),  Expect = 14979, Method: Compositional matrix adjust.
+ Identities = 1/2 (50%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  165  CR  166
+            C+
+Sbjct  123  CK  124
+
+
+ Score =  8.5 bits (10),  Expect = 16335, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  63   KGC  65
+            + C
+Sbjct  246  RSC  248
+
+
+>loc46 local 46
+Length=293
+
+ Score = 15.8 bits (29),  Expect = 84, Method: Compositional matrix adjust.
+ Identities = 6/12 (50%), Positives = 8/12 (67%), Gaps = 0/12 (0%)
+
+Query  68  DYMSVAGEKYIQ  79
+           DY+ VAG   +Q
+Sbjct  23  DYILVAGLIELQ  34
+
+
+ Score = 15.8 bits (29),  Expect = 99, Method: Compositional matrix adjust.
+ Identities = 14/51 (27%), Positives = 26/51 (51%), Gaps = 10/51 (20%)
+
+Query  251  RKAEKFTEESRQSHPDSPWVLYAGESRRQMNIQEKLPETSVTPATAEAGPN  301
+            +KA KFT  +   H  + W++      R +N+   + +  +TP  A+AG +
+Sbjct  148  KKAAKFT--TTYGHVVA-WLV------RDLNVPRAVNDLVLTP-IAQAGAD  188
+
+
+ Score = 15.0 bits (27),  Expect = 171, Method: Compositional matrix adjust.
+ Identities = 7/27 (26%), Positives = 12/27 (44%), Gaps = 0/27 (0%)
+
+Query  123  PQIQGRMCVFDPKWKMIKKYKTEKAAV  149
+            PQ++   C F   +K    +   + AV
+Sbjct  55   PQVECVSCAFGQPFKKENLFAMSELAV  81
+
+
+ Score = 14.6 bits (26),  Expect = 227, Method: Compositional matrix adjust.
+ Identities = 9/25 (36%), Positives = 11/25 (44%), Gaps = 4/25 (16%)
+
+Query  150  YNPTCDGAPTGDAVSCRVAAPREEC  174
+            Y P    +P     S  V AP+ EC
+Sbjct  39   YPPLVAQSPN----SRLVDAPQVEC  59
+
+
+ Score = 12.3 bits (20),  Expect = 1150, Method: Compositional matrix adjust.
+ Identities = 7/20 (35%), Positives = 8/20 (40%), Gaps = 3/20 (15%)
+
+Query  193  PITQETFKGCKAAESSQVMP  212
+            PI Q    G       QV+P
+Sbjct  181  PIAQ---AGADTDLPYQVLP  197
+
+
+ Score = 10.8 bits (16),  Expect = 3277, Method: Compositional matrix adjust.
+ Identities = 4/15 (27%), Positives = 7/15 (47%), Gaps = 0/15 (0%)
+
+Query  45  PLILVNVGADTFDEP  59
+           PL+  +  +   D P
+Sbjct  41  PLVAQSPNSRLVDAP  55
+
+
+ Score = 10.4 bits (15),  Expect = 5112, Method: Compositional matrix adjust.
+ Identities = 4/21 (19%), Positives = 9/21 (43%), Gaps = 0/21 (0%)
+
+Query  107  WEKEFQSPKEYDQGKFPQIQG  127
+            W + F+      + +   +QG
+Sbjct  112  WGRNFKMQSVSLKLEDALLQG  132
+
+
+ Score =  8.5 bits (10),  Expect = 19551, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  180  PPK  182
+            P K
+Sbjct  146  PTK  148
+
+
+>CAA00003.3 embl 3
+Length=341
+
+ Score = 15.8 bits (29),  Expect = 89, Method: Compositional matrix adjust.
+ Identities = 7/16 (44%), Positives = 10/16 (63%), Gaps = 0/16 (0%)
+
+Query  134  PKWKMIKKYKTEKAAV  149
+            P   +  K +TE+AAV
+Sbjct  290  PHRSLDSKSRTEEAAV  305
+
+
+ Score = 13.5 bits (23),  Expect = 460, Method: Compositional matrix adjust.
+ Identities = 4/8 (50%), Positives = 6/8 (75%), Gaps = 0/8 (0%)
+
+Query  311  DSRDKREQ  318
+            + RD R+Q
+Sbjct  49   EQRDDRQQ  56
+
+
+ Score = 13.1 bits (22),  Expect = 723, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  311  DSRDKR  316
+            D RDK 
+Sbjct  114  DGRDKH  119
+
+
+ Score = 12.3 bits (20),  Expect = 1078, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  59  PIGL  62
+           P+GL
+Sbjct  76  PMGL  79
+
+
+ Score = 11.9 bits (19),  Expect = 1450, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  178  VKPP  181
+            ++PP
+Sbjct  198  IQPP  201
+
+
+ Score =  9.2 bits (12),  Expect = 11767, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  119  QG  120
+            QG
+Sbjct  56   QG  57
+
+
+ Score =  9.2 bits (12),  Expect = 11767, Method: Compositional matrix adjust.
+ Identities = 1/3 (33%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  164  SCR  166
+            +C+
+Sbjct  65   ACK  67
+
+
+>loc14 local 14
+Length=633
+
+ Score = 15.8 bits (29),  Expect = 94, Method: Compositional matrix adjust.
+ Identities = 10/36 (28%), Positives = 14/36 (39%), Gaps = 0/36 (0%)
+
+Query  64   GCSGDYMSVAGEKYIQSDSSSAFHRLTSKLGYIARP  99
+            GC G+  +V    +   D      RLT +   I  P
+Sbjct  418  GCPGENDAVGDMVFGAEDVRRHADRLTVQNNVIKAP  453
+
+
+ Score = 15.4 bits (28),  Expect = 134, Method: Compositional matrix adjust.
+ Identities = 11/38 (29%), Positives = 17/38 (45%), Gaps = 2/38 (5%)
+
+Query  233  GFFQGVVNERG-RECYCTQRKAEKFTEESRQSHPDSPW  269
+            G    V N+RG R+ YC+    +K      Q   ++ W
+Sbjct  596  GLNLSVTNKRGYRQRYCSIPTTDKMMGCDAQISGNT-W  632
+
+
+ Score = 15.4 bits (28),  Expect = 138, Method: Compositional matrix adjust.
+ Identities = 16/66 (24%), Positives = 31/66 (47%), Gaps = 7/66 (11%)
+
+Query  89   LTSKLGYIARPSRL-LRNAWEKEFQ-SPKEYDQGKFPQIQGRMCVFDPKWKMI-----KK  141
+            LT  +  +  PSR+ ++++    F  SPK  +     Q+     +F+ K ++       K
+Sbjct  50   LTCGIAAVEDPSRVHVQSSLAVVFWCSPKAAEGAVIFQMIEHFYIFETKDEIFTIILHNK  109
+
+Query  142  YKTEKA  147
+             KT+K+
+Sbjct  110  VKTDKS  115
+
+
+ Score = 13.5 bits (23),  Expect = 517, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 9/15 (60%), Gaps = 0/15 (0%)
+
+Query  139  IKKYKTEKAAVYNPT  153
+            IK+     AAV +P+
+Sbjct  47   IKELTCGIAAVEDPS  61
+
+
+ Score = 13.1 bits (22),  Expect = 589, Method: Compositional matrix adjust.
+ Identities = 5/19 (26%), Positives = 11/19 (58%), Gaps = 1/19 (5%)
+
+Query  45   PLILVNVGADTFDEPIGLK  63
+            P+++   GA+    P+ L+
+Sbjct  264  PIVIDAAGANPI-TPVSLR  281
+
+
+ Score = 13.1 bits (22),  Expect = 699, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 7/10 (70%), Gaps = 0/10 (0%)
+
+Query  89   LTSKLGYIAR  98
+            +T+K GY  R
+Sbjct  601  VTNKRGYRQR  610
+
+
+ Score = 12.3 bits (20),  Expect = 1048, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 6/7 (86%), Gaps = 0/7 (0%)
+
+Query  163  VSCRVAA  169
+            ++C +AA
+Sbjct  50   LTCGIAA  56
+
+
+ Score = 10.8 bits (16),  Expect = 3881, Method: Compositional matrix adjust.
+ Identities = 3/5 (60%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  328  TNHEG  332
+            TN  G
+Sbjct  602  TNKRG  606
+
+
+ Score = 10.4 bits (15),  Expect = 4731, Method: Compositional matrix adjust.
+ Identities = 4/12 (33%), Positives = 5/12 (42%), Gaps = 0/12 (0%)
+
+Query  128  RMCVFDPKWKMI  139
+            R C      KM+
+Sbjct  610  RYCSIPTTDKMM  621
+
+
+ Score = 10.0 bits (14),  Expect = 5918, Method: Compositional matrix adjust.
+ Identities = 4/9 (44%), Positives = 5/9 (56%), Gaps = 0/9 (0%)
+
+Query  151  NPTCDGAPT  159
+            +PT    PT
+Sbjct  373  SPTRPKEPT  381
+
+
+ Score = 10.0 bits (14),  Expect = 6562, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  257  TEES  260
+            TE+S
+Sbjct  303  TEKS  306
+
+
+ Score =  9.6 bits (13),  Expect = 6910, Method: Compositional matrix adjust.
+ Identities = 2/7 (29%), Positives = 3/7 (43%), Gaps = 0/7 (0%)
+
+Query  185  TSDVKMN  191
+             SD+   
+Sbjct  200  VSDINFT  206
+
+
+ Score =  9.6 bits (13),  Expect = 7090, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  44   LPL  46
+            LP+
+Sbjct  481  LPV  483
+
+
+ Score =  9.2 bits (12),  Expect = 10716, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  112  QSP  114
+            +SP
+Sbjct  372  KSP  374
+
+
+ Score =  8.8 bits (11),  Expect = 11985, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  155  DGA  157
+            +GA
+Sbjct  81   EGA  83
+
+
+>NP_000015.1 refseq 15
+Length=584
+
+ Score = 15.8 bits (29),  Expect = 100, Method: Compositional matrix adjust.
+ Identities = 9/30 (30%), Positives = 13/30 (43%), Gaps = 2/30 (7%)
+
+Query  73   AGEKYIQSDSSSAFHRLTSKLGYIARPSRL  102
+             G K +  ++ +A H  T   GY     RL
+Sbjct  154  GGNKLVGVEADTAMH--TCGGGYTIWRERL  181
+
+
+ Score = 15.8 bits (29),  Expect = 108, Method: Compositional matrix adjust.
+ Identities = 4/9 (44%), Positives = 7/9 (78%), Gaps = 0/9 (0%)
+
+Query  107  WEKEFQSPK  115
+            W+K+  +PK
+Sbjct  127  WKKDHSTPK  135
+
+
+ Score = 14.6 bits (26),  Expect = 237, Method: Compositional matrix adjust.
+ Identities = 4/7 (57%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  54   DTFDEPI  60
+            D FD P+
+Sbjct  353  DRFDMPV  359
+
+
+ Score = 14.2 bits (25),  Expect = 261, Method: Compositional matrix adjust.
+ Identities = 5/6 (83%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  139  IKKYKT  144
+            IKKYK 
+Sbjct  445  IKKYKV  450
+
+
+ Score = 14.2 bits (25),  Expect = 316, Method: Compositional matrix adjust.
+ Identities = 4/10 (40%), Positives = 6/10 (60%), Gaps = 0/10 (0%)
+
+Query  237  GVVNERGREC  246
+            G+VN    +C
+Sbjct  470  GLVNSEMEDC  479
+
+
+ Score = 12.7 bits (21),  Expect = 952, Method: Compositional matrix adjust.
+ Identities = 6/21 (29%), Positives = 10/21 (48%), Gaps = 0/21 (0%)
+
+Query  315  KREQSDDNKPHHATNHEGVTT  335
+            K  Q D  + ++    E +TT
+Sbjct  217  KASQEDLYQDNYGFRDEMLTT  237
+
+
+ Score = 11.9 bits (19),  Expect = 1310, Method: Compositional matrix adjust.
+ Identities = 4/12 (33%), Positives = 6/12 (50%), Gaps = 0/12 (0%)
+
+Query  248  CTQRKAEKFTEE  259
+            C Q   + FT +
+Sbjct  276  CAQCCGKTFTRD  287
+
+
+ Score = 11.9 bits (19),  Expect = 1428, Method: Compositional matrix adjust.
+ Identities = 11/58 (19%), Positives = 23/58 (40%), Gaps = 0/58 (0%)
+
+Query  131  VFDPKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPREECAYVVKPPKVCTSDV  188
+            ++  K K I    TE+++   P    +        +VAA        +K P++  + +
+Sbjct  414  LYSVKGKFISPVSTERSSTKEPMSLVSWRYCIKKYKVAALDFGAEMFMKKPRMVIAGL  471
+
+
+ Score = 11.9 bits (19),  Expect = 1530, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  261  RQSHPD  266
+            R SH D
+Sbjct  376  RPSHRD  381
+
+
+ Score = 11.2 bits (17),  Expect = 2374, Method: Compositional matrix adjust.
+ Identities = 3/13 (23%), Positives = 7/13 (54%), Gaps = 0/13 (0%)
+
+Query  162  AVSCRVAAPREEC  174
+             ++  V +  E+C
+Sbjct  467  VIAGLVNSEMEDC  479
+
+
+ Score = 10.8 bits (16),  Expect = 3183, Method: Compositional matrix adjust.
+ Identities = 10/40 (25%), Positives = 12/40 (30%), Gaps = 9/40 (23%)
+
+Query  165  CRVAAPREECAYVVKPPKVCTS---------DVKMNIPIT  195
+            CR  A          PP   +S         D+ M  PI 
+Sbjct  48   CRRLASYGGITKCSVPPINMSSVRSQTGTSGDITMGSPIV  87
+
+
+ Score = 10.8 bits (16),  Expect = 3183, Method: Compositional matrix adjust.
+ Identities = 4/9 (44%), Positives = 6/9 (67%), Gaps = 0/9 (0%)
+
+Query  189  KMNIPITQE  197
+            +MN   +QE
+Sbjct  553  QMNEIWSQE  561
+
+
+ Score = 10.8 bits (16),  Expect = 3381, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 4/7 (57%), Gaps = 0/7 (0%)
+
+Query  300  PNRVRTG  306
+            P + R G
+Sbjct  269  PKQERVG  275
+
+
+ Score = 10.4 bits (15),  Expect = 5157, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  176  YVV  178
+            YV+
+Sbjct  528  YVI  530
+
+
+ Score = 10.0 bits (14),  Expect = 6563, Method: Compositional matrix adjust.
+ Identities = 6/39 (15%), Positives = 16/39 (41%), Gaps = 1/39 (3%)
+
+Query  136  WKMIKKYKTEKAAVYNPTCDGAPTGDAVS-CRVAAPREE  173
+            W+  K  +     +++    G P   ++  C + A  ++
+Sbjct  369  WRRPKYDRPSHRDMWSNPMGGKPGLRSIGFCLIMADMDD  407
+
+
+ Score =  9.6 bits (13),  Expect = 7797, Method: Compositional matrix adjust.
+ Identities = 10/51 (20%), Positives = 20/51 (39%), Gaps = 4/51 (8%)
+
+Query  14   KTISRGLMRFSMQRCQLCKAAL--TGVETGSVLPLILVNVGADTFDEPIGL  62
+            + +  GL+   M+ C +  +      V  GS+  +I      +  D P  +
+Sbjct  465  RMVIAGLVNSEMEDCPIMYSGSRPQMVMIGSMTCVIFKF--GNAHDPPTAV  513
+
+
+ Score =  9.6 bits (13),  Expect = 8001, Method: Compositional matrix adjust.
+ Identities = 4/10 (40%), Positives = 5/10 (50%), Gaps = 0/10 (0%)
+
+Query  153  TCDGAPTGDA  162
+            TC     G+A
+Sbjct  497  TCVIFKFGNA  506
+
+
+ Score =  9.2 bits (12),  Expect = 9424, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  336  IED  338
+            +ED
+Sbjct  476  MED  478
+
+
+ Score =  9.2 bits (12),  Expect = 9505, Method: Compositional matrix adjust.
+ Identities = 3/8 (38%), Positives = 5/8 (63%), Gaps = 0/8 (0%)
+
+Query  134  PKWKMIKK  141
+            PK   +K+
+Sbjct  134  PKSTWLKE  141
+
+
+ Score =  9.2 bits (12),  Expect = 11004, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  137  KMI  139
+            K+I
+Sbjct  533  KLI  535
+
+
+ Score =  9.2 bits (12),  Expect = 11789, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  181  PK  182
+            PK
+Sbjct  134  PK  135
+
+
+ Score =  9.2 bits (12),  Expect = 11789, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  181  PK  182
+            PK
+Sbjct  372  PK  373
+
+
+ Score =  8.8 bits (11),  Expect = 14126, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  305  TGS  307
+            +GS
+Sbjct  293  SGS  295
+
+
+ Score =  8.8 bits (11),  Expect = 14621, Method: Compositional matrix adjust.
+ Identities = 4/19 (21%), Positives = 7/19 (37%), Gaps = 0/19 (0%)
+
+Query  154  CDGAPTGDAVSCRVAAPRE  172
+            C G      ++ R +   E
+Sbjct  279  CCGKTFTRDITVRNSGSWE  297
+
+
+ Score =  8.8 bits (11),  Expect = 15396, Method: Compositional matrix adjust.
+ Identities = 4/14 (29%), Positives = 7/14 (50%), Gaps = 2/14 (14%)
+
+Query  116  EYDQGKFP--QIQG  127
+            EY +G      ++G
+Sbjct  301  EYIKGGVTPNNVEG  314
+
+
+ Score =  8.5 bits (10),  Expect = 17219, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  263  SHP  265
+            S P
+Sbjct  486  SRP  488
+
+
+>3XY0_A pdb 20
+Length=123
+
+ Score = 15.4 bits (28),  Expect = 110, Method: Compositional matrix adjust.
+ Identities = 4/15 (27%), Positives = 10/15 (67%), Gaps = 0/15 (0%)
+
+Query  133  DPKWKMIKKYKTEKA  147
+            +P+W   +++  EK+
+Sbjct  10   EPQWGNTERWDFEKS  24
+
+
+ Score = 14.6 bits (26),  Expect = 202, Method: Compositional matrix adjust.
+ Identities = 8/34 (24%), Positives = 17/34 (50%), Gaps = 0/34 (0%)
+
+Query  200  KGCKAAESSQVMPDSQVRFCSNYDVTENPFCGFG  233
+            K C  A+  + +  S+    ++++  +NP C  G
+Sbjct  53   KKCSPADKCKDIGISRDLARASFEWQQNPSCRSG  86
+
+
+ Score = 11.9 bits (19),  Expect = 1408, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 6/11 (55%), Gaps = 0/11 (0%)
+
+Query  255  KFTEESRQSHP  265
+            + +EE   S P
+Sbjct  1    RISEEGTGSEP  11
+
+
+ Score = 11.9 bits (19),  Expect = 1569, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  135  KWK  137
+            KWK
+Sbjct  109  KWK  111
+
+
+ Score = 11.2 bits (17),  Expect = 2745, Method: Compositional matrix adjust.
+ Identities = 4/18 (22%), Positives = 6/18 (33%), Gaps = 0/18 (0%)
+
+Query  184  CTSDVKMNIPITQETFKG  201
+            C S  +    +    FK 
+Sbjct  83   CRSGARSYAALLSPRFKA  100
+
+
+ Score = 10.4 bits (15),  Expect = 4842, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  63  KGCS  66
+           K CS
+Sbjct  53  KKCS  56
+
+
+ Score =  9.6 bits (13),  Expect = 8921, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  69   YMS  71
+            Y+S
+Sbjct  121  YIS  123
+
+
+ Score =  9.2 bits (12),  Expect = 10581, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  113  SPK  115
+            SP+
+Sbjct  95   SPR  97
+
+
+ Score =  8.5 bits (10),  Expect = 20728, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  283  QEK  285
+            Q+K
+Sbjct  52   QKK  54
+
+
+>P00009.2 swiss 9
+Length=486
+
+ Score = 15.4 bits (28),  Expect = 123, Method: Compositional matrix adjust.
+ Identities = 8/15 (53%), Positives = 8/15 (53%), Gaps = 1/15 (7%)
+
+Query  323  KPHHATNHEGVTTIE  337
+            KP H TN  G   IE
+Sbjct  340  KPVH-TNQHGSAKIE  353
+
+
+ Score = 15.0 bits (27),  Expect = 144, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 6/6 (100%), Gaps = 0/6 (0%)
+
+Query  300  PNRVRT  305
+            PN++RT
+Sbjct  355  PNKLRT  360
+
+
+ Score = 15.0 bits (27),  Expect = 187, Method: Compositional matrix adjust.
+ Identities = 9/35 (26%), Positives = 17/35 (49%), Gaps = 1/35 (3%)
+
+Query  187  DVKMNIPITQETFKGCKAAESSQVMPD-SQVRFCS  220
+            DV+ N+      +   +   S + MP+ +Q+ F S
+Sbjct  209  DVRSNLGQMVVAYVTHQGQVSVEAMPEVNQIGFAS  243
+
+
+ Score = 13.9 bits (24),  Expect = 389, Method: Compositional matrix adjust.
+ Identities = 4/5 (80%), Positives = 5/5 (100%), Gaps = 0/5 (0%)
+
+Query  318  QSDDN  322
+            +SDDN
+Sbjct  273  ESDDN  277
+
+
+ Score = 11.5 bits (18),  Expect = 1893, Method: Compositional matrix adjust.
+ Identities = 10/42 (24%), Positives = 14/42 (33%), Gaps = 0/42 (0%)
+
+Query  142  YKTEKAAVYNPTCDGAPTGDAVSCRVAAPREECAYVVKPPKV  183
+            Y+T    +   T  G      V  R    +   AYV    +V
+Sbjct  187  YETPSTDITANTTLGQWGMSPVDVRSNLGQMVVAYVTHQGQV  228
+
+
+ Score = 11.2 bits (17),  Expect = 2329, Method: Compositional matrix adjust.
+ Identities = 3/17 (18%), Positives = 8/17 (47%), Gaps = 0/17 (0%)
+
+Query  211  MPDSQVRFCSNYDVTEN  227
+            + +  +   ++ D  EN
+Sbjct  450  LYNGNITRANDMDFNEN  466
+
+
+ Score = 11.2 bits (17),  Expect = 2606, Method: Compositional matrix adjust.
+ Identities = 3/14 (21%), Positives = 8/14 (57%), Gaps = 0/14 (0%)
+
+Query  184  CTSDVKMNIPITQE  197
+            C+S +    P+ ++
+Sbjct  468  CSSKILTPGPMNED  481
+
+
+ Score = 11.2 bits (17),  Expect = 2916, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  107  WE  108
+            WE
+Sbjct  412  WE  413
+
+
+ Score = 10.8 bits (16),  Expect = 3348, Method: Compositional matrix adjust.
+ Identities = 5/11 (45%), Positives = 7/11 (64%), Gaps = 1/11 (9%)
+
+Query  25  MQRCQLCKAAL  35
+           +Q   +C AAL
+Sbjct  19  VQTAYIC-AAL  28
+
+
+ Score = 10.4 bits (15),  Expect = 4376, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  178  VKP  180
+            +KP
+Sbjct  98   IKP  100
+
+
+ Score = 10.0 bits (14),  Expect = 6399, Method: Compositional matrix adjust.
+ Identities = 7/38 (18%), Positives = 18/38 (47%), Gaps = 12/38 (32%)
+
+Query  79   QSDSSS-----AFH-------RLTSKLGYIARPSRLLR  104
+            +SD ++     ++H       +++SKL      + ++R
+Sbjct  273  ESDDNTREGEISYHIYQLSEFKVSSKLALAGVSNTMIR  310
+
+
+ Score = 10.0 bits (14),  Expect = 6798, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  134  PKWK  137
+            PK K
+Sbjct  245  PKVK  248
+
+
+ Score =  9.2 bits (12),  Expect = 9685, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  263  SH  264
+            SH
+Sbjct  71   SH  72
+
+
+ Score =  9.2 bits (12),  Expect = 10929, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  54   DTF  56
+            D F
+Sbjct  417  DQF  419
+
+
+>AAB00034.1 genbank 34
+Length=172
+
+ Score = 15.0 bits (27),  Expect = 137, Method: Compositional matrix adjust.
+ Identities = 8/22 (36%), Positives = 10/22 (45%), Gaps = 4/22 (18%)
+
+Query  80   SDSSSAFHRLTSKLGYIARPSR  101
+            S +S  FH     + YI  P R
+Sbjct  146  SQASRNFH----SVAYIDSPCR  163
+
+
+ Score = 11.2 bits (17),  Expect = 2449, Method: Compositional matrix adjust.
+ Identities = 13/57 (23%), Positives = 21/57 (37%), Gaps = 7/57 (12%)
+
+Query  219  CSNYDVTENPFCGFGFF--QG-----VVNERGRECYCTQRKAEKFTEESRQSHPDSP  268
+            C++ D TE        F  QG      +N R R     +  ++        ++ DSP
+Sbjct  105  CTHGDNTETKVPAMQLFVEQGQCQLLCINSRERLTKVFKHGSQASRNFHSVAYIDSP  161
+
+
+ Score = 10.4 bits (15),  Expect = 4636, Method: Compositional matrix adjust.
+ Identities = 10/36 (28%), Positives = 14/36 (39%), Gaps = 13/36 (36%)
+
+Query  295  TAEAGPNRVRT-----GSEIIDSRDKREQSDDNKPH  325
+            T+E G N V       G+ I+  +DK         H
+Sbjct  69   TSEHGGNIVHQKSVVGGTTIVQFKDKN--------H  96
+
+
+>loc38 local 38
+Length=352
+
+ Score = 15.0 bits (27),  Expect = 161, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 7/15 (47%), Gaps = 0/15 (0%)
+
+Query  227  NPFCGFGFFQGVVNE  241
+            NP    G  QG  +E
+Sbjct  209  NPITHEGKIQGATDE  223
+
+
+ Score = 12.3 bits (20),  Expect = 1273, Method: Compositional matrix adjust.
+ Identities = 8/28 (29%), Positives = 11/28 (39%), Gaps = 2/28 (7%)
+
+Query  97   ARPSRLLRNAWEKEFQSPKEYDQGKFPQ  124
+            A P    +NA     ++    D  KF Q
+Sbjct  92   AGPPDFTKNAMR--LRTRAVVDVAKFVQ  117
+
+
+ Score = 11.9 bits (19),  Expect = 1438, Method: Compositional matrix adjust.
+ Identities = 5/15 (33%), Positives = 6/15 (40%), Gaps = 0/15 (0%)
+
+Query  27  RCQLCKAALTGVETG  41
+           +  LC     G E G
+Sbjct  29  KMNLCILEGCGTEGG  43
+
+
+ Score = 11.9 bits (19),  Expect = 1653, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 6/16 (38%), Gaps = 0/16 (0%)
+
+Query  321  DNKPHHATNHEGVTTI  336
+            D  PH        TT+
+Sbjct  334  DFGPHRKVFVTDYTTL  349
+
+
+ Score = 11.2 bits (17),  Expect = 2530, Method: Compositional matrix adjust.
+ Identities = 11/42 (26%), Positives = 20/42 (48%), Gaps = 9/42 (21%)
+
+Query  67   GDYMSVAGEKYIQSD--SSSAFHRLTSKLGY--IARPSRLLR  104
+            GD      +K + +D  +S +F   T K G+  +  PS+  +
+Sbjct  280  GDQ-----DKRLMNDELTSDSFCYQTKKRGHQKVPNPSKFYK  316
+
+
+ Score = 10.0 bits (14),  Expect = 5527, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  251  RKA  253
+            RKA
+Sbjct  80   RKA  82
+
+
+ Score =  9.6 bits (13),  Expect = 7172, Method: Compositional matrix adjust.
+ Identities = 12/32 (38%), Positives = 13/32 (41%), Gaps = 5/32 (16%)
+
+Query  169  APREECAYV---VKPPKVCTSDVKMNIPITQE  197
+            AP      V   V  P  C   V +N PIT E
+Sbjct  185  APEMMLNLVYNAVCKPHECKVAV-LN-PITHE  214
+
+
+ Score =  9.6 bits (13),  Expect = 7234, Method: Compositional matrix adjust.
+ Identities = 2/5 (40%), Positives = 5/5 (100%), Gaps = 0/5 (0%)
+
+Query  317  EQSDD  321
+            ++S+D
+Sbjct  316  KESED  320
+
+
+ Score =  9.6 bits (13),  Expect = 8028, Method: Compositional matrix adjust.
+ Identities = 3/15 (20%), Positives = 8/15 (53%), Gaps = 0/15 (0%)
+
+Query  203  KAAESSQVMPDSQVR  217
+            +A ++  V P  + +
+Sbjct  232  EAQQAVGVQPKGKAQ  246
+
+
+>loc22 local 22
+Length=177
+
+ Score = 14.6 bits (26),  Expect = 185, Method: Compositional matrix adjust.
+ Identities = 11/41 (27%), Positives = 14/41 (34%), Gaps = 4/41 (10%)
+
+Query  195  TQETFKGCKAAESSQVMPDSQVRFCSNYDVTENPFCGFGFF  235
+            T+E   G    E S    D+Q+       V   P C    F
+Sbjct  140  TEEVKSGMIHGEDS----DAQLADPDTGVVAPRPLCLLAIF  176
+
+
+ Score = 11.5 bits (18),  Expect = 2184, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  30   LCKAAL  35
+            LC  A+
+Sbjct  170  LCLLAI  175
+
+
+ Score = 11.2 bits (17),  Expect = 2539, Method: Compositional matrix adjust.
+ Identities = 2/9 (22%), Positives = 7/9 (78%), Gaps = 0/9 (0%)
+
+Query  259  ESRQSHPDS  267
+            +++ + PD+
+Sbjct  154  DAQLADPDT  162
+
+
+ Score = 11.2 bits (17),  Expect = 2608, Method: Compositional matrix adjust.
+ Identities = 14/71 (20%), Positives = 31/71 (44%), Gaps = 9/71 (13%)
+
+Query  194  ITQETFKGCKAAESS-----QVMPDSQVRFCSN--YDVTENPFCGFGFFQGVVNERGREC  246
+            + Q+   G +  ESS     +++ D+  RF +N  YD+ +     + +       R +  
+Sbjct  14   MIQDLTLGSQFGESSPEKLNKLVLDT--RFGNNFGYDIVDGQLRTYLYDNSTCRLRRQWL  71
+
+Query  247  YCTQRKAEKFT  257
+              + ++  K+T
+Sbjct  72   NFSTQQPIKWT  82
+
+
+ Score =  9.6 bits (13),  Expect = 8240, Method: Compositional matrix adjust.
+ Identities = 3/5 (60%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  284  EKLPE  288
+            E  PE
+Sbjct  26   ESSPE  30
+
+
+ Score =  9.6 bits (13),  Expect = 9002, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  302  RVRT  305
+            ++RT
+Sbjct  53   QLRT  56
+
+
+ Score =  8.8 bits (11),  Expect = 12594, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  74  GE  75
+           GE
+Sbjct  25  GE  26
+
+
+>loc30 local 30
+Length=141
+
+ Score = 14.2 bits (25),  Expect = 244, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 9/16 (56%), Gaps = 0/16 (0%)
+
+Query  313  RDKREQSDDNKPHHAT  328
+            +D  +++DD    H T
+Sbjct  30   QDFGDKADDQMDKHLT  45
+
+
+>4XY2_A pdb 12
+Length=449
+
+ Score = 14.2 bits (25),  Expect = 289, Method: Compositional matrix adjust.
+ Identities = 7/21 (33%), Positives = 12/21 (57%), Gaps = 1/21 (5%)
+
+Query  128  RMCVFDPKWKMIKKYKTEKAA  148
+            RM +F P  + ++  +  KAA
+Sbjct  318  RMAIF-PTQENLQVNQQNKAA  337
+
+
+ Score = 13.9 bits (24),  Expect = 359, Method: Compositional matrix adjust.
+ Identities = 5/21 (24%), Positives = 10/21 (48%), Gaps = 2/21 (10%)
+
+Query  182  KVCTSDVKMNIPITQETFKGC  202
+            ++  +D +  IP   + F G 
+Sbjct  88   RIVITDAQ--IPTGNDEFAGA  106
+
+
+ Score = 12.3 bits (20),  Expect = 1248, Method: Compositional matrix adjust.
+ Identities = 7/22 (32%), Positives = 10/22 (45%), Gaps = 0/22 (0%)
+
+Query  321  DNKPHHATNHEGVTTIEDIIKS  342
+            DN  H  +  E +  +   IKS
+Sbjct  256  DNSKHAHSIGEEIEFLSINIKS  277
+
+
+ Score = 11.9 bits (19),  Expect = 1421, Method: Compositional matrix adjust.
+ Identities = 2/6 (33%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  233  GFFQGV  238
+            G++ G+
+Sbjct  427  GYYLGL  432
+
+
+ Score = 11.5 bits (18),  Expect = 2116, Method: Compositional matrix adjust.
+ Identities = 3/9 (33%), Positives = 5/9 (56%), Gaps = 0/9 (0%)
+
+Query  265  PDSPWVLYA  273
+            P+S  V + 
+Sbjct  139  PNSHLVFHG  147
+
+
+ Score = 11.2 bits (17),  Expect = 2791, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  232  FGF  234
+            FG+
+Sbjct  364  FGY  366
+
+
+ Score = 10.4 bits (15),  Expect = 4648, Method: Compositional matrix adjust.
+ Identities = 5/23 (22%), Positives = 10/23 (43%), Gaps = 0/23 (0%)
+
+Query  286  LPETSVTPATAEAGPNRVRTGSE  308
+            LP  S+          ++ TG++
+Sbjct  79   LPWGSLLELRIVITDAQIPTGND  101
+
+
+ Score = 10.0 bits (14),  Expect = 5526, Method: Compositional matrix adjust.
+ Identities = 2/4 (50%), Positives = 4/4 (100%), Gaps = 0/4 (0%)
+
+Query  340  IKSV  343
+            +KS+
+Sbjct  432  LKSI  435
+
+
+ Score = 10.0 bits (14),  Expect = 6626, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  114  PKE  116
+            PK+
+Sbjct  50   PKD  52
+
+
+ Score = 10.0 bits (14),  Expect = 6683, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  97   ARP  99
+            A+P
+Sbjct  175  AKP  177
+
+
+ Score =  9.6 bits (13),  Expect = 6979, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  345  AVE  347
+            AVE
+Sbjct  357  AVE  359
+
+
+ Score =  9.2 bits (12),  Expect = 11421, Method: Compositional matrix adjust.
+ Identities = 1/5 (20%), Positives = 4/5 (80%), Gaps = 0/5 (0%)
+
+Query  334  TTIED  338
+            + ++D
+Sbjct  434  SIVQD  438
+
+
+ Score =  8.8 bits (11),  Expect = 15455, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  316  REQ  318
+            +EQ
+Sbjct  369  QEQ  371
+
+
+>AAB00002.1 genbank 2
+Length=787
+
+ Score = 14.2 bits (25),  Expect = 321, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 6/10 (60%), Gaps = 0/10 (0%)
+
+Query  196  QETFKGCKAA  205
+            +ET   C AA
+Sbjct  232  RETLNFCGAA  241
+
+
+ Score = 13.5 bits (23),  Expect = 552, Method: Compositional matrix adjust.
+ Identities = 4/10 (40%), Positives = 4/10 (40%), Gaps = 0/10 (0%)
+
+Query  151  NPTCDGAPTG  160
+            NP   G P  
+Sbjct  215  NPILVGLPNA  224
+
+
+ Score = 13.1 bits (22),  Expect = 628, Method: Compositional matrix adjust.
+ Identities = 3/3 (100%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  267  SPW  269
+            SPW
+Sbjct  726  SPW  728
+
+
+ Score = 13.1 bits (22),  Expect = 656, Method: Compositional matrix adjust.
+ Identities = 4/15 (27%), Positives = 8/15 (53%), Gaps = 0/15 (0%)
+
+Query  46   LILVNVGADTFDEPI  60
+            ++LV      F +P+
+Sbjct  468  VVLVKYNQQKFVKPV  482
+
+
+ Score = 13.1 bits (22),  Expect = 702, Method: Compositional matrix adjust.
+ Identities = 10/41 (24%), Positives = 15/41 (37%), Gaps = 2/41 (5%)
+
+Query  134  PKWKMIKKYKTEKAAVYNPTCDGAPTGDAVSCRVAAPREEC  174
+            P +  +    T++ A+ NP    A T D           EC
+Sbjct  266  PNYICLSSNATKEGAIRNP--QEAQTSDEEQGVSPGEETEC  304
+
+
+ Score = 13.1 bits (22),  Expect = 715, Method: Compositional matrix adjust.
+ Identities = 3/13 (23%), Positives = 6/13 (46%), Gaps = 0/13 (0%)
+
+Query  27   RCQLCKAALTGVE  39
+             C++      GV+
+Sbjct  354  HCRIMSTGTAGVQ  366
+
+
+ Score = 12.7 bits (21),  Expect = 827, Method: Compositional matrix adjust.
+ Identities = 11/41 (27%), Positives = 16/41 (39%), Gaps = 8/41 (20%)
+
+Query  166  RVAAPREEC--------AYVVKPPKVCTSDVKMNIPITQET  198
+            R AAP   C          +  P +  TSD +  +   +ET
+Sbjct  262  REAAPNYICLSSNATKEGAIRNPQEAQTSDEEQGVSPGEET  302
+
+
+ Score = 12.7 bits (21),  Expect = 965, Method: Compositional matrix adjust.
+ Identities = 4/15 (27%), Positives = 8/15 (53%), Gaps = 0/15 (0%)
+
+Query  140  KKYKTEKAAVYNPTC  154
+            K+Y   ++   +PT 
+Sbjct  13   KEYLASRSFTRSPTI  27
+
+
+ Score = 12.3 bits (20),  Expect = 1025, Method: Compositional matrix adjust.
+ Identities = 9/29 (31%), Positives = 16/29 (55%), Gaps = 3/29 (10%)
+
+Query  270  VLYAGESRRQMNIQEKLPETSVTPATAEA  298
+            V+ + E+  +M + E++ ET   PA   A
+Sbjct  535  VVSSMETFPKMILIEQILET---PANNSA  560
+
+
+ Score = 11.9 bits (19),  Expect = 1688, Method: Compositional matrix adjust.
+ Identities = 4/11 (36%), Positives = 5/11 (45%), Gaps = 0/11 (0%)
+
+Query  220  SNYDVTENPFC  230
+            +N  V   PF 
+Sbjct  702  ANVTVITIPFI  712
+
+
+ Score = 11.5 bits (18),  Expect = 1777, Method: Compositional matrix adjust.
+ Identities = 5/11 (45%), Positives = 5/11 (45%), Gaps = 0/11 (0%)
+
+Query  236  QGVVNERGREC  246
+            QGV      EC
+Sbjct  294  QGVSPGEETEC  304
+
+
+ Score = 11.5 bits (18),  Expect = 1953, Method: Compositional matrix adjust.
+ Identities = 3/5 (60%), Positives = 3/5 (60%), Gaps = 0/5 (0%)
+
+Query  243  GRECY  247
+             RE Y
+Sbjct  656  AREVY  660
+
+
+ Score = 11.2 bits (17),  Expect = 2925, Method: Compositional matrix adjust.
+ Identities = 4/10 (40%), Positives = 7/10 (70%), Gaps = 0/10 (0%)
+
+Query  73   AGEKYIQSDS  82
+            AG+   ++DS
+Sbjct  337  AGDNGGKADS  346
+
+
+ Score = 10.8 bits (16),  Expect = 3243, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  62   LKGCSGD  68
+            L+  +GD
+Sbjct  333  LEMSAGD  339
+
+
+ Score = 10.8 bits (16),  Expect = 3503, Method: Compositional matrix adjust.
+ Identities = 3/6 (50%), Positives = 4/6 (67%), Gaps = 0/6 (0%)
+
+Query  40   TGSVLP  45
+            TG  +P
+Sbjct  510  TGQRIP  515
+
+
+ Score = 10.4 bits (15),  Expect = 4856, Method: Compositional matrix adjust.
+ Identities = 11/30 (37%), Positives = 14/30 (47%), Gaps = 6/30 (20%)
+
+Query  292  TPATAEA-----GP-NRVRTGSEIIDSRDK  315
+            TPAT  A     GP N     S+   ++DK
+Sbjct  432  TPATRGAFYHKNGPINFSTVISKASKNKDK  461
+
+
+ Score = 10.4 bits (15),  Expect = 5025, Method: Compositional matrix adjust.
+ Identities = 4/12 (33%), Positives = 6/12 (50%), Gaps = 2/12 (17%)
+
+Query  176  YVVK--PPKVCT  185
+            Y++   PP   T
+Sbjct  499  YLIPGVPPDFTT  510
+
+
+ Score = 10.0 bits (14),  Expect = 6019, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  117  YDQ  119
+            YD+
+Sbjct  636  YDR  638
+
+
+ Score =  9.6 bits (13),  Expect = 7270, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  156  GAP  158
+            G P
+Sbjct  503  GVP  505
+
+
+ Score =  9.6 bits (13),  Expect = 7270, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  156  GAP  158
+            G P
+Sbjct  602  GVP  604
+
+
+ Score =  9.6 bits (13),  Expect = 7460, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  174  CA  175
+            CA
+Sbjct  581  CA  582
+
+
+ Score =  9.6 bits (13),  Expect = 8782, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 4/7 (57%), Gaps = 0/7 (0%)
+
+Query  90  TSKLGYI  96
+           T +  YI
+Sbjct  36  TPEKAYI  42
+
+
+ Score =  8.8 bits (11),  Expect = 13963, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  38   VET  40
+            +ET
+Sbjct  552  LET  554
+
+
+ Score =  8.8 bits (11),  Expect = 15478, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  193  PIT  195
+            P T
+Sbjct  639  PTT  641
+
+
+ Score =  8.5 bits (10),  Expect = 17454, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  293  PAT  295
+            P T
+Sbjct  515  PET  517
+
+
+>mydb:id21 general 21
+Length=216
+
+ Score = 13.9 bits (24),  Expect = 391, Method: Compositional matrix adjust.
+ Identities = 4/6 (67%), Positives = 6/6 (100%), Gaps = 0/6 (0%)
+
+Query  69  YMSVAG  74
+           +MSV+G
+Sbjct  9   FMSVSG  14
+
+
+ Score = 13.5 bits (23),  Expect = 483, Method: Compositional matrix adjust.
+ Identities = 7/29 (24%), Positives = 14/29 (48%), Gaps = 0/29 (0%)
+
+Query  78   IQSDSSSAFHRLTSKLGYIARPSRLLRNA  106
+            +QS   +  HR    L ++A+  ++   A
+Sbjct  34   VQSIFVAPGHRQGQLLVFMAKQYKVAAGA  62
+
+
+ Score = 12.7 bits (21),  Expect = 887, Method: Compositional matrix adjust.
+ Identities = 5/16 (31%), Positives = 8/16 (50%), Gaps = 0/16 (0%)
+
+Query  61   GLKGCSGDYMSVAGEK  76
+            G+  C+G    + GE 
+Sbjct  143  GVSTCNGWARRLEGEN  158
+
+
+ Score = 12.7 bits (21),  Expect = 903, Method: Compositional matrix adjust.
+ Identities = 4/14 (29%), Positives = 9/14 (64%), Gaps = 0/14 (0%)
+
+Query  35  LTGVETGSVLPLIL  48
+           +TG  +G+V  + +
+Sbjct  26  VTGRSSGNVQSIFV  39
+
+
+ Score =  9.2 bits (12),  Expect = 9453, Method: Compositional matrix adjust.
+ Identities = 2/2 (100%), Positives = 2/2 (100%), Gaps = 0/2 (0%)
+
+Query  326  HA  327
+            HA
+Sbjct  204  HA  205
+
+
+>9XY4_A pdb 44
+Length=90
+
+ Score = 12.7 bits (21),  Expect = 786, Method: Composition-based stats.
+ Identities = 4/24 (17%), Positives = 11/24 (46%), Gaps = 0/24 (0%)
+
+Query  246  CYCTQRKAEKFTEESRQSHPDSPW  269
+            C+ ++       + ++  + DS W
+Sbjct  37   CFISEMSGGHSIKVTQVFNLDSTW  60
+
+
+ Score = 12.3 bits (20),  Expect = 1067, Method: Composition-based stats.
+ Identities = 5/13 (38%), Positives = 6/13 (46%), Gaps = 0/13 (0%)
+
+Query  59  PIGLKGCSGDYMS  71
+           P G + C    MS
+Sbjct  31  PYGNESCFISEMS  43
+
+
+>CAA00035.3 embl 35
+ NP_000035.2 second 35
+Length=137
+
+ Score = 12.7 bits (21),  Expect = 858, Method: Compositional matrix adjust.
+ Identities = 6/23 (26%), Positives = 10/23 (43%), Gaps = 0/23 (0%)
+
+Query  36  TGVETGSVLPLILVNVGADTFDE  58
+            G+    V+P+    +  D F E
+Sbjct  50  VGLTESDVVPVRQAKLMRDKFME  72
+
+
+ Score = 10.0 bits (14),  Expect = 5950, Method: Compositional matrix adjust.
+ Identities = 3/7 (43%), Positives = 4/7 (57%), Gaps = 0/7 (0%)
+
+Query  246  CYCTQRK  252
+            C   +RK
+Sbjct  124  CSQARRK  130
+
+
+>NP_000031.1 refseq 31
+ AAC00031.1 gb second 31
+Length=123
+
+ Score = 12.3 bits (20),  Expect = 1123, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 6/10 (60%), Gaps = 0/10 (0%)
+
+Query  287  PETSVTPATA  296
+            PE+    ATA
+Sbjct  99   PESYTQLATA  108
+
+
+ Score = 11.5 bits (18),  Expect = 1764, Method: Compositional matrix adjust.
+ Identities = 4/15 (27%), Positives = 7/15 (47%), Gaps = 0/15 (0%)
+
+Query  316  REQSDDNKPHHATNH  330
+            ++  DD      TN+
+Sbjct  78   KDWIDDTTFVAQTNY  92
+
+
+ Score = 10.0 bits (14),  Expect = 5393, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  279  QMN  281
+            Q+N
+Sbjct  26   QLN  28
+
+
+>P00033.2 swiss 33
+Length=130
+
+ Score = 11.9 bits (19),  Expect = 1315, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  268  PWV  270
+            PW 
+Sbjct  52   PWT  54
+
+
+ Score = 10.4 bits (15),  Expect = 3939, Method: Compositional matrix adjust.
+ Identities = 6/37 (16%), Positives = 14/37 (38%), Gaps = 1/37 (3%)
+
+Query  155  DGAPTGDAVSCRVAAPREECAY-VVKPPKVCTSDVKM  190
+             G   G+A++  +     +  +   KP      + K+
+Sbjct  26   QGGAEGEAIALGICEQATQRLFKAAKPWTAVIKECKL  62
+
+
+ Score = 10.4 bits (15),  Expect = 5065, Method: Compositional matrix adjust.
+ Identities = 6/14 (43%), Positives = 7/14 (50%), Gaps = 2/14 (14%)
+
+Query  52  GADTFDEPIGLKGC  65
+           GA+   E I L  C
+Sbjct  28  GAE--GEAIALGIC  39
+
+
+>XP_000024.1 gi ref 24
+Length=207
+
+ Score = 11.9 bits (19),  Expect = 1543, Method: Compositional matrix adjust.
+ Identities = 9/32 (28%), Positives = 17/32 (53%), Gaps = 10/32 (31%)
+
+Query  95   YIARPSRLLRNAWEKEFQSPKEY-----DQGK  121
+            ++A+P     N +++E    +EY     DQG+
+Sbjct  166  FVAQPGET--NGFKEE---QREYVMARRDQGE  192
+
+
+ Score = 10.4 bits (15),  Expect = 4030, Method: Compositional matrix adjust.
+ Identities = 3/4 (75%), Positives = 3/4 (75%), Gaps = 0/4 (0%)
+
+Query  222  YDVT  225
+            Y VT
+Sbjct  101  YQVT  104
+
+
+ Score = 10.0 bits (14),  Expect = 5631, Method: Compositional matrix adjust.
+ Identities = 3/11 (27%), Positives = 7/11 (64%), Gaps = 0/11 (0%)
+
+Query  82   SSSAFHRLTSK  92
+            + S   ++T+K
+Sbjct  196  AGSKKRKVTAK  206
+
+
+ Score = 10.0 bits (14),  Expect = 6714, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 3/3 (100%), Gaps = 0/3 (0%)
+
+Query  66  SGD  68
+           +GD
+Sbjct  72  TGD  74
+
+
+ Score =  9.6 bits (13),  Expect = 8975, Method: Compositional matrix adjust.
+ Identities = 2/3 (67%), Positives = 2/3 (67%), Gaps = 0/3 (0%)
+
+Query  322  NKP  324
+            N P
+Sbjct  118  NAP  120
+
+
+>mydb:id29 general 29
+Length=248
+
+ Score = 11.5 bits (18),  Expect = 2003, Method: Compositional matrix adjust.
+ Identities = 5/18 (28%), Positives = 9/18 (50%), Gaps = 2/18 (11%)
+
+Query  94   GYIARPS--RLLRNAWEK  109
+            GY  +    RL+   ++K
+Sbjct  36   GYFCQIDKLRLMGMGYDK  53
+
+
+ Score = 11.5 bits (18),  Expect = 2003, Method: Compositional matrix adjust.
+ Identities = 5/15 (33%), Positives = 7/15 (47%), Gaps = 0/15 (0%)
+
+Query  275  ESRRQMNIQEKLPET  289
+            E    +NI    P+T
+Sbjct  101  EVSHGINITGYDPKT  115
+
+
+ Score = 10.4 bits (15),  Expect = 5112, Method: Compositional matrix adjust.
+ Identities = 5/13 (38%), Positives = 7/13 (54%), Gaps = 0/13 (0%)
+
+Query  8    SIQPFWKTISRGL  20
+            SI P     S+G+
+Sbjct  196  SISPPTAFRSKGV  208
+
+
+
+Lambda      K        H        a         alpha
+   0.316    0.131    0.399    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 4329150
+
+
+  Database: mix.fa
+    Posted date:  (date)
+  Number of letters in database: 18,054
+  Number of sequences in database:  48
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

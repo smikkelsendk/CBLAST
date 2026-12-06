@@ -1,0 +1,27 @@
+lcl|myid	myid	myid	myid	myid	0	desc	desc
+lcl|123	123	123	123	123	0	numeric local	numeric local
+123456	123456	123456	123456	123456	0	bare number	bare number
+0123	0123	0123	0123	0123	0	leading zero	leading zero
+gb|AAA12345.1|	gb|AAA12345.1|	gb|AAA12345.1|	AAA12345	AAA12345.1	0	genbank	genbank
+gb|AAA12346|	gb|AAA12346|	gb|AAA12346|	AAA12346	AAA12346	0	noversion	noversion
+emb|CAA12345.2|NAME1	emb|CAA12345.2|NAME1	emb|CAA12345.2|NAME1	CAA12345	CAA12345.2	0	embl	embl
+dbj|BAA00001.1|	dbj|BAA00001.1|	dbj|BAA00001.1|	BAA00001	BAA00001.1	0	ddbj	ddbj
+ref|NP_000001.1|	ref|NP_000001.1|	ref|NP_000001.1|	NP_000001	NP_000001.1	0	refseq	refseq
+ref|XP_000002.3|NAME	ref|XP_000002.3|NAME	ref|XP_000002.3|NAME	XP_000002	XP_000002.3	0	refseq named	refseq named
+gi|555|ref|XP_1.2|	gi|555|ref|XP_1.2|	gi|555|ref|XP_1.2|	XP_1	XP_1.2	555	gi plus ref	gi plus ref
+gi|777	gi|777	gi|777	777	777	777	gi only	gi only
+pdb|1ABC|A	pdb|1ABC|A	pdb|1ABC|A	1ABC_A	1ABC_A	0	pdb chain	pdb chain
+pdb|2XYZ|AB	pdb|2XYZ|AB	pdb|2XYZ|AB	2XYZ_AB	2XYZ_AB	0	two-char chain	two-char chain
+sp|P12345.2|ABC_HUMAN	sp|P12345.2|ABC_HUMAN	sp|P12345.2|ABC_HUMAN	P12345	P12345.2	0	swissprot	swissprot
+tr|Q9XYZ1|Q9XYZ1_MOUSE	tr|Q9XYZ1|Q9XYZ1_MOUSE	tr|Q9XYZ1|Q9XYZ1_MOUSE	Q9XYZ1	Q9XYZ1	0	trembl	trembl
+pir||S12345	pir||S12345	pir||S12345	S12345	S12345	0	pir name only	pir name only
+prf||1234567A	prf||1234567A	prf||1234567A	1234567A	1234567A	0	prf	prf
+tpg|DAA00001.1|	tpg|DAA00001.1|	tpg|DAA00001.1|	DAA00001	DAA00001.1	0	tpg	tpg
+gnl|mydb|abc123	gnl|mydb|abc123	gnl|mydb|abc123	mydb:abc123	mydb:abc123	0	general	general
+gnl|mydb|42	gnl|mydb|42	gnl|mydb|42	mydb:42	mydb:42	0	general numeric	general numeric
+AB123456.1	AB123456.1	AB123456.1	AB123456.1	AB123456.1	0	plain accession	plain accession
+contig_1	contig_1	contig_1	contig_1	contig_1	0	plain word	plain word
+weird|thing	weird|thing	weird|thing	weird|thing	weird|thing	0	unknown prefix	unknown prefix
+gb|AAA99999.1|NAME|gi|99	gi|99|gb|AAA99999.1|NAME	gi|99|gb|AAA99999.1|NAME	AAA99999	AAA99999.1	99	trailing gi	trailing gi
+nodesc	nodesc	nodesc	nodesc	nodesc	0	N/A	N/A
+sp|P99999.1|X_HUMAN	sp|P99999.1|X_HUMAN	sp|P99999.1|X_HUMAN;sp|P88888.1|Y_HUMAN;ref|NP_5.1|	P99999	P99999.1	0	N/A	N/A<>second<>third

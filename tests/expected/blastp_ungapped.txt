@@ -1,0 +1,2681 @@
+BLASTP 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: test proteins
+           300 sequences; 119,389 total letters
+
+
+
+Query= pq0 query protein 0
+
+Length=590
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam18_m8 protein family 18 member 8                                   223     4e-60
+fam18_m0 protein family 18 member 0                                   157     3e-40
+fam18_m2 protein family 18 member 2                                   128     9e-32
+fam18_m3 protein family 18 member 3                                   125     9e-31
+fam18_m6 protein family 18 member 6                                   114     2e-27
+fam18_m7 protein family 18 member 7                                   96.9    4e-22
+fam18_m9 protein family 18 member 9                                   53.8    4e-09
+fam9_m7 protein family 9 member 7                                     32.2    0.012
+fam26_m2 protein family 26 member 2                                   24.5    2.6  
+rnd172 random protein 172                                             23.1    6.8  
+rnd29 random protein 29                                               23.1    6.8  
+
+
+>fam18_m8 protein family 18 member 8
+Length=584
+
+ Score = 223 bits (481),  Expect = 4e-60
+ Identities = 98/189 (52%), Positives = 127/189 (67%), Gaps = 0/189 (0%)
+
+Query  232  RSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDH  281
+            R+  + W +LKLDLKVACYIG L++ I D  GT I+ +TETMFTS E+DH
+Sbjct  230  RTGGINWPILKLDLKVACYIGPLNQYILDAFGTCIDATTETMFTSKETDH  279
+
+Query  282  QKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFV  331
+            +   Q SEHLE   MQ   SL+  H GK+E  Q  GK SEP+   T+SF 
+Sbjct  280  EHLGQASEHLEPKGMQERQSLIIAHGGKVELSQRQGKGSEPDPNFTDSFR  329
+
+Query  332  LPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDK  381
+            LPTDT+A  +FPYWT+FR+C EVS +  LAK+   +  KATPGA+I+I K
+Sbjct  330  LPTDTMAHRKFPYWTNFRTCQEVSNLTRLAKSATLVPSKATPGALILIPK  379
+
+Query  382  QLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNAR  420
+            QLG +LI+    +KR + M V+  FT EPVA + I   +
+Sbjct  380  QLGAILILRELTTKRPREMIVLAQFTIEPVALIVIAKVK  418
+
+
+ Score = 175 bits (377),  Expect = 8e-46
+ Identities = 73/130 (56%), Positives = 92/130 (71%), Gaps = 0/130 (0%)
+
+Query  449  MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCD  498
+            MLS+MA+  RDGAGT D  KV+M  L Q VKG++ ++V SYWE L V+C+
+Sbjct  446  MLSIMALGNRDGAGTSDPTKVKMNQLRQNVKGIFNLDVRSYWEGLDVECE  495
+
+Query  499  WTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLG  548
+             TRS   FKRT R+EGD A  +SAL KPW F LR  + A SG IQK+ +G
+Sbjct  496  KTRSHPTFKRTARREGDPANLESALRKPWKFQLRVPDRAPSGCIQKWAMG  545
+
+Query  549  VFASARFIDNLFYPRIDPDPRMTCSQEFMG  578
+            VF S RFI+NLF P+I+ D ++T SQ F G
+Sbjct  546  VFGSGRFIENLFSPKIETDCKITVSQSFWG  575
+
+
+ Score = 100 bits (214),  Expect = 2e-23
+ Identities = 43/72 (60%), Positives = 54/72 (75%), Gaps = 0/72 (0%)
+
+Query  71   GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVN  120
+            GGITR+CTSVQ  FAVL GVITAP+S+ F D+TCV+ I  DP+ES  DV 
+Sbjct  73   GGITRICTSVQCVFAVLPGVITAPISNLFADETCVQTICDDPLESSTDVF  122
+
+Query  121  NYSTSNGSMREEEAKNAGYIAI  142
+            N+S  NG++   EAK AG+ A+
+Sbjct  123  NFSPQNGTIITNEAKEAGFSAV  144
+
+
+ Score = 79.4 bits (167),  Expect = 7e-17
+ Identities = 32/56 (57%), Positives = 41/56 (73%), Gaps = 0/56 (0%)
+
+Query  143  VRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLES  192
+            VR+ R LA+ +E+ LVF+  E+  SPN  DAG+DG SAPFG I++S LES
+Sbjct  144  VRVSRVLALKTEDQLVFITPESQHSPNENDAGEDGGSAPFGGISQSKLES  193
+
+Query  193  DPDTNG  198
+            DP T G
+Sbjct  194  DPSTEG  199
+
+
+ Score = 69.4 bits (145),  Expect = 8e-14
+ Identities = 30/44 (68%), Positives = 35/44 (80%), Gaps = 0/44 (0%)
+
+Query  29  YKIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPWGG  72
+           +KIMV +SDDSEILTENG GR FS  V DLDVF K++AV+P  G
+Sbjct  30  WKIMVPDSDDSEILTENGNGRLFSMGVPDLDVFRKLTAVIPTPG  73
+
+
+ Score = 47.4 bits (97),  Expect = 3e-07
+ Identities = 20/33 (61%), Positives = 26/33 (79%), Gaps = 0/33 (0%)
+
+Query  416  IMNARMKEYRTLDSAMFFKANERLTELITETGD  448
+            I+ A++K YR+LDSA FFKA  R+TE I+ TGD
+Sbjct  412  IVIAKVKPYRSLDSAAFFKAEGRVTEPISSTGD  444
+
+
+ Score = 38.2 bits (77),  Expect = 2e-04
+ Identities = 15/29 (52%), Positives = 21/29 (72%), Gaps = 0/29 (0%)
+
+Query  1   GKPASAEEQIATGNDNAQMHRSELYMGTY  29
+           GK ASAEE  ATG +NA +  S+++M +Y
+Sbjct  1   GKAASAEEDCATGLNNANIRDSDMFMNSY  29
+
+
+ Score = 37.7 bits (76),  Expect = 3e-04
+ Identities = 14/28 (50%), Positives = 20/28 (71%), Gaps = 0/28 (0%)
+
+Query  200  ATQADHPNVDALYSGYGCIILDTKYKST  227
+            AT A+HP +DAL  G+  +  D++YKST
+Sbjct  202  ATPAEHPELDALKPGFEMLSTDSRYKST  229
+
+
+>fam18_m0 protein family 18 member 0
+Length=640
+
+ Score = 157 bits (337),  Expect = 3e-40
+ Identities = 75/190 (39%), Positives = 109/190 (57%), Gaps = 0/190 (0%)
+
+Query  231  LRSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESD  280
+            +R   M   +L LDLKV CYI  L E I + LGT I+ +T+ MF+S  + 
+Sbjct  285  VRQAGMNLPLLHLDLKVLCYIANLPEYILEALGTCIDATTQQMFSSKRTQ  334
+
+Query  281  HQKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSF  330
+                 Q S HLE        SL+  + G +   Q+GGKASEP T  ++SF
+Sbjct  335  PDHLAQASMHLEPKATDERQSLIVAYAGHVPLSQMGGKASEPQTNFSDSF  384
+
+Query  331  VLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVID  380
+               +DT+A  +FPYWT+FR+  ++S + + AKT   +  KATPGA+I+I 
+Sbjct  385  KEFSDTMAHRKFPYWTNFRTVQDMSNLTNQAKTATLVCSKATPGALILIP  434
+
+Query  381  KQLGGLLIMHHFISKRAKNMGVIDTFTEEPVASVAIMNAR  420
+             QL  LL+     +KR+  + V+   T   VA+V I  ++
+Sbjct  435  IQLAALLMWRELTTKRSHEVIVLGDGTRHKVAAVVIAKSK  474
+
+
+ Score = 112 bits (240),  Expect = 6e-27
+ Identities = 54/128 (42%), Positives = 71/128 (55%), Gaps = 0/128 (0%)
+
+Query  449  MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCD  498
+            ++S+ A+A R   GT D  KV+   L+Q VKGL+  +V +YWE L V CD
+Sbjct  502  LMSIEALAWRQAQGTTDLTKVKWNQLYQRVKGLWETDVGTYWEGLDVCCD  551
+
+Query  499  WTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLG  548
+             TRS   FKRT+R+E D    + A   PW F +     A SG +Q   LG
+Sbjct  552  STRSHQTFKRTDRRERDPCNMERATRWPWKFEVYVPRRAPSGCMQTTALG  601
+
+Query  549  VFASARFIDNLFYPRIDPDPRMTCSQEF  576
+               SA FI N F PR     +++ SQ F
+Sbjct  602  YCGSAHFIVNCFSPRDLSKQKISVSQSF  629
+
+
+ Score = 71.2 bits (149),  Expect = 2e-14
+ Identities = 30/71 (42%), Positives = 45/71 (63%), Gaps = 0/71 (0%)
+
+Query  71   GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVN  120
+            GG+TR+CTS+Q  F VL G+ + P+ + +  +T V+ ID DPIES  +V 
+Sbjct  129  GGVTRICTSMQCHFGVLPGLDSGPVMNLYAPETSVQSIDDDPIESKTNVF  178
+
+Query  121  NYSTSNGSMREEEAKNAGYIA  141
+            N+    G++   EAK  G+ A
+Sbjct  179  NFFAQEGTIITVEAKEGGFSA  199
+
+
+ Score = 60.7 bits (126),  Expect = 3e-11
+ Identities = 26/66 (39%), Positives = 40/66 (61%), Gaps = 0/66 (0%)
+
+Query  138  GYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAK  187
+            G  +  R+ RR+A  +E+ L +V +    S N+ DAG++ + AP+G I++
+Sbjct  195  GGFSATRVSRRVACKTEDQLWWVTMYTSHSENDNDAGEEASGAPYGAISQ  244
+
+Query  188  SFLESDPDTNGIATQA  203
+            S LESDP T G    A
+Sbjct  245  STLESDPSTYGQGAMA  260
+
+
+ Score = 43.2 bits (88),  Expect = 6e-06
+ Identities = 17/36 (47%), Positives = 26/36 (72%), Gaps = 0/36 (0%)
+
+Query  415  AIMNARMKEYRTLDSAMFFKANERLTELITETGDML  450
+            A++ A+ K +RT D+A FFK+  R+T+ I+ TGD L
+Sbjct  467  AVVIAKSKPFRTCDTAAFFKSEGRVTQPISSTGDQL  502
+
+
+ Score = 39.6 bits (80),  Expect = 7e-05
+ Identities = 19/34 (56%), Positives = 23/34 (68%), Gaps = 0/34 (0%)
+
+Query  39   SEILTENGEGREFSHYVSDLDVFHKVSAVVPWGG  72
+            SEILTE+G  R F     DLD+F K+SAV+P  G
+Sbjct  96   SEILTEDGTERVFRLGDPDLDLFRKLSAVLPTPG  129
+
+
+ Score = 24.5 bits (47),  Expect = 2.6
+ Identities = 10/27 (37%), Positives = 17/27 (63%), Gaps = 0/27 (0%)
+
+Query  200  ATQADHPNVDALYSGYGCIILDTKYKS  226
+            A  A+HP++ A+  G+  + L  +YKS
+Sbjct  258  AMAAEHPDMMAMRVGFQMLSLWIRYKS  284
+
+
+>fam18_m2 protein family 18 member 2
+Length=584
+
+ Score = 128 bits (275),  Expect = 9e-32
+ Identities = 58/181 (32%), Positives = 99/181 (55%), Gaps = 0/181 (0%)
+
+Query  236  MEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEY  285
+            M++ +L ++LKVA Y+G L + + D +GT ++ S+ETMF+S E+ H+   
+Sbjct  234  MQFILLMVNLKVAHYLGLLQQWVLDAMGTCMDASSETMFSSHETQHEHVG  283
+
+Query  286  QGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFVLPTD  335
+            Q + H+  H      S++      +E  Q  GK S+P T  T+ +   TD
+Sbjct  284  QATNHMNPHAWDWHQSVITSRGWMVELSQAAGKGSDPETNYTDHWKDETD  333
+
+Query  336  TVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGG  385
+            ++   ++  WT  R+C  +S +  +  +   +  K  PGA+IVI +QL G
+Sbjct  334  SIQHRKYITWTQIRTCNNMSNVTRVCHSACLVATKGHPGAVIVIARQLVG  383
+
+Query  386  LLIMHHFISKRAKNMGVIDTFTEEPVASVAI  416
+            L I+    + R + M +      EPVA++ I
+Sbjct  384  LNILRELQTDRPREMVIKADLQIEPVAAIVI  414
+
+
+ Score = 70.7 bits (148),  Expect = 3e-14
+ Identities = 40/138 (29%), Positives = 64/138 (46%), Gaps = 0/138 (0%)
+
+Query  441  ELITETGDMLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYW  490
+            EL ++   +LS+      DGA       +++  L   V+G++ + + +YW
+Sbjct  438  ELSSQAKPILSMKGDGNHDGAARTFSTHIKVNQLRNNVRGVFNLFMRTYW  487
+
+Query  491  EDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSG  540
+              L ++   T     FKR  R   +     SA+ K  ++  R  N A S 
+Sbjct  488  SGLDMETLPTHMHPSFKRNARHFANCNNLVSAIHKTHHWDQRIPNRAPSA  537
+
+Query  541  AIQKFGLGVFASARFIDNLFYPRIDPDPRMTCSQEFMG  578
+             I +    V ASAR +D L+ P I  +  +T SQ F G
+Sbjct  538  WIVRAAPAVLASARLVDQLWMPVIQSEYHITVSQTFYG  575
+
+
+ Score = 59.3 bits (123),  Expect = 9e-11
+ Identities = 27/70 (39%), Positives = 45/70 (64%), Gaps = 0/70 (0%)
+
+Query  73   ITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNY  122
+            I R+CTSV   F +L GVITAP+S+   ++  +  +D DPI S ++V ++
+Sbjct  75   IIRICTSVFCVFRLLPGVITAPMSNCRPEEEVMHSVDDDPINSIFEVFDH  124
+
+Query  123  STSNGSMREEEAKNAGYIAI  142
+            + +NGS+   +AK   + A+
+Sbjct  125  THNNGSIITNDAKEGAFKAM  144
+
+
+ Score = 52.4 bits (108),  Expect = 1e-08
+ Identities = 21/61 (34%), Positives = 38/61 (62%), Gaps = 0/61 (0%)
+
+Query  138  GYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAK  187
+            G    +R+ R L + +E++L+F+ +++++  N+ D G+ G S PFG    
+Sbjct  139  GAFKAMRVVRILGLKTEDDLLFITMQSFKFKNHIDLGEQGPSGPFGGHTY  188
+
+Query  188  SFLESDPDTNG  198
+            S +E+DP T G
+Sbjct  189  SKVETDPMTCG  199
+
+
+ Score = 43.2 bits (88),  Expect = 6e-06
+ Identities = 20/39 (51%), Positives = 26/39 (67%), Gaps = 0/39 (0%)
+
+Query  30  KIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVV  68
+           KI V ESDDS++ +ENG+ R FS     LD F KVS ++
+Sbjct  31  KIDVMESDDSDMESENGQYRLFSVANYTLDAFRKVSGII  69
+
+
+ Score = 24.9 bits (48),  Expect = 1.9
+ Identities = 9/20 (45%), Positives = 14/20 (70%), Gaps = 0/20 (0%)
+
+Query  208  VDALYSGYGCIILDTKYKST  227
+            ++A +  Y  + LDTKYK+T
+Sbjct  210  LEACWPAYDHLSLDTKYKTT  229
+
+
+>fam18_m3 protein family 18 member 3
+Length=587
+
+ Score = 125 bits (268),  Expect = 9e-31
+ Identities = 56/125 (45%), Positives = 79/125 (63%), Gaps = 0/125 (0%)
+
+Query  450  LSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDW  499
+            L +MA+  R GAGT +  KVRM  + Q  K ++  ++ +Y+E LQV+CD+
+Sbjct  450  LFIMAMGFRPGAGTSEPTKVRMNQVRQNNKVMFDYDLRTYFEGLQVECDF  499
+
+Query  500  TRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGV  549
+            TRS   FK+T R+EGD A+ +SAL KP  F LR    A S  IQK+ +G+
+Sbjct  500  TRSMPTFKKTYRREGDFAQMESALRKPSGFQLRVPERAPSATIQKWCMGI  549
+
+Query  550  FASARFIDNLFYPRIDPDPRMTCSQ  574
+            F   RFI  LF P+ +  P++T  Q
+Sbjct  550  FGCGRFIQQLFSPKPETQPKITMPQ  574
+
+
+ Score = 93.6 bits (198),  Expect = 4e-21
+ Identities = 45/111 (41%), Positives = 64/111 (58%), Gaps = 0/111 (0%)
+
+Query  232  RSEMMEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDH  281
+            R+  M W +LKLD+KVA  IG + + I DGLGT I  + E+M +S E+DH
+Sbjct  229  RTGGMNWPILKLDIKVAFMIGHVQQYILDGLGTCIEATRESMDSSPETDH  278
+
+Query  282  QKEYQGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQQTNSFV  331
+            +K  Q  EH+E   MQ+  S++     K+E  Q+ GK S      T  + 
+Sbjct  279  EKMAQHDEHMEPKGMQDPQSVIIAGGAKVELSQMNGKYSRDAINWTQCYH  328
+
+Query  332  LPTDTVARSRF  342
+             PT+T A  R+
+Sbjct  329  RPTETDAHRRY  339
+
+
+ Score = 85.9 bits (181),  Expect = 9e-19
+ Identities = 39/113 (35%), Positives = 66/113 (58%), Gaps = 0/113 (0%)
+
+Query  29   YKIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVVPWGGITRLCT  78
+            +K+M+ +  +S +LT+NG+G+ F+   +D D++H  + +     + ++CT
+Sbjct  30   FKLMIPDMRESNVLTDNGQGKLFTMAHNDADLYHLTAVIPSSAKVPKMCT  79
+
+Query  79   SVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVNNYSTSNGS  128
+            S+  +F V  GVITAP+S+ + D   V+ +D DPIES  +    S  N  
+Sbjct  80   SLDCKFYVDLGVITAPVSNLYADTFLVQSVDDDPIESSTEGFQESHQNQY  129
+
+Query  129  MREEEAKNAGYIA  141
+            +   EAK A   A
+Sbjct  130  LITLEAKEAAMTA  142
+
+
+ Score = 60.7 bits (126),  Expect = 3e-11
+ Identities = 25/55 (45%), Positives = 34/55 (62%), Gaps = 0/55 (0%)
+
+Query  144  RIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAKSFLESD  193
+            R+ R LA  +E  LVF+ +E++   N  D  +DG SAPFG I+ S L+SD
+Sbjct  144  RMHRALAATTEQQLVFITMESFHQENENDGREDGGSAPFGAISGSHLDSD  193
+
+Query  194  PDTNG  198
+              T G
+Sbjct  194  QSTEG  198
+
+
+ Score = 46.4 bits (95),  Expect = 6e-07
+ Identities = 22/73 (30%), Positives = 41/73 (56%), Gaps = 0/73 (0%)
+
+Query  344  YWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFI  393
+            Y+T+FR+  E+ ++   AK+G  +  KA+  A  +I K++G + I+    
+Sbjct  345  YFTNFRTKQELRDLTGFAKSGTLVRSKASDAAEQLIPKEVGAIHILRELS  394
+
+Query  394  SKRAKNMGVIDTFTEEPVASVAI  416
+            +   + + V+  FT EP A + I
+Sbjct  395  THMPRELIVMADFTIEPDAGIII  417
+
+
+ Score = 35.0 bits (70),  Expect = 0.002
+ Identities = 12/33 (36%), Positives = 24/33 (73%), Gaps = 0/33 (0%)
+
+Query  416  IMNARMKEYRTLDSAMFFKANERLTELITETGD  448
+            I+ A++K Y +LD+A  +KA  ++ ++++ TGD
+Sbjct  415  IIIAKLKPYHSLDTAAGYKAEGKVADVVSSTGD  447
+
+
+>fam18_m6 protein family 18 member 6
+Length=586
+
+ Score = 114 bits (244),  Expect = 2e-27
+ Identities = 50/128 (39%), Positives = 77/128 (60%), Gaps = 0/128 (0%)
+
+Query  453  MAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRS  502
+            MA+  RDGA T + +++ M D+   +KGL+ +   SYWE   V+ + TRS
+Sbjct  452  MALGNRDGAYTTNPKRMHMNDIRDNIKGLFNLCGMSYWEGPDVEPEKTRS  501
+
+Query  503  KTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHAWSGAIQKFGLGVFAS  552
+               FKRT R+E +  E +++L KP++F+LR    A S  IQ   +  F S
+Sbjct  502  HPTFKRTARREVNSKELETSLRKPYHFYLRVPERAPSHCIQHIAMKTFGS  551
+
+Query  553  ARFIDNLFYPRIDPDPRMTCSQEFMGAA  580
+             RFI+N + P+I+   ++T SQ F G +
+Sbjct  552  GRFIENCWSPKIETRRKITVSQYFWGGS  579
+
+
+ Score = 79.0 bits (166),  Expect = 1e-16
+ Identities = 34/84 (40%), Positives = 49/84 (58%), Gaps = 0/84 (0%)
+
+Query  328  NSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLAKTGHYLMHKATPGAMI  377
+            + + LP+D  A  + PYWT FR+C EVS     A++   +  K   GAMI
+Sbjct  327  SDYRLPSDVTAHLKTPYWTSFRTCQEVSNQYRWARSAVQVPSKPESGAMI  376
+
+Query  378  VIDKQLGGLLIMHHFISKRAKNMGVIDTFTEEPV  411
+            ++  QLG +LI+    +KR + M V+  FT EPV
+Sbjct  377  LMKHQLGAILIIKELTTKRTREMLVLAEFTIEPV  410
+
+
+ Score = 73.5 bits (154),  Expect = 5e-15
+ Identities = 32/90 (36%), Positives = 51/90 (57%), Gaps = 0/90 (0%)
+
+Query  236  MEWKMLKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEY  285
+            M W ++KLD+KV C+ G +   I D +   +    ETM+T+ E+ H+   
+Sbjct  236  MNWPIIKLDIKVGCFAGPIQYWILDAIARCVEDPWETMWTNKETHHEHLA  285
+
+Query  286  QGSEHLEQHVMQNASSLLKGHIGKIEQDQVGGKASEPNTQ  325
+            Q S  LE   ++   S++ GH  K+E  ++GGK SE  T+
+Sbjct  286  QASLPLENRGVEERQSVIVGHGQKMELSEMGGKGSEWQTE  325
+
+
+ Score = 56.5 bits (117),  Expect = 6e-10
+ Identities = 24/61 (39%), Positives = 39/61 (64%), Gaps = 0/61 (0%)
+
+Query  138  GYIAIVRIKRRLAMHSENNLVFVCVEAYESPNNEDAGQDGASAPFGNIAK  187
+            G  + VR+   +A+ +E  L+++   ++ + N  D G+DGASAP G I++
+Sbjct  141  GGFSKVRVSLLVALKTEQQLMWITCNSFHTKNENDGGEDGASAPRGAISQ  190
+
+Query  188  SFLESDPDTNG  198
+            S LES+  TNG
+Sbjct  191  SKLESNEWTNG  201
+
+
+ Score = 44.2 bits (90),  Expect = 3e-06
+ Identities = 16/42 (38%), Positives = 30/42 (71%), Gaps = 0/42 (0%)
+
+Query  65   SAVVPWGGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVE  106
+            + + P  GI+ +CTS+Q  +AVL G++T  +S+ F ++TC++
+Sbjct  68   AVIQPPMGISHICTSMQSIWAVLMGLVTGQVSNTFANETCIQ  109
+
+
+ Score = 38.7 bits (78),  Expect = 1e-04
+ Identities = 15/34 (44%), Positives = 25/34 (74%), Gaps = 0/34 (0%)
+
+Query  415  AIMNARMKEYRTLDSAMFFKANERLTELITETGD  448
+            A++ A++K +R+L +  FFKA  R+++ IT TGD
+Sbjct  412  ALLKAKIKTWRSLMTGAFFKAEGRVSQNITTTGD  445
+
+
+ Score = 35.0 bits (70),  Expect = 0.002
+ Identities = 12/27 (44%), Positives = 20/27 (74%), Gaps = 0/27 (0%)
+
+Query  200  ATQADHPNVDALYSGYGCIILDTKYKS  226
+            AT+A+HP++  L  G+  + LD++YKS
+Sbjct  204  ATEAEHPHIPGLKPGFEMLWLDSRYKS  230
+
+
+ Score = 34.5 bits (69),  Expect = 0.002
+ Identities = 15/32 (47%), Positives = 20/32 (63%), Gaps = 0/32 (0%)
+
+Query  108  IDLDPIESDWDVNNYSTSNGSMREEEAKNAGY  139
+            +D D IES  D+ N+S   G+MR  EAK  G+
+Sbjct  112  MDDDRIESSTDIFNWSPDGGTMRTWEAKYGGF  143
+
+
+ Score = 27.2 bits (53),  Expect = 0.39
+ Identities = 10/20 (50%), Positives = 15/20 (75%), Gaps = 0/20 (0%)
+
+Query  28  TYKIMVQESDDSEILTENGE  47
+           T+ IMV++ DD E+L EN +
+Sbjct  31  TWHIMVEDIDDYELLHENAQ  50
+
+
+ Score = 24.0 bits (46),  Expect = 3.6
+ Identities = 8/18 (44%), Positives = 14/18 (78%), Gaps = 0/18 (0%)
+
+Query  51  FSHYVSDLDVFHKVSAVV  68
+           F+ +V +L +F K+SAV+
+Sbjct  53  FAMFVPNLQMFRKISAVI  70
+
+
+>fam18_m7 protein family 18 member 7
+Length=587
+
+ Score = 96.9 bits (205),  Expect = 4e-22
+ Identities = 47/126 (37%), Positives = 69/126 (55%), Gaps = 0/126 (0%)
+
+Query  415  AIMNARMKEYRTLDSAMFFKANERLTELITETGDMLSVMAIAQRDGAGTK  464
+            AIM   M   R++D+       +    + +    +L  +A+  RD  GT 
+Sbjct  415  AIMVDLMHPNRSVDTGYCKGCIDETEAISSSADPVLHSVALGNRDCGGTS  464
+
+Query  465  DQRKVRMCDLHQEVKGLYGVEVHSYWEDLQVDCDWTRSKTWFKRTERKEG  514
+            D  +VRM  +  +V GL+   V S++E L V+C+ TRSK  F+RT  +EG
+Sbjct  465  DSTRVRMQQMRDDVHGLFNDPVDSWFEGLNVECEKTRSKWKFRRTAIREG  514
+
+Query  515  DGAETQSALAKPWYFFLRCRNHAWSG  540
+            D A  QSA  + W+F LR  + AWSG
+Sbjct  515  DTANLQSATFRRWWFQLRVWDMAWSG  540
+
+
+ Score = 68.0 bits (142),  Expect = 2e-13
+ Identities = 33/106 (31%), Positives = 61/106 (58%), Gaps = 0/106 (0%)
+
+Query  71   GGITRLCTSVQFEFAVLDGVITAPLSDHFGDDTCVEYIDLDPIESDWDVN  120
+            G ITR+CTSVQ  + V  G+IT   ++ F D++ V+  D +P+ +   V 
+Sbjct  73   GAITRVCTSVQHLWYVQPGLITIVHTNLFMDESPVQTHDDEPVTTSCHVF  122
+
+Query  121  NYSTSNGSMREEEAKNAGYIAIVRIKRRLAMHSENNLVFVCVEAYESPNN  170
+            N++  N ++  +EA +A     V   R  A+  E+ ++F+ +E+ +S  +
+Sbjct  123  NFTCFNATIHTDEAHDAFTAVRVSCVRIDALSLEDKMIFITIESQKSSQD  172
+
+Query  171  EDAGQD  176
+            +D G +
+Sbjct  173  DDEGAE  178
+
+
+ Score = 43.7 bits (89),  Expect = 4e-06
+ Identities = 18/42 (43%), Positives = 28/42 (67%), Gaps = 0/42 (0%)
+
+Query  27  GTYKIMVQESDDSEILTENGEGREFSHYVSDLDVFHKVSAVV  68
+           G +K+M+ +S DS I+T NG+G  FS  V DL+ F + +A +
+Sbjct  28  GFWKLMMLDSRDSMIMTGNGQGHLFSRAVPDLNCFKRFTACI  69
+
+
+ Score = 32.2 bits (64),  Expect = 0.012
+ Identities = 12/26 (46%), Positives = 18/26 (69%), Gaps = 0/26 (0%)
+
+Query  554  RFIDNLFYPRIDPDPRMTCSQEFMGA  579
+            R++ NLF P ++ DP++T S  F GA
+Sbjct  554  RWMMNLFSPLMETDPKITLSNSFKGA  579
+
+
+ Score = 31.3 bits (62),  Expect = 0.022
+ Identities = 12/28 (43%), Positives = 20/28 (71%), Gaps = 0/28 (0%)
+
+Query  256  EVIPDGLGTFINGSTETMFTSWESDHQK  283
+            E +  G GT I+ +TET+ TS ++DH++
+Sbjct  257  ERVLQGFGTRIDRTTETLATSKDTDHER  284
+
+
+ Score = 30.4 bits (60),  Expect = 0.042
+ Identities = 13/42 (31%), Positives = 22/42 (52%), Gaps = 0/42 (0%)
+
+Query  309  KIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFPYWTDFRS  350
+            ++ Q    G   + +T  T S  L  DT+   +F Y+T+FR+
+Sbjct  309  EVGQPGGNGSDPDQHTNWTQSQKLMLDTIGHRKFGYYTNFRT  350
+
+
+ Score = 27.7 bits (54),  Expect = 0.28
+ Identities = 10/21 (48%), Positives = 13/21 (62%), Gaps = 0/21 (0%)
+
+Query  303  LKGHIGKIEQDQVGGKASEPN  323
+            L  H GK+E  Q GG  S+P+
+Sbjct  301  LVSHAGKVEVGQPGGNGSDPD  321
+
+
+ Score = 27.2 bits (53),  Expect = 0.39
+ Identities = 11/26 (42%), Positives = 17/26 (65%), Gaps = 0/26 (0%)
+
+Query  370  KATPGAMIVIDKQLGGLLIMHHFISK  395
+            + T GA+I+  KQLG +LI+    +K
+Sbjct  368  RGTTGALILWHKQLGAMLILVELTTK  393
+
+
+ Score = 24.5 bits (47),  Expect = 2.6
+ Identities = 11/28 (39%), Positives = 17/28 (61%), Gaps = 0/28 (0%)
+
+Query  200  ATQADHPNVDALYSGYGCIILDTKYKST  227
+            AT AD+P + AL  G   + + T+Y +T
+Sbjct  204  ATPADNPELMALKVGTEKVSMATRYPTT  231
+
+
+ Score = 24.0 bits (46),  Expect = 3.6
+ Identities = 11/34 (32%), Positives = 20/34 (59%), Gaps = 0/34 (0%)
+
+Query  167  SPNNEDAGQDGASAPFGNIAKSFLESDPDTNGIA  200
+            S ++++  +D   A F  I++S +E+D  T G A
+Sbjct  170  SQDDDEGAEDVRCAYFKAISQSKMETDRSTEGKA  203
+
+
+>fam18_m9 protein family 18 member 9
+Length=596
+
+ Score = 53.8 bits (111),  Expect = 4e-09
+ Identities = 26/68 (38%), Positives = 37/68 (54%), Gaps = 0/68 (0%)
+
+Query  488  SYWEDLQVDCDWTRSKTWFKRTERKEGDGAETQSALAKPWYFFLRCRNHA  537
+            SYW  + V  + TR+K   +RT RKEG  A  +S L   ++F +   N  
+Sbjct  497  SYWIQIDVVIEDTRTKLTKRRTPRKEGIYAYVESGLRHNYHFQMHVPNKG  546
+
+Query  538  WSGAIQKFGLGVFASARF  555
+             SG +Q+  L VF + RF
+Sbjct  547  ESGCLQRDALKVFGTGRF  564
+
+
+ Score = 41.9 bits (85),  Expect = 2e-05
+ Identities = 22/70 (31%), Positives = 34/70 (49%), Gaps = 0/70 (0%)
+
+Query  103  TCVEYIDLDPIESDWDVNNYSTSNGSMREEEAKNAGYIAIVRIKRRLAMH  152
+            +C++ +D D  ES  +V N S  +  +  + AK A       + R L + 
+Sbjct  103  SCLQSLDEDDRESSTEVINVSPQDNPLAMDTAKEAISAYGPHVSRLLMLC  152
+
+Query  153  SENNLVFVCVEAYESPNNED  172
+            SE  LVFV  +   SP  +D
+Sbjct  153  SEEQLVFVTTDVKHSPTAQD  172
+
+
+ Score = 41.9 bits (85),  Expect = 2e-05
+ Identities = 17/44 (39%), Positives = 27/44 (61%), Gaps = 0/44 (0%)
+
+Query  419  ARMKEYRTLDSAMFFKANERLTELITETGDMLSVMAIAQRDGAG  462
+            A++K+YR+LDS  FFK   R+TE++T   D +  +    +  AG
+Sbjct  423  AKIKKYRSLDSMAFFKGEGRVTEIMTSLSDPMLTIGALAQCDAG  466
+
+
+ Score = 41.0 bits (83),  Expect = 3e-05
+ Identities = 17/36 (47%), Positives = 23/36 (64%), Gaps = 0/36 (0%)
+
+Query  308  GKIEQDQVGGKASEPNTQQTNSFVLPTDTVARSRFP  343
+            G +E  Q+ GK SEP TQ T+ F + TDT+A   +P
+Sbjct  313  GHVELSQMAGKGSEPETQFTDIFRIFTDTMAEEGWP  348
+
+
+ Score = 33.6 bits (67),  Expect = 0.005
+ Identities = 15/36 (42%), Positives = 20/36 (56%), Gaps = 0/36 (0%)
+
+Query  449  MLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGV  484
+            ML++ A+AQ D  G  D   V M  L  +VK L+ V
+Sbjct  454  MLTIGALAQCDAGGISDLTSVHMDQLKNQVKALFNV  489
+
+
+ Score = 30.9 bits (61),  Expect = 0.031
+ Identities = 16/47 (34%), Positives = 24/47 (51%), Gaps = 0/47 (0%)
+
+Query  241  LKLDLKVACYIGCLHEVIPDGLGTFINGSTETMFTSWESDHQKEYQG  287
+            +KLDL++ C  G +   I DGL T ++    T     E +  KE+ G
+Sbjct  245  MKLDLRIGCTPGPVQPYIIDGLATCMDFWATTEPIMSERNSNKEHLG  291
+
+
+ Score = 27.7 bits (54),  Expect = 0.28
+ Identities = 13/54 (24%), Positives = 27/54 (50%), Gaps = 0/54 (0%)
+
+Query  360  LAKTGHYLMHKATPGAMIVIDKQLGGLLIMHHFISKRAKNMGVIDTFTEE  409
+            LA+    +  +A     I++  ++   ++MH   ++R + M V+  F  E
+Sbjct  366  LARDTSDIPSRARGALEILMPHEIFAFMMMHEVTTERPRTMVVLAQFARE  415
+
+Query  410  PVAS  413
+            P A+
+Sbjct  416  PDAN  419
+
+
+ Score = 26.3 bits (51),  Expect = 0.73
+ Identities = 10/17 (59%), Positives = 12/17 (71%), Gaps = 0/17 (0%)
+
+Query  557  DNLFYPRIDPDPRMTCS  573
+            DNLF PRI  +P +T S
+Sbjct  565  DNLFSPRIPSNPHVTVS  581
+
+
+ Score = 22.6 bits (43),  Expect = 9.3
+ Identities = 10/18 (56%), Positives = 12/18 (67%), Gaps = 0/18 (0%)
+
+Query  29  YKIMVQESDDSEILTENG  46
+           +KI    SDDSEI+T  G
+Sbjct  30  WKINNCPSDDSEIVTNEG  47
+
+
+>fam9_m7 protein family 9 member 7
+Length=340
+
+ Score = 32.2 bits (64),  Expect = 0.012
+ Identities = 13/42 (31%), Positives = 21/42 (50%), Gaps = 0/42 (0%)
+
+Query  446  TGDMLSVMAIAQRDGAGTKDQRKVRMCDLHQEVKGLYGVEVH  487
+            TG  + V+  A   G G  DQ    +   H +V+G+Y  ++H
+Sbjct  211  TGGRVFVVNAAVSQGGGVADQISEWVHHSHNDVRGIYSTQIH  252
+
+
+>fam26_m2 protein family 26 member 2
+Length=396
+
+ Score = 24.5 bits (47),  Expect = 2.6
+ Identities = 11/40 (28%), Positives = 16/40 (40%), Gaps = 0/40 (0%)
+
+Query  322  PNTQQTNSFVLPTDTVARSRFPYWTDFRSCTEVSEMGHLA  361
+            P TQ+     L  +T     +  W D  S +    MG +A
+Sbjct  174  PITQRQTENFLTLETFGEFHYAQWHDTNSQSSAGNMGAMA  213
+
+
+>rnd172 random protein 172
+Length=718
+
+ Score = 23.1 bits (44),  Expect = 6.8
+ Identities = 9/28 (32%), Positives = 15/28 (54%), Gaps = 0/28 (0%)
+
+Query  81   QFEFAVLDGVITAPLSDHFGDDTCVEYI  108
+            Q E A++ G   + + D  GD   V+Y+
+Sbjct  664  QIENALVRGAAKSLVQDRTGDSVMVQYL  691
+
+
+>rnd29 random protein 29
+Length=204
+
+ Score = 23.1 bits (44),  Expect = 6.8
+ Identities = 8/30 (27%), Positives = 17/30 (57%), Gaps = 0/30 (0%)
+
+Query  278  ESDHQKEYQGSEHLEQHVMQNASSLLKGHI  307
+            E  + K+Y   + +E  V  +A+ ++ GH+
+Sbjct  175  ECKYPKKYIYGQAVEHAVTHHAARIISGHV  204
+
+
+
+Lambda      K        H
+   0.318    0.133    0.399 
+
+
+Effective search space used: 60158306
+
+
+Query= pq1 query protein 1
+
+Length=81
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+rnd209 random protein 209                                             27.5    0.029
+rnd114 random protein 114                                             23.0    0.69 
+rnd293 random protein 293                                             20.7    3.4  
+rnd358 random protein 358                                             20.2    4.6  
+fam56_m3 protein family 56 member 3                                   20.2    4.6  
+rnd166 random protein 166                                             19.3    8.7  
+rnd342 random protein 342                                             19.3    8.7  
+
+
+>rnd209 random protein 209
+Length=568
+
+ Score = 27.5 bits (54),  Expect = 0.029
+ Identities = 11/27 (41%), Positives = 15/27 (56%), Gaps = 0/27 (0%)
+
+Query  51   IRTKSFPLQVEWPDKQWSPSYVENATC  77
+            IRT +    VEWP   W+ +Y + A C
+Sbjct  377  IRTVNKGADVEWPLLLWTNNYAQCAHC  403
+
+
+>rnd114 random protein 114
+Length=702
+
+ Score = 23.0 bits (44),  Expect = 0.69
+ Identities = 9/27 (33%), Positives = 14/27 (52%), Gaps = 0/27 (0%)
+
+Query  41   VNVMDGSFEEIRTKSFPLQVEWPDKQW  67
+            V V  G+F++   +   +QVEW    W
+Sbjct  429  VMVNIGNFDQSECRGTYMQVEWRGVAW  455
+
+
+>rnd293 random protein 293
+Length=383
+
+ Score = 20.7 bits (39),  Expect = 3.4
+ Identities = 8/23 (35%), Positives = 13/23 (57%), Gaps = 0/23 (0%)
+
+Query  3    IICRDPADRGADFYEEEIGNLNR  25
+            ++   P D  A  Y+E+ G+L R
+Sbjct  325  LVDNPPPDSQAPLYKEKSGSLPR  347
+
+
+>rnd358 random protein 358
+Length=769
+
+ Score = 20.2 bits (38),  Expect = 4.6
+ Identities = 12/34 (35%), Positives = 18/34 (53%), Gaps = 0/34 (0%)
+
+Query  7    DPADRGADFYEEEIGNLNRPAQPLEVGLLVQRQM  40
+            +PA R  +   E+  +L+  A   EV   VQR+M
+Sbjct  152  NPAGRLGNEENEKFRHLSFQAIDQEVNETVQREM  185
+
+
+>fam56_m3 protein family 56 member 3
+Length=470
+
+ Score = 20.2 bits (38),  Expect = 4.6
+ Identities = 7/12 (58%), Positives = 9/12 (75%), Gaps = 0/12 (0%)
+
+Query  46   GSFEEIRTKSFP  57
+            G++   RTKSFP
+Sbjct  239  GTYYGFRTKSFP  250
+
+
+>rnd166 random protein 166
+Length=765
+
+ Score = 19.3 bits (36),  Expect = 8.7
+ Identities = 4/6 (67%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  62   WPDKQW  67
+            WPD +W
+Sbjct  292  WPDMEW  297
+
+
+>rnd342 random protein 342
+Length=532
+
+ Score = 19.3 bits (36),  Expect = 8.7
+ Identities = 7/23 (30%), Positives = 12/23 (52%), Gaps = 0/23 (0%)
+
+Query  29   PLEVGLLVQRQMVNVMDGSFEEI  51
+            P+ V  + +  ++N  DGS   I
+Sbjct  231  PIPVPAIPETALINACDGSIFHI  253
+
+
+
+Lambda      K        H
+   0.316    0.134    0.412 
+
+
+Effective search space used: 5629839
+
+
+Query= pq2 query protein 2
+
+Length=242
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam33_m7 protein family 33 member 7                                   130     2e-32
+fam33_m2 protein family 33 member 2                                   120     1e-29
+fam33_m3 protein family 33 member 3                                   106     3e-25
+rnd181 random protein 181                                             24.6    0.92 
+fam18_m6 protein family 18 member 6                                   22.3    4.5  
+fam18_m3 protein family 18 member 3                                   22.3    4.5  
+fam46_m3 protein family 46 member 3                                   22.3    4.5  
+rnd274 random protein 274                                             21.8    6.2  
+rnd327 random protein 327                                             21.3    8.6  
+
+
+>fam33_m7 protein family 33 member 7
+Length=235
+
+ Score = 130 bits (276),  Expect = 2e-32
+ Identities = 54/85 (64%), Positives = 66/85 (78%), Gaps = 0/85 (0%)
+
+Query  54   PLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLG  103
+            PLNRGFI T++E +EV++TD EY    FNV KS +MWLAR     DM  G
+Sbjct  50   PLNRGFIPTSEEDIEVVRTDVEYWIEPFNVHKSKIMWLARAYEGLDMHRG  99
+
+Query  104  QDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQ  138
+            QDVKFAG+E LK+ALHE+ HLK+LA+IQFYI+A Q
+Sbjct  100  QDVKFAGDEALKWALHETTHLKELAFIQFYIDATQ  134
+
+
+ Score = 110 bits (233),  Expect = 1e-26
+ Identities = 48/77 (62%), Positives = 57/77 (74%), Gaps = 0/77 (0%)
+
+Query  155  NGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEME  204
+            N T GS+TQ    +AT++D SL +VTCLRMNKE G+NQRAGQ  +GHE+E
+Sbjct  149  NWTNGSITQPPWGLATSRDASLGMVTCLRMNKEEGFNQRAGQGHSGHELE  198
+
+Query  205  QKNMTSLLVRHPVYSCPWLQVTWASFF  231
+             K MTSL VR PVYS     VTWASF+
+Sbjct  199  TKTMTSLHVRRPVYSTAEYYVTWASFW  225
+
+
+ Score = 90.9 bits (191),  Expect = 1e-20
+ Identities = 36/52 (69%), Positives = 44/52 (85%), Gaps = 0/52 (0%)
+
+Query  1   DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDYDFA  50
+           DGW+TRA+ +DAEKQDSK+ SSGGIAFYA GI GE+ EN+KSLF D+D  
+Sbjct  1   DGWNTRAKVVDAEKQDSKSVSSGGIAFYAAGIPGELGENLKSLFRDFDKP  50
+
+Query  51  VN  52
+           +N
+Sbjct  51  LN  52
+
+
+ Score = 31.9 bits (63),  Expect = 0.006
+ Identities = 11/18 (61%), Positives = 15/18 (83%), Gaps = 0/18 (0%)
+
+Query  137  AQGILQNTPWLRVGLKAD  154
+            A  +LQ+TPWLR GLK++
+Sbjct  132  ATQVLQHTPWLRAGLKSN  149
+
+
+ Score = 29.2 bits (57),  Expect = 0.038
+ Identities = 9/12 (75%), Positives = 11/12 (92%), Gaps = 0/12 (0%)
+
+Query  231  FFTWRQEPSNSE  242
+            F+TW+QEPSN E
+Sbjct  224  FWTWKQEPSNDE  235
+
+
+>fam33_m2 protein family 33 member 2
+Length=237
+
+ Score = 120 bits (255),  Expect = 1e-29
+ Identities = 63/178 (35%), Positives = 94/178 (53%), Gaps = 0/178 (0%)
+
+Query  54   PLNRGFITTTQEWLEVLKTDYEYVYNYFNVAKSALMWLARYRNAWDMRLG  103
+            PLNR +I TT     V+ T+   V + F+V K+ +MWL       +MR G
+Sbjct  50   PLNRDYICTTNLNSCVVYTNVLCVSDPFDVFKTKVMWLGSGYEGINMRRG  99
+
+Query  104  QDVKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKA  153
+             DV FA +  L  ALH + H++    + +Y++A +G  ++ PWLR   K 
+Sbjct  100  NDVMFAQDWALTHALHTTGHIRSYGKMWWYMDATEGNSRHMPWLRASHKR  149
+
+Query  154  DNGTKGSMTQHSNKIATTKDWSLALVTCLRMNKEFGYNQRAGQCWTGHEM  203
+            +  + G ++  +  +AT  D  L + T L MNK  G+ QRAGQ  + HE 
+Sbjct  150  EQWSNGIISNPTFYLATENDAWLGMETFLYMNKNEGFLQRAGQEHSAHEC  199
+
+Query  204  EQKNMTSLLVRHPVYSCPWLQVTWASFF  231
+              K M  L +R   +S     VTW  F+
+Sbjct  200  TSKFMQMLTLRRYEFSTLDYWVTWGRFW  227
+
+
+ Score = 65.1 bits (135),  Expect = 6e-13
+ Identities = 22/47 (47%), Positives = 38/47 (81%), Gaps = 0/47 (0%)
+
+Query  1   DGWDTRARRIDAEKQDSKTQSSGGIAFYAGGIFGEIAENMKSLFGDY  47
+           +GWD++ + ++AEKQ +++Q SG +AFYAG + GE+AE +++L+ DY
+Sbjct  1   EGWDSKGKIMEAEKQQTESQMSGCLAFYAGAVHGEVAEILRTLWKDY  47
+
+
+>fam33_m3 protein family 33 member 3
+Length=242
+
+ Score = 106 bits (224),  Expect = 3e-25
+ Identities = 44/75 (59%), Positives = 57/75 (76%), Gaps = 0/75 (0%)
+
+Query  106  VKFAGEEELKFALHESWHLKDLAYIQFYIEAAQGILQNTPWLRVGLKADN  155
+            V FAG+E LK+ALHE+ HLK+LA+IQFYI+A QG+LQ T WL+ GLKA  
+Sbjct  104  VHFAGDEALKWALHETTHLKELAFIQFYIDATQGVLQRTKWLKAGLKASE  153
+
+Query  156  GTKGSMTQHSNKIATTKDWSLALVT  180
+                S+TQ +  +AT+KD SL +VT
+Sbjct  154  NWTNSITQPTWGLATSKDASLGMVT  178
+
+
+ Score = 57.8 bits (119),  Expect = 9e-11
+ Identities = 22/30 (73%), Positives = 27/30 (90%), Gaps = 0/30 (0%)
+
+Query  1   DGWDTRARRIDAEKQDSKTQSSGGIAFYAG  30
+           DGWDTRA+ + AEKQD+K+ SSGGIA+YAG
+Sbjct  1   DGWDTRAKVVRAEKQDTKSVSSGGIAWYAG  30
+
+
+ Score = 43.5 bits (88),  Expect = 2e-06
+ Identities = 18/34 (53%), Positives = 21/34 (62%), Gaps = 0/34 (0%)
+
+Query  71   KTDYEYVYNYFNVAKSALMWLARYRNAWDMRLGQ  104
+            +TD EYV   FNV KS +MW+AR     DM  GQ
+Sbjct  67   RTDVEYVIEPFNVFKSKIMWVARAYEGLDMHRGQ  100
+
+
+ Score = 40.7 bits (82),  Expect = 1e-05
+ Identities = 16/22 (73%), Positives = 18/22 (82%), Gaps = 0/22 (0%)
+
+Query  192  QRAGQCWTGHEMEQKNMTSLLV  213
+            QRAGQC +GHE+E K MTSL V
+Sbjct  191  QRAGQCHSGHELETKTMTSLHV  212
+
+
+ Score = 37.0 bits (74),  Expect = 2e-04
+ Identities = 16/31 (52%), Positives = 21/31 (68%), Gaps = 0/31 (0%)
+
+Query  22  SGGIAFYAGGIFGEIAENMKSLFGDYDFAVN  52
+           S G   +  GI GE+AEN+KSLF D+D  +N
+Sbjct  21  SSGGIAWYAGIPGELAENLKSLFRDFDKPLN  51
+
+
+ Score = 29.2 bits (57),  Expect = 0.038
+ Identities = 11/16 (69%), Positives = 14/16 (88%), Gaps = 0/16 (0%)
+
+Query  54  PLNRGFITTTQEWLEV  69
+           PLNRGFI T++E +EV
+Sbjct  49  PLNRGFIPTSEEDIEV  64
+
+
+ Score = 29.2 bits (57),  Expect = 0.038
+ Identities = 9/12 (75%), Positives = 11/12 (92%), Gaps = 0/12 (0%)
+
+Query  231  FFTWRQEPSNSE  242
+            F+TW+QEPSN E
+Sbjct  231  FWTWKQEPSNDE  242
+
+
+ Score = 27.8 bits (54),  Expect = 0.098
+ Identities = 11/18 (61%), Positives = 12/18 (67%), Gaps = 0/18 (0%)
+
+Query  214  RHPVYSCPWLQVTWASFF  231
+            R PVYS     VTWASF+
+Sbjct  215  RRPVYSTGEYYVTWASFW  232
+
+
+ Score = 24.1 bits (46),  Expect = 1.3
+ Identities = 8/12 (67%), Positives = 10/12 (83%), Gaps = 0/12 (0%)
+
+Query  181  CLRMNKEFGYNQ  192
+            CLRMNKE G+ +
+Sbjct  181  CLRMNKEEGFQR  192
+
+
+>rnd181 random protein 181
+Length=633
+
+ Score = 24.6 bits (47),  Expect = 0.92
+ Identities = 7/19 (37%), Positives = 11/19 (58%), Gaps = 0/19 (0%)
+
+Query  65  EWLEVLKTDYEYVYNYFNV  83
+           +WL++  T Y Y  N F +
+Sbjct  15  DWLQIFVTVYTYFVNLFQI  33
+
+
+>fam18_m6 protein family 18 member 6
+Length=586
+
+ Score = 22.3 bits (42),  Expect = 4.5
+ Identities = 11/50 (22%), Positives = 23/50 (46%), Gaps = 0/50 (0%)
+
+Query  77   VYNYFNVAKSALMWLARYRNAWDMRLGQDVKFAGEEELKFALHESWHLKD  126
+            ++N+     +   W A+Y     +R+   V    E++L +    S+H K+
+Sbjct  123  IFNWSPDGGTMRTWEAKYGGFSKVRVSLLVALKTEQQLMWITCNSFHTKN  172
+
+
+>fam18_m3 protein family 18 member 3
+Length=587
+
+ Score = 22.3 bits (42),  Expect = 4.5
+ Identities = 9/33 (27%), Positives = 17/33 (52%), Gaps = 0/33 (0%)
+
+Query  154  DNGTKGSMTQHSNKIATTKDWSLALVTCLRMNK  186
+            ++ T+G    H N+   T +   A +T  RM++
+Sbjct  115  ESSTEGFQESHQNQYLITLEAKEAAMTAPRMHR  147
+
+
+>fam46_m3 protein family 46 member 3
+Length=605
+
+ Score = 22.3 bits (42),  Expect = 4.5
+ Identities = 12/46 (26%), Positives = 20/46 (43%), Gaps = 0/46 (0%)
+
+Query  33   FGEIAENMKSLFGDYDFAVNDPLNRGFITTTQEWLEVLKTDYEYVY  78
+            F  +AE   SL  + +F   D +   F   +Q    +  TD  Y++
+Sbjct  349  FISLAECDFSLIDNLNFVCEDVVRAEFYFVSQNATTLCSTDALYIF  394
+
+
+>rnd274 random protein 274
+Length=779
+
+ Score = 21.8 bits (41),  Expect = 6.2
+ Identities = 8/20 (40%), Positives = 12/20 (60%), Gaps = 0/20 (0%)
+
+Query  153  ADNGTKGSMTQHSNKIATTK  172
+            AD+G+K +  QH+ K    K
+Sbjct  540  ADSGSKTAQRQHTAKTVPAK  559
+
+
+>rnd327 random protein 327
+Length=585
+
+ Score = 21.3 bits (40),  Expect = 8.6
+ Identities = 8/35 (23%), Positives = 18/35 (51%), Gaps = 0/35 (0%)
+
+Query  84   AKSALMWLARYRNAWDMRLGQDVKFAGEEELKFAL  118
+            +K+A +W  +    +    G+    + ++ELKF +
+Sbjct  174  SKAATVWYVKLPGGFGDNEGRCKAISQDQELKFVM  208
+
+
+
+Lambda      K        H
+   0.319    0.133    0.428 
+
+
+Effective search space used: 22883201
+
+
+Query= pq3 query protein 3
+
+Length=86
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam26_m1 protein family 26 member 1                                   55.9    9e-11
+rnd291 random protein 291                                             25.9    0.100
+fam8_m4 protein family 8 member 4                                     24.5    0.25 
+fam38_m2 protein family 38 member 2                                   21.4    2.2  
+rnd313 random protein 313                                             20.9    3.0  
+fam36_m5 protein family 36 member 5                                   20.5    4.2  
+fam3_m3 protein family 3 member 3                                     20.0    5.7  
+rnd146 random protein 146                                             19.6    7.7  
+fam38_m5 protein family 38 member 5                                   19.6    7.7  
+rnd147 random protein 147                                             19.6    7.7  
+
+
+>fam26_m1 protein family 26 member 1
+Length=405
+
+ Score = 55.9 bits (118),  Expect = 9e-11
+ Identities = 26/44 (59%), Positives = 29/44 (66%), Gaps = 0/44 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKKKKKKKKKKTSNATSECNMDGTRW  44
+            K+    KKKKKKKKKKKKKKKKKKKKKK      ++ N   T W
+Sbjct  305  KQVPSYKKKKKKKKKKKKKKKKKKKKKKVVPAWQTKHNQGQTLW  348
+
+
+ Score = 53.6 bits (113),  Expect = 4e-10
+ Identities = 23/29 (79%), Positives = 25/29 (86%), Gaps = 0/29 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K+K+    KKKKKKKKKKKKKKKKKKKKK
+Sbjct  303  KRKQVPSYKKKKKKKKKKKKKKKKKKKKK  331
+
+
+ Score = 53.6 bits (113),  Expect = 4e-10
+ Identities = 23/29 (79%), Positives = 25/29 (86%), Gaps = 0/29 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            +K+    KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  304  RKQVPSYKKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 52.3 bits (110),  Expect = 1e-09
+ Identities = 22/22 (100%), Positives = 22/22 (100%), Gaps = 0/22 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKKK  22
+            KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  311  KKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 52.3 bits (110),  Expect = 1e-09
+ Identities = 22/22 (100%), Positives = 22/22 (100%), Gaps = 0/22 (0%)
+
+Query  2    KKKKKKKKKKKKKKKKKKKKKK  23
+            KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  311  KKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 52.3 bits (110),  Expect = 1e-09
+ Identities = 22/22 (100%), Positives = 22/22 (100%), Gaps = 0/22 (0%)
+
+Query  3    KKKKKKKKKKKKKKKKKKKKKK  24
+            KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  311  KKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 52.3 bits (110),  Expect = 1e-09
+ Identities = 22/22 (100%), Positives = 22/22 (100%), Gaps = 0/22 (0%)
+
+Query  4    KKKKKKKKKKKKKKKKKKKKKK  25
+            KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  311  KKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 52.3 bits (110),  Expect = 1e-09
+ Identities = 22/22 (100%), Positives = 22/22 (100%), Gaps = 0/22 (0%)
+
+Query  5    KKKKKKKKKKKKKKKKKKKKKK  26
+            KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  311  KKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 52.3 bits (110),  Expect = 1e-09
+ Identities = 22/22 (100%), Positives = 22/22 (100%), Gaps = 0/22 (0%)
+
+Query  6    KKKKKKKKKKKKKKKKKKKKKK  27
+            KKKKKKKKKKKKKKKKKKKKKK
+Sbjct  311  KKKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 51.4 bits (108),  Expect = 2e-09
+ Identities = 22/28 (79%), Positives = 24/28 (86%), Gaps = 0/28 (0%)
+
+Query  2    KKKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K+K+    KKKKKKKKKKKKKKKKKKKK
+Sbjct  303  KRKQVPSYKKKKKKKKKKKKKKKKKKKK  330
+
+
+ Score = 50.1 bits (105),  Expect = 5e-09
+ Identities = 21/21 (100%), Positives = 21/21 (100%), Gaps = 0/21 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKK  21
+            KKKKKKKKKKKKKKKKKKKKK
+Sbjct  312  KKKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 49.2 bits (103),  Expect = 1e-08
+ Identities = 21/27 (78%), Positives = 23/27 (85%), Gaps = 0/27 (0%)
+
+Query  3    KKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K+K+    KKKKKKKKKKKKKKKKKKK
+Sbjct  303  KRKQVPSYKKKKKKKKKKKKKKKKKKK  329
+
+
+ Score = 47.8 bits (100),  Expect = 2e-08
+ Identities = 20/20 (100%), Positives = 20/20 (100%), Gaps = 0/20 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKK  20
+            KKKKKKKKKKKKKKKKKKKK
+Sbjct  313  KKKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 46.9 bits (98),  Expect = 5e-08
+ Identities = 20/26 (77%), Positives = 22/26 (85%), Gaps = 0/26 (0%)
+
+Query  4    KKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K+K+    KKKKKKKKKKKKKKKKKK
+Sbjct  303  KRKQVPSYKKKKKKKKKKKKKKKKKK  328
+
+
+ Score = 45.6 bits (95),  Expect = 1e-07
+ Identities = 19/19 (100%), Positives = 19/19 (100%), Gaps = 0/19 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKK  19
+            KKKKKKKKKKKKKKKKKKK
+Sbjct  314  KKKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 44.7 bits (93),  Expect = 2e-07
+ Identities = 19/25 (76%), Positives = 21/25 (84%), Gaps = 0/25 (0%)
+
+Query  5    KKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K+K+    KKKKKKKKKKKKKKKKK
+Sbjct  303  KRKQVPSYKKKKKKKKKKKKKKKKK  327
+
+
+ Score = 43.3 bits (90),  Expect = 5e-07
+ Identities = 18/18 (100%), Positives = 18/18 (100%), Gaps = 0/18 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKK  18
+            KKKKKKKKKKKKKKKKKK
+Sbjct  315  KKKKKKKKKKKKKKKKKK  332
+
+
+ Score = 42.4 bits (88),  Expect = 1e-06
+ Identities = 18/24 (75%), Positives = 20/24 (83%), Gaps = 0/24 (0%)
+
+Query  6    KKKKKKKKKKKKKKKKKKKKKKKK  29
+            K+K+    KKKKKKKKKKKKKKKK
+Sbjct  303  KRKQVPSYKKKKKKKKKKKKKKKK  326
+
+
+ Score = 41.1 bits (85),  Expect = 3e-06
+ Identities = 18/29 (62%), Positives = 21/29 (72%), Gaps = 0/29 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKKKKKKKK  325
+
+
+ Score = 41.1 bits (85),  Expect = 3e-06
+ Identities = 17/17 (100%), Positives = 17/17 (100%), Gaps = 0/17 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKK  17
+            KKKKKKKKKKKKKKKKK
+Sbjct  316  KKKKKKKKKKKKKKKKK  332
+
+
+ Score = 38.8 bits (80),  Expect = 1e-05
+ Identities = 17/28 (61%), Positives = 20/28 (71%), Gaps = 0/28 (0%)
+
+Query  2    KKKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKKKKKKK  324
+
+
+ Score = 38.8 bits (80),  Expect = 1e-05
+ Identities = 16/16 (100%), Positives = 16/16 (100%), Gaps = 0/16 (0%)
+
+Query  1    KKKKKKKKKKKKKKKK  16
+            KKKKKKKKKKKKKKKK
+Sbjct  317  KKKKKKKKKKKKKKKK  332
+
+
+ Score = 36.6 bits (75),  Expect = 6e-05
+ Identities = 16/27 (59%), Positives = 19/27 (70%), Gaps = 0/27 (0%)
+
+Query  3    KKKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKKKKKK  323
+
+
+ Score = 36.6 bits (75),  Expect = 6e-05
+ Identities = 15/15 (100%), Positives = 15/15 (100%), Gaps = 0/15 (0%)
+
+Query  1    KKKKKKKKKKKKKKK  15
+            KKKKKKKKKKKKKKK
+Sbjct  318  KKKKKKKKKKKKKKK  332
+
+
+ Score = 34.4 bits (70),  Expect = 3e-04
+ Identities = 15/26 (58%), Positives = 18/26 (69%), Gaps = 0/26 (0%)
+
+Query  4    KKKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKKKKK  322
+
+
+ Score = 34.4 bits (70),  Expect = 3e-04
+ Identities = 14/14 (100%), Positives = 14/14 (100%), Gaps = 0/14 (0%)
+
+Query  1    KKKKKKKKKKKKKK  14
+            KKKKKKKKKKKKKK
+Sbjct  319  KKKKKKKKKKKKKK  332
+
+
+ Score = 32.1 bits (65),  Expect = 0.001
+ Identities = 14/25 (56%), Positives = 17/25 (68%), Gaps = 0/25 (0%)
+
+Query  5    KKKKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKKKK  321
+
+
+ Score = 32.1 bits (65),  Expect = 0.001
+ Identities = 13/13 (100%), Positives = 13/13 (100%), Gaps = 0/13 (0%)
+
+Query  1    KKKKKKKKKKKKK  13
+            KKKKKKKKKKKKK
+Sbjct  320  KKKKKKKKKKKKK  332
+
+
+ Score = 29.9 bits (60),  Expect = 0.006
+ Identities = 13/24 (54%), Positives = 16/24 (67%), Gaps = 0/24 (0%)
+
+Query  6    KKKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKKK  320
+
+
+ Score = 29.9 bits (60),  Expect = 0.006
+ Identities = 12/12 (100%), Positives = 12/12 (100%), Gaps = 0/12 (0%)
+
+Query  1    KKKKKKKKKKKK  12
+            KKKKKKKKKKKK
+Sbjct  321  KKKKKKKKKKKK  332
+
+
+ Score = 27.6 bits (55),  Expect = 0.029
+ Identities = 12/23 (52%), Positives = 15/23 (65%), Gaps = 0/23 (0%)
+
+Query  7    KKKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKKK  319
+
+
+ Score = 27.6 bits (55),  Expect = 0.029
+ Identities = 11/11 (100%), Positives = 11/11 (100%), Gaps = 0/11 (0%)
+
+Query  1    KKKKKKKKKKK  11
+            KKKKKKKKKKK
+Sbjct  322  KKKKKKKKKKK  332
+
+
+ Score = 25.4 bits (50),  Expect = 0.14
+ Identities = 11/22 (50%), Positives = 14/22 (64%), Gaps = 0/22 (0%)
+
+Query  8    KKKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKKK  318
+
+
+ Score = 25.4 bits (50),  Expect = 0.14
+ Identities = 10/10 (100%), Positives = 10/10 (100%), Gaps = 0/10 (0%)
+
+Query  1    KKKKKKKKKK  10
+            KKKKKKKKKK
+Sbjct  323  KKKKKKKKKK  332
+
+
+ Score = 23.2 bits (45),  Expect = 0.64
+ Identities = 10/21 (48%), Positives = 13/21 (62%), Gaps = 0/21 (0%)
+
+Query  9    KKKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKKK  317
+
+
+ Score = 23.2 bits (45),  Expect = 0.64
+ Identities = 9/9 (100%), Positives = 9/9 (100%), Gaps = 0/9 (0%)
+
+Query  1    KKKKKKKKK  9
+            KKKKKKKKK
+Sbjct  324  KKKKKKKKK  332
+
+
+ Score = 20.9 bits (40),  Expect = 3.0
+ Identities = 9/20 (45%), Positives = 12/20 (60%), Gaps = 0/20 (0%)
+
+Query  10   KKKKKKKKKKKKKKKKKKKK  29
+            K +   K+K+    KKKKKK
+Sbjct  297  KDENNFKRKQVPSYKKKKKK  316
+
+
+ Score = 20.9 bits (40),  Expect = 3.0
+ Identities = 8/8 (100%), Positives = 8/8 (100%), Gaps = 0/8 (0%)
+
+Query  1    KKKKKKKK  8
+            KKKKKKKK
+Sbjct  325  KKKKKKKK  332
+
+
+>rnd291 random protein 291
+Length=672
+
+ Score = 25.9 bits (51),  Expect = 0.100
+ Identities = 9/16 (56%), Positives = 11/16 (69%), Gaps = 0/16 (0%)
+
+Query  38   NMDGTRWLAMISVKPG  53
+            +MDG  W AM+S  PG
+Sbjct  217  SMDGLHWYAMLSCFPG  232
+
+
+>fam8_m4 protein family 8 member 4
+Length=361
+
+ Score = 24.5 bits (48),  Expect = 0.25
+ Identities = 12/41 (29%), Positives = 20/41 (49%), Gaps = 0/41 (0%)
+
+Query  1    KKKKKKKKKKKKKKKKKKKKKKKKKKKKKTSNATSECNMDG  41
+            K  +K  +K  +K  +K  +K  +K  +KT   T    +DG
+Sbjct  175  KTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTKFRALDG  215
+
+
+>fam38_m2 protein family 38 member 2
+Length=302
+
+ Score = 21.4 bits (41),  Expect = 2.2
+ Identities = 11/36 (31%), Positives = 18/36 (50%), Gaps = 0/36 (0%)
+
+Query  7    KKKKKKKKKKKKKKKKKKKKKKKTSNATSECNMDGT  42
+            +K KKK  K+    K   ++  K +  TS   ++GT
+Sbjct  238  RKVKKKNMKEGGLDKATHRRALKQTLTTSHEGINGT  273
+
+
+>rnd313 random protein 313
+Length=174
+
+ Score = 20.9 bits (40),  Expect = 3.0
+ Identities = 10/35 (29%), Positives = 18/35 (51%), Gaps = 0/35 (0%)
+
+Query  7    KKKKKKKKKKKKKKKKKKKKKKKTSNATSECNMDG  41
+            K KK+ +     + + K+ ++KK  NA    N+ G
+Sbjct  106  KIKKEARGGYVVQAESKRGEEKKLRNANQAVNVPG  140
+
+
+>fam36_m5 protein family 36 member 5
+Length=529
+
+ Score = 20.5 bits (39),  Expect = 4.2
+ Identities = 7/19 (37%), Positives = 13/19 (68%), Gaps = 0/19 (0%)
+
+Query  61   YVMIHVVNVVSVLLPRLRA  79
+            Y  +  VN+  +L+PR+R+
+Sbjct  369  YWRMFSVNIEDMLIPRIRS  387
+
+
+>fam3_m3 protein family 3 member 3
+Length=107
+
+ Score = 20.0 bits (38),  Expect = 5.7
+ Identities = 7/11 (64%), Positives = 8/11 (73%), Gaps = 0/11 (0%)
+
+Query  46  AMISVKPGGVW  56
+           A +SVK GG W
+Sbjct  43  APVSVKHGGYW  53
+
+
+>rnd146 random protein 146
+Length=560
+
+ Score = 19.6 bits (37),  Expect = 7.7
+ Identities = 7/27 (26%), Positives = 16/27 (59%), Gaps = 0/27 (0%)
+
+Query  9    KKKKKKKKKKKKKKKKKKKKKTSNATS  35
+            K++KK++ + + ++   K  K  N T+
+Sbjct  120  KQEKKQESESRHRRVLLKWPKAGNGTT  146
+
+
+>fam38_m5 protein family 38 member 5
+Length=306
+
+ Score = 19.6 bits (37),  Expect = 7.7
+ Identities = 11/36 (31%), Positives = 17/36 (47%), Gaps = 0/36 (0%)
+
+Query  7    KKKKKKKKKKKKKKKKKKKKKKKTSNATSECNMDGT  42
+            +K KKK  K+    K    +  K +  TS   ++GT
+Sbjct  242  RKVKKKNMKEGGVDKGTHYRALKQTLTTSHQGINGT  277
+
+
+>rnd147 random protein 147
+Length=726
+
+ Score = 19.6 bits (37),  Expect = 7.7
+ Identities = 10/39 (26%), Positives = 15/39 (38%), Gaps = 0/39 (0%)
+
+Query  20   KKKKKKKKKKTSNATSECNMDGTRWLAMISVKPGGVWMY  58
+            K    + +K   +     N+D T WL    V   G+  Y
+Sbjct  71   KTSASRDQKLGLSLNRTINLDATVWLPSFLVLTEGLISY  109
+
+
+
+Lambda      K        H
+   0.311    0.125    0.349 
+
+
+Effective search space used: 6054895
+
+
+Query= pq4 query protein 4
+
+Length=553
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam6_m2 protein family 6 member 2                                     97.5    3e-22
+fam6_m0 protein family 6 member 0                                     64.5    2e-12
+fam57_m2 protein family 57 member 2                                   26.5    0.58 
+fam39_m4 protein family 39 member 4                                   25.6    1.1  
+rnd263 random protein 263                                             24.7    2.1  
+fam57_m7 protein family 57 member 7                                   22.8    7.6  
+
+
+>fam6_m2 protein family 6 member 2
+Length=551
+
+ Score = 97.5 bits (204),  Expect = 3e-22
+ Identities = 40/70 (57%), Positives = 55/70 (79%), Gaps = 0/70 (0%)
+
+Query  483  SMSGVLTKTEDLVLVTVRTRLEDYNFTFGTHDIEIGGGGKRGDIRDIKLL  532
+            SMS V T+T+ LVL+ ++TRL++YNFTF T D EIGG  KR  +R +KLL
+Sbjct  481  SMSAVFTRTDALVLLELKTRLDNYNFTFKTDDAEIGGALKRAPMRQLKLL  530
+
+Query  533  VASRMPRGDLVILFFQNFSV  552
+            + S MPR +L+ILFF++F+V
+Sbjct  531  LGSVMPRNNLLILFFEDFTV  550
+
+
+ Score = 69.2 bits (143),  Expect = 8e-14
+ Identities = 32/61 (52%), Positives = 39/61 (64%), Gaps = 0/61 (0%)
+
+Query  383  ILIVEIHSYEERWLMQVTMLAMMCEEAHTKNPGCRVEKTDAYELAKSAAL  432
+            +L+  I  +  R L+QV+ML MM E   +K PGCR+EKT  YEL   A L
+Sbjct  378  MLMTIISYFHFRALVQVSMLPMMRENIRSKQPGCRLEKTVMYELYFYAPL  427
+
+Query  433  YSDGYHEVGTM  443
+            Y DGYHEV  M
+Sbjct  428  YYDGYHEVPGM  438
+
+
+ Score = 65.9 bits (136),  Expect = 8e-13
+ Identities = 27/41 (66%), Positives = 29/41 (71%), Gaps = 0/41 (0%)
+
+Query  433  YSDGYHEVGTMLMERWNSGEAYDISRPRSKTARDIHEKTAE  473
+            Y   +   G  LME WNSGEAYD+ RP SKTARDI EKTAE
+Sbjct  429  YDGYHEVPGMKLMEPWNSGEAYDVPRPHSKTARDIKEKTAE  469
+
+
+ Score = 65.5 bits (135),  Expect = 1e-12
+ Identities = 31/82 (38%), Positives = 46/82 (56%), Gaps = 0/82 (0%)
+
+Query  176  FFEWMHMKQESRFEVDSTDTVGAKVTTPCEREVTFGFKFAYDRKTPSTLK  225
+            F  +M  K E RFEV STDT      +P ER+V+FGFKF ++ KTP T K
+Sbjct  169  FETFMKHKAEPRFEVHSTDTDAGHNKSPDERDVSFGFKFNFEIKTPPTYK  218
+
+Query  226  FQTPNQATTILRVMKIIINAHLNDEMTRDRPD  257
+                +  T ++R+  I+ +    D+   + P+
+Sbjct  219  STVNDAKTLVVRIKIILADEITRDKPLCNFPE  250
+
+
+ Score = 47.9 bits (97),  Expect = 2e-07
+ Identities = 19/36 (53%), Positives = 24/36 (67%), Gaps = 0/36 (0%)
+
+Query  272  LFFDIWITSSPVHDQANYVEFTGKNAYNACQPTDFG  307
+            L+ +IW+T+SP HD A   EFT K A  AC  +DFG
+Sbjct  261  LWREIWLTTSPPHDVAGNWEFTAKIAVQACDISDFG  296
+
+
+ Score = 43.2 bits (87),  Expect = 6e-06
+ Identities = 18/41 (44%), Positives = 26/41 (63%), Gaps = 0/41 (0%)
+
+Query  138  DNGLAQAYKLTRHWGIFNLLQLYKGGCTAAGKPAEQGLFFE  178
+            D GL     +T H+G+F+LL ++    TAA   AE+G+FFE
+Sbjct  130  DTGLGAMCLMTYHYGMFDLLIVFAAARTAALHAAEEGMFFE  170
+
+
+ Score = 36.3 bits (72),  Expect = 7e-04
+ Identities = 14/34 (41%), Positives = 23/34 (68%), Gaps = 0/34 (0%)
+
+Query  237  RVMKIIINAHLNDEMTRDRPDCQWRETGVMSVSQ  270
+            + + + I   L DE+TRD+P C + ETG M+++Q
+Sbjct  225  KTLVVRIKIILADEITRDKPLCNFPETGKMTLTQ  258
+
+
+ Score = 35.8 bits (71),  Expect = 0.001
+ Identities = 19/37 (51%), Positives = 23/37 (62%), Gaps = 0/37 (0%)
+
+Query  23  LIIHELQGVKLGADPFMKIHGKVFVSAMLMQQTCLKE  59
+           LII E Q VKL ADP +K   K  VS +L+Q T L +
+Sbjct  18  LIIPEEQFVKLAADPPVKQKAKQKVSVLLLQNTKLSQ  54
+
+
+ Score = 33.0 bits (65),  Expect = 0.006
+ Identities = 15/30 (50%), Positives = 20/30 (67%), Gaps = 0/30 (0%)
+
+Query  362  EGGTWALVGLKKVEIIVYENGILIVEIHSY  391
+            EGGT+ LVG  KV I +   GI+++ I SY
+Sbjct  356  EGGTFGLVGPAKVFIPMNNQGIMLMTIISY  385
+
+
+ Score = 26.5 bits (51),  Expect = 0.58
+ Identities = 11/22 (50%), Positives = 14/22 (64%), Gaps = 0/22 (0%)
+
+Query  338  QFAGIGAIWMYGRMYQTFLMDA  359
+            Q+AG+ A+   GRMY T L  A
+Sbjct  331  QYAGLAAMMKAGRMYNTNLKAA  352
+
+
+ Score = 24.7 bits (47),  Expect = 2.1
+ Identities = 10/15 (67%), Positives = 11/15 (73%), Gaps = 0/15 (0%)
+
+Query  117  VPPEFICEYHTAPGL  131
+            V P+FI EY TA GL
+Sbjct  106  VNPDFIEEYRTAQGL  120
+
+
+ Score = 23.3 bits (44),  Expect = 5.5
+ Identities = 10/28 (36%), Positives = 15/28 (54%), Gaps = 0/28 (0%)
+
+Query  91   NNSTEYSPDEWFFWQESMIARLLTAEVP  118
+            N++ E    +W +WQES+    L A  P
+Sbjct  81   NSTEEDYVYDWNYWQESLNVGKLIAVNP  108
+
+
+>fam6_m0 protein family 6 member 0
+Length=554
+
+ Score = 64.5 bits (133),  Expect = 2e-12
+ Identities = 26/42 (62%), Positives = 33/42 (79%), Gaps = 0/42 (0%)
+
+Query  441  GTMLMERWNSGEAYDISRPRSKTARDIHEKTAEFHWLSDNDA  482
+            G  LME WNSGEA+DI RP SKTARD  EKTAE+  +++N++
+Sbjct  442  GMKLMEPWNSGEAWDIPRPWSKTARDQKEKTAEYKIVTENES  483
+
+
+ Score = 45.5 bits (92),  Expect = 1e-06
+ Identities = 24/75 (32%), Positives = 35/75 (47%), Gaps = 0/75 (0%)
+
+Query  137  GDNGLAQAYKLTRHWGIFNLLQLYKGGCTAAGKPAEQGLFFEWMHMKQES  186
+            G+NGL     LTR +G F+L+ +Y    TAA    E+G+FF+    K+  
+Sbjct  131  GNNGLGAGCVLTRRYGAFDLVNVYAAARTAALHAGEEGMFFDRFMKKKAE  180
+
+Query  187  RFEVDSTDTVGAKVTTPCEREVTFG  211
+              E   +    A      +  V FG
+Sbjct  181  PREEVDSTDTDAGHDKSPDERVHFG  205
+
+
+ Score = 43.7 bits (88),  Expect = 4e-06
+ Identities = 18/42 (43%), Positives = 25/42 (60%), Gaps = 0/42 (0%)
+
+Query  18  SGTQGLIIHELQGVKLGADPFMKIHGKVFVSAMLMQQTCLKE  59
+           S  +GL+I E QGVKL  D  +K HGK  +   ++Q T L +
+Sbjct  14  SALEGLVIPEEQGVKLAGDKMVKQHGKQSIDMFILQNTKLSQ  55
+
+
+ Score = 42.8 bits (86),  Expect = 8e-06
+ Identities = 15/23 (65%), Positives = 20/23 (87%), Gaps = 0/23 (0%)
+
+Query  249  DEMTRDRPDCQWRETGVMSVSQA  271
+            DEMTRD+PDC + +TG M+V+QA
+Sbjct  244  DEMTRDKPDCNFPDTGKMTVTQA  266
+
+
+ Score = 40.9 bits (82),  Expect = 3e-05
+ Identities = 20/48 (42%), Positives = 27/48 (56%), Gaps = 0/48 (0%)
+
+Query  75   VERSQPLRPIDALHNANNSTEYSPDEWFFWQESMIARLLTAEVPPEFI  122
+            V++ QP++PI A   A+ STE      + WQES+      AEV P FI
+Sbjct  65   VKQVQPIKPISARRGAHMSTECDYPNQWNWQESLNLAKGLAEVNPTFI  112
+
+
+ Score = 39.0 bits (78),  Expect = 1e-04
+ Identities = 14/34 (41%), Positives = 22/34 (65%), Gaps = 0/34 (0%)
+
+Query  301  CQPTDFGMIINLKTNVIHADYDDEMAIQQTCTLH  334
+            C  T+FG+++ LK  +   + D+E+AI QTC  H
+Sbjct  295  CDVTEFGLVLALKQLLQKGESDEEIAINQTCQEH  328
+
+
+ Score = 38.1 bits (76),  Expect = 2e-04
+ Identities = 15/27 (56%), Positives = 21/27 (78%), Gaps = 0/27 (0%)
+
+Query  483  SMSGVLTKTEDLVLVTVRTRLEDYNFT  509
+            S+S V TKT  LVL+ ++T L+DYNF+
+Sbjct  483  SISAVFTKTGALVLLELKTHLDDYNFS  509
+
+
+ Score = 37.7 bits (75),  Expect = 3e-04
+ Identities = 16/30 (53%), Positives = 21/30 (70%), Gaps = 0/30 (0%)
+
+Query  362  EGGTWALVGLKKVEIIVYENGILIVEIHSY  391
+            EGGT  +VG  KV I + E GI+++ IHSY
+Sbjct  356  EGGTTGIVGPGKVFIPMNEQGIILMTIHSY  385
+
+
+ Score = 36.7 bits (73),  Expect = 5e-04
+ Identities = 15/31 (48%), Positives = 22/31 (71%), Gaps = 0/31 (0%)
+
+Query  219  KTPSTLKFQTPNQATTILRVMKIIINAHLND  249
+            KTP T+KF   N A+T+L  +KII+ A L++
+Sbjct  215  KTPPTIKFSCVNDASTLLVRIKIILRASLDE  245
+
+
+ Score = 33.9 bits (67),  Expect = 0.003
+ Identities = 15/29 (52%), Positives = 18/29 (62%), Gaps = 0/29 (0%)
+
+Query  415  GCRVEKTDAYELAKSAALYSDGYHEVGTM  443
+            GC +EKT  YEL  +A +  DGY EV  M
+Sbjct  415  GCFIEKTVMYELGFTAPVGYDGYKEVPGM  443
+
+
+ Score = 33.5 bits (66),  Expect = 0.005
+ Identities = 14/28 (50%), Positives = 17/28 (61%), Gaps = 0/28 (0%)
+
+Query  337  TQFAGIGAIWMYGRMYQTFLMDACREGG  364
+            TQ+AG+  I   GRMY T L  AC+  G
+Sbjct  330  TQYAGLSTIMDAGRMYNTNLRAACQAEG  357
+
+
+ Score = 31.2 bits (61),  Expect = 0.023
+ Identities = 13/19 (68%), Positives = 14/19 (74%), Gaps = 0/19 (0%)
+
+Query  394  RWLMQVTMLAMMCEEAHTK  412
+            R LMQ TML MM E AH+K
+Sbjct  389  RALMQPTMLTMMAENAHSK  407
+
+
+ Score = 30.2 bits (59),  Expect = 0.044
+ Identities = 15/31 (48%), Positives = 17/31 (55%), Gaps = 0/31 (0%)
+
+Query  176  FFEWMHMKQESRFEVDSTDTVGAKVTTPCER  206
+            F  +M  K E R EVDSTDT      +P ER
+Sbjct  171  FDRFMKKKAEPREEVDSTDTDAGHDKSPDER  201
+
+
+ Score = 23.3 bits (44),  Expect = 5.5
+ Identities = 8/18 (44%), Positives = 13/18 (72%), Gaps = 0/18 (0%)
+
+Query  272  LFFDIWITSSPVHDQANY  289
+            L+ +IW+T+SP    AN+
+Sbjct  268  LYREIWLTTSPPTAVANW  285
+
+
+ Score = 23.3 bits (44),  Expect = 5.5
+ Identities = 9/13 (69%), Positives = 9/13 (69%), Gaps = 0/13 (0%)
+
+Query  512  THDIEIGGGGKRG  524
+            T D EIGG  KRG
+Sbjct  511  TDDAEIGGAPKRG  523
+
+
+>fam57_m2 protein family 57 member 2
+Length=466
+
+ Score = 26.5 bits (51),  Expect = 0.58
+ Identities = 9/17 (53%), Positives = 10/17 (59%), Gaps = 0/17 (0%)
+
+Query  294  GKNAYNACQPTDFGMII  310
+            G  A   C PTD GMI+
+Sbjct  388  GDEALKKCHPTDLGMIL  404
+
+
+>fam39_m4 protein family 39 member 4
+Length=341
+
+ Score = 25.6 bits (49),  Expect = 1.1
+ Identities = 11/21 (52%), Positives = 13/21 (62%), Gaps = 0/21 (0%)
+
+Query  415  GCRVEKTDAYELAKSAALYSD  435
+            G  V + DAY  A S AL+SD
+Sbjct  145  GMFVPENDAYMCANSCALFSD  165
+
+
+>rnd263 random protein 263
+Length=619
+
+ Score = 24.7 bits (47),  Expect = 2.1
+ Identities = 11/29 (38%), Positives = 14/29 (48%), Gaps = 0/29 (0%)
+
+Query  112  LLTAEVPPEFICEYHTAPGLTGSLEGDNG  140
+            L+TA+VP  FI    T P   G +    G
+Sbjct  560  LVTAQVPTNFIAAMVTVPQTKGRIRIPGG  588
+
+
+>fam57_m7 protein family 57 member 7
+Length=465
+
+ Score = 22.8 bits (43),  Expect = 7.6
+ Identities = 8/17 (47%), Positives = 9/17 (53%), Gaps = 0/17 (0%)
+
+Query  294  GKNAYNACQPTDFGMII  310
+            G  A   C  TD GMI+
+Sbjct  382  GDEALKKCHKTDLGMIL  398
+
+
+
+Lambda      K        H
+   0.321    0.135    0.424 
+
+
+Effective search space used: 56404502
+
+
+Query= pq5 query protein 5
+
+Length=445
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam37_m6 protein family 37 member 6                                   329     3e-92
+fam37_m3 protein family 37 member 3                                   308     8e-86
+fam37_m8 protein family 37 member 8                                   266     3e-73
+fam37_m10 protein family 37 member 10                                 123     3e-30
+fam37_m2 protein family 37 member 2                                   121     2e-29
+fam52_m2 protein family 52 member 2                                   23.9    2.9  
+fam57_m3 protein family 57 member 3                                   23.4    3.9  
+fam18_m7 protein family 18 member 7                                   23.4    3.9  
+fam36_m3 protein family 36 member 3                                   23.4    3.9  
+fam50_m3 protein family 50 member 3                                   22.5    7.4  
+
+
+>fam37_m6 protein family 37 member 6
+Length=445
+
+ Score = 329 bits (716),  Expect = 3e-92
+ Identities = 143/225 (64%), Positives = 171/225 (76%), Gaps = 0/225 (0%)
+
+Query  132  EGKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYV  181
+            +G+ASPLPES+L F   DFS TLD SF  T  V+DMVI+++QQAKHL+YV
+Sbjct  131  DGRASPLPESRLGFSAVDFSKTLDHSFSRTEQVTDMVIDDNQQAKHLYYV  180
+
+Query  182  EVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYI  231
+            EVIPNHLC+ + MK RGQQ+DFM+ T   NK Y+I  +AFSTGRD+D+YI
+Sbjct  181  EVIPNHLCRGICMKMRGQQDDFMIRTEVANKGYSIAHTAFSTGRDVDRYI  230
+
+Query  232  LPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQGREQLPVNLKSCNE  281
+            LP  SG L K K T L L  E + ++N+ARAT+IGQ REQLP+N+KS N 
+Sbjct  231  LPNGSGELDKPKPTELHLYSEGLQWMNMARATTIGQQREQLPLNVKSMNY  280
+
+Query  282  SYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPTQKNRQLE  331
+               T  ++EFGNKKVQEAGGPRIFQ+  HAYAL T  RGA PTQKNR LE
+Sbjct  281  QRSTHTNLEFGNKKVQEAGGPRIFQYLVHAYALYTTHRGAGPTQKNRVLE  330
+
+Query  332  QCNKAGSFAAVLQLGVETERAKLFL  356
+            Q NK G  AA+LQL V T+ AKLFL
+Sbjct  331  QNNKWGFSAAILQLAVNTDHAKLFL  355
+
+
+ Score = 86.4 bits (183),  Expect = 4e-19
+ Identities = 37/73 (51%), Positives = 51/73 (70%), Gaps = 0/73 (0%)
+
+Query  1   PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGN  50
+           PLHM S + Y D+QSYS ND  R+VA     K+K+DA  N I+  VP G+
+Sbjct  1   PLHMESVVHYWDKQSYSLNDNHRDVAFYEVFKRKEDATANQILQRVPCGD  50
+
+Query  51  LGREDKKNSCGVMQFAQKHYDAI  73
+           +GRE K+NS G+MQ+A+K + A+
+Sbjct  51  VGREQKRNSHGLMQYAEKRFSAL  73
+
+
+ Score = 86.4 bits (183),  Expect = 4e-19
+ Identities = 36/43 (84%), Positives = 39/43 (91%), Gaps = 0/43 (0%)
+
+Query  403  FNANVEPMEYLEQSACQQNLAWSRGLKSELQNSKESLQRVFAY  445
+            F+ANV  +EYLEQSACQQNLAWSRGL S +QNSKESLQRVFAY
+Sbjct  403  FSANVNMVEYLEQSACQQNLAWSRGLHSIIQNSKESLQRVFAY  445
+
+
+ Score = 44.4 bits (91),  Expect = 2e-06
+ Identities = 17/32 (53%), Positives = 24/32 (75%), Gaps = 0/32 (0%)
+
+Query  358  EQCIGSYGPVSEEDKEAHAGENEGPVQLIVYI  389
+            EQCIGS+G +  +   AH G+NEG VQLI+++
+Sbjct  356  EQCIGSFGFIYAQQGNAHDGDNEGWVQLIMWL  387
+
+
+ Score = 43.0 bits (88),  Expect = 5e-06
+ Identities = 21/40 (53%), Positives = 27/40 (68%), Gaps = 0/40 (0%)
+
+Query  92   VVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVIGP  131
+            VV  AQ  + E +KAG +QEK+ VLQ    AIY+ +VIGP
+Sbjct  90   VVVVAQALDGERMKAGAMQEKVQVLQYMNAAIYTVVVIGP  129
+
+
+ Score = 27.1 bits (53),  Expect = 0.31
+ Identities = 11/18 (61%), Positives = 14/18 (78%), Gaps = 0/18 (0%)
+
+Query  76  YASPSDEPATLLIMRVVV  93
+           YA+PSD   TL I++VVV
+Sbjct  75  YATPSDNYGTLWILKVVV  92
+
+
+>fam37_m3 protein family 37 member 3
+Length=448
+
+ Score = 308 bits (669),  Expect = 8e-86
+ Identities = 136/177 (77%), Positives = 147/177 (83%), Gaps = 0/177 (0%)
+
+Query  269  REQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPG  318
+            REQLPVNLKS N+SYVTPADIEFGNKKV+E GG RIFQF   AYALETPG
+Sbjct  272  REQLPVNLKSPNDSYVTPADIEFGNKKVEEGGGFRIFQFWMRAYALETPG  321
+
+Query  319  RGAAPTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVS  368
+            RG APT KNRQLE  NK  SFAA+L LGV T+RAKLFLGEQC GS+G +S
+Sbjct  322  RGGAPTNKNRQLETINKGASFAALLDLGVNTQRAKLFLGEQCAGSFGWIS  371
+
+Query  369  EEDKEAHAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSAC  418
+            EED EA AGE EGPVQLIVYILEAFGD++EKF+ F+ANVE +EYLEQS C
+Sbjct  372  EEDHEAFAGEQEGPVQLIVYILEAFGDVLEKFDGFSANVEFIEYLEQSNC  421
+
+Query  419  QQNLAWSRGLKSELQNSKESLQRVFAY  445
+            QQNLA S GLKS LQ S ESL  V AY
+Sbjct  422  QQNLACSEGLKSLLQKSPESLDWVLAY  448
+
+
+ Score = 226 bits (491),  Expect = 2e-61
+ Identities = 96/130 (74%), Positives = 109/130 (84%), Gaps = 0/130 (0%)
+
+Query  138  LPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEVIPNH  187
+            LPES+  ++GPDFSHTL KSFLHTN+V DMV EN QQAKHL+YVEVIPNH
+Sbjct  142  LPESRDEWDGPDFSHTLQKSFLHTNNVYDMVQENRQQAKHLYYVEVIPNH  191
+
+Query  188  LCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYILPFRSG  237
+            L  A+ MKP+G+QEDFMVMT SGNKNYTI ISAFSTGR+L K+++PF S 
+Sbjct  192  LWHAICMKPKGEQEDFMVMTTSGNKNYTIAISAFSTGRELQKWLIPFHSA  241
+
+Query  238  TLQKRKYTNLRLCCEAVDFLNVARATSIGQ  267
+             LQKRK T LRL  +AVDF NVARA SIGQ
+Sbjct  242  ELQKRKPTELRLFSDAVDFKNVARARSIGQ  271
+
+
+ Score = 207 bits (448),  Expect = 2e-55
+ Identities = 89/106 (84%), Positives = 92/106 (87%), Gaps = 0/106 (0%)
+
+Query  1    PLHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVPWGN  50
+            PL M SELCYQ QQSYS NDFA  VALEPPQKK DDA GNDIVCHVP G+
+Sbjct  1    PLKMESELCYQQQQSYSENDFAACVALEPPQKKVDDATGNDIVCHVPCGD  50
+
+Query  51   LGREDKKNSCGVMQFAQKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSN  100
+            LGREDKKNSCGVMQFA KHYDAIDEYASPSDE ATLLI RVVV+EAQ+SN
+Sbjct  51   LGREDKKNSCGVMQFADKHYDAIDEYASPSDENATLLICRVVVQEAQMSN  100
+
+Query  101  IENVKA  106
+             ENV A
+Sbjct  101  GENVFA  106
+
+
+ Score = 54.0 bits (112),  Expect = 2e-09
+ Identities = 22/32 (69%), Positives = 26/32 (81%), Gaps = 0/32 (0%)
+
+Query  106  AGMLQEKMGVLQPNLIAIYSTIVIGPEGKASP  137
+            AG LQE + VLQ N+IAIYS  V+GPEG+ASP
+Sbjct  109  AGALQEHLNVLQYNMIAIYSPFVVGPEGRASP  140
+
+
+>fam37_m8 protein family 37 member 8
+Length=451
+
+ Score = 266 bits (578),  Expect = 3e-73
+ Identities = 113/171 (66%), Positives = 135/171 (79%), Gaps = 0/171 (0%)
+
+Query  275  NLKSCNESYVTPADIEFGNKKVQEAGGPRIFQFDRHAYALETPGRGAAPT  324
+            NLKS NESYVTPAD EF   K+QEAGG   FQF+RHAYALET GRGAA  
+Sbjct  281  NLKSYNESYVTPADDEFAPHKMQEAGGKAAFQFNRHAYALETTGRGAASM  330
+
+Query  325  QKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDKEA  374
+            Q  RQ++  NK  S+AAV+QLGV T++AK+++ EQCIG++G VS  ++ A
+Sbjct  331  QMRRQVQDNNKGASYAAVMQLGVNTQKAKMYILEQCIGTHGFVSMNNRNA  380
+
+Query  375  HAGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAW  424
+            HAG N G VQLIV+++E FG L++K NVF ANVEP+E LEQSACQQNL W
+Sbjct  381  HAGSNNGWVQLIVWMMECFGQLVQKANVFEANVEPVEVLEQSACQQNLVW  430
+
+Query  425  SRGLKSELQNSKESLQRVFAY  445
+            SRGLKS LQ  KESLQ +FAY
+Sbjct  431  SRGLKSILQEDKESLQAMFAY  451
+
+
+ Score = 156 bits (336),  Expect = 4e-40
+ Identities = 65/105 (62%), Positives = 79/105 (75%), Gaps = 0/105 (0%)
+
+Query  168  VIENDQQAKHLFYVEVIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTIL  217
+            ++  +  AK L++V V+PNHLC AV MKP   QEDF+VM YSGNKNYT  
+Sbjct  172  MVVENDNAKRLYWVNVMPNHLCHAVCMKPHADQEDFIVMMYSGNKNYTRA  221
+
+Query  218  ISAFSTGRDLDKYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQ  267
+            I AFS+G D D+Y+LPFRSG LQK+K T LR+C +A+  LNVARATSI Q
+Sbjct  222  IFAFSSGVDPDRYVLPFRSGQLQKKKSTELRICSDAMSLLNVARATSIWQ  271
+
+Query  268  GREQL  272
+             R QL
+Sbjct  272  VRSQL  276
+
+
+ Score = 102 bits (219),  Expect = 5e-24
+ Identities = 48/76 (63%), Positives = 57/76 (75%), Gaps = 0/76 (0%)
+
+Query  75   EYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIY  124
+            ++ASP+ EPAT LI+RVVV EAQVS  E +KAG +Q +M  LQ  L AIY
+Sbjct  81   DFASPTPEPATTLILRVVVLEAQVSFWEYIKAGGIQFRMDPLQIQLSAIY  130
+
+Query  125  STIVIGPEGKASPLPESKLNFEGPDF  150
+            S IVIGPEG+ SPL   KL FEGPD+
+Sbjct  131  SAIVIGPEGRISPLGNIKLVFEGPDW  156
+
+
+ Score = 79.5 bits (168),  Expect = 5e-17
+ Identities = 33/46 (72%), Positives = 35/46 (76%), Gaps = 0/46 (0%)
+
+Query  2   LHMNSELCYQDQQSYSGNDFARNVALEPPQKKKDDARGNDIVCHVP  47
+           LHM SE  Y +QQSYSGNDFARNV L+PPQKK DD  GND  C VP
+Sbjct  2   LHMVSEARYFNQQSYSGNDFARNVCLDPPQKKMDDWGGNDRACRVP  47
+
+
+ Score = 37.6 bits (76),  Expect = 2e-04
+ Identities = 15/31 (48%), Positives = 22/31 (71%), Gaps = 0/31 (0%)
+
+Query  53  REDKKNSCGVMQFAQKHYDAIDEYASPSDEP  83
+           R +KKNSCGV+Q+A + ++A+D Y   S  P
+Sbjct  57  RCNKKNSCGVLQWAFRTWNAVDPYDFASPTP  87
+
+
+ Score = 35.7 bits (72),  Expect = 8e-04
+ Identities = 14/21 (67%), Positives = 17/21 (81%), Gaps = 0/21 (0%)
+
+Query  152  HTLDKSFLHTNDVSDMVIEND  172
+            HTLD  FL TN+ +DMV+END
+Sbjct  157  HTLDHVFLVTNNRTDMVVEND  177
+
+
+>fam37_m10 protein family 37 member 10
+Length=482
+
+ Score = 123 bits (264),  Expect = 3e-30
+ Identities = 51/70 (73%), Positives = 61/70 (87%), Gaps = 0/70 (0%)
+
+Query  376  AGENEGPVQLIVYILEAFGDLIEKFNVFNANVEPMEYLEQSACQQNLAWS  425
+            A   EGP+QLIV+ILE FGDLIEKF+VF+  V+P+EY+EQSACQQ+LAWS
+Sbjct  413  AENREGPMQLIVWILEGFGDLIEKFDVFSKLVQPIEYMEQSACQQDLAWS  462
+
+Query  426  RGLKSELQNSKESLQRVFAY  445
+            RGLKS LQNS ESL+R+F Y
+Sbjct  463  RGLKSLLQNSHESLRRMFGY  482
+
+
+ Score = 78.2 bits (165),  Expect = 1e-16
+ Identities = 38/66 (58%), Positives = 46/66 (70%), Gaps = 0/66 (0%)
+
+Query  67   QKHYDAIDEYASPSDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVL  116
+            Q HYDA+DE+AS S+EP TL+IM  +VK AQVSN  NVKAG+  +     
+Sbjct  74   QHHYDALDEWASESNEPGTLVIMHKLVKNAQVSNGCNVKAGVGMQNSMDG  123
+
+Query  117  QPNLIAIYSTIVIGPE  132
+            Q  LIAI+S  V GPE
+Sbjct  124  QSPLIAIWSVHVCGPE  139
+
+
+ Score = 65.4 bits (137),  Expect = 9e-13
+ Identities = 27/58 (47%), Positives = 38/58 (66%), Gaps = 0/58 (0%)
+
+Query  134  KASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVEV  183
+            K SPL  S +  EGPDFSH +   +LHT++V+ +VIEN Q A+ L+++ V
+Sbjct  144  KKSPLAGSHMEREGPDFSHVMQPLYLHTDNVTQLVIENRQDAQVLYFILV  193
+
+Query  184  IPNHLCKA  191
+              NH   A
+Sbjct  194  RMNHAAAA  201
+
+
+ Score = 55.8 bits (116),  Expect = 7e-10
+ Identities = 22/39 (56%), Positives = 30/39 (77%), Gaps = 0/39 (0%)
+
+Query  229  KYILPFRSGTLQKRKYTNLRLCCEAVDFLNVARATSIGQ  267
+            K+ LP++SG L+KR+   LRLC E + FLNVA+AT+I Q
+Sbjct  257  KWCLPWKSGELEKRRPLELRLCTEGIHFLNVAKATTIAQ  295
+
+
+ Score = 52.2 bits (108),  Expect = 9e-09
+ Identities = 19/23 (83%), Positives = 21/23 (91%), Gaps = 0/23 (0%)
+
+Query  195  KPRGQQEDFMVMTYSGNKNYTIL  217
+            KPRGQ EDFMVMTY+GNKNYT +
+Sbjct  225  KPRGQNEDFMVMTYTGNKNYTAI  247
+
+
+ Score = 46.7 bits (96),  Expect = 4e-07
+ Identities = 19/31 (61%), Positives = 23/31 (74%), Gaps = 0/31 (0%)
+
+Query  32  KKKDDARGNDIVCHVPWGNLGREDKKNSCGV  62
+           K K+DA  ND V HVP GN+G EDKK+S G+
+Sbjct  40  KDKNDATANDKVTHVPNGNIGGEDKKDSIGL  70
+
+
+ Score = 43.5 bits (89),  Expect = 4e-06
+ Identities = 15/21 (71%), Positives = 19/21 (90%), Gaps = 0/21 (0%)
+
+Query  2   LHMNSELCYQDQQSYSGNDFA  22
+           +HM S LCYQDQ+SYSG++FA
+Sbjct  2   IHMESMLCYQDQESYSGSEFA  22
+
+
+ Score = 37.6 bits (76),  Expect = 2e-04
+ Identities = 17/33 (52%), Positives = 22/33 (67%), Gaps = 0/33 (0%)
+
+Query  311  AYALETPGRGAAPTQKNRQLEQCNKAGSFAAVL  343
+            A  +ETPGR AA T+KNRQLE+  +  +  A L
+Sbjct  343  AKQIETPGRAAARTRKNRQLEENEEHAASFAAL  375
+
+
+ Score = 36.7 bits (74),  Expect = 4e-04
+ Identities = 16/29 (55%), Positives = 20/29 (69%), Gaps = 0/29 (0%)
+
+Query  351  RAKLFLGEQCIGSYGPVSEEDKEAHAGEN  379
+            RAKL +G   IGS G V+E ++E HA EN
+Sbjct  387  RAKLTVGNNGIGSSGYVTEWEREGHAAEN  415
+
+
+ Score = 30.3 bits (60),  Expect = 0.034
+ Identities = 13/15 (87%), Positives = 13/15 (87%), Gaps = 0/15 (0%)
+
+Query  286  PADIEFGNKKVQEAG  300
+            PA IE GNKKVQEAG
+Sbjct  316  PACIEEGNKKVQEAG  330
+
+
+ Score = 23.9 bits (46),  Expect = 2.9
+ Identities = 10/14 (71%), Positives = 12/14 (86%), Gaps = 0/14 (0%)
+
+Query  336  AGSFAAVLQLGVET  349
+            A SFAA+ QLGV+T
+Sbjct  369  AASFAALNQLGVQT  382
+
+
+>fam37_m2 protein family 37 member 2
+Length=449
+
+ Score = 121 bits (259),  Expect = 2e-29
+ Identities = 51/104 (49%), Positives = 73/104 (70%), Gaps = 0/104 (0%)
+
+Query  133  GKASPLPESKLNFEGPDFSHTLDKSFLHTNDVSDMVIENDQQAKHLFYVE  182
+            G+ASP+P S L F G ++S TL KSFLHTN+VSDM+IEN Q AK ++YV 
+Sbjct  133  GRASPIPNSHLVFHGYNWSRTLQKSFLHTNNVSDMLIENHQNAKPIYYVN  182
+
+Query  183  VIPNHLCKAVIMKPRGQQEDFMVMTYSGNKNYTILISAFSTGRDLDKYIL  232
+            VI +     + + P G++ED M+ +Y+G    T+ IS FS+ + LDKYI+
+Sbjct  183  VIGDEHLAEMCVHPHGEKEDSMLWSYTGQHEGTVDISTFSSPKSLDKYIM  232
+
+Query  233  PFRS  236
+             +R+
+Sbjct  233  RWRA  236
+
+
+ Score = 96.9 bits (206),  Expect = 3e-22
+ Identities = 41/110 (37%), Positives = 66/110 (60%), Gaps = 0/110 (0%)
+
+Query  30   PQKKKDDARGNDIVCHVPWGNLGREDKKNSCGVMQFAQKHYDAIDEYASP  79
+            P + +DD+  +DI+ H   G + ++D K+SC V+QF Q HYD I + AS 
+Sbjct  28   PVRHRDDSDADDIIHHFRHGGMPKDDMKDSCDVLQFTQHHYDGIRDTASK  77
+
+Query  80   SDEPATLLIMRVVVKEAQVSNIENVKAGMLQEKMGVLQPNLIAIYSTIVI  129
+            S    +LL +R+V+ +AQ+    +  AG ++E M  +Q  +I IYS ++I
+Sbjct  78   SLPWGSLLELRIVITDAQIPTGNDEFAGAMEENMDRMQEEIILIYSFVLI  127
+
+Query  130  GPEGKASPLP  139
+            GP  +    P
+Sbjct  128  GPRRRGRASP  137
+
+
+ Score = 91.9 bits (195),  Expect = 1e-20
+ Identities = 40/78 (51%), Positives = 53/78 (68%), Gaps = 0/78 (0%)
+
+Query  323  PTQKNRQLEQCNKAGSFAAVLQLGVETERAKLFLGEQCIGSYGPVSEEDK  372
+            PTQ+N Q+ Q NKA  +AA+ ++GV  + A L L  +C GS+G V++E  
+Sbjct  323  PTQENLQVNQQNKAAPWAAIDRIGVNAQDAHLHLAVECRGSFGYVTQEQL  372
+
+Query  373  EAHAGENEGPVQLIVYILEAFGDLIEKF  400
+              HAG+NEG +QLIVY LEAFG    KF
+Sbjct  373  FGHAGDNEGEMQLIVYTLEAFGQKTGKF  400
+
+
+ Score = 74.1 bits (156),  Expect = 2e-15
+ Identities = 33/64 (52%), Positives = 43/64 (67%), Gaps = 0/64 (0%)
+
+Query  258  NVARATSIGQGREQLPVNLKSCNESYVTPADIEFGNKKVQEAGGPRIFQF  307
+            N   A SIG+  E L +N+KS + SYV+ A IE+G +K+Q A GPRI QF
+Sbjct  257  NSKHAHSIGEEIEFLSINIKSPDNSYVSMAAIEYGQRKIQNAAGPRISQF  306
+
+Query  308  DRHAYALETPGRGA  321
+            DR  YA++ P R A
+Sbjct  307  DRKHYAMQDPERMA  320
+
+
+ Score = 32.6 bits (65),  Expect = 0.007
+ Identities = 11/21 (52%), Positives = 17/21 (81%), Gaps = 0/21 (0%)
+
+Query  403  FNANVEPMEYLEQSACQQNLA  423
+            + A ++ ++Y+EQSAC QNLA
+Sbjct  406  YTALIQEIDYVEQSACDQNLA  426
+
+
+ Score = 27.5 bits (54),  Expect = 0.23
+ Identities = 12/19 (63%), Positives = 15/19 (79%), Gaps = 0/19 (0%)
+
+Query  427  GLKSELQNSKESLQRVFAY  445
+            GLKS +Q+S+E L RV AY
+Sbjct  431  GLKSIVQDSREHLYRVAAY  449
+
+
+ Score = 24.3 bits (47),  Expect = 2.1
+ Identities = 10/17 (59%), Positives = 12/17 (71%), Gaps = 0/17 (0%)
+
+Query  239  LQKRKYTNLRLCCEAVD  255
+            ++  K TNLRLC  AVD
+Sbjct  240  MEGMKRTNLRLCSWAVD  256
+
+
+ Score = 23.9 bits (46),  Expect = 2.9
+ Identities = 8/33 (24%), Positives = 17/33 (52%), Gaps = 0/33 (0%)
+
+Query  356  LGEQCIGSYGPVSEEDKEAHAGENEGPVQLIVY  388
+            L E C+  +G   +    ++ G++EG V +  +
+Sbjct  189  LAEMCVHPHGEKEDSMLWSYTGQHEGTVDISTF  221
+
+
+>fam52_m2 protein family 52 member 2
+Length=550
+
+ Score = 23.9 bits (46),  Expect = 2.9
+ Identities = 9/24 (38%), Positives = 14/24 (58%), Gaps = 0/24 (0%)
+
+Query  5    NSELCYQDQQSYSGNDFARNVALE  28
+            N +L ++DQ  +SG   A   A+E
+Sbjct  408  NEDLLWEDQTHHSGTTMAAAYAIE  431
+
+
+>fam57_m3 protein family 57 member 3
+Length=465
+
+ Score = 23.4 bits (45),  Expect = 3.9
+ Identities = 9/22 (41%), Positives = 13/22 (59%), Gaps = 0/22 (0%)
+
+Query  173  QQAKHLFYVEVIPNHLCKAVIM  194
+            +QA H F  + + NH+ KA  M
+Sbjct  313  EQATHSFNAQFLGNHMYKARTM  334
+
+
+>fam18_m7 protein family 18 member 7
+Length=587
+
+ Score = 23.4 bits (45),  Expect = 3.9
+ Identities = 8/21 (38%), Positives = 16/21 (76%), Gaps = 0/21 (0%)
+
+Query  190  KAVIMKPRGQQEDFMVMTYSG  210
+            +AV+M+PRG Q    +++++G
+Sbjct  286  EAVLMEPRGLQNHESLVSHAG  306
+
+
+>fam36_m3 protein family 36 member 3
+Length=544
+
+ Score = 23.4 bits (45),  Expect = 3.9
+ Identities = 10/33 (30%), Positives = 15/33 (45%), Gaps = 0/33 (0%)
+
+Query  140  ESKLNFEGPDFSHTLDKSFLHTNDVSDMVIEND  172
+            +S +N EGP   H  D  +L       + I+ D
+Sbjct  191  DSTVNLEGPQVKHRRDVVWLQATSALRLQIKLD  223
+
+
+>fam50_m3 protein family 50 member 3
+Length=589
+
+ Score = 22.5 bits (43),  Expect = 7.4
+ Identities = 8/31 (26%), Positives = 19/31 (61%), Gaps = 0/31 (0%)
+
+Query  90   RVVVKEAQVSNIENVKAGMLQEKMGVLQPNL  120
+            RV+ +EA+    E+++   L +  G+++P +
+Sbjct  524  RVINEEARAKGKEDLQQHKLDQIAGIIKPQV  554
+
+
+
+Lambda      K        H
+   0.316    0.133    0.389 
+
+
+Effective search space used: 44644490
+
+
+Query= pq6 query protein 6
+
+Length=182
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam18_m8 protein family 18 member 8                                   380     4e-108
+fam18_m0 protein family 18 member 0                                   266     1e-73 
+fam18_m3 protein family 18 member 3                                   257     4e-71 
+fam18_m6 protein family 18 member 6                                   256     8e-71 
+fam18_m2 protein family 18 member 2                                   221     4e-60 
+fam18_m7 protein family 18 member 7                                   83.3    1e-18 
+fam18_m9 protein family 18 member 9                                   54.5    6e-10 
+fam36_m11 protein family 36 member 11                                 22.7    2.4   
+fam50_m2 protein family 50 member 2                                   22.2    3.3   
+fam9_m6 protein family 9 member 6                                     22.2    3.3   
+fam26_m2 protein family 26 member 2                                   22.2    3.3   
+fam13_m3 protein family 13 member 3                                   22.2    3.3   
+fam39_m3 protein family 39 member 3                                   21.8    4.5   
+fam36_m7 protein family 36 member 7                                   21.8    4.5   
+
+
+>fam18_m8 protein family 18 member 8
+Length=584
+
+ Score = 380 bits (842),  Expect = 4e-108
+ Identities = 162/182 (89%), Positives = 169/182 (93%), Gaps = 0/182 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTT  50
+            DP+ESSTDVFNFSP+NG+IITNEAKEAGFSAVRVSR+LA KTEDQLVF T
+Sbjct  113  DPLESSTDVFNFSPQNGTIITNEAKEAGFSAVRVSRVLALKTEDQLVFIT  162
+
+Query  51   MESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDA  100
+             ES HSPN+NDAGEDGGSAPFG ISQSKLESD STEGQG TPAEHPELDA
+Sbjct  163  PESQHSPNENDAGEDGGSAPFGGISQSKLESDPSTEGQGATPAEHPELDA  212
+
+Query  101  LKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGT  150
+            LKPGFEMLS DSRYKSTRTGG+NWPILKLDLKVACYIGPL QYILDA GT
+Sbjct  213  LKPGFEMLSTDSRYKSTRTGGINWPILKLDLKVACYIGPLNQYILDAFGT  262
+
+Query  151  CIDATTWTMFTSKETDHEHLGQASTHVEPKQM  182
+            CIDATT TMFTSKETDHEHLGQAS H+EPK M
+Sbjct  263  CIDATTETMFTSKETDHEHLGQASEHLEPKGM  294
+
+
+>fam18_m0 protein family 18 member 0
+Length=640
+
+ Score = 266 bits (587),  Expect = 1e-73
+ Identities = 118/180 (66%), Positives = 137/180 (76%), Gaps = 0/180 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTT  50
+            DPIES T+VFNF  + G+IIT EAKE GFSA RVSR +A KTEDQL + T
+Sbjct  169  DPIESKTNVFNFFAQEGTIITVEAKEGGFSATRVSRRVACKTEDQLWWVT  218
+
+Query  51   MESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDA  100
+            M + HS NDNDAGE+   AP+GAISQS LESD ST GQG   AEHP++ A
+Sbjct  219  MYTSHSENDNDAGEEASGAPYGAISQSTLESDPSTYGQGAMAAEHPDMMA  268
+
+Query  101  LKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGT  150
+            ++ GF+MLSL  RYKS R  GMN P+L LDLKV CYI  L +YIL+ALGT
+Sbjct  269  MRVGFQMLSLWIRYKSVRQAGMNLPLLHLDLKVLCYIANLPEYILEALGT  318
+
+Query  151  CIDATTWTMFTSKETDHEHLGQASTHVEPK  180
+            CIDATT  MF+SK T  +HL QAS H+EPK
+Sbjct  319  CIDATTQQMFSSKRTQPDHLAQASMHLEPK  348
+
+
+>fam18_m3 protein family 18 member 3
+Length=587
+
+ Score = 257 bits (568),  Expect = 4e-71
+ Identities = 115/182 (63%), Positives = 137/182 (75%), Gaps = 0/182 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTT  50
+            DPIESST+ F  S +N  +IT EAKEA  +A R+ R LA  TE QLVF T
+Sbjct  112  DPIESSTEGFQESHQNQYLITLEAKEAAMTAPRMHRALAATTEQQLVFIT  161
+
+Query  51   MESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDA  100
+            MESFH  N+ND  EDGGSAPFGAIS S L+SD STEG+G TP+EH EL A
+Sbjct  162  MESFHQENENDGREDGGSAPFGAISGSHLDSDQSTEGEGATPSEHDELIA  211
+
+Query  101  LKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGT  150
+            +KPGF++L+ +    S+RTGGMNWPILKLD+KVA  IG +QQYILD LGT
+Sbjct  212  MKPGFDLLTKNHYPGSSRTGGMNWPILKLDIKVAFMIGHVQQYILDGLGT  261
+
+Query  151  CIDATTWTMFTSKETDHEHLGQASTHVEPKQM  182
+            CI+AT  +M +S ETDHE + Q   H+EPK M
+Sbjct  262  CIEATRESMDSSPETDHEKMAQHDEHMEPKGM  293
+
+
+>fam18_m6 protein family 18 member 6
+Length=586
+
+ Score = 256 bits (566),  Expect = 8e-71
+ Identities = 111/178 (62%), Positives = 134/178 (75%), Gaps = 0/178 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTT  50
+            D IESSTD+FN+SP+ G++ T EAK  GFS VRVS L+A KTE QL++ T
+Sbjct  115  DRIESSTDIFNWSPDGGTMRTWEAKYGGFSKVRVSLLVALKTEQQLMWIT  164
+
+Query  51   MESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDA  100
+              SFH+ N+ND GEDG SAP GAISQSKLES+  T G   T AEHP +  
+Sbjct  165  CNSFHTKNENDGGEDGASAPRGAISQSKLESNEWTNGTYATEAEHPHIPG  214
+
+Query  101  LKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGT  150
+            LKPGFEML LDSRYKS   GGMNWPI+KLD+KV C+ GP+Q +ILDA+  
+Sbjct  215  LKPGFEMLWLDSRYKSFSVGGMNWPIIKLDIKVGCFAGPIQYWILDAIAR  264
+
+Query  151  CIDATTWTMFTSKETDHEHLGQASTHVE  178
+            C++    TM+T+KET HEHL QAS  +E
+Sbjct  265  CVEDPWETMWTNKETHHEHLAQASLPLE  292
+
+
+>fam18_m2 protein family 18 member 2
+Length=584
+
+ Score = 221 bits (487),  Expect = 4e-60
+ Identities = 96/179 (54%), Positives = 129/179 (72%), Gaps = 0/179 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEAGFSAVRVSRLLANKTEDQLVFTT  50
+            DPI S  +VF+ +  NGSIITN+AKE  F A+RV R+L  KTED L+F T
+Sbjct  113  DPINSIFEVFDHTHNNGSIITNDAKEGAFKAMRVVRILGLKTEDDLLFIT  162
+
+Query  51   MESFHSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDA  100
+            M+SF   N  D GE G S PFG  + SK+E+D  T G G T  E  +L+A
+Sbjct  163  MQSFKFKNHIDLGEQGPSGPFGGHTYSKVETDPMTCGNGGTDYEKWQLEA  212
+
+Query  101  LKPGFEMLSLDSRYKSTRTGGMNWPILKLDLKVACYIGPLQQYILDALGT  150
+              P ++ LSLD++YK+T TGGM + +L ++LKVA Y+G LQQ++LDA+GT
+Sbjct  213  CWPAYDHLSLDTKYKTTETGGMQFILLMVNLKVAHYLGLLQQWVLDAMGT  262
+
+Query  151  CIDATTWTMFTSKETDHEHLGQASTHVEP  179
+            C+DA++ TMF+S ET HEH+GQA+ H+ P
+Sbjct  263  CMDASSETMFSSHETQHEHVGQATNHMNP  291
+
+
+>fam18_m7 protein family 18 member 7
+Length=587
+
+ Score = 83.3 bits (179),  Expect = 1e-18
+ Identities = 38/80 (48%), Positives = 55/80 (69%), Gaps = 0/80 (0%)
+
+Query  56   SPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGF  105
+            S +D++  ED   A F AISQSK+E+D STEG+  TPA++PEL ALK G 
+Sbjct  170  SQDDDEGAEDVRCAYFKAISQSKMETDRSTEGKAATPADNPELMALKVGT  219
+
+Query  106  EMLSLDSRYKSTRTGGMNWPILKLDLKVAC  135
+            E +S+ +RY +T++ GMN     + L++ C
+Sbjct  220  EKVSMATRYPTTKSAGMNEACPLVHLEMKC  249
+
+
+ Score = 38.8 bits (80),  Expect = 3e-05
+ Identities = 16/27 (59%), Positives = 19/27 (70%), Gaps = 0/27 (0%)
+
+Query  144  ILDALGTCIDATTWTMFTSKETDHEHL  170
+            +L   GT ID TT T+ TSK+TDHE L
+Sbjct  259  VLQGFGTRIDRTTETLATSKDTDHERL  285
+
+
+ Score = 29.4 bits (59),  Expect = 0.023
+ Identities = 12/27 (44%), Positives = 19/27 (70%), Gaps = 0/27 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEA  27
+            +P+ +S  VFNF+  N +I T+EA +A
+Sbjct  113  EPVTTSCHVFNFTCFNATIHTDEAHDA  139
+
+
+ Score = 29.0 bits (58),  Expect = 0.031
+ Identities = 12/30 (40%), Positives = 19/30 (63%), Gaps = 0/30 (0%)
+
+Query  36   RLLANKTEDQLVFTTMESFHSPNDNDAGED  65
+            R+ A   ED+++F T+ES  S  D+D G +
+Sbjct  149  RIDALSLEDKMIFITIESQKSSQDDDEGAE  178
+
+
+>fam18_m9 protein family 18 member 9
+Length=596
+
+ Score = 54.5 bits (115),  Expect = 6e-10
+ Identities = 28/49 (57%), Positives = 31/49 (63%), Gaps = 0/49 (0%)
+
+Query  69   APFGAISQSKLESDGSTEGQGKTPAEHPELDALKPGFEMLSLDSRYKST  117
+            A F AIS +KLE D  T GQG T AE  EL+ALKP  EM+SLD     T
+Sbjct  185  AVFAAISWTKLEQDQFTVGQGGTLAERWELEALKPASEMVSLDMHKSMT  233
+
+
+ Score = 48.7 bits (102),  Expect = 4e-08
+ Identities = 18/35 (51%), Positives = 25/35 (71%), Gaps = 0/35 (0%)
+
+Query  119  TGGMNWPILKLDLKVACYIGPLQQYILDALGTCID  153
+            TGG  +  +KLDL++ C  GP+Q YI+D L TC+D
+Sbjct  237  TGGKIYWYMKLDLRIGCTPGPVQPYIIDGLATCMD  271
+
+
+ Score = 32.1 bits (65),  Expect = 0.004
+ Identities = 15/28 (54%), Positives = 18/28 (64%), Gaps = 0/28 (0%)
+
+Query  34   VSRLLANKTEDQLVFTTMESFHSPNDND  61
+            VSRLL   +E+QLVF T +  HSP   D
+Sbjct  145  VSRLLMLCSEEQLVFVTTDVKHSPTAQD  172
+
+
+ Score = 30.8 bits (62),  Expect = 0.009
+ Identities = 13/27 (48%), Positives = 18/27 (67%), Gaps = 0/27 (0%)
+
+Query  1    DPIESSTDVFNFSPENGSIITNEAKEA  27
+            D  ESST+V N SP++  +  + AKEA
+Sbjct  111  DDRESSTEVINVSPQDNPLAMDTAKEA  137
+
+
+ Score = 24.0 bits (47),  Expect = 0.95
+ Identities = 9/27 (33%), Positives = 17/27 (63%), Gaps = 0/27 (0%)
+
+Query  154  ATTWTMFTSKETDHEHLGQASTHVEPK  180
+            ATT  + + + ++ EHLG+A   ++ K
+Sbjct  274  ATTEPIMSERNSNKEHLGEAFERLDNK  300
+
+
+>fam36_m11 protein family 36 member 11
+Length=554
+
+ Score = 22.7 bits (44),  Expect = 2.4
+ Identities = 12/31 (39%), Positives = 16/31 (52%), Gaps = 0/31 (0%)
+
+Query  83   GSTEGQGKTPAEHPELDALKPGFEMLSLDSR  113
+            GS +     P +HP L+ +K   E   LDSR
+Sbjct  136  GSRKNLALGPGKHPGLNHVKGIREQNYLDSR  166
+
+
+>fam50_m2 protein family 50 member 2
+Length=642
+
+ Score = 22.2 bits (43),  Expect = 3.3
+ Identities = 11/40 (28%), Positives = 20/40 (50%), Gaps = 0/40 (0%)
+
+Query  55   HSPNDNDAGEDGGSAPFGAISQSKLESDGSTEGQGKTPAE  94
+            +S  D+  G   G+A   A   ++  ++G+ EG  +  AE
+Sbjct  289  NSHGDHHEGNAEGNAEGNAEGNAEGNAEGNAEGNAEGNAE  328
+
+
+>fam9_m6 protein family 9 member 6
+Length=332
+
+ Score = 22.2 bits (43),  Expect = 3.3
+ Identities = 7/20 (35%), Positives = 11/20 (55%), Gaps = 0/20 (0%)
+
+Query  151  CIDATTWTMFTSKETDHEHL  170
+            C D  + T++ S+ T   HL
+Sbjct  113  CADGKSMTVYNSENTSQTHL  132
+
+
+>fam26_m2 protein family 26 member 2
+Length=396
+
+ Score = 22.2 bits (43),  Expect = 3.3
+ Identities = 10/42 (24%), Positives = 18/42 (43%), Gaps = 0/42 (0%)
+
+Query  34   VSRLLANKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAIS  75
+            V+ +   +TE+ L   T   FH    +D      +   GA++
+Sbjct  172  VTPITQRQTENFLTLETFGEFHYAQWHDTNSQSSAGNMGAMA  213
+
+
+>fam13_m3 protein family 13 member 3
+Length=584
+
+ Score = 22.2 bits (43),  Expect = 3.3
+ Identities = 8/41 (20%), Positives = 20/41 (49%), Gaps = 0/41 (0%)
+
+Query  135  CYIGPLQQYILDALGTCIDATTWTMFTSKETDHEHLGQAST  175
+            C++ P+Q+ +   +     +T  + +  ++ +H H G   T
+Sbjct  113  CWLSPIQRSVSATIWKKDHSTPKSTWLKEQDEHYHCGWDQT  153
+
+
+>fam39_m3 protein family 39 member 3
+Length=343
+
+ Score = 21.8 bits (42),  Expect = 4.5
+ Identities = 11/42 (26%), Positives = 19/42 (45%), Gaps = 0/42 (0%)
+
+Query  40   NKTEDQLVFTTMESFHSPNDNDAGEDGGSAPFGAISQSKLES  81
+            ++TE+  V   M  F +       +  GS+PF   ++ K  S
+Sbjct  301  SRTEEAAVNDIMRDFGNTKQARVRDANGSSPFLVNNEEKFVS  342
+
+
+>fam36_m7 protein family 36 member 7
+Length=515
+
+ Score = 21.8 bits (42),  Expect = 4.5
+ Identities = 12/31 (39%), Positives = 16/31 (52%), Gaps = 0/31 (0%)
+
+Query  83   GSTEGQGKTPAEHPELDALKPGFEMLSLDSR  113
+            GS +     P +HP L+ +K   E   LDSR
+Sbjct  134  GSRKNLALGPGKHPGLNHVKGIREENYLDSR  164
+
+
+
+Lambda      K        H
+   0.311    0.129    0.375 
+
+
+Effective search space used: 16313861
+
+
+Query= pq7 query protein 7
+
+Length=76
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+fam56_m5 protein family 56 member 5                                   22.3    0.97 
+rnd241 random protein 241                                             19.6    6.7  
+rnd59 random protein 59                                               19.6    6.7  
+fam51_m5 protein family 51 member 5                                   19.1    9.2  
+
+
+>fam56_m5 protein family 56 member 5
+Length=469
+
+ Score = 22.3 bits (42),  Expect = 0.97
+ Identities = 9/35 (26%), Positives = 16/35 (46%), Gaps = 0/35 (0%)
+
+Query  37   SPHYEFREIVELTAAAWLESRERSNCEAPVLPNIE  71
+            SP  +FRE+ EL    +   ++  N    V   ++
+Sbjct  129  SPRAQFREVNELWPTTYFNFQKYGNIRGAVAMGVK  163
+
+
+>rnd241 random protein 241
+Length=302
+
+ Score = 19.6 bits (36),  Expect = 6.7
+ Identities = 8/23 (35%), Positives = 11/23 (48%), Gaps = 0/23 (0%)
+
+Query  47   ELTAAAWLESRERSNCEAPVLPN  69
+            ELTA AW E       ++   P+
+Sbjct  187  ELTADAWTEGASDDGMKSNTHPS  209
+
+
+>rnd59 random protein 59
+Length=650
+
+ Score = 19.6 bits (36),  Expect = 6.7
+ Identities = 8/22 (36%), Positives = 14/22 (64%), Gaps = 0/22 (0%)
+
+Query  26   AISLAISLAISSPHYEFREIVE  47
+            AIS+   ++  +  + FRE+VE
+Sbjct  143  AISIDNLMSYDTQSFAFREMVE  164
+
+
+>fam51_m5 protein family 51 member 5
+Length=485
+
+ Score = 19.1 bits (35),  Expect = 9.2
+ Identities = 10/40 (25%), Positives = 19/40 (48%), Gaps = 0/40 (0%)
+
+Query  3    ISLAISLAISLAISLAISLAISLAISLAISLAISSPHYEF  42
+            ++L       + +  A+   +   ISL+IS+ + S  Y F
+Sbjct  77   VNLRWQFPARMFVVTAVGGGLHRRISLSISVLMPSDMYVF  116
+
+
+
+Lambda      K        H
+   0.320    0.130    0.354 
+
+
+Effective search space used: 5202383
+
+
+  Database: test proteins
+    Posted date:  (date)
+  Number of letters in database: 119,389
+  Number of sequences in database:  300
+
+
+
+Matrix: BLOSUM62
+Neighboring words threshold: 11
+Window for multiple hits: 40

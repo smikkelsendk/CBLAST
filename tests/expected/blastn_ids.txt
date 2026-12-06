@@ -1,0 +1,889 @@
+BLASTN 2.17.0+
+
+
+Reference: Zheng Zhang, Scott Schwartz, Lukas Wagner, and Webb
+Miller (2000), "A greedy algorithm for aligning DNA sequences", J
+Comput Biol 2000; 7(1-2):203-14.
+
+
+
+Database: ids_nucl.fa
+           27 sequences; 1,161 total letters
+
+
+
+Query= lcl|myid desc
+
+Length=30
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+myid desc                                                             56.5    2e-13
+
+
+>myid desc
+Length=30
+
+ Score = 56.5 bits (30),  Expect = 2e-13
+ Identities = 30/30 (100%), Gaps = 0/30 (0%)
+ Strand=Plus/Plus
+
+Query  1   CGCAAGGATCATTTTGGACAAATTCTTCTT  30
+           ||||||||||||||||||||||||||||||
+Sbjct  1   CGCAAGGATCATTTTGGACAAATTCTTCTT  30
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 20790
+
+
+Query= lcl|123 numeric local
+
+Length=31
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+123 numeric local                                                     58.4    6e-14
+
+
+>123 numeric local
+Length=31
+
+ Score = 58.4 bits (31),  Expect = 6e-14
+ Identities = 31/31 (100%), Gaps = 0/31 (0%)
+ Strand=Plus/Plus
+
+Query  1   ACAGACACACATAACCGGCTAATCTCAAGGG  31
+           |||||||||||||||||||||||||||||||
+Sbjct  1   ACAGACACACATAACCGGCTAATCTCAAGGG  31
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 21735
+
+
+Query= 123456 bare number
+
+Length=32
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+123456 bare number                                                    60.2    2e-14
+
+
+>123456 bare number
+Length=32
+
+ Score = 60.2 bits (32),  Expect = 2e-14
+ Identities = 32/32 (100%), Gaps = 0/32 (0%)
+ Strand=Plus/Plus
+
+Query  1   CGCTAATACGGTACCCGTCTGTAGGAAGAGCG  32
+           ||||||||||||||||||||||||||||||||
+Sbjct  1   CGCTAATACGGTACCCGTCTGTAGGAAGAGCG  32
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 22680
+
+
+Query= 0123 leading zero
+
+Length=33
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+0123 leading zero                                                     62.1    5e-15
+
+
+>0123 leading zero
+Length=33
+
+ Score = 62.1 bits (33),  Expect = 5e-15
+ Identities = 33/33 (100%), Gaps = 0/33 (0%)
+ Strand=Plus/Plus
+
+Query  1   GGCTGAGCTATAAACTACTAATGCTAGCGGAGG  33
+           |||||||||||||||||||||||||||||||||
+Sbjct  1   GGCTGAGCTATAAACTACTAATGCTAGCGGAGG  33
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 23625
+
+
+Query= gb|AAA12345.1| genbank
+
+Length=34
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+AAA12345.1 genbank                                                    63.9    1e-15
+
+
+>AAA12345.1 genbank
+Length=34
+
+ Score = 63.9 bits (34),  Expect = 1e-15
+ Identities = 34/34 (100%), Gaps = 0/34 (0%)
+ Strand=Plus/Plus
+
+Query  1   TAATTTAGAAATGTGTTCACGTCCGTGTCTCCTT  34
+           ||||||||||||||||||||||||||||||||||
+Sbjct  1   TAATTTAGAAATGTGTTCACGTCCGTGTCTCCTT  34
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 24570
+
+
+Query= gb|AAA12346| noversion
+
+Length=35
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+AAA12346 noversion                                                    65.8    4e-16
+
+
+>AAA12346 noversion
+Length=35
+
+ Score = 65.8 bits (35),  Expect = 4e-16
+ Identities = 35/35 (100%), Gaps = 0/35 (0%)
+ Strand=Plus/Plus
+
+Query  1   GGTCAGCCGTACGGGATCCCTAATTCCATGAACTG  35
+           |||||||||||||||||||||||||||||||||||
+Sbjct  1   GGTCAGCCGTACGGGATCCCTAATTCCATGAACTG  35
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 25515
+
+
+Query= emb|CAA12345.2|NAME1 embl
+
+Length=36
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+CAA12345.2 embl                                                       67.6    1e-16
+
+
+>CAA12345.2 embl
+Length=36
+
+ Score = 67.6 bits (36),  Expect = 1e-16
+ Identities = 36/36 (100%), Gaps = 0/36 (0%)
+ Strand=Plus/Plus
+
+Query  1   GACCTTGCGTAATGCACGACCACAACCTGAGGGCGC  36
+           ||||||||||||||||||||||||||||||||||||
+Sbjct  1   GACCTTGCGTAATGCACGACCACAACCTGAGGGCGC  36
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 26460
+
+
+Query= dbj|BAA00001.1| ddbj
+
+Length=37
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+BAA00001.1 ddbj                                                       69.4    3e-17
+
+
+>BAA00001.1 ddbj
+Length=37
+
+ Score = 69.4 bits (37),  Expect = 3e-17
+ Identities = 37/37 (100%), Gaps = 0/37 (0%)
+ Strand=Plus/Plus
+
+Query  1   TTCGCAGAGGCTGGGGCGAAAAAACAACAACTACGGA  37
+           |||||||||||||||||||||||||||||||||||||
+Sbjct  1   TTCGCAGAGGCTGGGGCGAAAAAACAACAACTACGGA  37
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 27405
+
+
+Query= ref|NP_000001.1| refseq
+
+Length=38
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+NP_000001.1 refseq                                                    71.3    9e-18
+
+
+>NP_000001.1 refseq
+Length=38
+
+ Score = 71.3 bits (38),  Expect = 9e-18
+ Identities = 38/38 (100%), Gaps = 0/38 (0%)
+ Strand=Plus/Plus
+
+Query  1   CTATCATCCAGGCCCGAAGTCAGGGCTGATCTGCGGAG  38
+           ||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CTATCATCCAGGCCCGAAGTCAGGGCTGATCTGCGGAG  38
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 26622
+
+
+Query= ref|XP_000002.3|NAME refseq named
+
+Length=39
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+XP_000002.3 refseq named                                              73.1    3e-18
+
+
+>XP_000002.3 refseq named
+Length=39
+
+ Score = 73.1 bits (39),  Expect = 3e-18
+ Identities = 39/39 (100%), Gaps = 0/39 (0%)
+ Strand=Plus/Plus
+
+Query  1   TTGACCTCACTCGCGCCTCGACGCACTTTCGGTCAGGGT  39
+           |||||||||||||||||||||||||||||||||||||||
+Sbjct  1   TTGACCTCACTCGCGCCTCGACGCACTTTCGGTCAGGGT  39
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 27540
+
+
+Query= gi|555|ref|XP_1.2| gi plus ref
+
+Length=40
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+XP_1.2 gi plus ref                                                    75.0    8e-19
+
+
+>XP_1.2 gi plus ref
+Length=40
+
+ Score = 75.0 bits (40),  Expect = 8e-19
+ Identities = 40/40 (100%), Gaps = 0/40 (0%)
+ Strand=Plus/Plus
+
+Query  1   TCCTTATTGAAACTCCATCTATTGCTGGCTGATGTAGGTA  40
+           ||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   TCCTTATTGAAACTCCATCTATTGCTGGCTGATGTAGGTA  40
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 28458
+
+
+Query= gi|777 gi only
+
+Length=41
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+gi|777 gi only                                                        76.8    2e-19
+
+
+>gi|777 gi only
+Length=41
+
+ Score = 76.8 bits (41),  Expect = 2e-19
+ Identities = 41/41 (100%), Gaps = 0/41 (0%)
+ Strand=Plus/Plus
+
+Query  1   AGGGTGATTCATTCCACCATAGTGAGCAGGCCAATTTTTCC  41
+           |||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   AGGGTGATTCATTCCACCATAGTGAGCAGGCCAATTTTTCC  41
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 29376
+
+
+Query= pdb|1ABC|A pdb chain
+
+Length=42
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+1ABC_A pdb chain                                                      78.7    6e-20
+
+
+>1ABC_A pdb chain
+Length=42
+
+ Score = 78.7 bits (42),  Expect = 6e-20
+ Identities = 42/42 (100%), Gaps = 0/42 (0%)
+ Strand=Plus/Plus
+
+Query  1   TTGTAATACGTTGGATGGGGCTGTAATGTGACTGACACCTGA  42
+           ||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   TTGTAATACGTTGGATGGGGCTGTAATGTGACTGACACCTGA  42
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 30294
+
+
+Query= pdb|2XYZ|AB two-char chain
+
+Length=43
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+2XYZ_AB two-char chain                                                80.5    2e-20
+
+
+>2XYZ_AB two-char chain
+Length=43
+
+ Score = 80.5 bits (43),  Expect = 2e-20
+ Identities = 43/43 (100%), Gaps = 0/43 (0%)
+ Strand=Plus/Plus
+
+Query  1   GCGCGACGTAAGCGCGGCGGCTCCGTTTGCCGTCTTCTGGTGA  43
+           |||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   GCGCGACGTAAGCGCGGCGGCTCCGTTTGCCGTCTTCTGGTGA  43
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 31212
+
+
+Query= sp|P12345.2|ABC_HUMAN swissprot
+
+Length=44
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+P12345.2 swissprot                                                    82.4    5e-21
+
+
+>P12345.2 swissprot
+Length=44
+
+ Score = 82.4 bits (44),  Expect = 5e-21
+ Identities = 44/44 (100%), Gaps = 0/44 (0%)
+ Strand=Plus/Plus
+
+Query  1   ACAACTGACTATTTCCCCCGAAATAGGCCTGGGTTCCTAATCAC  44
+           ||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   ACAACTGACTATTTCCCCCGAAATAGGCCTGGGTTCCTAATCAC  44
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 32130
+
+
+Query= tr|Q9XYZ1|Q9XYZ1_MOUSE trembl
+
+Length=45
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+Q9XYZ1 trembl                                                         84.2    1e-21
+
+
+>Q9XYZ1 trembl
+Length=45
+
+ Score = 84.2 bits (45),  Expect = 1e-21
+ Identities = 45/45 (100%), Gaps = 0/45 (0%)
+ Strand=Plus/Plus
+
+Query  1   GCCACTTAGGGGCCCGTGCCGGCTCAAAGTAACGTTGAGTTATAG  45
+           |||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   GCCACTTAGGGGCCCGTGCCGGCTCAAAGTAACGTTGAGTTATAG  45
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 33048
+
+
+Query= pir||S12345 pir name only
+
+Length=46
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+pir||S12345 pir name only                                             86.1    4e-22
+
+
+>pir||S12345 pir name only
+Length=46
+
+ Score = 86.1 bits (46),  Expect = 4e-22
+ Identities = 46/46 (100%), Gaps = 0/46 (0%)
+ Strand=Plus/Plus
+
+Query  1   CCCCGAATATTTATCATTACCCGCCTTATTTAAATAGTTCGTCTGG  46
+           ||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CCCCGAATATTTATCATTACCCGCCTTATTTAAATAGTTCGTCTGG  46
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 33966
+
+
+Query= prf||1234567A prf
+
+Length=47
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+prf||1234567A prf                                                     87.9    1e-22
+
+
+>prf||1234567A prf
+Length=47
+
+ Score = 87.9 bits (47),  Expect = 1e-22
+ Identities = 47/47 (100%), Gaps = 0/47 (0%)
+ Strand=Plus/Plus
+
+Query  1   CAGGTCGTTTAGATTAGCCGCCATCGGACTGGCGTGATCAAACGAGA  47
+           |||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CAGGTCGTTTAGATTAGCCGCCATCGGACTGGCGTGATCAAACGAGA  47
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 34884
+
+
+Query= tpg|DAA00001.1| tpg
+
+Length=48
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+DAA00001.1 tpg                                                        89.8    3e-23
+
+
+>DAA00001.1 tpg
+Length=48
+
+ Score = 89.8 bits (48),  Expect = 3e-23
+ Identities = 48/48 (100%), Gaps = 0/48 (0%)
+ Strand=Plus/Plus
+
+Query  1   CTGCCGAAACTCCAGATCCTAATGATCTTGATCAAAATCAAGATTTTT  48
+           ||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CTGCCGAAACTCCAGATCCTAATGATCTTGATCAAAATCAAGATTTTT  48
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 35802
+
+
+Query= gnl|mydb|abc123 general
+
+Length=49
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+mydb:abc123 general                                                   91.6    1e-23
+
+
+>mydb:abc123 general
+Length=49
+
+ Score = 91.6 bits (49),  Expect = 1e-23
+ Identities = 49/49 (100%), Gaps = 0/49 (0%)
+ Strand=Plus/Plus
+
+Query  1   CGAGGACATATGAACACGCACTGCGAATTGTAGAGACCATACTCAGTCA  49
+           |||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CGAGGACATATGAACACGCACTGCGAATTGTAGAGACCATACTCAGTCA  49
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 36720
+
+
+Query= gnl|mydb|42 general numeric
+
+Length=50
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+mydb:42 general numeric                                               93.5    3e-24
+
+
+>mydb:42 general numeric
+Length=50
+
+ Score = 93.5 bits (50),  Expect = 3e-24
+ Identities = 50/50 (100%), Gaps = 0/50 (0%)
+ Strand=Plus/Plus
+
+Query  1   CTATATGTGTCAACAAAGGCCTCGCCTTAAAAATTGTTAAGAAAAACCGA  50
+           ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CTATATGTGTCAACAAAGGCCTCGCCTTAAAAATTGTTAAGAAAAACCGA  50
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 37638
+
+
+Query= AB123456.1 plain accession
+
+Length=51
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+AB123456.1 plain accession                                            95.3    8e-25
+
+
+>AB123456.1 plain accession
+Length=51
+
+ Score = 95.3 bits (51),  Expect = 8e-25
+ Identities = 51/51 (100%), Gaps = 0/51 (0%)
+ Strand=Plus/Plus
+
+Query  1   CATGCCAAACCCGAACTGGCTGGCATCTTGCTCACGTATGGCAATGAGAGA  51
+           |||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   CATGCCAAACCCGAACTGGCTGGCATCTTGCTCACGTATGGCAATGAGAGA  51
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 38556
+
+
+Query= contig_1 plain word
+
+Length=52
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+contig_1 plain word                                                   97.1    2e-25
+
+
+>contig_1 plain word
+Length=52
+
+ Score = 97.1 bits (52),  Expect = 2e-25
+ Identities = 52/52 (100%), Gaps = 0/52 (0%)
+ Strand=Plus/Plus
+
+Query  1   TCCCCATTTATAGTGCCACTAGTTCGCCCAGGGCCAGATACATGATGTAGGA  52
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   TCCCCATTTATAGTGCCACTAGTTCGCCCAGGGCCAGATACATGATGTAGGA  52
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 39474
+
+
+Query= weird|thing unknown prefix
+
+Length=53
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+weird|thing unknown prefix                                            99.0    6e-26
+
+
+>weird|thing unknown prefix
+Length=53
+
+ Score = 99.0 bits (53),  Expect = 6e-26
+ Identities = 53/53 (100%), Gaps = 0/53 (0%)
+ Strand=Plus/Plus
+
+Query  1   AAAGCTTACGAGATTCTACGGCCGAAAACGGTGTAGTAGTTCAATCAATTCCG  53
+           |||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   AAAGCTTACGAGATTCTACGGCCGAAAACGGTGTAGTAGTTCAATCAATTCCG  53
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 40392
+
+
+Query= gb|AAA99999.1|NAME|gi|99 trailing gi
+
+Length=54
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+AAA99999.1 trailing gi                                                100     2e-26
+
+
+>AAA99999.1 trailing gi
+Length=54
+
+ Score = 100 bits (54),  Expect = 2e-26
+ Identities = 54/54 (100%), Gaps = 0/54 (0%)
+ Strand=Plus/Plus
+
+Query  1   TACGCGCGTCCCGCGACTCCCTATTCAATTACCTAGCTTATGAGTATAAGAGAG  54
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   TACGCGCGTCCCGCGACTCCCTATTCAATTACCTAGCTTATGAGTATAAGAGAG  54
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 41310
+
+
+Query= nodesc
+
+Length=55
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+nodesc                                                                102     5e-27
+
+
+>nodesc 
+Length=55
+
+ Score = 102 bits (55),  Expect = 5e-27
+ Identities = 55/55 (100%), Gaps = 0/55 (0%)
+ Strand=Plus/Plus
+
+Query  1   GATAGCCATTACTGACGAGCGAGCAAGTTTATTTCTTAGAAGAAGAACAAGGCCC  55
+           |||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   GATAGCCATTACTGACGAGCGAGCAAGTTTATTTCTTAGAAGAAGAACAAGGCCC  55
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 42228
+
+
+Query= sp|P99999.1|X_HUMAN
+
+Length=56
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+P99999.1                                                              104     1e-27
+
+
+>P99999.1 
+ P88888.1 second
+ NP_5.1 third
+Length=56
+
+ Score = 104 bits (56),  Expect = 1e-27
+ Identities = 56/56 (100%), Gaps = 0/56 (0%)
+ Strand=Plus/Plus
+
+Query  1   GTCAATTGTTTCTGTGTTGCTAAACTGCACTATCCAAGCCGCTCAACTTAGATCAA  56
+           ||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1   GTCAATTGTTTCTGTGTTGCTAAACTGCACTATCCAAGCCGCTCAACTTAGATCAA  56
+
+
+
+Lambda      K        H
+    1.33    0.621     1.12 
+
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+
+Effective search space used: 43146
+
+
+  Database: ids_nucl.fa
+    Posted date:  (date)
+  Number of letters in database: 1,161
+  Number of sequences in database:  27
+
+
+
+Matrix: blastn matrix 1 -2
+Gap Penalties: Existence: 0, Extension: 2.5

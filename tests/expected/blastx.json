@@ -1,0 +1,1948 @@
+{
+"BlastOutput2": [
+{
+    "report": {
+      "program": "blastx",
+      "version": "BLASTX 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "cbs": 2,
+        "query_gencode": 1
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_1",
+          "query_title": "cq0 coding query 0",
+          "query_len": 1791,
+          "query_masking": [
+            {
+              "from": 225,
+              "to": 240
+            },
+            {
+              "from": 106,
+              "to": 133
+            },
+            {
+              "from": 1036,
+              "to": 1069
+            },
+            {
+              "from": 1450,
+              "to": 1474
+            },
+            {
+              "from": 1217,
+              "to": 1280
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|66",
+                  "accession": "66",
+                  "title": "fam13_m2 protein family 13 member 2"
+                }
+              ],
+              "len": 586,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 700.279,
+                  "score": 1806,
+                  "evalue": 0,
+                  "identity": 375,
+                  "positive": 437,
+                  "query_from": 16,
+                  "query_to": 1788,
+                  "query_frame": 1,
+                  "hit_from": 2,
+                  "hit_to": 586,
+                  "align_len": 592,
+                  "gaps": 8,
+                  "qseq": "VDMHLSENMEVDIPGCGFRLLDSGYGHSKPDWIWAHLLEYMDMSPDQRRVASYATKGKSTNPPKEFGSLLtttgttPNYTIRSPIVAECNGSQTHVQTGQPVYNEFFDINYCWVSSIQ*HVTATI*ATPGLTKGTTSLHD*HERFRYFWKETAGDK*TLIWGDKGLPRTAVAASELFTEGLWILVLKVSNYHGYANPRFNTIHTEQEAIRTQEICFKSTQEDLSQKNNGIASSHYDSRCSFSQLHEKKGLTLCGRLPFLGEIDTGLLKVELKANHRVACAAKGGTTVSRDISERDSIGYDGGGDAGTSSIKGGVSPGYLEGFNQ*V-SNVLKAVHADIRLPVAGTLCCNRTDNKVCEVSKRFMGRIDADNPKITDTKPKKPNNLNHQDYASETGGAKPANKYIAWTPTGADIDVDCVQAIIYCLKA*FFTTVSVDLSSSTELKSIITRR*CIIKQTIAGMGFAAELFRRAPLVKDAPLLHSAL*DAVINSSASKAKVMIIAKPEYVVYHTIAGTFEPLGLIDADKQGENGKSQQYVVFFDLLVEVDSGAAIKVAAFRLRGRELIRSDELKNTLASGIDSTFWSPSDEKLDDC",
+                  "hseq": "VDVPFSENLDVEIPGCGISLVDNYYGDSKPDWMWAGLIEYMVLSPDQRHLASYAAKRKSTDKPIEVGSLRSTTGTTPQYSIGSPIVYQSNGSQTHRQRTKTVYNAFEDINYCWLSSIQRHVTATIWATLGLTKKTTFLKEEDEKFRCFWNESAGDKLVLVWADSGLPKTAGAGYALERERLMCLVLKVSSKHGYADPTYNTILSEQKTIRSQRIGIKGTQEDLPQKNNG---SHDDPLTTFMQMYDKYGPTLCGRLAFLGEIETGLLKVELEAQHRLGCANKGGKTVSHDISERDSGGWDVGGDA----IKGAVTPDDLEGFSQEVNSQLLEAVHADIRLHVAGTLLCNRTSNSVCDVIKRFDMPVDPDNPKIKSTKRKKPNKLTHPDYASEPAGAKPAMKTIAFTLIGGDMDDDFVEAILYSLKAKFITPVSTDLSSSKDLMSIVTRHYCIKKQKIAALGFAAELFLRAPRVYEAPLVNSALEEAVISSSGSKVQVVIIATPEPVVYHFGDGPAVPTGLVDADEEAEKGKLQNYVVLFKLLVQVDPGAAITGAAFRLRVLNEVRSDELKNTFCCGIDSIFGTPRDEKLDEC",
+                  "midline": "VD+  SEN++V+IPGCG  L+D+ YG SKPDW+WA L+EYM +SPDQR +ASYA K KST+ P E GSL +TTGTTP Y+I SPIV + NGSQTH Q  + VYN F DINYCW+SSIQ HVTATI AT GLTK TT L +  E+FR FW E+AGDK  L+W D GLP+TA A   L  E L  LVLKVS+ HGYA+P +NTI +EQ+ IR+Q I  K TQEDL QKNNG   SH D   +F Q+++K G TLCGRL FLGEI+TGLLKVEL+A HR+ CA KGG TVS DISERDS G+D GGDA    IKG V+P  LEGF+Q V S +L+AVHADIRL VAGTL CNRT N VC+V KRF   +D DNPKI  TK KKPN L H DYASE  GAKPA K IA+T  G D+D D V+AI+Y LKA F T VS DLSSS +L SI+TR  CI KQ IA +GFAAELF RAP V +APL++SAL +AVI+SS SK +V+IIA PE VVYH   G   P GL+DAD++ E GK Q YVV F LLV+VD GAAI  AAFRLR    +RSDELKNT   GIDS F +P DEKLD+C"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|4",
+                  "accession": "4",
+                  "title": "fam13_m5 protein family 13 member 5"
+                }
+              ],
+              "len": 586,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 593.964,
+                  "score": 1530,
+                  "evalue": 0,
+                  "identity": 329,
+                  "positive": 398,
+                  "query_from": 28,
+                  "query_to": 1788,
+                  "query_frame": 1,
+                  "hit_from": 6,
+                  "hit_to": 586,
+                  "align_len": 588,
+                  "gaps": 8,
+                  "qseq": "LSENMEVDIPGCGFRLLDSGYGHSKPDWIWAHLLEYMDMSPDQRRVASYATKGKSTNPPKEFGSLLtttgttPNYTIRSPIVAECNGSQTHVQTGQPVYNEFFDINYCWVSSIQ*HVTATI*ATPGLTKGTTSLHD*HERFRYFWKETAGDK*TLIWGDKGLPRTAVAASELFTEGLWILVLKVSNYHGYANPRFNTIHTEQEAIRTQEICFKSTQEDLSQKNNGIASSHYDSRCSFSQLHEKKGLTLCGRLPFLGEIDTGLLKVELKANHRVACAAKGGTTVSRDISERDSIGYDGGGDAGTSSIKGGVSPGYLEGFNQ*V-SNVLKAVHADIRLPVAGTLCCNRTDNKVCEVSKRFMGRIDADNPKITDTKPKKPNNLNHQDYASETGGAKPANKYIAWTPTGADIDVDCVQAIIYCLKA*FFTTVSVDLSSSTELKSIITRR*CIIKQTIAGMGFAAELFRRAPLVKDAPLLHSAL*DAVINSSASKAKVMIIAKPEYVVYHTIAGTFEPLGLIDADKQGENGKSQQYVVFFDLLVEVDSGAAIKVAAFRLRGRELIRSDELKNTLASGIDSTFWSPSDEKLDDC",
+                  "hseq": "FSENLDSEIPGCDISLDDLYYGDPKPDWIRASLIEYIVLSPENRRAGSYAAKLKSTNPPLEVHSLRSTTGTTPEYSIGTPMVYQSNGSQAHVNRTKTVYNAFEQINYCWLSTIQRHITYSIWITLGLTKKTTFLKEEDEKFRYFWNENAGDKLVMVWADSGLPRTAGADYALFRERLWCHVLKVSSKKGYANPTYQTILSEQKAIVSQRVGIKGTQEDLVQKNNG---SHDDPLTTFSQMYEKKGPTQCGRLAYLGEMCTGLLGVELEAQHRQACAPKGGKAVSRDMSERDSGGWDVGGD----QIKGAVTHDDLEGFSQEVESDLLKALHADIRLHVAATLLCNRTTNSVCDFLKRWDMDVDPDEPKIKTTCRGKPNKVTHPDWASEPAAIKQAMKTIGFTLIGGGMDDDLVIAKLYSLKAKFITPVSTPLSSSKLLMSMITRRVCFPHNKIAALGWAADLFLRAPRVYEAQLVNSALEEAVISRSGSKVQVVVIATVEPVVGHCADGLAVPTGLLDLQEEAEKGKLQNYVVVFKLLVQVDWTAAIEGAAFRMRVLNEIRSDEMKNTFCCGIDSIFGTPSDEKLDEC",
+                  "midline": " SEN++ +IPGC   L D  YG  KPDWI A L+EY+ +SP+ RR  SYA K KSTNPP E  SL +TTGTTP Y+I +P+V + NGSQ HV   + VYN F  INYCW+S+IQ H+T +I  T GLTK TT L +  E+FRYFW E AGDK  ++W D GLPRTA A   LF E LW  VLKVS+  GYANP + TI +EQ+AI +Q +  K TQEDL QKNNG   SH D   +FSQ++EKKG T CGRL +LGE+ TGLL VEL+A HR ACA KGG  VSRD+SERDS G+D GGD     IKG V+   LEGF+Q V S++LKA+HADIRL VA TL CNRT N VC+  KR+   +D D PKI  T   KPN + H D+ASE    K A K I +T  G  +D D V A +Y LKA F T VS  LSSS  L S+ITRR C     IA +G+AA+LF RAP V +A L++SAL +AVI+ S SK +V++IA  E VV H   G   P GL+D  ++ E GK Q YVV F LLV+VD  AAI+ AAFR+R    IRSDE+KNT   GIDS F +PSDEKLD+C"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|15",
+                  "accession": "15",
+                  "title": "fam13_m3 protein family 13 member 3"
+                }
+              ],
+              "len": 584,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 325.094,
+                  "score": 832,
+                  "evalue": 1.46982e-105,
+                  "identity": 206,
+                  "positive": 316,
+                  "query_from": 58,
+                  "query_to": 1782,
+                  "query_frame": 1,
+                  "hit_from": 16,
+                  "hit_to": 582,
+                  "align_len": 576,
+                  "gaps": 10,
+                  "qseq": "GCGFRLLDSGYGHSKPDWIWAHLLEYMDMSPDQRRVASYATKGKSTNPPKEFGSLLtttgttPNYTIRSPIVAECNGSQTHVQTGQPVYNEFFDINYCWVSSIQ*HVTATI*ATPGLTKGTTSLHD*HERFRYFWKETAGDK*TLIWGDKGLPRTAVAASELFTEGLWILVLKVSNYHGYANPRFNTIHTEQEAIRTQEICFKSTQEDLSQKNNGIASSHYDSRCSFSQLHEKKGLTLCGRLPFLGEIDTGLLKVELKANHRVACAAKGGTTVSRDISERDSIGYDGGGDAGTSSIKGGVSPGYLEGFNQ*V-SNVLKAVHADIRLPVAGTLCCNRTDNKVCEVSKRFMGRIDADNPKITDTKPKKPNNLNHQDYASETGGAKPANKYIAWTPTGADIDVDCVQAIIYCLKA*FFTTVSVDLSSSTELKSIITRR*CIIKQTIAGMGFAAELFRRAPLVKDAPLLHSAL*DAVINSSASKAKVMIIAKPEYVVYHTIAGTFEPLGLIDADKQGENGKSQQYVVFFDLLVEVDSGAAIKVAAFRLRGRELIRSDELKNTLASGIDSTFWSPSDEKLD",
+                  "hseq": "GQGITLVDSYYADTYPFYLYACLIEFMVLSPECRRLASYGGITKCSVPPINMSSVRSQTGTSGDITMGSPIVWIYDGSQSHVQRTSTIYNAFDGLNKCWLSPIQRSVSATIWKKDHSTPKSTWLKEQDEHYHCGWDQTGGNKLVGVEADTAM-HTCGGGYTIWRERLRCLVMHISHRHAYPEQNYNSMVWEQKDTRTQRIGIKASQEDLYQDNYGFRD---EMLTTWGNMYNKHAPTVGGRLHFLGEVDTGMMKINIPKQERVGCAQCCGKTFTRDITVRNS----GSWEIGVEYIKGGVTPNNVEGLSQELCSELLHAVKADIDWSLWASLRCNPTDESVERELDRFDMPVDPENLKLKSWRRPKYDRPSHRDMWSNPMGGKPGLRSIGFCLIMADMDDDWVEAVLYSVKGKFISPVSTERSSTKEPMSLVSWRYCIKKYKVAALDFGAEMFMKKPRMVIAGLVNSEMEDCPIMYSGSRPQMVMIGSMTCVIFKFGNAHDPPTAVVDADLTAEHGRIQDYVILEKLIVGVQRGAAIPGAPFKLKQMNEIWSQEI-DSFQCGINSRFQTKSDEPAD",
+                  "midline": "G G  L+DS Y  + P +++A L+E+M +SP+ RR+ASY    K + PP    S+ + TGT+ + T+ SPIV   +GSQ+HVQ    +YN F  +N CW+S IQ  V+ATI      T  +T L +  E +   W +T G+K   +  D  +  T      ++ E L  LV+ +S+ H Y    +N++  EQ+  RTQ I  K++QEDL Q N G      +   ++  ++ K   T+ GRL FLGE+DTG++K+ +    RV CA   G T +RDI+ R+S    G  + G   IKGGV+P  +EG +Q + S +L AV ADI   +  +L CN TD  V     RF   +D +N K+   +  K +  +H+D  S   G KP  + I +    AD+D D V+A++Y +K  F + VS + SS+ E  S+++ R CI K  +A + F AE+F + P +  A L++S + D  I  S S+ ++++I     V++        P  ++DAD   E+G+ Q YV+   L+V V  GAAI  A F+L+    I S E+ ++   GI+S F + SDE  D"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|121",
+                  "accession": "121",
+                  "title": "fam38_m5 protein family 38 member 5"
+                }
+              ],
+              "len": 306,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.9498,
+                  "score": 58,
+                  "evalue": 0.400939,
+                  "identity": 25,
+                  "positive": 43,
+                  "query_from": 1504,
+                  "query_to": 1755,
+                  "query_frame": 1,
+                  "hit_from": 23,
+                  "hit_to": 117,
+                  "align_len": 98,
+                  "gaps": 17,
+                  "qseq": "MIIAKPEYVVYHTIAGTFEPLGLIDADKQGENGKSQQYVVFFDLLVEVDSGAAIKVAAFRL------RGRELIR--------SDELKNTLASGIDSTF",
+                  "hseq": "LLLHQKEFNPYHGTKETSKVFAIVREDKNSRSGKSEERV---SLSATVGAGPMAASPKYPLHKAPHSQGRELKPRSPEECDGSEKKKCTMISLMDVTF",
+                  "midline": "+++ + E+  YH    T +   ++  DK   +GKS++ V    L   V +G       + L      +GREL          S++ K T+ S +D TF"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|296",
+                  "accession": "296",
+                  "title": "rnd56 random protein 56"
+                }
+              ],
+              "len": 376,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 26.9498,
+                  "score": 58,
+                  "evalue": 0.449378,
+                  "identity": 17,
+                  "positive": 25,
+                  "query_from": 608,
+                  "query_to": 754,
+                  "query_frame": 2,
+                  "hit_from": 193,
+                  "hit_to": 246,
+                  "align_len": 54,
+                  "gaps": 5,
+                  "qseq": "DSTPFTLSKR--PFEHKRYALKAHRKICPKKT---MGSPPVIMIQDVASANCMR",
+                  "hseq": "DSTRFTLAQRHLSFCHATYEQILYNYLCKNNTVLELGGPNKLFFTFIAFAKALR",
+                  "midline": "DST FTL++R   F H  Y    +  +C   T   +G P  +    +A A  +R"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|39",
+                  "accession": "39",
+                  "title": "rnd302 random protein 302"
+                }
+              ],
+              "len": 409,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.8682,
+                  "score": 50,
+                  "evalue": 3.61519,
+                  "identity": 19,
+                  "positive": 23,
+                  "query_from": 1588,
+                  "query_to": 1758,
+                  "query_frame": 1,
+                  "hit_from": 342,
+                  "hit_to": 385,
+                  "align_len": 57,
+                  "gaps": 13,
+                  "qseq": "QGENGKSQQYVVFFDLLVEVDSGAAIKVAAFRLRGRELIRSDELKNTLASGIDSTFW",
+                  "hseq": "QSENAHKRQYGAFFIL--------KQQVPAFRCVIDPLVEVDD-----KSGNDHTEW",
+                  "midline": "Q EN   +QY  FF L          +V AFR     L+  D+      SG D T W"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|97",
+                  "accession": "97",
+                  "title": "rnd326 random protein 326"
+                }
+              ],
+              "len": 628,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.483,
+                  "score": 49,
+                  "evalue": 5.07527,
+                  "identity": 11,
+                  "positive": 17,
+                  "query_from": 1000,
+                  "query_to": 1113,
+                  "query_frame": 1,
+                  "hit_from": 279,
+                  "hit_to": 316,
+                  "align_len": 38,
+                  "gaps": 0,
+                  "qseq": "VLKAVHADIRLPVAGTLCCNRTDNKVCEVSKRFMGRID",
+                  "hseq": "VLKVFEARIAFYFASLLCVTGKDKEINLTRKLWLSQLD",
+                  "midline": "VLK   A I    A  LC    D ++    K ++ ++D"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|36",
+                  "accession": "36",
+                  "title": "rnd140 random protein 140"
+                }
+              ],
+              "len": 545,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.0978,
+                  "score": 48,
+                  "evalue": 6.23177,
+                  "identity": 19,
+                  "positive": 32,
+                  "query_from": 502,
+                  "query_to": 720,
+                  "query_frame": -1,
+                  "hit_from": 440,
+                  "hit_to": 508,
+                  "align_len": 77,
+                  "gaps": 12,
+                  "qseq": "IMTGGDPIVFLGQIFLCAFKAYLLCSNGLLLSVNGVESGVCI----PVIVRYFQY*NPEAFRKKLRRGNGSPRQTFV",
+                  "hseq": "LVSGGDPMVLFEQILGLTFPA---CAQRNPWMLEPFQENIHIHDLCPHDNHYLT-----AFRRQMREHSKNTEDAFV",
+                  "midline": "+++GGDP+V   QI    F A   C+      +   +  + I    P    Y       AFR+++R  + +    FV"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|78",
+                  "accession": "78",
+                  "title": "fam45_m5 protein family 45 member 5"
+                }
+              ],
+              "len": 138,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.3274,
+                  "score": 46,
+                  "evalue": 7.00852,
+                  "identity": 11,
+                  "positive": 16,
+                  "query_from": 129,
+                  "query_to": 224,
+                  "query_frame": 3,
+                  "hit_from": 105,
+                  "hit_to": 136,
+                  "align_len": 32,
+                  "gaps": 0,
+                  "qseq": "RVHGHVAGPTESSLLRD*G*KYKPPEGIR*PP",
+                  "hseq": "RIEEHVVFPTEVQLQKEVNNRWKTPIQARIAP",
+                  "midline": "R+  HV  PTE  L ++   ++K P   R  P"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|160",
+                  "accession": "160",
+                  "title": "fam6_m0 protein family 6 member 0"
+                }
+              ],
+              "len": 554,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.7126,
+                  "score": 47,
+                  "evalue": 9.50407,
+                  "identity": 9,
+                  "positive": 10,
+                  "query_from": 835,
+                  "query_to": 873,
+                  "query_frame": 1,
+                  "hit_from": 348,
+                  "hit_to": 360,
+                  "align_len": 13,
+                  "gaps": 0,
+                  "qseq": "NHRVACAAKGGTT",
+                  "hseq": "NLRAACQAEGGTT",
+                  "midline": "N R AC A+GGTT"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 73,
+            "eff_space": 51084236,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastx",
+      "version": "BLASTX 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "cbs": 2,
+        "query_gencode": 1
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_2",
+          "query_title": "cq1 coding query 1",
+          "query_len": 1811,
+          "query_masking": [
+            {
+              "from": 192,
+              "to": 231
+            },
+            {
+              "from": 1317,
+              "to": 1353
+            },
+            {
+              "from": 1524,
+              "to": 1563
+            },
+            {
+              "from": 202,
+              "to": 229
+            },
+            {
+              "from": 793,
+              "to": 856
+            },
+            {
+              "from": 1591,
+              "to": 1642
+            },
+            {
+              "from": 998,
+              "to": 1016
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|82",
+                  "accession": "82",
+                  "title": "fam50_m0 protein family 50 member 0"
+                }
+              ],
+              "len": 598,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 869.381,
+                  "score": 2245,
+                  "evalue": 0,
+                  "identity": 449,
+                  "positive": 493,
+                  "query_from": 51,
+                  "query_to": 1811,
+                  "query_frame": -1,
+                  "hit_from": 1,
+                  "hit_to": 598,
+                  "align_len": 604,
+                  "gaps": 23,
+                  "qseq": "FTVRSNATSDIYPSLILDMLHKLNFLSMMKQVASQRPMTDGRRGEYHSSEVYPRTDSR---VTELADALRYVNNRLIPAPSQAQCAGADRPARLYDAAQTLGFALKPCSSGQAQEITSSRVLMESTSNRRSVAHAPNFKKTEVPRACQVTEDAPLGYSSANGKVASSASLSYSKLRDRKIVIH*KLQSSSGRI----NEMESQK-HVEA*GEGRYILAAQLMEYRVNGVREEWLPHPISGESIDLRMDFLTELGFNTNAETFMLRFECDNSYNDCNGSDLRGLVSNLLTKYLWNAKFNSHAEAKVVQWLEPVLYVVTVTWEYQDCGEETPDGMTYCSCDYAGEKDPVTTSKFPANILNLYMVEI--AKWYYDWRQMGPTSGIGCAKWQHMHTPSLPDIQED----EGAPKAFAEFAFGAPASSFIVNVLIQ*APTVRLESPPSLLKLVIELQGLTGVPQAWSSAPTAVLTVP*YTLTM*GFVQTKTGIPLFSLENWSKGAVIHH---CSEIANTAERTTCNMNVIHRVQTQKTDGVMGSCRVHEEEARAEGKLDIDEHKMNQIAGAIKAQVGYNKLLEGAQIKNSENTEWKALIKWIPEAANIV",
+                  "hseq": "FTGRTDATSDFYFSTMLDLMHKNNVMSVMKQAAKERPMTDVRRGEFHSSEVYRRTDNRDKLLTELADALRNVNNRLIPAPSQAQCAGADRPARFYDAAETLGAALKSCSRGQEEEDTSSRVYVESTSNRSSVGHAPNFKKTEVPRAVQVTKDAPCGYSSANGKPGSGAFLAYS--FDKKIVIHEKLRSSSGRIFSKRNEIECQKVHVEADGEGRYILAAQLMEWRVNGAKEEWLPKPIEGNSIDLRLDTLTELAFNTNAEEFMLTSEWDVSYYDCNGSDLQGLVSNLLTKVLCNAKWNSHADAKVVQWLEPVLYSVTVTNEYQDCGEYTED----CTCDYAAEKDPVTTSKFPADILNLYMVCIREAKWCYDYRQMGATSGIGQAKWDWMKSPSLPDIQEGKNPREGAPKAMAEAAFGPPANRFIVNVYIVKAPTVRLESPLSLLKFVIELQGLTGVPQAWSSVPMAVQQVPYYTLTMKGFGQTKVGIPLFSLENWSKGGVIHRHELCADISNTADRTTCPMNVVLRVQSQKAGGVLGSCRVHEEEARAASKLDLDQHKMNQIAGAIKPQVRFNKLLSGAQIQQSPNTEYKAIIKWMPEGANIV",
+                  "midline": "FT R++ATSD Y S +LD++HK N +S+MKQ A +RPMTD RRGE+HSSEVY RTD+R   +TELADALR VNNRLIPAPSQAQCAGADRPAR YDAA+TLG ALK CS GQ +E TSSRV +ESTSNR SV HAPNFKKTEVPRA QVT+DAP GYSSANGK  S A L+YS   D+KIVIH KL+SSSGRI    NE+E QK HVEA GEGRYILAAQLME+RVNG +EEWLP PI G SIDLR+D LTEL FNTNAE FML  E D SY DCNGSDL+GLVSNLLTK L NAK+NSHA+AKVVQWLEPVLY VTVT EYQDCGE T D    C+CDYA EKDPVTTSKFPA+ILNLYMV I  AKW YD+RQMG TSGIG AKW  M +PSLPDIQE     EGAPKA AE AFG PA+ FIVNV I  APTVRLESP SLLK VIELQGLTGVPQAWSS P AV  VP YTLTM GF QTK GIPLFSLENWSKG VIH    C++I+NTA+RTTC MNV+ RVQ+QK  GV+GSCRVHEEEARA  KLD+D+HKMNQIAGAIK QV +NKLL GAQI+ S NTE+KA+IKW+PE ANIV"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|299",
+                  "accession": "299",
+                  "title": "fam50_m3 protein family 50 member 3"
+                }
+              ],
+              "len": 589,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 713.761,
+                  "score": 1841,
+                  "evalue": 0,
+                  "identity": 388,
+                  "positive": 452,
+                  "query_from": 51,
+                  "query_to": 1811,
+                  "query_frame": -1,
+                  "hit_from": 1,
+                  "hit_to": 589,
+                  "align_len": 599,
+                  "gaps": 22,
+                  "qseq": "FTVRSNATSDIYPSLILDMLHKLNFLSMMKQVASQRPMTDGRRGEYHSSEVYPRTDSR-VTELADALRYVNNRLIPAPSQAQC---AGADRPARLYDAAQTLGFALKPCSSGQAQE-ITSSRVLMESTSNRRSVAHAPNFKKTEVPRACQVTEDAPLGYSSANGKVAS----SASLSYSKLRDRKIVIH*K-LQSSSGRINEMESQKHVEA*GEGRYILAAQLMEYRVNGVREEWLPHPISGESIDLRMDFLTELGFNTNAETFMLRFECDNSYNDCNGSDLRGLVSNLLTKYLWNAKFNSHAEAKVVQWLEPVLYVVTVTWEYQDCGEETPDGMTYCSCDYAGEKDPVTTSKFPANILNLYMVEIAKWYYDWRQMGPTSGIGCAKWQHMHTPSLPDIQEDEGAPKAFAEFAFGAPASSFIVNVLIQ*APTVRLESPPSLLKLVIELQGLTGVPQAWSSAPTAVLTVP*YTLTM*GFVQTKTGIPLFSLENWSKGAVIHHCSEIANTAERTTCNMNVIHRVQTQKTDGVMGSCRVHEEEARAEGKLDIDEHKMNQIAGAIKAQVGYNKLLEGAQIKNSENTEWKA--LIKWIPEAANIV",
+                  "hseq": "FTGKTEATSEFWFSDNLDLMHKLNVMSLMKQAVKERNMTDVRDGEFHSSEVRRRTDNKLVTKLSDALRNVNDRLIPAPSNAICGAQAGADRPARFYDAAETNGAGLKSCCRAQEEEDTTSERVYVESHSNRTSVGHAGNFKASGVPKAVQVTKDAPCGYSTANGKEFSEGEMAAFLAYS--FDKKIVIHEKALRSSSGRINEINCQKMVEADGEGRYILAAQLMDYRVRGAKMEWLPHPIEGNSIMLKMDTLTELAFNTNAEAFMLRSEIDVSYWDCNGSDLQGLVSNEVLTKVCNAKWNSHADAKVVQWLEGVLKVVTVTNEYIDCGY-TPD----CTCDYAAEKDPVTTSKFPADIINMYMVCIAKWCY-YRQMGATSGIN-AKWDWMITPSLPQIQEGEGAPPAMAEAAWRHPANEQIVNVFIRIAP-VRLESELSNLKFVVNLQGLTGVPQAWLSVRIKVQTVPYYTVVMKGFVETKVGIPLFSLENWSKGGVIHRPADISNPADQTTCPMNMLLRVMSQKAGGVTGSCRVINEEARAKGKEDLQQHKLDQIAGIIKPQVKFNKLLSGAPIQESENTEYKGDVLIKWMPEAANII",
+                  "midline": "FT ++ ATS+ + S  LD++HKLN +S+MKQ   +R MTD R GE+HSSEV  RTD++ VT+L+DALR VN+RLIPAPS A C   AGADRPAR YDAA+T G  LK C   Q +E  TS RV +ES SNR SV HA NFK + VP+A QVT+DAP GYS+ANGK  S    +A L+YS   D+KIVIH K L+SSSGRINE+  QK VEA GEGRYILAAQLM+YRV G + EWLPHPI G SI L+MD LTEL FNTNAE FMLR E D SY DCNGSDL+GLVSN +   + NAK+NSHA+AKVVQWLE VL VVTVT EY DCG  TPD    C+CDYA EKDPVTTSKFPA+I+N+YMV IAKW Y +RQMG TSGI  AKW  M TPSLP IQE EGAP A AE A+  PA+  IVNV I+ AP VRLES  S LK V+ LQGLTGVPQAW S    V TVP YT+ M GFV+TK GIPLFSLENWSKG VIH  ++I+N A++TTC MN++ RV +QK  GV GSCRV  EEARA+GK D+ +HK++QIAG IK QV +NKLL GA I+ SENTE+K   LIKW+PEAANI+"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|135",
+                  "accession": "135",
+                  "title": "fam50_m5 protein family 50 member 5"
+                }
+              ],
+              "len": 582,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 450.284,
+                  "score": 1157,
+                  "evalue": 4.59348e-154,
+                  "identity": 252,
+                  "positive": 361,
+                  "query_from": 51,
+                  "query_to": 1811,
+                  "query_frame": -1,
+                  "hit_from": 1,
+                  "hit_to": 582,
+                  "align_len": 588,
+                  "gaps": 7,
+                  "qseq": "FTVRSNATSDIYPSLILDMLHKLNFLSMMKQVASQRPMTDGRRGEYHSSEVYPRTDSRV-TELADALRYVNNRLIPAPSQAQCAGADRPARLYDAAQTLGFALKPCSSGQAQEITSSRVLMESTSNRRSVAHAPNFKKTEVPRACQVTEDAPLGYSSANGKVASSASLSYSKLRDRKIVIH*KLQSSSGRINEMESQKHVEA*GEGRYILAAQLMEYRVNGVREEWLPHPISGESIDLRMDFLTELGFNTNAETFMLRFECDNSYNDCNGSDLRGLVSNLLTKYLWNAKFNSHAEAKVVQWLEPVLYVVTVTWEYQDCGEETPDGMTYCSCDYAGEKDPVTTSKFPANILNLYMVEIAKWYYDWRQMGPTSGIGCAKWQHMHTPSLPDIQEDEGAPKAFAEFAFGAPASSFIVNVLIQ*APTVRLESPPSLLKLVIELQGLTGVPQAWSSAPTAVLTVP*YTLTM*GFVQTKTGIPLFSLENWSKGAVIHHCSEIANTAERTTCNMNVIHRVQTQKTDGVMGSCRVHEEEARAEGKLDIDEHKMNQIAGAIKAQVGYNKLLEGAQIKNSENTEWKALIKWIPEAANIV",
+                  "hseq": "FTGATECTHDFFFSVLKAIMHKLQRVSLIKQAAQWRPMTDVRRAEMHHSNTYAHIQQRLGTEMGNAIRNLDDRLVWAPKQRQCTGRNHPARFWSAVTYNAATLKGFSRGQKDEERTSRVYMNSTSWRHSMQHGWSWRKTEMQKCVQVTKTAVCGFSSAIAKGGSPAFIDYS--RDKRIVIVDKLTSSSGRLNEVLSIKKVCAQGQGRYILAGWLVIWKVQGGKEERLPKPADGQTKDLRIDSLSDHAFDSNAEATNMRSEWEMSFWDVNACDLIAIMTNVMTKVLPNGRWHSHDDASQVQFLDPAMYMHTITMNYQRQGDYTDDK----TCCYKAEHDENTTSRIPGDVMDDYVVNIGKHCFDYLNLIGSSFIAQAVWDWLKSPSLFDVQTAEGAQKALGQGGCGPLGCSFILNVWTVKIMYVRLENYLSFLKFVDELSGLNGLWQGYSSVEIAINTLGYTQVDFLAFMQSMIYIPLFKLCHWSKFGVIWRCGDISNTEQRTSIMMNLMLRMQFQHAIAVLGSDRVHTEAAPAAGYLDVDDKVMNKIAAAVKPQMKFNKMVSCKQDLDSPNTEYRALVKWVPNAAEIV",
+                  "midline": "FT  +  T D + S++  ++HKL  +S++KQ A  RPMTD RR E H S  Y     R+ TE+ +A+R +++RL+ AP Q QC G + PAR + A       LK  S GQ  E  +SRV M STS R S+ H  +++KTE+ +  QVT+ A  G+SSA  K  S A + YS  RD++IVI  KL SSSGR+NE+ S K V A G+GRYILA  L+ ++V G +EE LP P  G++ DLR+D L++  F++NAE   +R E + S+ D N  DL  +++N++TK L N +++SH +A  VQ+L+P +Y+ T+T  YQ  G+ T D     +C Y  E D  TTS+ P ++++ Y+V I K  +D+  +  +S I  A W  + +PSL D+Q  EGA KA  +   G    SFI+NV       VRLE+  S LK V EL GL G+ Q +SS   A+ T+    +    F+Q+   IPLF L +WSK  VI  C +I+NT +RT+  MN++ R+Q Q    V+GS RVH E A A G LD+D+  MN+IA A+K Q+ +NK++   Q  +S NTE++AL+KW+P AA IV"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|194",
+                  "accession": "194",
+                  "title": "fam50_m2 protein family 50 member 2"
+                }
+              ],
+              "len": 642,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 233.802,
+                  "score": 595,
+                  "evalue": 2.40715e-70,
+                  "identity": 132,
+                  "positive": 183,
+                  "query_from": 930,
+                  "query_to": 1808,
+                  "query_frame": -1,
+                  "hit_from": 2,
+                  "hit_to": 293,
+                  "align_len": 294,
+                  "gaps": 3,
+                  "qseq": "TVRSNATSDIYPSLILDMLHKLNFLSMMKQVASQRPMTDGRRGEYHSSEVYPRTDSR-VTELADALRYVNNRLIPAPSQAQCAGADRPARLYDAAQTLGFALKPCSSGQAQEITSSRVLMESTSNRRSVAHAPNFKKTEVPRACQVTEDAPLGYSSANGKVASSASLSYSKLRDRKIVIH*KLQSSSGRINEMESQKHVEA*GEGRYILAAQLMEYRVNGVREEWLPHPISGESIDLRMDFLTELGFNTNAETFMLRFECDNSYNDCNGSDLRGLVSNLLTKYLWNAKFNSHAE",
+                  "hseq": "SARTRATTDFFFQDMWDLNHRLGVMSVMKEAAHECPRTDVHRGSFLECEVYLRIDNRWITNLADAHKNVNNVINPAWSDGEPAGAQRPAHYWEGREELGVAIHSCKREQDGEGTTSVVFMESTSNRSSDGHAYNFCKTNVGRKVTVHKQGTAGYTSCNGEGGSGGPLAYSV--DRVIVIREKLRTYTMKINVRDAQKVLQADAEARVIMALELMEYRVNGAKDEWLPKYLCGNSKNLRMDSLSELGWQTEMEGELMMDEPDIYYHCCHPSDLDGLVSCVITRVICNAKRNSHGD",
+                  "midline": "+ R+ AT+D +   + D+ H+L  +S+MK+ A + P TD  RG +   EVY R D+R +T LADA + VNN + PA S  + AGA RPA  ++  + LG A+  C   Q  E T+S V MESTSNR S  HA NF KT V R   V +    GY+S NG+  S   L+YS   DR IVI  KL++ + +IN  ++QK ++A  E R I+A +LMEYRVNG ++EWLP  + G S +LRMD L+ELG+ T  E  ++  E D  Y+ C+ SDL GLVS ++T+ + NAK NSH +"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 202.986,
+                  "score": 515,
+                  "evalue": 4.93745e-59,
+                  "identity": 120,
+                  "positive": 178,
+                  "query_from": 51,
+                  "query_to": 956,
+                  "query_frame": -1,
+                  "hit_from": 346,
+                  "hit_to": 642,
+                  "align_len": 302,
+                  "gaps": 5,
+                  "qseq": "NAKFNSHAEAKVVQWLEPVLYVVTVTWEYQDCGEETPDGMTYCSCDYAGEKDPVTTSKFPANILNLYMVEIAKWYYDWRQMGPTSGIGCAKWQHMHTPSLPDIQEDEGAPKAFAEFAFGAPASSFIVNVLIQ*APTVRLESPPSLLKLVIELQGLTGVPQAWSSAPTAVLTVP*YTLTM*GFVQTKTGIPLFSLENWSKGAVIHHCSEIANTAERTTCNMNVIHRVQTQKTDGVMGSCRVHEEEARAEGKLDIDEHKMNQIAGAIKAQVGYNKLLEGAQIKNSENTEWKALIKWIPEAANIV",
+                  "hseq": "NAEGNAEGNA-WHNWMNPVMFVWEVTNEYDDTGEYSVE-MTF---QWQAERNPVTSTKFPALIWIEYMMEILKYCYDYRQLKGSSGTGQHKYNYFKSPSLPLQYHAEAADHATLEKAHAMGANSFILEIFITKAQRVRIQSLITIIKYVIEVDGLTGMGWGWSSLPVAEYTMPYYTVTMVIFHNEDVGVPVFSCDNFIKKGVIRFNGDMSVTGYRSMKPLTSLLRVDSQKIRAMLGIECAREEWARAGLKLDLDEKKWWDLAMGIKPNVQFNHLMSGAQLEESPNDEYKAIIWWVHQGAYVI",
+                  "midline": "NA+ N+   A    W+ PV++V  VT EY D GE + + MT+    +  E++PVT++KFPA I   YM+EI K+ YD+RQ+  +SG G  K+ +  +PSLP     E A  A  E A    A+SFI+ + I  A  VR++S  +++K VIE+ GLTG+   WSS P A  T+P YT+TM  F     G+P+FS +N+ K  VI    +++ T  R+   +  + RV +QK   ++G     EE ARA  KLD+DE K   +A  IK  V +N L+ GAQ++ S N E+KA+I W+ + A ++"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|202",
+                  "accession": "202",
+                  "title": "fam37_m6 protein family 37 member 6"
+                }
+              ],
+              "len": 445,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 25.0238,
+                  "score": 53,
+                  "evalue": 1.86541,
+                  "identity": 15,
+                  "positive": 21,
+                  "query_from": 1293,
+                  "query_to": 1445,
+                  "query_frame": -1,
+                  "hit_from": 19,
+                  "hit_to": 69,
+                  "align_len": 51,
+                  "gaps": 0,
+                  "qseq": "TSNRRSVAHAPNFKKTEVPRACQVTEDAPLGYSSANGKVASSASLSYSKLR",
+                  "hseq": "NDNHRDVAFYEVFKRKEDATANQILQRVPCGDVGREQKRNSHGLMQYAEKR",
+                  "midline": "  N R VA    FK+ E   A Q+ +  P G      K  S   + Y++ R"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|288",
+                  "accession": "288",
+                  "title": "fam57_m7 protein family 57 member 7"
+                }
+              ],
+              "len": 465,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 24.2534,
+                  "score": 51,
+                  "evalue": 2.94095,
+                  "identity": 10,
+                  "positive": 14,
+                  "query_from": 535,
+                  "query_to": 621,
+                  "query_frame": -3,
+                  "hit_from": 398,
+                  "hit_to": 426,
+                  "align_len": 29,
+                  "gaps": 0,
+                  "qseq": "LRRVCFRRTGFFVHCKCTHPIGTHGATRK",
+                  "hseq": "LRKVLIEMTGAEQLLLMTSPLGGHGINKE",
+                  "midline": "LR+V    TG       T P+G HG  ++"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|76",
+                  "accession": "76",
+                  "title": "rnd229 random protein 229"
+                }
+              ],
+              "len": 703,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 24.2534,
+                  "score": 51,
+                  "evalue": 3.16521,
+                  "identity": 17,
+                  "positive": 24,
+                  "query_from": 321,
+                  "query_to": 452,
+                  "query_frame": 3,
+                  "hit_from": 71,
+                  "hit_to": 114,
+                  "align_len": 47,
+                  "gaps": 6,
+                  "qseq": "SVSNL*AVMYNCPL---GPVFETEQRDACLRLHEALHG*GILRDCQH",
+                  "hseq": "AVNNQLAVYYDRVQQGDGPVQKAHMRDLCKTLHYAIYD---VRDLHH",
+                  "midline": "+V+N  AV Y+      GPV +   RD C  LH A++    +RD  H"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|259",
+                  "accession": "259",
+                  "title": "rnd238 random protein 238"
+                }
+              ],
+              "len": 439,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.0978,
+                  "score": 48,
+                  "evalue": 6.7081,
+                  "identity": 10,
+                  "positive": 14,
+                  "query_from": 912,
+                  "query_to": 983,
+                  "query_frame": 3,
+                  "hit_from": 212,
+                  "hit_to": 235,
+                  "align_len": 24,
+                  "gaps": 0,
+                  "qseq": "PLDYLRLSMRIKLCIPKVFGQEIA",
+                  "hseq": "PVDYLSFDIRQFPCVIKYAGKEFA",
+                  "midline": "P+DYL   +R   C+ K  G+E A"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|65",
+                  "accession": "65",
+                  "title": "rnd106 random protein 106"
+                }
+              ],
+              "len": 99,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.9422,
+                  "score": 45,
+                  "evalue": 7.77503,
+                  "identity": 8,
+                  "positive": 12,
+                  "query_from": 1377,
+                  "query_to": 1433,
+                  "query_frame": 3,
+                  "hit_from": 72,
+                  "hit_to": 90,
+                  "align_len": 19,
+                  "gaps": 0,
+                  "qseq": "LASTRDFGLFKIRRVCNAT",
+                  "hseq": "LAVSSQLGIFETYNMCNAT",
+                  "midline": "LA +   G+F+   +CNAT"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 73,
+            "eff_space": 51669170,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastx",
+      "version": "BLASTX 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "cbs": 2,
+        "query_gencode": 1
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_3",
+          "query_title": "cq2 coding query 2",
+          "query_len": 1453,
+          "query_masking": [
+            {
+              "from": 900,
+              "to": 942
+            },
+            {
+              "from": 972,
+              "to": 1008
+            },
+            {
+              "from": 1206,
+              "to": 1245
+            },
+            {
+              "from": 1359,
+              "to": 1392
+            },
+            {
+              "from": 1395,
+              "to": 1422
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|222",
+                  "accession": "222",
+                  "title": "fam51_m5 protein family 51 member 5"
+                }
+              ],
+              "len": 485,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 70.8626,
+                  "score": 172,
+                  "evalue": 5.79144e-15,
+                  "identity": 114,
+                  "positive": 202,
+                  "query_from": 50,
+                  "query_to": 1447,
+                  "query_frame": 2,
+                  "hit_from": 8,
+                  "hit_to": 484,
+                  "align_len": 496,
+                  "gaps": 49,
+                  "qseq": "VLGKCNHLTAELSL*EAESPVVNPYAEEITNVGTVNG*T-WHY*TCMLPGTIDEAIRRSFIADIQRVL*TQVWCQLPPFPCQGRGKATAGPRNIDRKIVLAFIYRMSSFIYHFKSWHSN-AIREAPVAGYRQS----------PTPRDPRHSPPVIAWKWLRAFNLGTPLGSEVI----LVGYVDEPSMLLRGSNGAYYSKSVGSHC*ILASTAGGEKYSGVLFVYTLPVQQH-RAIATKGSPCVSDMFRSSTMHLPLGLGGRRCMMSAKIAWIRWANHSYNP------------RILFPIVGGGTSPDCHTDLRVLYNSP-DP*RIPTPLFGCIIYCESKKSTGQLDEGFTVVCLFWKVLIIPFYQNASALQLAEISNRCVWK*FGSGKHGRYSVANTYEKKSETSVQATSARKCVNVNHVESLEFFAEGPVMEWKNNTKRLFLSGSVIVLGTLGAADHDWIMSTLETIASNTG*IHGSWVFPQVAV*LKGFRGL",
+                  "hseq": "IQAKCTTLAAEVSVSEHNLKAVAPREKELIHIKHGNQKSDSRYDVHFLTPVVQN--KKSIYGDNQEIGNVDVNLRWQ-FPAR-MFVVTAVGGGLHRRISLSISVLMPSDMYVFMSYYKHEAVGEAAVGAWKHRFIQSAQGMAYPDLQKLRKTSRDGNQNWLMGIHIIHIIHIIHIIHINLVGFKEDFSVLVSCEKAIVFTKDVWAQCWVMETKVVAEHQDGCIFLSLLPGGEFVMEMDEQTEHCITDMFSTISIK---NLG---CVT------IHGLNYQYNPAGSASGSTRATTRFMKMICGAVWTNQQDQD-RSLCNPPTDLKRLCTPIYRHMFEWEEKFSKGWKIYMPTVMFLFTKHKTLLFIQDGTEKGLGDIKDHG--NPHGTVLHITVPGSFIYKKQSPYSEQAAVCGIWVWITRICPQQEFCQLKKIPWKNKNRPVLMVFTMMGLASVKAGGHNGIMRKLNSFASRTASMFVQRIWDEIMFMLKAFSKL",
+                  "midline": "+  KC  L AE+S+ E     V P  +E+ ++   N  +   Y    L   +    ++S   D Q +    V  +   FP +     TA    + R+I L+    M S +Y F S++ + A+ EA V  ++            P  +  R +       WL   ++   +    I    LVG+ ++ S+L+       ++K V + C ++ +    E   G +F+  LP  +    +  +   C++DMF + ++     LG   C+       I   N+ YNP            R +  I G   +     D R L N P D  R+ TP++  +   E K S G      TV+ LF K   + F Q+ +   L +I +       G+  H     +  Y+K+S  S QA      V +  +   + F +   + WKN  + + +  +++ L ++ A  H+ IM  L + AS T  +    ++ ++   LK F  L"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|145",
+                  "accession": "145",
+                  "title": "fam18_m7 protein family 18 member 7"
+                }
+              ],
+              "len": 587,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 27.335,
+                  "score": 59,
+                  "evalue": 0.264375,
+                  "identity": 11,
+                  "positive": 17,
+                  "query_from": 760,
+                  "query_to": 858,
+                  "query_frame": -2,
+                  "hit_from": 400,
+                  "hit_to": 432,
+                  "align_len": 33,
+                  "gaps": 0,
+                  "qseq": "KRILGL*LWLAQRIQAIFADIMHLRPPKPSGRC",
+                  "hseq": "KEIVVMATWTIERVNAIMVDLMHPNRSVDTGYC",
+                  "midline": "K I+ +  W  +R+ AI  D+MH      +G C"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|126",
+                  "accession": "126",
+                  "title": "fam5_m7 protein family 5 member 7"
+                }
+              ],
+              "len": 600,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.483,
+                  "score": 49,
+                  "evalue": 4.37067,
+                  "identity": 9,
+                  "positive": 15,
+                  "query_from": 734,
+                  "query_to": 814,
+                  "query_frame": 2,
+                  "hit_from": 348,
+                  "hit_to": 374,
+                  "align_len": 27,
+                  "gaps": 0,
+                  "qseq": "SDMFRSSTMHLPLGLGGRRCMMSAKIA",
+                  "hseq": "EDMSSPYSMQQSIGVGGERCIVGVIMA",
+                  "midline": " DM    +M   +G+GG RC++   +A"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|68",
+                  "accession": "68",
+                  "title": "rnd103 random protein 103"
+                }
+              ],
+              "len": 451,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.0978,
+                  "score": 48,
+                  "evalue": 5.03458,
+                  "identity": 10,
+                  "positive": 13,
+                  "query_from": 116,
+                  "query_to": 202,
+                  "query_frame": 2,
+                  "hit_from": 380,
+                  "hit_to": 408,
+                  "align_len": 29,
+                  "gaps": 0,
+                  "qseq": "NPYAEEITNVGTVNG*TWHY*TCMLPGTI",
+                  "hseq": "DPVEEELNNESLVQGQIWGQIRSQMPGNI",
+                  "midline": "+P  EE+ N   V G  W      +PG I"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|172",
+                  "accession": "172",
+                  "title": "fam7_m2 protein family 7 member 2"
+                }
+              ],
+              "len": 416,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.0978,
+                  "score": 48,
+                  "evalue": 5.26409,
+                  "identity": 10,
+                  "positive": 15,
+                  "query_from": 708,
+                  "query_to": 788,
+                  "query_frame": 3,
+                  "hit_from": 343,
+                  "hit_to": 369,
+                  "align_len": 27,
+                  "gaps": 0,
+                  "qseq": "LPRKVRPAFPICSVLRRCTSRLVWEAA",
+                  "hseq": "LGQQVRCIACVCEILRDMISSLIWNFA",
+                  "midline": "L ++VR    +C +LR   S L+W  A"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|216",
+                  "accession": "216",
+                  "title": "rnd376 random protein 376"
+                }
+              ],
+              "len": 492,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.7126,
+                  "score": 47,
+                  "evalue": 7.30836,
+                  "identity": 12,
+                  "positive": 21,
+                  "query_from": 498,
+                  "query_to": 593,
+                  "query_frame": -3,
+                  "hit_from": 337,
+                  "hit_to": 372,
+                  "align_len": 36,
+                  "gaps": 4,
+                  "qseq": "KRHWTLLVTWRVHPRSPPGLLRTRV----VFLG*RP",
+                  "hseq": "KIYWAPVLSYKPHLDSPPDLKRLKGSCAPMFLGNKP",
+                  "midline": "K +W  +++++ H  SPP L R +     +FLG +P"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|74",
+                  "accession": "74",
+                  "title": "rnd209 random protein 209"
+                }
+              ],
+              "len": 568,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.3274,
+                  "score": 46,
+                  "evalue": 9.1706,
+                  "identity": 13,
+                  "positive": 17,
+                  "query_from": 287,
+                  "query_to": 394,
+                  "query_frame": 2,
+                  "hit_from": 26,
+                  "hit_to": 63,
+                  "align_len": 38,
+                  "gaps": 2,
+                  "qseq": "CQGRGKATAGPRNIDRKIVLAFI--YRMSSFIYHFKSW",
+                  "hseq": "CEGRLYGGVAVRIVARKLVGLFFDGCRFSSQVYALHLW",
+                  "midline": "C+GR       R + RK+V  F    R SS +Y    W"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|288",
+                  "accession": "288",
+                  "title": "fam57_m7 protein family 57 member 7"
+                }
+              ],
+              "len": 465,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 20.0162,
+                  "score": 40,
+                  "evalue": 9.77267,
+                  "identity": 11,
+                  "positive": 17,
+                  "query_from": 558,
+                  "query_to": 671,
+                  "query_frame": 3,
+                  "hit_from": 282,
+                  "hit_to": 319,
+                  "align_len": 38,
+                  "gaps": 0,
+                  "qseq": "NPPCY*EGPMALIIVSRLEAIVEYLPLQPEGKNTVESY",
+                  "hseq": "NPQLSVQAKMEDTVVYELGVALEIMHEQIQGQNPTRSY",
+                  "midline": "NP    +  M   +V  L   +E +  Q +G+N   SY"
+                },
+                {
+                  "num": 2,
+                  "bit_score": 19.631,
+                  "score": 39,
+                  "evalue": 9.77267,
+                  "identity": 4,
+                  "positive": 7,
+                  "query_from": 537,
+                  "query_to": 572,
+                  "query_frame": 3,
+                  "hit_from": 248,
+                  "hit_to": 259,
+                  "align_len": 12,
+                  "gaps": 0,
+                  "qseq": "SWWATWMNPPCY",
+                  "hseq": "TWLACWLNSSSF",
+                  "midline": "+W A W+N   +"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 71,
+            "eff_space": 40510757,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastx",
+      "version": "BLASTX 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "cbs": 2,
+        "query_gencode": 1
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4",
+          "query_title": "cq3 coding query 3",
+          "query_len": 734,
+          "query_masking": [
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|283",
+                  "accession": "283",
+                  "title": "fam40_m0 protein family 40 member 0"
+                }
+              ],
+              "len": 241,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 157.532,
+                  "score": 397,
+                  "evalue": 1.48466e-49,
+                  "identity": 94,
+                  "positive": 135,
+                  "query_from": 12,
+                  "query_to": 710,
+                  "query_frame": 3,
+                  "hit_from": 1,
+                  "hit_to": 238,
+                  "align_len": 240,
+                  "gaps": 9,
+                  "qseq": "ECNAEFEM---KGQLLYCKSYARVEAILGYDSKHRTLTKKTFELKAPDSVIYYESILEIYANVKVHVTMQLSINDHNLKKFVA-NSEGTQFVAGPSDLHYEKTTVAACDLDENGQVYRDVPIGGESITYNVEKNKMLALDIC---IFGPQHTLTKVATNQTEKRHFATLLGWNEGRMGVISGLTDHIEL*ARGEKQAV*KGQVFSKRFRPDVVPDSGDRVSKSQIDIYQGQSIQFKMADT",
+                  "hseq": "QWDGEFNLSGTEGPLLWIKFYGRMWGFAAFQSKHKTGTKKTNYVHIRDIVSYFESMWYMWEEHRVAMAKQLSIEDEMMEKIAGLSNEPTNFSGGNSSLHFNSTTMAALDLGMKAQMYRECRIGGVSMWYELEMNKRLGF--CKRGLFGNQHLLSKYATERVIKRMYGSLEDLQKGRMGMMWPLTFHIEVRGRASKNAMDKGQVFTWRRWVTVVWYSAQKVFKEQWDDFQCLPLMFELGDT",
+                  "midline": "+ + EF +   +G LL+ K Y R+     + SKH+T TKKT  +   D V Y+ES+  ++   +V +  QLSI D  ++K    ++E T F  G S LH+  TT+AA DL    Q+YR+  IGG S+ Y +E NK L    C   +FG QH L+K AT +  KR + +L    +GRMG++  LT HIE+  R  K A+ KGQVF+ R    VV  S  +V K Q D +Q   + F++ DT"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|132",
+                  "accession": "132",
+                  "title": "rnd251 random protein 251"
+                }
+              ],
+              "len": 517,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 24.6386,
+                  "score": 52,
+                  "evalue": 0.879307,
+                  "identity": 11,
+                  "positive": 14,
+                  "query_from": 238,
+                  "query_to": 318,
+                  "query_frame": -3,
+                  "hit_from": 133,
+                  "hit_to": 159,
+                  "align_len": 27,
+                  "gaps": 0,
+                  "qseq": "RQRWFSHSGDRMDLPRIAYLQNWLRTS",
+                  "hseq": "RQKWNTHLGESSDSPEIGKKVNVLCIS",
+                  "midline": "RQ+W +H G+  D P I    N L  S"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|63",
+                  "accession": "63",
+                  "title": "rnd151 random protein 151"
+                }
+              ],
+              "len": 535,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.8682,
+                  "score": 50,
+                  "evalue": 1.41998,
+                  "identity": 13,
+                  "positive": 16,
+                  "query_from": 43,
+                  "query_to": 159,
+                  "query_frame": -3,
+                  "hit_from": 2,
+                  "hit_to": 40,
+                  "align_len": 39,
+                  "gaps": 0,
+                  "qseq": "SRSRCLALLAQRFFWLVSYAYYRTQEWPLLGHRTCNIGA",
+                  "hseq": "TNHECLASDCQRFSVRACQSPLETDEVFLFFHQTCECGT",
+                  "midline": "+   CLA   QRF      +   T E  L  H+TC  G "
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|75",
+                  "accession": "75",
+                  "title": "fam12_m5 protein family 12 member 5"
+                }
+              ],
+              "len": 243,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.1718,
+                  "score": 43,
+                  "evalue": 8.05396,
+                  "identity": 10,
+                  "positive": 11,
+                  "query_from": 225,
+                  "query_to": 287,
+                  "query_frame": -1,
+                  "hit_from": 30,
+                  "hit_to": 50,
+                  "align_len": 21,
+                  "gaps": 0,
+                  "qseq": "GWTCHELRTFRIGYELLQVMI",
+                  "hseq": "GWTTHGMATFTIIQNLSSVAI",
+                  "midline": "GWT H + TF I   L  V I"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 66,
+            "eff_space": 17726842,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastx",
+      "version": "BLASTX 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "cbs": 2,
+        "query_gencode": 1
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_5",
+          "query_title": "cq4 coding query 4",
+          "query_len": 876,
+          "query_masking": [
+            {
+              "from": 630,
+              "to": 663
+            },
+            {
+              "from": 515,
+              "to": 533
+            },
+            {
+              "from": 773,
+              "to": 809
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|207",
+                  "accession": "207",
+                  "title": "fam22_m3 protein family 22 member 3"
+                }
+              ],
+              "len": 283,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 412.535,
+                  "score": 1059,
+                  "evalue": 1.64215e-148,
+                  "identity": 211,
+                  "positive": 231,
+                  "query_from": 16,
+                  "query_to": 873,
+                  "query_frame": 1,
+                  "hit_from": 1,
+                  "hit_to": 283,
+                  "align_len": 286,
+                  "gaps": 3,
+                  "qseq": "KSSQLNVALHEYQGGCIKTSRHLSFLNIRPAQDPGYERAKQVIVKMSHIIGQPAFPRDRFPAWLVGEFNNFSGNQDPTDAPIAFMRGISEFPN*EQTLPRDAHYPGRDCGAPSYIVFAEHTPGVACVLPLIHILNAMAWYIRIDEPSCGKSAENVGDQECLVNHFGAGVANDEEAIYKSFREHDITALEDVGYQRGGIFKFGALTvvvngqgvqqivMRKIRRSFLQNDIKNGSLCMSFINNDARVQPALRAYEVRTEQRINKLLVFDKEEANRILEPFMPTSSFM",
+                  "hseq": "KPTQLNFALHEDQGGCIVTSRRLCFMNLRPLQDPGYEREKQVIVKMSHVSGIPAFPRDIYPAALVGEINNFSSNQEPTDAPEAFMRHLSEFPREEQTMPRDAHFKGRDCGAPSYIVFAEHTPGVATILPLIHILNAFAPYVKIQEPSCGKSAENLGAQEFPVNHFGAGPARDEPAVYKSFRKVNITASEDVGYQRGGIFKFGALT---VVVNGQPIVMGKLRRSFLAANIGEGTLPMSFINELALVQPALRAYTVRTEQRIKKLLVYDKIEWNRILESFMPTSSCM",
+                  "midline": "K +QLN ALHE QGGCI TSR L F+N+RP QDPGYER KQVIVKMSH+ G PAFPRD +PA LVGE NNFS NQ+PTDAP AFMR +SEFP  EQT+PRDAH+ GRDCGAPSYIVFAEHTPGVA +LPLIHILNA A Y++I EPSCGKSAEN+G QE  VNHFGAG A DE A+YKSFR+ +ITA EDVGYQRGGIFKFGALT        Q IVM K+RRSFL  +I  G+L MSFIN  A VQPALRAY VRTEQRI KLLV+DK E NRILE FMPTSS M"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|232",
+                  "accession": "232",
+                  "title": "fam22_m1 protein family 22 member 1"
+                }
+              ],
+              "len": 305,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 347.821,
+                  "score": 891,
+                  "evalue": 1.1909e-122,
+                  "identity": 187,
+                  "positive": 215,
+                  "query_from": 22,
+                  "query_to": 873,
+                  "query_frame": 1,
+                  "hit_from": 3,
+                  "hit_to": 305,
+                  "align_len": 306,
+                  "gaps": 25,
+                  "qseq": "SQLNVALHEYQGGCIKTSRHLSFLNIRPAQDPGYERAKQVIVKMSHIIGQPAFPRDRFPAWLVGEFNNFSGNQDPTDAPIAFMRGISEFPN*EQTLPRDAHYPGRDCGAPSYIVFAEHTPGVACVLPLIHI----------------------LNAMAWYIRIDEPSCGKSAENVGDQECLVNHFGAGVANDEEAIYKSFREHDITALEDVGYQRGGIFKFGALTvvvngqgvqqivMRKIRRSFLQNDIKNGSLCMSFINNDARVQPALRAYEVRTEQRINKLLVFDKEEANRILEPFMPTSSFM",
+                  "hseq": "SQLNFALHENQGGHIKTQRRLCFMNLRPLQDPAYESEKQVIVKMSHINQHIAFPKEIYPDALVGPFNNFSSNQDPTDIPEPFMRHKSEFPREEQTMPRDAHFPGHDCGAPSWTMFGEHTPGVATILPLIHISASASASASASASASASASASALNAFAPYVKIQFDSCGKSAENMGNQEFPVNHFGAGPAKDEPAVYRSFRKVNITASEDVGWQRGGVWKFGALT---VTVFGQHIVMGKIVRTFLAADIGNGTLRMSFIHNLTLVQPALRAYPMRTEQRPAHLLVYDQISYNRILESFLPTSSCM",
+                  "midline": "SQLN ALHE QGG IKT R L F+N+RP QDP YE  KQVIVKMSHI    AFP++ +P  LVG FNNFS NQDPTD P  FMR  SEFP  EQT+PRDAH+PG DCGAPS+ +F EHTPGVA +LPLIHI                      LNA A Y++I   SCGKSAEN+G+QE  VNHFGAG A DE A+Y+SFR+ +ITA EDVG+QRGG++KFGALT        Q IVM KI R+FL  DI NG+L MSFI+N   VQPALRAY +RTEQR   LLV+D+   NRILE F+PTSS M"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|242",
+                  "accession": "242",
+                  "title": "rnd4 random protein 4"
+                }
+              ],
+              "len": 600,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 25.0238,
+                  "score": 53,
+                  "evalue": 0.812995,
+                  "identity": 30,
+                  "positive": 51,
+                  "query_from": 100,
+                  "query_to": 453,
+                  "query_frame": 1,
+                  "hit_from": 349,
+                  "hit_to": 468,
+                  "align_len": 135,
+                  "gaps": 32,
+                  "qseq": "RPAQDPGYERAKQVIVKMSHIIGQPAFPRDRFPAWLVGEFNNFSGNQDPTDAPIAFMRGISEFPN*EQTL-------PRDA----HYPGRDCGAPSYIVFAEHTPGVACVLPLIHIL----NAMAWY--IRIDEP",
+                  "hseq": "RPAKDIGLQSIKAEVLSTDVVLRNPS---------------NKDLNNESEDLILAYMTKQEDYANPKIVINDAGFKQPFDAQGRGYYHGRHDNPTEDVTYAEQATEVTCDSSPANILVAKFNSPRWYEWTSLDQP",
+                  "midline": "RPA+D G +  K  ++    ++  P+               N   N +  D  +A+M    ++ N +  +       P DA    +Y GR       + +AE    V C     +IL    N+  WY    +D+P"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|17",
+                  "accession": "17",
+                  "title": "rnd94 random protein 94"
+                }
+              ],
+              "len": 490,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.483,
+                  "score": 49,
+                  "evalue": 2.43675,
+                  "identity": 14,
+                  "positive": 18,
+                  "query_from": 442,
+                  "query_to": 540,
+                  "query_frame": -1,
+                  "hit_from": 399,
+                  "hit_to": 435,
+                  "align_len": 37,
+                  "gaps": 4,
+                  "qseq": "GFFV----ISDPCSKMIDKALLIPDILCGLTTRGLVN",
+                  "hseq": "GFFVATCKVSSAMRTVDDKNLLFPEIQCQVGQNLLAN",
+                  "midline": "GFFV    +S     + DK LL P+I C +    L N"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|229",
+                  "accession": "229",
+                  "title": "fam56_m3 protein family 56 member 3"
+                }
+              ],
+              "len": 470,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.7126,
+                  "score": 47,
+                  "evalue": 4.12569,
+                  "identity": 15,
+                  "positive": 19,
+                  "query_from": 172,
+                  "query_to": 297,
+                  "query_frame": -1,
+                  "hit_from": 395,
+                  "hit_to": 432,
+                  "align_len": 42,
+                  "gaps": 4,
+                  "qseq": "LVGEFAYPPHKGYGSIRWVLVTRKIVEFAHEPSRESVPGKCR",
+                  "hseq": "ILKSLAMVPHRGVG----FDVTRKGESGAGQIYRASATGFCR",
+                  "midline": "++   A  PH+G G      VTRK    A +  R S  G CR"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|234",
+                  "accession": "234",
+                  "title": "fam11_m3 protein family 11 member 3"
+                }
+              ],
+              "len": 458,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.3274,
+                  "score": 46,
+                  "evalue": 5.85491,
+                  "identity": 9,
+                  "positive": 14,
+                  "query_from": 87,
+                  "query_to": 155,
+                  "query_frame": -2,
+                  "hit_from": 182,
+                  "hit_to": 204,
+                  "align_len": 23,
+                  "gaps": 0,
+                  "qseq": "LIFTITCLARSYPGS*AGRMFRN",
+                  "hseq": "VIYEITCIANITPCSRGERVFHH",
+                  "midline": "+I+ ITC+A   P S   R+F +"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|25",
+                  "accession": "25",
+                  "title": "fam1_m1 protein family 1 member 1"
+                }
+              ],
+              "len": 320,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.9422,
+                  "score": 45,
+                  "evalue": 6.14765,
+                  "identity": 14,
+                  "positive": 20,
+                  "query_from": 307,
+                  "query_to": 450,
+                  "query_frame": 1,
+                  "hit_from": 211,
+                  "hit_to": 256,
+                  "align_len": 51,
+                  "gaps": 8,
+                  "qseq": "LPRDAHYPGRDCGAPSYIVFAEHTPGVACVLPLIHILNAMAW---YIRIDE",
+                  "hseq": "IPITLYLNGDRCYEPWETTFT-----VVDVKPLVKLMTGIGWLQAYYGIDE",
+                  "midline": "+P   +  G  C  P    F      V  V PL+ ++  + W   Y  IDE"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|96",
+                  "accession": "96",
+                  "title": "fam8_m4 protein family 8 member 4"
+                }
+              ],
+              "len": 361,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.9422,
+                  "score": 45,
+                  "evalue": 6.89938,
+                  "identity": 9,
+                  "positive": 15,
+                  "query_from": 297,
+                  "query_to": 368,
+                  "query_frame": 3,
+                  "hit_from": 248,
+                  "hit_to": 272,
+                  "align_len": 25,
+                  "gaps": 1,
+                  "qseq": "RTNTSAGRSLSGPRLW-STVIHRFC",
+                  "hseq": "KEEECAGKSLAKSGLWEATIIHKMA",
+                  "midline": "+    AG+SL+   LW +T+IH+  "
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|133",
+                  "accession": "133",
+                  "title": "fam36_m3 protein family 36 member 3"
+                }
+              ],
+              "len": 544,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.9422,
+                  "score": 45,
+                  "evalue": 7.1502,
+                  "identity": 14,
+                  "positive": 18,
+                  "query_from": 367,
+                  "query_to": 447,
+                  "query_frame": -1,
+                  "hit_from": 477,
+                  "hit_to": 508,
+                  "align_len": 34,
+                  "gaps": 9,
+                  "qseq": "VNANIPSHR-------VEYVYQR*DACYAWGVFR",
+                  "hseq": "VNSNIEPHRPTSLGMGIEHWYQK--AIAAQGVMR",
+                  "midline": "VN+NI  HR       +E+ YQ+  A  A GV R"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|123",
+                  "accession": "123",
+                  "title": "rnd329 random protein 329"
+                }
+              ],
+              "len": 646,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.9422,
+                  "score": 45,
+                  "evalue": 7.43559,
+                  "identity": 20,
+                  "positive": 27,
+                  "query_from": 432,
+                  "query_to": 593,
+                  "query_frame": -2,
+                  "hit_from": 151,
+                  "hit_to": 214,
+                  "align_len": 64,
+                  "gaps": 10,
+                  "qseq": "YPTSSRAVISCSRKDLYMASSSLATPAPK*L--TRHS*SPTFSADLPHEG--------SSMRIY",
+                  "hseq": "YTMQSRAIGLCAKVDDDEAVAPRDLPGNEILPGTKGKVHPGESKDLDRPGVSARKPLTASMRIY",
+                  "midline": "Y   SRA+  C++ D   A +    P  + L  T+    P  S DL   G        +SMRIY"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|260",
+                  "accession": "260",
+                  "title": "rnd137 random protein 137"
+                }
+              ],
+              "len": 412,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.557,
+                  "score": 44,
+                  "evalue": 8.00173,
+                  "identity": 9,
+                  "positive": 10,
+                  "query_from": 373,
+                  "query_to": 432,
+                  "query_frame": 1,
+                  "hit_from": 224,
+                  "hit_to": 243,
+                  "align_len": 20,
+                  "gaps": 0,
+                  "qseq": "HTPGVACVLPLIHILNAMAW",
+                  "hseq": "HTEGGKTVAPLITIVYMAGW",
+                  "midline": "HT G   V PLI I+    W"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|193",
+                  "accession": "193",
+                  "title": "fam18_m6 protein family 18 member 6"
+                }
+              ],
+              "len": 586,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.557,
+                  "score": 44,
+                  "evalue": 9.47904,
+                  "identity": 9,
+                  "positive": 10,
+                  "query_from": 129,
+                  "query_to": 188,
+                  "query_frame": -2,
+                  "hit_from": 232,
+                  "hit_to": 251,
+                  "align_len": 20,
+                  "gaps": 0,
+                  "qseq": "SRGNAGWPIIWLIFTITCLA",
+                  "hseq": "SVGGMNWPIIKLDIKVGCFA",
+                  "midline": "S G   WPII L   + C A"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 67,
+            "eff_space": 22340025,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastx",
+      "version": "BLASTX 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "prot"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "L;",
+        "cbs": 2,
+        "query_gencode": 1
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_6",
+          "query_title": "cq5 coding query 5",
+          "query_len": 930,
+          "query_masking": [
+            {
+              "from": 445,
+              "to": 463
+            },
+            {
+              "from": 584,
+              "to": 602
+            }
+          ],
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|96",
+                  "accession": "96",
+                  "title": "fam8_m4 protein family 8 member 4"
+                }
+              ],
+              "len": 361,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 306.605,
+                  "score": 784,
+                  "evalue": 2.71314e-105,
+                  "identity": 185,
+                  "positive": 218,
+                  "query_from": 19,
+                  "query_to": 927,
+                  "query_frame": 1,
+                  "hit_from": 2,
+                  "hit_to": 361,
+                  "align_len": 360,
+                  "gaps": 57,
+                  "qseq": "GWPHATQMSLIFKDGGLGGVGATVTKEGPDQDALGNTYKRMSDLVFGTKNMGILIYIKLLDRMDPLITDGTKTIWSGAILINFGIGHVGLRTFEEPKGDDVQKWVFRRDT*FDLLPKTWVGKITYVTETPRNTLYLEPVWICHASLNHNKGR---GQALDAMGLEGCEMSYTQPTD----------LFQAGGEIRHKHTFRVKGEECAGRSLAKSGL------W-EPT----------------IIKQMALRKVELSRPG--------KLFVEIIFPSRLG-------------TAEIAQNLELFDAALRLAGLTPIKHGIPPFRMYKVRQQSHILMSYVQSASLLQILPEEERGYISLA",
+                  "hseq": "GYPHASDLSLNEKDAGKGGVGATPTKEGPDQDAPDNTYKRMSELVFATGNLGILIYIKLLCRMDPLLTDGAKTLRSSAMLLNFGIGLVGLRTFEEPKEDDVQKWVFLPDTKFDLLPKTFSGSYSFVTETPHATLYLDPVFICHASLNHNKGDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTDQKTKFRALDGMGLEGCKISWTQPTDLCQAGGELRHKHTWRVAKEEECAGKSLAKSGLWEATIIHKMALRKIQLSRHGKLFMEIIFLSRLGTAQIGSNLELFDAALRLAGLTPIKHGIPGFRMYKVRNESHIMPSGVESVPFLQILPEEECPKISLA",
+                  "midline": "G+PHA+ +SL  KD G GGVGAT TKEGPDQDA  NTYKRMS+LVF T N+GILIYIKLL RMDPL+TDG KT+ S A+L+NFGIG VGLRTFEEPK DDVQKWVF  DT FDLLPKT+ G  ++VTETP  TLYL+PV+ICHASLNHNKG     Q  D    +  +    Q TD            Q   +   + T +   ++   R+L   GL      W +PT                + K+       L++ G        K+ +  I  SR G             TA+I  NLELFDAALRLAGLTPIKHGIP FRMYKVR +SHI+ S V+S   LQILPEEE   ISLA"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|178",
+                  "accession": "178",
+                  "title": "fam7_m0 protein family 7 member 0"
+                }
+              ],
+              "len": 430,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 23.0978,
+                  "score": 48,
+                  "evalue": 3.43616,
+                  "identity": 10,
+                  "positive": 13,
+                  "query_from": 70,
+                  "query_to": 150,
+                  "query_frame": 1,
+                  "hit_from": 233,
+                  "hit_to": 259,
+                  "align_len": 27,
+                  "gaps": 0,
+                  "qseq": "GGVGATVTKEGPDQDALGNTYKRMSDL",
+                  "hseq": "GSSGPRLAKDGPQNTCLHTAEPRVSDL",
+                  "midline": "G  G  + K+GP    L     R+SDL"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|280",
+                  "accession": "280",
+                  "title": "fam56_m9 protein family 56 member 9"
+                }
+              ],
+              "len": 533,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 22.7126,
+                  "score": 47,
+                  "evalue": 4.21518,
+                  "identity": 12,
+                  "positive": 14,
+                  "query_from": 397,
+                  "query_to": 471,
+                  "query_frame": 1,
+                  "hit_from": 503,
+                  "hit_to": 526,
+                  "align_len": 25,
+                  "gaps": 1,
+                  "qseq": "TETPRNTLYLEPVWICHASLNHNKG",
+                  "hseq": "SEMPRNNPKGIPV-ACHYMNNYNKG",
+                  "midline": "+E PRN     PV  CH   N+NKG"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|121",
+                  "accession": "121",
+                  "title": "fam38_m5 protein family 38 member 5"
+                }
+              ],
+              "len": 306,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.9422,
+                  "score": 45,
+                  "evalue": 7.54156,
+                  "identity": 11,
+                  "positive": 20,
+                  "query_from": 97,
+                  "query_to": 192,
+                  "query_frame": 1,
+                  "hit_from": 1,
+                  "hit_to": 28,
+                  "align_len": 32,
+                  "gaps": 4,
+                  "qseq": "EGPDQDALGNTYKRMSDLVFGTKNMGILIYIK",
+                  "hseq": "KGERCEADGDTYERL----IGLQNMRLLLHQK",
+                  "midline": "+G   +A G+TY+R+     G +NM +L++ K"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|250",
+                  "accession": "250",
+                  "title": "fam9_m4 protein family 9 member 4"
+                }
+              ],
+              "len": 340,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.557,
+                  "score": 44,
+                  "evalue": 8.04878,
+                  "identity": 16,
+                  "positive": 28,
+                  "query_from": 355,
+                  "query_to": 537,
+                  "query_frame": 1,
+                  "hit_from": 205,
+                  "hit_to": 264,
+                  "align_len": 63,
+                  "gaps": 5,
+                  "qseq": "DLLPKTWVGKITYVTETPRNTLYLEPV--WICHASLNHNKGRGQALDAMGLEGCEMSYTQPTD",
+                  "hseq": "DPSPSEGTGRMTFVQNAAVSQKVEQEIINWVHHS---HNQMRGIASTFLHGANVERSLTKPAE",
+                  "midline": "D  P    G++T+V     +    + +  W+ H+   HN+ RG A   +     E S T+P +"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|232",
+                  "accession": "232",
+                  "title": "fam22_m1 protein family 22 member 1"
+                }
+              ],
+              "len": 305,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.557,
+                  "score": 44,
+                  "evalue": 8.12488,
+                  "identity": 14,
+                  "positive": 17,
+                  "query_from": 603,
+                  "query_to": 737,
+                  "query_frame": -2,
+                  "hit_from": 89,
+                  "hit_to": 129,
+                  "align_len": 45,
+                  "gaps": 4,
+                  "qseq": "SAVPRREGNMISTNSFPGRLSSTLRSAICFIIVGSHRPLFARLRP",
+                  "hseq": "SEFPREEQTMPRDAHFPGHDC----GAPSWTMFGEHTPGVATILP",
+                  "midline": "S  PR E  M     FPG        A  + + G H P  A + P"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|89",
+                  "accession": "89",
+                  "title": "rnd237 random protein 237"
+                }
+              ],
+              "len": 668,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.557,
+                  "score": 44,
+                  "evalue": 8.91139,
+                  "identity": 6,
+                  "positive": 9,
+                  "query_from": 306,
+                  "query_to": 338,
+                  "query_frame": -2,
+                  "hit_from": 536,
+                  "hit_to": 546,
+                  "align_len": 11,
+                  "gaps": 0,
+                  "qseq": "RKTHFWTSSPL",
+                  "hseq": "KATHFWTTDPV",
+                  "midline": "+ THFWT+ P+"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gnl|BL_ORD_ID|11",
+                  "accession": "11",
+                  "title": "rnd118 random protein 118"
+                }
+              ],
+              "len": 678,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 21.557,
+                  "score": 44,
+                  "evalue": 9.03613,
+                  "identity": 13,
+                  "positive": 26,
+                  "query_from": 142,
+                  "query_to": 312,
+                  "query_frame": 1,
+                  "hit_from": 552,
+                  "hit_to": 606,
+                  "align_len": 57,
+                  "gaps": 2,
+                  "qseq": "SDLVFGTKNMGILIYIKLLDRMDPLITDGTKTIWSGAILINFGIGHVGLRTFEEPKG",
+                  "hseq": "TDTVFESEDPPVDCWADARETL--VVVDGPEDIGKAEATPSTVVGHGALRTFNSCKS",
+                  "midline": "+D VF +++  +  +    + +  ++ DG + I       +  +GH  LRTF   K "
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 300,
+            "db_len": 119389,
+            "hsp_len": 68,
+            "eff_space": 23955338,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+]
+}
