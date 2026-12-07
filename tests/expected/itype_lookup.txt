@@ -1,0 +1,8 @@
+27 XP_000000.1 gi ref 0
+30 CAA00003.3 embl 3
+30 NP_000003.2 second 3
+28 P00001.2 swiss 1
+32 mydb:id5 general 5
+31 5XY4_A pdb 4
+30 CAA00003.3 embl 3
+30 NP_000003.2 second 3

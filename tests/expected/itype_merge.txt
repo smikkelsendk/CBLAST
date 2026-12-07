@@ -1,0 +1,89 @@
+0 myid 0 30 desc
+1 123 0 31 numeric local
+2 123456 0 32 bare number
+3 0123 0 33 leading zero
+4 AAA12345.1 0 34 genbank
+5 AAA12346 0 35 noversion
+6 CAA12345.2 0 36 embl
+7 BAA00001.1 0 37 ddbj
+8 NP_000001.1 0 38 refseq
+9 XP_000002.3 0 39 refseq named
+10 XP_1.2 0 40 gi plus ref
+11 gi|777 0 41 gi only
+12 1ABC_A 0 42 pdb chain
+13 2XYZ_AB 0 43 two-char chain
+14 P12345.2 0 44 swissprot
+15 Q9XYZ1 0 45 trembl
+16 pir||S12345 0 46 pir name only
+17 prf||1234567A 0 47 prf
+18 DAA00001.1 0 48 tpg
+19 mydb:abc123 0 49 general
+20 mydb:42 0 50 general numeric
+21 AB123456.1 0 51 plain accession
+22 contig_1 0 52 plain word
+23 weird|thing 0 53 unknown prefix
+24 AAA99999.1 0 54 trailing gi
+25 nodesc 0 55 
+26 P99999.1 0 56 
+26 P88888.1 0 56 second
+26 NP_5.1 0 56 third
+27 XP_000000.1 0 461 gi ref 0
+28 P00001.2 0 313 swiss 1
+29 AAB00002.1 0 787 genbank 2
+30 CAA00003.3 0 341 embl 3
+30 NP_000003.2 0 341 second 3
+31 5XY4_A 0 586 pdb 4
+32 mydb:id5 0 351 general 5
+33 loc6 0 333 local 6
+34 NP_000007.1 0 777 refseq 7
+34 AAC00007.1 0 777 gb second 7
+35 XP_000008.1 0 793 gi ref 8
+36 P00009.2 0 486 swiss 9
+37 AAB00010.1 0 292 genbank 10
+38 CAA00011.3 0 678 embl 11
+38 NP_000011.2 0 678 second 11
+39 4XY2_A 0 449 pdb 12
+40 mydb:id13 0 701 general 13
+41 loc14 0 633 local 14
+42 NP_000015.1 0 584 refseq 15
+42 AAC00015.1 0 584 gb second 15
+43 XP_000016.1 0 496 gi ref 16
+44 P00017.2 0 490 swiss 17
+45 AAB00018.1 0 481 genbank 18
+46 CAA00019.3 0 133 embl 19
+46 NP_000019.2 0 133 second 19
+47 3XY0_A 0 123 pdb 20
+48 mydb:id21 0 216 general 21
+49 loc22 0 177 local 22
+50 NP_000023.1 0 517 refseq 23
+50 AAC00023.1 0 517 gb second 23
+51 XP_000024.1 0 207 gi ref 24
+52 P00025.2 0 320 swiss 25
+53 AAB00026.1 0 764 genbank 26
+54 CAA00027.3 0 526 embl 27
+54 NP_000027.2 0 526 second 27
+55 2XY8_A 0 76 pdb 28
+56 mydb:id29 0 248 general 29
+57 loc30 0 141 local 30
+58 NP_000031.1 0 123 refseq 31
+58 AAC00031.1 0 123 gb second 31
+59 XP_000032.1 0 444 gi ref 32
+60 P00033.2 0 130 swiss 33
+61 AAB00034.1 0 172 genbank 34
+62 CAA00035.3 0 137 embl 35
+62 NP_000035.2 0 137 second 35
+63 1XY6_A 0 545 pdb 36
+64 mydb:id37 0 372 general 37
+65 loc38 0 352 local 38
+66 NP_000039.1 0 409 refseq 39
+66 AAC00039.1 0 409 gb second 39
+67 XP_000040.1 0 396 gi ref 40
+68 P00041.2 0 405 swiss 41
+69 AAB00042.1 0 33 genbank 42
+70 CAA00043.3 0 40 embl 43
+70 NP_000043.2 0 40 second 43
+71 9XY4_A 0 90 pdb 44
+72 mydb:id45 0 466 general 45
+73 loc46 0 293 local 46
+74 NP_000047.1 0 167 refseq 47
+74 AAC00047.1 0 167 gb second 47

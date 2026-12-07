@@ -5,6 +5,32 @@ BLAST+ 2.17.0 search engine, and its output (pairwise, XML, tabular and JSON)
 is byte-for-byte identical to NCBI BLAST+'s on the test data, with any number
 of threads.
 
+## Changes in 2.17.0-2
+
+- `makeblastdb -input_type blastdb`: build a database from one or more
+  existing ones (version 4 or 5, alias files with their filters), e.g. to merge
+  databases or turn a version 5 database into version 4; with `-randomize`.
+  Byte-identical to NCBI's `-blastdb_version 4` output.
+- `makeblastdb -in` takes several FASTA files and quoted names, as NCBI does
+  (`-in '"/my dir/a.fa" b.fa'`); a quoted `-out` works too.
+- Gzip-compressed FASTA is read by `makeblastdb`, `-query` and `-subject`
+  (built in, no zlib needed). bzip2, xz and zstd files give a clear error.
+- FASTA read as NCBI reads it: CR line ends, comment lines (`!`, `#`, `;`),
+  and characters that are not residues are left out instead of replaced by
+  N or X. This changed query lengths and hits for queries with such
+  characters; results now match NCBI.
+- `-mt_mode 1` (also chosen by the default `-mt_mode 0` for many queries
+  against a small database) writes one report. NCBI BLAST+ writes one per
+  query batch, giving several XML or JSON documents in one file.
+- An empty query file gives valid empty XML and JSON; `-query` left out reads
+  standard input; a UTF-8 byte order mark is skipped; `-db` paths with spaces
+  work unquoted.
+- A missing `-gilist`/`-seqidlist`/`-taxidlist` file or a bad `-taxids` value
+  gives a plain error instead of NCBI's internal exception dump.
+
+See README.md, "Known differences", for where cblast deliberately differs
+from NCBI BLAST+.
+
 ## Features
 
 - Output formats `-outfmt 0` (pairwise, the default), `5` (XML), `6`, `7` and
@@ -18,6 +44,8 @@ of threads.
 - Restricting a search: `-gilist`, `-seqidlist`, `-taxids`, `-taxidlist`, their
   `-negative_` forms, and alias files with `GILIST`, `SEQIDLIST`, `TAXIDLIST`,
   `OIDLIST` and `FIRST_OID`/`LAST_OID`.
+- `makeblastdb` from FASTA (plain or gzipped) or from BLAST databases
+  (`-input_type blastdb`).
 - `blastdbcmd`: `-info`, `-entry`, `-entry_batch`, `-tax_info`,
   `-taxids`/`-taxidlist`, FASTA and `-outfmt` output.
 - Threads (`-num_threads`, `-mt_mode`) without OpenMP or any other dependency.

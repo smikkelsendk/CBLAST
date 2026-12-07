@@ -93,15 +93,14 @@ static void opt_error(const char* msg)
     exit(1);
 }
 
-/* CMemoryFile on a missing file (the exception NCBI does not catch) */
-static void map_error(void) CB_NORETURN;
-static void map_error(void)
+/* A list file that does not exist. NCBI BLAST+ does not catch the
+   CMemoryFile exception here and exits with status 255 and a C++ exception
+   dump that does not even name the file; cblast says which file is
+   missing (README, "Known differences"). */
+static void map_error(const char* what, const char* path) CB_NORETURN;
+static void map_error(const char* what, const char* path)
 {
-    fputs("Error: NCBI C++ Exception:\n    T0 \"ncbifile.cpp\", line 5754: Error: "
-          "(CFileException::eMemoryMap) ncbi::CMemoryFileMap::CMemoryFileMap() - To be memory "
-          "mapped the file must exist: ''\n\n",
-          stderr);
-    exit(255);
+    die("cannot read %s '%s' (no such file)", what, path);
 }
 
 /* ------------------------------------------------------------------ */
@@ -646,7 +645,9 @@ int dbfilter_excluded(const BlastDb* db, int oid)
 static void read_list(const char* name, int kind, IdList* l, int text_only)
 {
     char* path = blastdb_resolve_file(name);
-    if (!path) map_error();
+    if (!path)
+        map_error(kind == LK_GI ? "the gi list" : kind == LK_TAX ? "the taxid list"
+                                                                 : "the seqid list", name);
     char* err = NULL;
     int rc = kind == LK_GI ? idlist_read_gis(path, l, &err) : idlist_read_sis(path, text_only, l, &err);
     free(path);
@@ -890,7 +891,7 @@ static void negative_sis_v5(const BlastDb* db, DbFilter* f, const LmdbSet* ls)
         if (np) {
             qsort(pairs, (size_t)np, sizeof *pairs, cmp_oidid);
             OidIds t;
-            if (oidids_open(l, &t)) map_error();
+            if (oidids_open(l, &t)) map_error("the database's OID-to-id table", l->path);
             const char** in = xmalloc((size_t)np * sizeof *in);
             for (int i = 0; i < np;) {
                 int oid = pairs[i].oid;
@@ -998,7 +999,7 @@ static NodeList* node_list(AliasCtx* c, const AliasMask* m, int raw_sis)
     memset(&l, 0, sizeof l);
     char* err = NULL;
     int rc = 0;
-    if (!file_exists(m->path)) map_error();
+    if (!file_exists(m->path)) map_error("the list file named in an alias file", m->path);
     if (m->type == AM_GILIST) {
         rc = idlist_read_gis(m->path, &l, &err);
         nl->gis = l.gis;
@@ -1097,7 +1098,8 @@ static STree* specialize(const AliasNode* n, const char* vol)
 static void oidlist_bits(const AliasMask* m, int vol_n, unsigned char* bits)
 {
     PfMap pm;
-    if (pf_map(m->path, &pm) != 0 || pm.len < 4) map_error();
+    if (pf_map(m->path, &pm) != 0 || pm.len < 4)
+        map_error("the OID list named in an alias file", m->path);
     uint64_t num = (uint64_t)rd_be32(pm.data) + 1;
     size_t bytes = (size_t)((num + 31) / 32) * 4;
     if (bytes > pm.len - 4) bytes = pm.len - 4;

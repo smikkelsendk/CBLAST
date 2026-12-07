@@ -15,7 +15,7 @@ case $cb in /*|[A-Za-z]:*) ;; *) cb=$(pwd)/$cb ;; esac
 
 work=$(mktemp -d 2>/dev/null || mktemp -d -t cblast)
 trap 'rm -rf "$work"' EXIT
-cp "$here"/data/*.fa "$here"/data/taxdb.bti "$here"/data/taxdb.btd "$work"/
+cp "$here"/data/*.fa "$here"/data/*.fa.gz "$here"/data/taxdb.bti "$here"/data/taxdb.btd "$work"/
 cp "$here"/data/lists/* "$work"/
 cd "$work" || exit 2
 

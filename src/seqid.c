@@ -30,6 +30,7 @@ void defline_free(Defline* d)
     for (int j = 0; j < d->nids; j++) seqid_free(&d->ids[j]);
     free(d->ids);
     free(d->links);
+    free(d->tail);
     memset(d, 0, sizeof *d);
 }
 
@@ -462,6 +463,7 @@ void defline_set_encode(const DeflineSet* s, Buf* out)
         ber_close(out);
         ber_close(out);
         ctx_integer(out, 2, d->has_taxid ? d->taxid : 0);
+        if (d->tail_len) buf_put(out, d->tail, d->tail_len);
         ber_close(out);
     }
     ber_close(out);
@@ -689,7 +691,9 @@ int defline_set_decode(const unsigned char* p, size_t len, DeflineSet* s)
         d->pig = -1;
         Cur dc = {dl.c, dl.ce};
         Elem f;
-        while (ber_next(&dc, &f) == 0) {
+        const unsigned char* tail_start = NULL;
+        for (const unsigned char* at = dc.p; ber_next(&dc, &f) == 0; at = dc.p) {
+            if ((f.tag & 0x1f) > 2 && !tail_start) tail_start = at;
             switch (f.tag & 0x1f) {
             case 0:
                 d->title = ctx_get_string(&f);
@@ -731,6 +735,11 @@ int defline_set_decode(const unsigned char* p, size_t len, DeflineSet* s)
             default:
                 break;
             }
+        }
+        if (tail_start && dc.p > tail_start) {
+            d->tail_len = (size_t)(dc.p - tail_start);
+            d->tail = xmalloc(d->tail_len);
+            memcpy(d->tail, tail_start, d->tail_len);
         }
     }
     return 0;

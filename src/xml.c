@@ -298,8 +298,9 @@ static void write_header(Formatter* t, const Query* q)
     x_str(out, 2, "BlastOutput_version", tmp);
     x_str(out, 2, "BlastOutput_reference", in->megablast ? kRefMegablast : kRefGapped);
     x_str(out, 2, "BlastOutput_db", in->bl2seq ? "" : in->db_name);
-    x_str(out, 2, "BlastOutput_query-ID", "Query_1");
-    x_str(out, 2, "BlastOutput_query-def", query_def(t, q));
+    int none = !q->seq; /* no queries (xml_finish) */
+    x_str(out, 2, "BlastOutput_query-ID", none ? "" : "Query_1");
+    x_str(out, 2, "BlastOutput_query-def", none ? "" : query_def(t, q));
     x_int(out, 2, "BlastOutput_query-len", q->len);
     fputs("  <BlastOutput_param>\n    <Parameters>\n", out);
     if (in->matrix && *in->matrix) x_str(out, 6, "Parameters_matrix", in->matrix);
@@ -407,6 +408,17 @@ void xml_write_batch(Formatter* t, const QueryBatch* b, const BlastHSPResults* r
 
 void xml_finish(Formatter* t)
 {
-    if (t->started) fputs("</BlastOutput_iterations>\n</BlastOutput>\n", t->out);
+    if (!t->started) {
+        /* no queries: NCBI BLAST+ writes nothing at all, which is not XML;
+           cblast writes the document with no iterations (README, "Known
+           differences") */
+        Query q;
+        memset(&q, 0, sizeof q);
+        q.defline = "";
+        q.id = "";
+        write_header(t, &q);
+        t->started = 1;
+    }
+    fputs("</BlastOutput_iterations>\n</BlastOutput>\n", t->out);
     fputc('\n', t->out);
 }

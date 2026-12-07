@@ -10,7 +10,7 @@ case $ref in /*) ;; *) ref=$(pwd)/$ref ;; esac
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-cp "$here"/data/*.fa "$here"/data/taxdb.bti "$here"/data/taxdb.btd "$work"/
+cp "$here"/data/*.fa "$here"/data/*.fa.gz "$here"/data/taxdb.bti "$here"/data/taxdb.btd "$work"/
 cp "$here"/data/lists/* "$work"/
 cd "$work" || exit 2
 mkdir -p "$here/expected"

@@ -1242,14 +1242,9 @@ typedef struct {
 static void convert_error(const ConvertError* e) CB_NORETURN;
 static void convert_error(const ConvertError* e)
 {
-    int overflow = e->line == 640;
-    fprintf(stderr,
-            "Error: NCBI C++ Exception:\n    T0 \"ncbistr.cpp\", line %d: Error: "
-            "(CStringException::eConvert) ncbi::NStr::%s() - Cannot convert string '%s' to %s "
-            "(m_Pos = %lu)\n\n",
-            e->line, overflow ? "StringToInt" : "StringToInt8", e->text,
-            overflow ? "int, overflow" : "Int8", (unsigned long)e->pos);
-    exit(255);
+    /* NCBI BLAST+ exits with status 255 and an uncaught NStr exception dump
+       here; cblast gives a plain message (README, "Known differences") */
+    die("'%s' is not a valid taxid%s", e->text, e->line == 640 ? " (too large)" : "");
 }
 
 /* NStr::StringToNumeric<TTaxId>(fAllowLeadingSpaces | fAllowTrailingSpaces):

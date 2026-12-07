@@ -506,13 +506,37 @@ static void check_versions(const BlastDb* db)
         }
 }
 
+/* -db: names separated by spaces, as SeqDB_SplitQuoted splits them. NCBI
+   then fails on a path with a space that is not quoted ("/my dir/db");
+   cblast takes the whole value as one name when the parts are not all
+   databases but the whole is (README, "Known differences"). */
+static void split_db_names(const char* names, int is_prot, StrList* out)
+{
+    split_names(names, out);
+    if (out->n < 2 || strchr(names, '"')) return;
+    int all = 1;
+    for (int i = 0; all && i < out->n; i++) {
+        int is_alias = 0;
+        char* b = resolve(out->items[i], "", is_prot, &is_alias);
+        if (!b) all = 0;
+        free(b);
+    }
+    if (all) return;
+    int is_alias = 0;
+    char* whole = resolve(names, "", is_prot, &is_alias);
+    if (!whole) return;
+    free(whole);
+    strlist_free(out);
+    strlist_add(out, xstrdup(names));
+}
+
 void blastdb_open(BlastDb* db, const char* names, int is_prot)
 {
     memset(db, 0, sizeof *db);
     db->is_prot = is_prot;
     db->name = xstrdup(names);
     StrList list = {0};
-    split_names(names, &list);
+    split_db_names(names, is_prot, &list);
     if (list.n == 0) die("no database name given");
     db->tree = node_new(NULL);
     char* vol_titles = NULL;
@@ -750,7 +774,7 @@ int blastdb_deflines(const BlastDb* db, int oid, DeflineSet* out)
 int blastdb_exists(const char* names, int is_prot)
 {
     StrList list = {0};
-    split_names(names, &list);
+    split_db_names(names, is_prot, &list);
     int ok = list.n > 0;
     for (int i = 0; ok && i < list.n; i++) {
         int is_alias = 0;

@@ -1,0 +1,40 @@
+0 rnd170 461 random protein 170
+1 fam43_m10 313 protein family 43 member 10
+2 rnd388 787 random protein 388
+3 fam39_m4 341 protein family 39 member 4
+4 fam13_m5 586 protein family 13 member 5
+5 fam20_m1 351 protein family 20 member 1
+6 rnd301 333 random protein 301
+7 rnd316 777 random protein 316
+8 rnd312 793 random protein 312
+9 rnd396 486 random protein 396
+10 rnd65 292 random protein 65
+11 rnd118 678 random protein 118
+12 fam37_m2 449 protein family 37 member 2
+13 rnd135 701 random protein 135
+14 rnd181 633 random protein 181
+15 fam13_m3 584 protein family 13 member 3
+16 fam59_m2 496 protein family 59 member 2
+17 rnd94 490 random protein 94
+18 rnd310 481 random protein 310
+19 fam45_m7 133 protein family 45 member 7
+20 rnd37 123 random protein 37
+21 fam28_m4 216 protein family 28 member 4
+22 rnd84 177 random protein 84
+23 rnd276 517 random protein 276
+24 rnd361 207 random protein 361
+25 fam1_m1 320 protein family 1 member 1
+26 rnd336 764 random protein 336
+27 rnd139 526 random protein 139
+28 rnd318 76 random protein 318
+29 fam12_m4 248 protein family 12 member 4
+30 rnd198 141 random protein 198
+31 rnd341 123 random protein 341
+32 fam53_m0 444 protein family 53 member 0
+33 fam10_m1 130 protein family 10 member 1
+34 rnd149 172 random protein 149
+35 rnd333 137 random protein 333
+36 rnd140 545 random protein 140
+37 rnd40 372 random protein 40
+38 rnd23 352 random protein 23
+39 rnd302 409 random protein 302

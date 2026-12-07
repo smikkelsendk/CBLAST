@@ -52,6 +52,7 @@ last digit.
 The tools take the NCBI options for the supported features:
 
     makeblastdb -in prot.fa -dbtype prot -out mydb [-parse_seqids] [-title T] [-taxid N] [-max_file_sz 1GB]
+    makeblastdb -in "db1 db2" -input_type blastdb -dbtype prot -out merged -title M   # from BLAST databases
     blastp  -query q.fa -db mydb -evalue 1e-5 -num_threads 8 > report.txt
     blastp  -query q.fa -db mydb -outfmt "6 std qcovs" -out hits.tsv
     blastn  -query q.fa -db nt -task megablast|dc-megablast|blastn|blastn-short
@@ -74,6 +75,25 @@ for it work unchanged for the supported features.
   databases and `.pal`/`.nal` alias files); writes version 4, which every BLAST+
   version reads (NCBI's `makeblastdb` writes version 5 by default;
   `-blastdb_version` is accepted and ignored).
+* FASTA input (`makeblastdb -in`, `-query`, `-subject`; `-` or a left-out
+  `-query` reads standard input) is read as NCBI reads it: lines may end in
+  LF, CRLF or CR; lines starting with `!`, `#` or `;` are comments, as is the
+  rest of a line after `;`; characters that are not residues are left out
+  (with a warning), not replaced; makeblastdb refuses sequence data before the
+  first `>` line. Gzip-compressed files are decompressed (recognized by their
+  content, not the name); bzip2, xz and zstd files give an error, so
+  decompress those first (NCBI's makeblastdb reads `.bz2` and `.zst` too).
+* `makeblastdb -in` takes one or more names separated by spaces; a name in
+  double quotes may contain spaces (`-in '"/my dir/a.fa" b.fa'`), as in NCBI.
+  With no `-title` the title is `-in` as given, quotes included, as in NCBI.
+* `makeblastdb -input_type`: `fasta` (the default) or `blastdb`, which builds a
+  database from one or more existing ones (version 4 or 5, alias files with
+  their filters applied), for example to merge databases or turn a version 5
+  database into a version 4 one. Sequences are copied as stored, deflines
+  are kept (with `-taxid` replacing their taxids), ids are always indexed and
+  the title defaults to the source's; `-randomize` shuffles the sequence order.
+  The ASN.1 input types (`asn1_bin`, `asn1_txt`) are not supported, and neither
+  are masking data and columns of the source database, which NCBI copies.
 * Output: the pairwise report (`-outfmt 0`, the default, with
   `-num_descriptions`, `-num_alignments` and `-line_length`), BLAST XML
   (`-outfmt 5`), single-file BLAST JSON (`-outfmt 15`), and the tabular formats `-outfmt 6`, `7` and `10` with all
@@ -150,7 +170,7 @@ taxid lists and filtering alias files,
 databases, multi-volume databases, every tabular field, and the pairwise, XML and
 JSON output of every program.
 
-With BLAST+ 2.17.0, 126 of 127 comparisons are byte-identical (the other is the
+With BLAST+ 2.17.0, 128 of 129 comparisons are byte-identical (the other is the
 query splitting difference below). `makeblastdb` output
 is byte-identical to `makeblastdb -blastdb_version 4` apart from the creation date,
 including the id index files written with `-parse_seqids` (`.?si/.?sd` strings,
@@ -167,6 +187,16 @@ filtering alias files, nested and combined with lists and other databases;
 and nucleotide, single- and multi-volume databases; stdout, stderr and the exit
 status are identical (apart from the path of NCBI's source file in exception
 messages).
+`tests/compare_input_type.sh` runs 40 comparisons of `makeblastdb -input_type
+blastdb` (NCBI- and cblast-built version 4 and 5 sources, several at once,
+volumes, `-taxid`, filtering alias files, error cases; quoted `-in` names and
+several FASTA files); the files written are
+byte-identical to NCBI's `-blastdb_version 4` output.
+`tests/compare_inputs.sh` runs 43 checks of FASTA input edge cases (gzip in
+every deflate mode and multi-member, CR and CRLF line ends, comment lines,
+invalid residues in databases, queries and subjects of every program, input
+without a defline, standard input) against NCBI, and of the differences
+listed below.
 
 Known differences:
 
@@ -202,6 +232,37 @@ Known differences:
 * **Error messages.** A database that is not found, a conflict between options
   and a broken alias file opened without `-dbtype` give cblast's own messages
   (NCBI prints its usage text or tries the other molecule type first).
+* **Output with `-mt_mode 1`.** NCBI BLAST+ gives each query batch its own
+  formatter, so with `-mt_mode 1` (which `-mt_mode 0`, the default, also picks for
+  a large query file and a small database) it writes one complete report per
+  batch: several XML (`-outfmt 5`) or JSON (`-outfmt 15`) documents in one file,
+  which XML and JSON parsers reject, repeated headers and query numbers starting
+  again at 1 in `-outfmt 0`, and a "BLAST processed" line per batch in
+  `-outfmt 7`. cblast writes one report, byte-identical to its (and NCBI's)
+  `-mt_mode 2` and single-threaded output. Warnings are still tagged with the
+  batch's queries (`[Query 1-25]`), as in NCBI.
+* **Gzipped queries and subjects.** NCBI BLAST+ reads a gzipped `-query` or
+  `-subject` file as text and stops with an error; cblast decompresses it, as
+  makeblastdb does.
+* **Byte order mark.** A UTF-8 byte order mark at the start of a FASTA file
+  (Windows editors write one) is skipped. NCBI's makeblastdb refuses such a
+  file, and its searches read the mark as residues.
+* **Empty query file.** NCBI BLAST+ warns "Query is Empty!" and writes no
+  output at all, not even with `-outfmt 5` or `15`. cblast warns the same and
+  writes a report with no results (valid XML and JSON documents).
+* **Missing list files and bad taxids.** For a `-gilist`, `-seqidlist` or
+  `-taxidlist` file (or an alias file's list) that does not exist, and for a
+  `blastdbcmd -taxids` value that is not a number, NCBI BLAST+ exits with
+  status 255 and an internal C++ exception dump that does not name the file.
+  cblast names it in a plain error and exits with status 1.
+* **`-db` paths with spaces.** NCBI splits `-db` at spaces, so a path with a
+  space works only in quotes (`-db '"/my dir/db"'`). cblast does the same, but
+  when the parts are not all databases and the whole value is one, it uses
+  the whole value.
+* **Quoted `-out`, and spaces in it.** NCBI `makeblastdb` uses `-out` as given:
+  `-out '"/tmp/db"'` makes files whose names contain the quotes and then fails,
+  and a name with a space is refused. cblast removes quotes around the whole
+  name and accepts spaces (search such a database with `-db '"/my dir/db"'`).
 * **Bare accessions with `-parse_seqids`.** A bare GenBank/EMBL/DDBJ accession such
   as `>AB123456.1` is stored as a local id. NCBI classifies it as `dbj|AB123456.1|`
   using its accession table. RefSeq accessions (`NM_...`, `NP_...`, `NZ_...`, ...)

@@ -785,6 +785,9 @@ void sequence_from_fasta(int is_nucl, FastaRecord* r, Query* q, long index, cons
     }
     q->seq[len] = 0;
     q->len = len;
+    if (r->dropped)
+        warn("%s '%s': ignoring %ld invalid residue(s)",
+             strcmp(prefix, "Query") ? "subject" : "query", q->id, r->dropped);
     if (bad) warn("%s '%s': %d invalid residue(s) replaced by %s",
                   strcmp(prefix, "Query") ? "subject" : "query", q->id, bad, is_nucl ? "N" : "X");
 }
@@ -1354,7 +1357,7 @@ typedef struct {
     FastaReader* fr;
     FastaRecord* rec;
     Formatter* tab;
-    long batch_size, qindex, next_read, next_write, written;
+    long batch_size, qindex, next_read, next_write;
     int more, nslots;
     MtqSlot* slots;
 } MtqState;
@@ -1390,13 +1393,11 @@ static void* mtq_thread(void* arg)
         s->done = 1;
         for (s = &m->slots[m->next_write % m->nslots]; s->done;
              s = &m->slots[m->next_write % m->nslots]) {
-            /* each batch is a node of its own in NCBI BLAST+ (CBlastpNode
-               etc.), with its own CBlastFormat: a complete report (prolog,
-               epilog, query numbers from 1) per batch */
+            /* NCBI BLAST+ gives each batch a CBlastFormat of its own and so
+               writes a complete report per batch: several XML or JSON
+               documents in one file. cblast writes the batches into one
+               report, as with -mt_mode 2 (README, "Known differences"). */
             formatter_write_batch(m->tab, &s->b, s->results);
-            formatter_finish(m->tab);
-            formatter_reset(m->tab);
-            m->written++;
             batch_free(&s->b, s->results);
             s->done = 0;
             m->next_write++;
@@ -1408,8 +1409,7 @@ static void* mtq_thread(void* arg)
     return NULL;
 }
 
-/* returns the number of batches (reports) written */
-static long run_split_by_queries(const Opts* o, Program prog, const BlastDb* db,
+static void run_split_by_queries(const Opts* o, Program prog, const BlastDb* db,
                                  FastaReader* fr, FastaRecord* rec, Formatter* tab,
                                  long batch_size, int nthreads)
 {
@@ -1427,7 +1427,6 @@ static long run_split_by_queries(const Opts* o, Program prog, const BlastDb* db,
     free(m.slots);
     cb_cond_free(m.cv);
     cb_mutex_free(m.mu);
-    return m.written;
 }
 
 /* ------------------------------------------------------------------ */
@@ -1488,7 +1487,10 @@ int blast_main(const char* program, int argc, char** argv)
     a.query_gencode = a.db_gencode = UNSET_INT;
     a.soft_masking = a.sum_stats = -1;
     parse_args(&a, argc, argv);
-    if (!a.query) usage(&a);
+    if (!a.query) {
+        if (!a.db && !a.subject) usage(&a);
+        a.query = "-"; /* NCBI's default: standard input */
+    }
     /* CHspFilteringArgs constraints: ranges, then the exclusions (which hold
        even for -culling_limit 0) */
     if (a.culling_limit != UNSET_INT && a.culling_limit < 0)
@@ -1631,11 +1633,12 @@ int blast_main(const char* program, int argc, char** argv)
     FastaRecord rec = {0};
     fasta_open(&fr, a.query);
     fr.keep_case = a.lcase_masking;
-    long qindex = 0, reports = 0;
+    fr.alphabet = query_is_nucl(a.prog) ? FASTA_NUCL : FASTA_PROT;
+    long qindex = 0;
     if (split_by_queries(&a, &o, &db, nthreads)) {
         /* CBlastNodeInputReader uses GetQueryBatchSize, doubled for blastx-fast */
         long bs = o.batch_size * (!strcmp(task, "blastx-fast") ? 2 : 1);
-        reports = run_split_by_queries(&o, a.prog, &db, &fr, &rec, tab, bs, nthreads);
+        run_split_by_queries(&o, a.prog, &db, &fr, &rec, tab, bs, nthreads);
     } else {
         QueryBatch b;
         while (read_batch(&fr, &rec, a.prog, o.batch_size, &qindex, &b)) {
@@ -1647,9 +1650,10 @@ int blast_main(const char* program, int argc, char** argv)
             batch_free(&b, results);
         }
     }
+    if (fr.recno == 0) fprintf(stderr, "Warning: [%s] Query is Empty!\n", a.name);
     fasta_close(&fr);
     fasta_record_free(&rec);
-    if (!reports) formatter_finish(tab);
+    formatter_finish(tab);
     formatter_free(tab);
     free(filter_string);
     if (out != stdout && fclose(out) != 0) die("error writing '%s'", a.out);

@@ -210,10 +210,23 @@ for f in 0 5 15; do
   run report${f}_tblastn    tblastn ndbv_ncbi prot_q.fa
   run report${f}_tblastx    tblastx ndb_ncbi cds_q.fa
 done
-# -mt_mode 1: a complete report per query batch, as NCBI's nodes write them
+# -mt_mode 1: NCBI writes a complete report per query batch (several XML or
+# JSON documents in one file); cblast writes one report, the same as NCBI's
+# with -mt_mode 2 (README, "Known differences")
+run_mt1() { # name prog db query [args...]
+  local name=$1 prog=$2 db=$3 q=$4; shift 4
+  local out_r=$work/out_ref_$name.tsv out_m=$work/out_mb_$name.tsv
+  "$ref/$prog" -query "$work/$q" -db "$work/$db" -outfmt "$fields" -num_threads 4 -mt_mode 2 "$@" > "$out_r" 2>/dev/null
+  "$mb" "$prog" -query "$work/$q" -db "$work/$db" -outfmt "$fields" -num_threads 4 -mt_mode 1 "$@" > "$out_m" 2>/dev/null
+  if cmp -s "$out_r" "$out_m"; then
+    ok "$name ($(wc -l < "$out_r") lines)"
+  else
+    bad "$name ($(wc -l < "$out_r") vs $(wc -l < "$out_m") lines, $(diff "$out_r" "$out_m" | grep -c '^<') differ)"
+  fi
+}
 for f in 0 5 7 15; do
   fields=$f
-  run report${f}_blastp_mtq blastp pdb_ncbi prot_q.fa -num_threads 4 -mt_mode 1
+  run_mt1 report${f}_blastp_mtq blastp pdb_ncbi prot_q.fa
 done
 fields=0
 run report0_limits blastp pdb_ncbi prot_q.fa -num_descriptions 3 -num_alignments 2 -line_length 40
@@ -232,6 +245,22 @@ if "$here/compare_lists.sh" "$ref" "$work" > "$work/lists.log" 2>&1; then
   ok "lists ($(grep -o 'passed [0-9]*' "$work/lists.log"))"
 else
   bad "lists ($(grep -o 'failed [0-9]*' "$work/lists.log"), see $work/lists.log)"
+fi
+
+# makeblastdb -input_type: databases rebuilt from BLAST databases (counted
+# as one)
+if "$here/compare_input_type.sh" "$ref" "$work" > "$work/input_type.log" 2>&1; then
+  ok "makeblastdb -input_type ($(grep -o 'passed [0-9]*' "$work/input_type.log"))"
+else
+  bad "makeblastdb -input_type ($(grep -o 'failed [0-9]*' "$work/input_type.log"), see $work/input_type.log)"
+fi
+
+# FASTA input edge cases: gzip, line ends, comments, invalid residues, an
+# empty query file, -db paths with spaces (counted as one)
+if "$here/compare_inputs.sh" "$ref" "$work" > "$work/inputs.log" 2>&1; then
+  ok "input files ($(grep -o 'passed [0-9]*' "$work/inputs.log"))"
+else
+  bad "input files ($(grep -o 'failed [0-9]*' "$work/inputs.log"), see $work/inputs.log)"
 fi
 
 echo

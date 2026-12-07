@@ -112,6 +112,19 @@ c() { # program args...: compare stdout, stderr and the exit status
   "$ref/$prog" "$@" > $o.n.out 2> $o.n.err; local rn=$?
   "$mb" "$prog" "$@" > $o.c.out 2> $o.c.err; local rc=$?
   sed -i -e 's/(CFileException.*//' -e 's|"[^"]*/\(ncbi[a-z]*\.cpp\)"|"\1"|' $o.n.err $o.c.err
+  if [ $rn = 255 ] && grep -q '^Error: NCBI C++ Exception' $o.n.err; then
+    # NCBI's uncaught exceptions (a missing list file, a taxid that is not
+    # a number): cblast gives a plain error and status 1 instead (README,
+    # "Known differences"); the output must be the same
+    if [ $rc = 1 ] && cmp -s $o.n.out $o.c.out && grep -q ": error: " $o.c.err &&
+       ! grep -q 'Exception' $o.c.err; then
+      pass=$((pass+1))
+    else
+      fail=$((fail+1))
+      failed+=("$n: $prog $* (NCBI exception case)")
+    fi
+    return
+  fi
   if [ $rn = $rc ] && cmp -s $o.n.out $o.c.out && cmp -s $o.n.err $o.c.err; then
     pass=$((pass+1))
   else

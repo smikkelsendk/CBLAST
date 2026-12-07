@@ -1299,13 +1299,6 @@ void formatter_write_batch(Formatter* t, const QueryBatch* b, const BlastHSPResu
 
 void formatter_set_per_node(Formatter* t) { t->per_node = 1; }
 
-void formatter_reset(Formatter* t)
-{
-    fmt_clear_query_cache(t);
-    t->started = 0;
-    t->queries_done = 0;
-}
-
 void formatter_finish(Formatter* t)
 {
     switch (t->kind) {

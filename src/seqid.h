@@ -51,6 +51,10 @@ typedef struct {
     int nlinks, has_links;
     int64_t pig;            /* first other-info value != -1, else -1 */
     int bl2seq;             /* a -subject sequence: ids[0] is Subject_<n> */
+    /* the encoded fields after taxid (memberships, links, other-info,
+       taxids) as decoded; defline_set_encode writes them back verbatim */
+    unsigned char* tail;
+    size_t tail_len;
 } Defline;
 
 typedef struct {

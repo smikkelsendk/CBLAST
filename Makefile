@@ -11,7 +11,7 @@
 
 CC      ?= cc
 # <NCBI BLAST+ version>-<n>: the n-th CBLAST release on that NCBI version
-VERSION := 2.17.0-1
+VERSION := 2.17.0-2
 CFLAGS  ?= -O3
 # 'override' keeps these when CFLAGS is given on the command line.
 # -ffp-contract=off: no fused multiply-add, so floating point results (e-values,

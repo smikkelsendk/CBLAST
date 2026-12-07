@@ -195,6 +195,7 @@ void subjects_read(SubjectSet* set, BlastDb* db, const char* path, EBlastProgram
     FastaRecord rec = {0};
     fasta_open(&fr, path);
     fr.keep_case = lcase;
+    fr.alphabet = set->is_prot ? FASTA_PROT : FASTA_NUCL;
     int cap = 0;
     Query q;
     while (fasta_next(&fr, &rec)) {

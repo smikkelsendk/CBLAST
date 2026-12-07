@@ -122,3 +122,31 @@ alias_nest.txt      blastp -query q.fa -db lnest -evalue 1e10
 alias_nucl.tsv      blastn -query nq.fa -db lnsi -evalue 1e5 -outfmt "6 sseqid sallseqid evalue"
 alias_dbcmd.fa      blastdbcmd -db lsi -entry all
 alias_dbcmd_rng.txt blastdbcmd -db "lmix lrng" -entry all -outfmt "%o %a"
+
+# makeblastdb -input_type blastdb: databases rebuilt from BLAST databases
+db  makeblastdb -in idprot -input_type blastdb -dbtype prot -out idcopy -blastdb_version 4
+db  makeblastdb -in "lmix idprot" -input_type blastdb -dbtype prot -out pmerge -title merged -blastdb_version 4
+db  makeblastdb -in lsi -input_type blastdb -dbtype prot -out lsicopy -taxid 4321 -blastdb_version 4
+db  makeblastdb -in nuclvol -input_type blastdb -dbtype nucl -out nvcopy -blastdb_version 4
+itype_copy.txt      blastdbcmd -db idcopy -entry all -outfmt "%o %a %g %T %l %t"
+itype_merge.txt     blastdbcmd -db pmerge -entry all -outfmt "%o %a %T %l %t"
+itype_alias.fa      blastdbcmd -db lsicopy -entry all
+itype_lookup.txt    blastdbcmd -db pmerge -entry "XP_000000.1,NP_000003.2,P00001,gnl|mydb|id5,5XY4_A,1003" -outfmt "%o %a %t"
+itype_search.tsv    blastp -query q.fa -db pmerge -evalue 1e5 -outfmt "6 std staxids"
+itype_nucl.txt      blastn -query nucl_q.fa -db nvcopy -evalue 1e-5
+
+# FASTA input as NCBI reads it: gzip-compressed, CR line ends, characters
+# that are not residues (left out, not replaced)
+db  makeblastdb -in in_gz.fa.gz -dbtype prot -out ingz -title gz -parse_seqids -blastdb_version 4
+db  makeblastdb -in in_cr.fa -dbtype nucl -out incr -title cr -blastdb_version 4
+db  makeblastdb -in in_badres.fa -dbtype nucl -out inbad -title bad -blastdb_version 4
+db  makeblastdb -in in_badres_p.fa -dbtype prot -out inbadp -title badp -blastdb_version 4
+in_gz.txt           blastdbcmd -db ingz -entry all -outfmt "%o %a %l %t"
+in_cr.txt           blastdbcmd -db incr -entry all -outfmt "%o %l %s"
+in_badres.txt       blastdbcmd -db inbad -entry all -outfmt "%o %l %s"
+in_badres_p.txt     blastdbcmd -db inbadp -entry all -outfmt "%o %l %s"
+in_cr_q.tsv         blastn -query in_cr.fa -db nucl -outfmt "6 std qlen" -evalue 1e-10
+in_badq_n.tsv       blastn -query in_badres.fa -db nucl -outfmt "6 std qlen" -evalue 1e-10
+in_badq_x.tsv       blastx -query in_badres.fa -db prot -outfmt "6 std qlen"
+in_badq_p.tsv       blastp -query in_badres_p.fa -db prot -outfmt "6 std qlen"
+in_badq_tn.tsv      tblastn -query in_badres_p.fa -db nucl -outfmt "6 std qlen"

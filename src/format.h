@@ -23,7 +23,6 @@ void formatter_write_batch(Formatter* f, const QueryBatch* batch,
 /* what follows the last query (outfmt 7 trailer, report epilog, JSON end) */
 void formatter_finish(Formatter* f);
 /* start a new report after formatter_finish (query numbers from 1 again) */
-void formatter_reset(Formatter* f);
 /* -mt_mode 1: tag warnings with the batch's query range, as NCBI's nodes do */
 void formatter_set_per_node(Formatter* t);
 

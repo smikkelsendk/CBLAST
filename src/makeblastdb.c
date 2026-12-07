@@ -3,10 +3,12 @@
  * The files written are byte-for-byte what NCBI's makeblastdb produces for
  * the same input with -blastdb_version 4 (apart from the creation date), so
  * databases are interchangeable between cblast and NCBI BLAST+.
- * ISAM id indexes (.pni/.psi/...) are not written; they are only needed for
- * looking sequences up by accession, not for searching.
+ * With -parse_seqids (always with -input_type blastdb) the id indexes
+ * (.pni/.psi/...) are written too.
  */
 #define _POSIX_C_SOURCE 200809L
+#include "blastdb.h"
+#include "dbfilter.h"
 #include "fasta.h"
 #include "ncbi_random.h"
 #include "seqid.h"
@@ -581,7 +583,7 @@ static void writer_finish(DbWriter* w)
 }
 
 /* "Dec 3, 2026  2:25 PM" */
-static char* blastdb_date(void)
+static char* creation_date(void)
 {
     static const char* mon[] = {"Jan", "Feb", "Mar", "Apr", "May", "Jun",
                                 "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
@@ -713,6 +715,7 @@ static void check_duplicates(IdSet* set, const DeflineSet* ds)
 {
     for (int i = 0; i < ds->n; i++) {
         for (int k = 0; k < ds->lines[i].nids; k++) {
+            if (seqid_is_bl_ord_id(&ds->lines[i].ids[k])) continue;
             Buf b = {0};
             seqid_fasta_string(&ds->lines[i].ids[k], &b);
             buf_putc(&b, 0);
@@ -728,9 +731,12 @@ static void check_duplicates(IdSet* set, const DeflineSet* ds)
 static void usage(void)
 {
     fprintf(stderr,
-            "usage: makeblastdb -in FILE -dbtype nucl|prot [-out NAME] [-title TEXT]\n"
-            "                   [-parse_seqids] [-taxid N] [-max_file_sz BYTES]\n"
-            "  Builds a BLAST database (format version 4) from FASTA.\n"
+            "usage: makeblastdb -in FILE -dbtype nucl|prot [-input_type fasta|blastdb]\n"
+            "                   [-out NAME] [-title TEXT] [-parse_seqids] [-taxid N]\n"
+            "                   [-max_file_sz BYTES] [-randomize]\n"
+            "  Builds a BLAST database (format version 4) from FASTA, or from existing\n"
+            "  BLAST databases with -input_type blastdb (-in then names one or more\n"
+            "  databases, separated by spaces; -randomize shuffles their sequences).\n"
             "  -in -  reads FASTA from standard input.\n");
     exit(1);
 }
@@ -753,10 +759,96 @@ static uint64_t parse_size(const char* s)
     return r;
 }
 
+/* -input_type blastdb (CRawSeqDBSource): every sequence of the source
+   databases is copied as stored (packed bases and ambiguity data are not
+   re-encoded), with its deflines; the ids are always indexed. */
+static void add_from_blastdb(DbWriter* w, BlastDb* db, int has_taxid, int64_t taxid,
+                             int randomize)
+{
+    int n = 0;
+    int* oids = xmalloc(((size_t)db->num_oids + 1) * sizeof *oids);
+    unsigned char* walk = dbfilter_walk(db, !db->alias_need_scan);
+    for (int oid = 0; oid < db->num_oids; oid++)
+        if (walk ? walk[oid] : dbfilter_included(db, oid)) oids[n++] = oid;
+    free(walk);
+    if (randomize) { /* NCBI shuffles with a time-seeded generator too */
+        NcbiRandom rnd;
+        ncbi_random_seed(&rnd, (uint32_t)time(NULL));
+        for (int i = n - 1; i > 0; i--) {
+            int j = (int)(ncbi_random_get(&rnd) % (uint32_t)(i + 1));
+            int t = oids[i];
+            oids[i] = oids[j];
+            oids[j] = t;
+        }
+    }
+    Buf hdr = {0};
+    IdSet ids_seen = {0};
+    for (int i = 0; i < n; i++) {
+        int oid = oids[i], local;
+        const DbVolume* v = blastdb_volume(db, oid, &local);
+        int len = blastdb_seq_length(db, oid);
+        uint32_t s0 = rd_be32(v->seq_off + 4 * (size_t)local);
+        uint32_t s1 = rd_be32(v->seq_off + 4 * (size_t)(local + 1));
+        uint32_t a0 = w->is_prot ? s1 : rd_be32(v->amb_off + 4 * (size_t)local);
+        if (w->is_prot) s1--; /* the NUL after each protein */
+        Buf seq = {(unsigned char*)v->seq.data + s0, (w->is_prot ? s1 : a0) - s0, 0};
+        Buf amb = {(unsigned char*)v->seq.data + a0, w->is_prot ? 0 : s1 - a0, 0};
+        if (seq.len == 0) die("Error in raw data: no sequence");
+
+        DeflineSet ds;
+        if (blastdb_deflines(db, oid, &ds) != 0 || ds.n == 0)
+            die("Error in raw data: no headers provided");
+        for (int k = 0; k < ds.n; k++) { /* CTaxIdSet::FixTaxId (0: not set) */
+            if (has_taxid && taxid != 0) ds.lines[k].taxid = taxid;
+            else if (!ds.lines[k].has_taxid) ds.lines[k].taxid = 0;
+            ds.lines[k].has_taxid = 1;
+        }
+        hdr.len = 0;
+        defline_set_encode(&ds, &hdr);
+        if (!writer_fits(w, hdr.len, &seq, &amb, &ds)) writer_next_volume(w);
+        check_duplicates(&ids_seen, &ds);
+        writer_add(w, &hdr, &seq, &amb, len, &ds);
+        defline_set_free(&ds);
+    }
+    buf_free(&hdr);
+    idset_free(&ids_seen);
+    free(oids);
+}
+
+/* SeqDB_SplitQuoted: names separated by spaces, a "quoted" name may
+   contain spaces; the quotes are removed */
+static void split_quoted(const char* s, StrList* out)
+{
+    const char* begin = s;
+    int quoted = 0;
+    for (const char* p = s;; p++) {
+        int end = !*p || (quoted ? *p == '"' : (*p == ' ' || *p == '"'));
+        if (end) {
+            if (p > begin) strlist_add(out, xstrndup(begin, (size_t)(p - begin)));
+            if (!*p) break;
+            quoted = !quoted && *p == '"';
+            begin = p + 1;
+        }
+    }
+}
+
+/* a whole name in quotes, as some programs pass paths: the name without
+   them (NCBI makes a file name with the quotes and then fails) */
+static const char* unquote(const char* s, char** owned)
+{
+    size_t n = strlen(s);
+    if (n >= 2 && s[0] == '"' && s[n - 1] == '"' && !memchr(s + 1, '"', n - 2)) {
+        *owned = xstrndup(s + 1, n - 2);
+        return *owned;
+    }
+    return s;
+}
+
 int makeblastdb_main(int argc, char** argv)
 {
     const char *in = NULL, *dbtype = NULL, *out = NULL, *title = NULL;
-    int parse_seqids = 0, has_taxid = 0;
+    const char* input_type = "fasta";
+    int parse_seqids = 0, has_taxid = 0, randomize = 0;
     int64_t taxid = 0;
     uint64_t max_file = 3000000000ull;
 
@@ -767,6 +859,8 @@ int makeblastdb_main(int argc, char** argv)
         else if (!strcmp(a, "-dbtype") && v) { dbtype = v; i++; }
         else if (!strcmp(a, "-out") && v) { out = v; i++; }
         else if (!strcmp(a, "-title") && v) { title = v; i++; }
+        else if (!strcmp(a, "-input_type") && v) { input_type = v; i++; }
+        else if (!strcmp(a, "-randomize")) randomize = 1;
         else if (!strcmp(a, "-parse_seqids")) parse_seqids = 1;
         else if (!strcmp(a, "-taxid") && v) { taxid = strtoll(v, NULL, 10); has_taxid = 1; i++; }
         else if (!strcmp(a, "-max_file_sz") && v) { max_file = parse_size(v); i++; }
@@ -782,99 +876,157 @@ int makeblastdb_main(int argc, char** argv)
         }
         else die("unknown or incomplete argument '%s' (see -help)", a);
     }
-    if (!in || !dbtype) usage();
+    if (!dbtype) usage();
+    if (!in) in = "-"; /* NCBI's default */
     int is_prot;
     if (!strcmp(dbtype, "prot")) is_prot = 1;
     else if (!strcmp(dbtype, "nucl")) is_prot = 0;
     else die("-dbtype must be 'nucl' or 'prot'");
+    int from_db = 0;
+    if (!strcmp(input_type, "blastdb")) from_db = 1;
+    else if (!strcmp(input_type, "asn1_bin") || !strcmp(input_type, "asn1_txt"))
+        die("-input_type %s is not supported by cblast (use fasta or blastdb)", input_type);
+    else if (strcmp(input_type, "fasta") != 0)
+        die("-input_type must be 'fasta', 'blastdb', 'asn1_bin' or 'asn1_txt'");
+    if (randomize && !from_db)
+        die("Option randomize is only applicable to blastdb input type");
+    char *out_owned = NULL, *in_owned = NULL;
+    if (out) out = unquote(out, &out_owned);
+    StrList inputs = {0};
+    split_quoted(in, &inputs);
+    if (inputs.n == 0) die("No valid input FASTA file or BLAST db is found.");
+    if (from_db && (!out || !strcmp(out, unquote(in, &in_owned))))
+        die("Cannot create a BLAST database from an existing one without changing the "
+            "output name, please provide a (different) database name using -out");
     if (!out) {
-        if (!strcmp(in, "-")) die("-out is required when reading standard input");
-        out = in;
+        /* NCBI uses -in as given; a single quoted name works here too */
+        if (inputs.n > 1 || !strcmp(inputs.items[0], "-"))
+            die("Please provide a database name using -out");
+        out = inputs.items[0];
     }
-    if (!title) title = (!strcmp(in, "-")) ? out : in;
+    if (!*out || !strcmp(out, "-")) die("Please provide a database name using -out");
+
+    BlastDb src;
+    memset(&src, 0, sizeof src);
+    if (from_db) {
+        if (!blastdb_exists(in, is_prot))
+            die("No valid input FASTA file or BLAST db is found.");
+        blastdb_open(&src, in, is_prot);
+        DbListOpts lists;
+        memset(&lists, 0, sizeof lists);
+        dbfilter_apply(&src, &lists, "makeblastdb"); /* alias-file filters */
+        if (!title) {
+            if (src.nparts > 1) die("Please provide a title using -title");
+            title = src.info_title;
+        }
+        parse_seqids = 1; /* x_ShouldParseSeqIds */
+    }
+    if (!title) title = in;
+    if (!strcmp(title, "-")) die("Please provide a title using -title");
 
     atexit(remove_partial);
     DbWriter w = {0};
     w.is_prot = is_prot;
     w.out = xstrdup(out);
     w.title = xstrdup(title);
-    w.date = blastdb_date();
+    w.date = creation_date();
     w.max_file = max_file;
     w.index = parse_seqids;
     vol_open(&w);
 
+    if (from_db) {
+        add_from_blastdb(&w, &src, has_taxid, taxid, randomize);
+        if (w.total_oids == 0) die("no sequences found in '%s'", in);
+        writer_finish(&w);
+        g_finished = 1;
+        printf("Created %s BLAST database '%s' (format version 4)\n",
+               is_prot ? "protein" : "nucleotide", out);
+        printf("  title: %s\n  sequences: %d\n  letters: %llu\n  volumes: %d\n", title,
+               w.total_oids, (unsigned long long)w.total_letters, w.vol_names.n);
+        blastdb_close(&src);
+        return 0;
+    }
+
     FastaReader fr;
     FastaRecord rec = {0};
-    fasta_open(&fr, in);
     Buf hdr = {0}, seq = {0}, amb = {0};
     unsigned char* na4 = NULL;
     size_t na4_cap = 0;
     long skipped = 0;
     IdSet ids_seen = {0};
 
-    while (fasta_next(&fr, &rec)) {
-        if (rec.len == 0) {
-            skipped++;
-            continue;
-        }
-        if (rec.len > 0x7FFFFFFF) die("sequence '%s' is too long", rec.defline);
-        int len = (int)rec.len;
-        hdr.len = seq.len = amb.len = 0;
-        if (is_prot) {
-            buf_reserve(&seq, rec.len);
-            for (size_t i = 0; i < rec.len; i++) {
-                unsigned char c = (unsigned char)rec.seq[i];
-                unsigned char code;
-                if (c == '-') code = 0;
-                else {
-                    code = AMINOACID_TO_NCBISTDAA[c];
-                    if (code == 0) {
-                        warn("invalid residue '%c' in '%s'; using X", c, rec.defline);
-                        code = AMINOACID_TO_NCBISTDAA['X'];
+    for (int file = 0; file < inputs.n; file++) {
+        fasta_open(&fr, inputs.items[file]);
+        fr.alphabet = is_prot ? FASTA_PROT : FASTA_NUCL;
+        while (fasta_next(&fr, &rec)) {
+            if (rec.no_defline)
+                die("Input doesn't start with a defline or comment around line %ld",
+                    rec.lineno);
+            if (rec.dropped)
+                warn("ignoring %ld invalid residue(s) in '%s'", rec.dropped, rec.defline);
+            if (rec.len == 0) {
+                skipped++;
+                continue;
+            }
+            if (rec.len > 0x7FFFFFFF) die("sequence '%s' is too long", rec.defline);
+            int len = (int)rec.len;
+            hdr.len = seq.len = amb.len = 0;
+            if (is_prot) {
+                buf_reserve(&seq, rec.len);
+                for (size_t i = 0; i < rec.len; i++) {
+                    unsigned char c = (unsigned char)rec.seq[i];
+                    unsigned char code;
+                    if (c == '-') code = 0;
+                    else {
+                        code = AMINOACID_TO_NCBISTDAA[c];
+                        if (code == 0) {
+                            warn("invalid residue '%c' in '%s'; using X", c, rec.defline);
+                            code = AMINOACID_TO_NCBISTDAA['X'];
+                        }
                     }
+                    seq.data[seq.len++] = code;
                 }
-                seq.data[seq.len++] = code;
-            }
-        } else {
-            if (rec.len > na4_cap) {
-                na4_cap = rec.len;
-                na4 = xrealloc(na4, na4_cap);
-            }
-            for (size_t i = 0; i < rec.len; i++) {
-                unsigned char c = (unsigned char)rec.seq[i];
-                if (c == 'U') c = 'T';
-                unsigned char code;
-                if (c == '-') code = 0;
-                else {
-                    code = IUPACNA_TO_NCBI4NA[c];
-                    if (code == 0) {
-                        warn("invalid base '%c' in '%s'; using N", c, rec.defline);
-                        code = 0xF;
+            } else {
+                if (rec.len > na4_cap) {
+                    na4_cap = rec.len;
+                    na4 = xrealloc(na4, na4_cap);
+                }
+                for (size_t i = 0; i < rec.len; i++) {
+                    unsigned char c = (unsigned char)rec.seq[i];
+                    if (c == 'U') c = 'T';
+                    unsigned char code;
+                    if (c == '-') code = 0;
+                    else {
+                        code = IUPACNA_TO_NCBI4NA[c];
+                        if (code == 0) {
+                            warn("invalid base '%c' in '%s'; using N", c, rec.defline);
+                            code = 0xF;
+                        }
                     }
+                    na4[i] = code;
                 }
-                na4[i] = code;
+                pack_nucleotide(na4, len, &seq, &amb);
             }
-            pack_nucleotide(na4, len, &seq, &amb);
-        }
-        /* BL_ORD_ID ids hold the OID within the volume: like WriteDB, build
-           the header for the current volume and rebuild it if the record
-           has to go to a new one */
-        DeflineSet ds;
-        build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
-        hdr.len = 0;
-        defline_set_encode(&ds, &hdr);
-        if (!writer_fits(&w, hdr.len, &seq, &amb, &ds)) {
-            writer_next_volume(&w);
-            defline_set_free(&ds);
+            /* BL_ORD_ID ids hold the OID within the volume: like WriteDB, build
+               the header for the current volume and rebuild it if the record
+               has to go to a new one */
+            DeflineSet ds;
             build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
             hdr.len = 0;
             defline_set_encode(&ds, &hdr);
+            if (!writer_fits(&w, hdr.len, &seq, &amb, &ds)) {
+                writer_next_volume(&w);
+                defline_set_free(&ds);
+                build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
+                hdr.len = 0;
+                defline_set_encode(&ds, &hdr);
+            }
+            if (parse_seqids) check_duplicates(&ids_seen, &ds);
+            writer_add(&w, &hdr, &seq, &amb, len, &ds);
+            defline_set_free(&ds);
         }
-        if (parse_seqids) check_duplicates(&ids_seen, &ds);
-        writer_add(&w, &hdr, &seq, &amb, len, &ds);
-        defline_set_free(&ds);
+        fasta_close(&fr);
     }
-    fasta_close(&fr);
     fasta_record_free(&rec);
     if (w.total_oids == 0) die("no sequences found in '%s'", in);
     writer_finish(&w);
@@ -901,5 +1053,8 @@ int makeblastdb_main(int argc, char** argv)
     free(w.out);
     free(w.title);
     free(w.date);
+    strlist_free(&inputs);
+    free(out_owned);
+    free(in_owned);
     return 0;
 }
