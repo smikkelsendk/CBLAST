@@ -325,6 +325,39 @@ Known differences:
   using its accession table. RefSeq accessions (`NM_...`, `NP_...`, `NZ_...`, ...)
   and prefixed ids (`gb|...`, `emb|...`, `sp|...`) are handled as in NCBI.
 
+## Performance
+
+Real data, against NCBI BLAST+ 2.17.0 (the static build), on an Intel
+i9-13900K (Linux); the median of 3 runs, and the peak memory. The searches use
+the same NCBI-built version 5 databases, and every run wrote the same output as
+NCBI's (`bench/prepare.sh` fetches the data, `bench/run.sh` runs it).
+
+| | NCBI BLAST+ | cblast | memory NCBI / cblast |
+|---|---:|---:|---:|
+| makeblastdb Swiss-Prot (576,073 proteins) | 3.8 s | 0.6 s | 27 / 28 MB |
+| makeblastdb Swiss-Prot -parse_seqids | 4.6 s | 1.0 s | 103 / 225 MB |
+| makeblastdb Swiss-Prot -parse_seqids -taxid_map | 5.4 s | 1.5 s | 151 / 246 MB |
+| makeblastdb Swiss-Prot -parse_seqids, version 4 | 5.2 s | 1.2 s | 198 / 248 MB |
+| makeblastdb 12 bacterial genomes (43 Mb) -parse_seqids | 0.6 s | 0.1 s | 37 / 16 MB |
+| makeblastdb human chr21 + chr22 (97 Mb) | 0.9 s | 0.2 s | 230 / 111 MB |
+| start-up (blastp, 1 protein against itself) | 0.5 s | 0.0 s | 23 / 4 MB |
+| blastp 200 proteins vs Swiss-Prot, 1 thread | 252.1 s | 222.5 s | 402 / 295 MB |
+| blastp 200 proteins vs Swiss-Prot, 8 threads | 38.0 s | 32.9 s | 426 / 291 MB |
+| blastx 100 x 1.5 kb of E. coli vs Swiss-Prot, 8 threads | 38.2 s | 37.0 s | 295 / 258 MB |
+| tblastn 1000 proteins vs 12 genomes, 8 threads | 11.9 s | 10.2 s | 344 / 156 MB |
+| tblastx 60 x 2 kb of E. coli vs 12 genomes, 8 threads | 13.5 s | 12.7 s | 243 / 188 MB |
+| megablast 12 genomes vs 12 genomes, 8 threads | 3.3 s | 3.0 s | 867 / 1049 MB |
+| dc-megablast E. coli genome vs 12 genomes, 8 threads | 22.1 s | 20.6 s | 598 / 574 MB |
+| blastn 3000 x 1 kb of E. coli vs 12 genomes, 8 threads | 6.7 s | 6.1 s | 179 / 85 MB |
+| megablast 12 human mRNAs vs chr21 + chr22, 8 threads | 2.4 s | 1.4 s | 208 / 98 MB |
+
+The search engine is NCBI's, so the searches themselves take about as long;
+cblast saves NCBI's start-up (about half a second per run, which dominates
+small searches) and some of the time around the engine: database reading,
+formatting, threads. makeblastdb is 3 to 6 times faster. With `-parse_seqids`
+it holds the id tables in memory to sort them, which takes about twice
+NCBI's memory.
+
 ## License
 
 CBLAST's own code is under the MIT license (`LICENSE`). It includes the NCBI
