@@ -1,0 +1,20 @@
+01000 11
+sp|P00001.2|N1_HUMAN 12
+AAB00002 13
+5XY4_A 14
+id5 15
+lcl|loc6 16
+gb|AAC00007.1| 17
+loc8	18
+loc9 19 extra
+  loc10 20  
+loc11 -21
+loc12 22
+np_000013.5 23
+loc14 +24
+loc15 2147483647
+nothere 99
+mydb:id5 98
+LOC6 97
+loc11 -25
+

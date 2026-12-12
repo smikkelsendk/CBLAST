@@ -279,6 +279,25 @@ for d in mix5 nmix5 big5; do
   BLASTDB=. same blastdbcmd $d -taxids 9606 -outfmt "%o %a %T"
 done
 same blastdbcmd mix5 -entry_batch si2.txt -outfmt "%o %a"
+
+# built by cblast from FASTA with -taxid_map, as mix5 and nmix5 are by NCBI:
+# the same taxids, and taxid filtering on them alike in NCBI and cblast
+"$mb" makeblastdb -in mix.fa -dbtype prot -parse_seqids -taxid_map mix_map.txt -out fmix5 \
+  > /dev/null || { echo "cblast makeblastdb -taxid_map failed"; exit 2; }
+"$mb" makeblastdb -in nmix.fa -dbtype nucl -parse_seqids -taxid_map nmix_map.txt -out fnmix5 \
+  > /dev/null || { echo "cblast makeblastdb -taxid_map failed"; exit 2; }
+for d in mix5 nmix5; do
+  n=$((n+1))
+  if [ "$("$ref/blastdbcmd" -db $d -entry all -outfmt "%o %a %T")" = \
+       "$("$ref/blastdbcmd" -db f$d -entry all -outfmt "%o %a %T")" ]; then pass=$((pass+1))
+  else fail=$((fail+1)); failed+=("$n: taxids of f$d (cblast -taxid_map) and $d (NCBI)"); fi
+done
+for o in "-taxids 9606" "-taxids 9606,562 -no_taxid_expansion" "-taxidlist tl.txt" \
+         "-negative_taxids 9606 -no_taxid_expansion"; do
+  c blastp -query q.fa -db fmix5 -evalue 1e10 $o -outfmt "$F"
+  c blastn -query nq.fa -db fnmix5 -evalue 1e5 $o
+  c blastdbcmd -db fmix5 ${o/negative_/} -outfmt "%o %a %T"
+done
 BLASTDB=sq c blastdbcmd -db mix5 -taxids 1 -outfmt "%o %T"
 BLASTDB=sq c blastdbcmd -db mix5 -taxids 9606 -outfmt "%o %T"
 BLASTDB=sq c blastdbcmd -db mix5 -taxids 1 -outfmt "%o %T" -target_only

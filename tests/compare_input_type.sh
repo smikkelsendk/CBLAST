@@ -42,7 +42,7 @@ import os, subprocess, sys
 n, dump = sys.argv[1], sys.argv[2]
 def files(d):
     return sorted(f[len(n):] for f in os.listdir(d)
-                  if f.startswith(n + '.') and not f.endswith('js'))
+                  if f.startswith(n + '.') and not f.endswith('js') and not f.endswith('.err'))
 def norm(path):
     if path[-2:] in ('db', 'tf'):  # LMDB: the contents
         return subprocess.run([sys.executable, '-I', dump, path], check=True,
@@ -109,6 +109,9 @@ bdb title   sps4  prot -title "a new title"
 bdb tax     sps4  prot -taxid 7
 bdb tax5    sp5   prot -taxid 0
 bdb ntax    snv4  nucl -taxid 42
+bdb tmap    lmix  prot -parse_seqids -taxid_map mix_map.txt
+bdb tmapn   lnmix nucl -parse_seqids -taxid_map nmix_map.txt -max_file_sz 30k
+bdb tmap0   sp5   prot -parse_seqids -taxid_map mix_map.txt
 bdb vols    sp4   prot -max_file_sz 20k
 bdb nvols   sn4   nucl -max_file_sz 30k
 bdb volsidx lmix  prot -max_file_sz 5k

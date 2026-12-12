@@ -1707,6 +1707,64 @@ char* idkey_simplify(const char* text, int is_prot)
     return k;
 }
 
+char* idkey_taxmap_id(const SeqId* id)
+{
+    Buf b = {0};
+    if (id->type == SID_GENERAL) { /* fLabel_GeneralDbIsContent: the tag */
+        if (id->is_num) {
+            char t[32];
+            snprintf(t, sizeof t, "%lld", (long long)id->num);
+            buf_put(&b, t, strlen(t));
+        } else if (id->str) {
+            buf_put(&b, id->str, strlen(id->str));
+        }
+    } else {
+        seqid_label_content(id, 0, &b);
+        if (is_textseq_type(id->type) && id->acc)
+            for (size_t i = 0; i < b.len; i++) b.data[i] = (unsigned char)toupper(b.data[i]);
+    }
+    buf_putc(&b, 0);
+    return (char*)b.data;
+}
+
+char* idkey_taxmap(const char* text, int is_prot, int* bad)
+{
+    *bad = 0;
+    if (all_digits(text)) { /* a gi */
+        errno = 0;
+        char* end;
+        unsigned long long g = strtoull(text, &end, 10);
+        if (errno || g > 0x7FFFFFFFFFFFFFFFull) {
+            *bad = 1;
+            return NULL;
+        }
+        if (g == 0) return NULL;
+        char t[32];
+        snprintf(t, sizeof t, "%llu", g);
+        return xstrdup(t);
+    }
+    if (strchr(text, '|')) {
+        if (!looks_like_fasta_id(text)) return NULL;
+        SeqId* ids = NULL;
+        int n = seqid_parse_fasta(text, is_prot, &ids);
+        char* r = n > 0 ? idkey_taxmap_id(&ids[0]) : NULL;
+        for (int i = 0; i < n; i++) seqid_free(&ids[i]);
+        free(ids);
+        if (r && !*r) {
+            free(r);
+            r = NULL;
+        }
+        return r;
+    }
+    if (is_accession(text)) {
+        const char* dot = strchr(text, '.');
+        char* r = dot ? xstrndup(text, (size_t)(dot - text)) : xstrdup(text);
+        for (char* p = r; *p; p++) *p = (char)toupper((unsigned char)*p);
+        return r;
+    }
+    return xstrdup(text); /* "lcl|" + text */
+}
+
 char* idkey_v5(const char* text, int is_prot)
 {
     /* parsed without fParse_RawGI: a number is a local id, not a gi */

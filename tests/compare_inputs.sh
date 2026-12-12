@@ -8,7 +8,11 @@
 #     (makeblastdb refuses it), -query left out (standard input);
 #   - cblast only: gzipped queries and -subject files, a UTF-8 byte order
 #     mark, corrupt gzip data and other compressions (clear errors), an
-#     empty query file (valid XML and JSON), -db paths with spaces.
+#     empty query file (valid XML and JSON), -db paths with spaces;
+#   - makeblastdb -taxid_map files: the same taxids as NCBI's for the lines
+#     NCBI reads; cblast also reads fields separated by several spaces and
+#     lines ended by a lone CR, skips lines of spaces (NCBI crashes), and
+#     gives plain errors for bad numbers (NCBI: an exception dump).
 #
 # usage: tests/compare_inputs.sh REF_BIN WORKDIR
 set -u
@@ -17,7 +21,8 @@ mb=$(cd "$here/.." && pwd)/cblast
 ref=$(cd "$1" && pwd)
 w=$2/inputs
 mkdir -p "$w"
-cp "$here"/data/prot_db.fa "$here"/data/nucl_db.fa "$here"/data/prot_q.fa "$here"/data/nucl_q.fa "$w"/
+cp "$here"/data/prot_db.fa "$here"/data/nucl_db.fa "$here"/data/prot_q.fa "$here"/data/nucl_q.fa \
+   "$here"/data/tmap.fa "$here"/data/tmap_map.txt "$w"/
 cd "$w" || exit 2
 pass=0 fail=0
 failed=()
@@ -202,6 +207,55 @@ same_out db_space "blastp -query prot_q.fa -db 'my dir/db' -outfmt 6" \
                   "blastp -query prot_q.fa -db '\"my dir/db\"' -outfmt 6"
 same_out db_space2 "blastp -query prot_q.fa -db 'my dir/db' -outfmt 6" \
                    "blastp -query prot_q.fa -db pdb -outfmt 6"
+
+# --- makeblastdb -taxid_map ---------------------------------------------
+# the map with CRLF line ends and none after the last line: the same database
+tr -d '\r' < tmap_map.txt | awk 'NF {printf "%s%s", sep, $0; sep = "\r\n"}' > tmap_crlf.txt
+db tmap_crlf -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_crlf.txt
+# cblast only: a line of spaces is skipped (NCBI crashes) and a lone CR ends
+# a line (NCBI reads "loc6 16<CR>loc8 18" as one line of three fields)
+printf 'loc6 16\n   \nloc8 18\rloc10 20\n' > tmap_ws.txt
+"$mb" makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_ws.txt -out c_tws \
+  -title T >/dev/null 2>&1
+if [ "$("$ref/blastdbcmd" -db c_tws -entry loc6,loc8,loc10 -outfmt %T | tr '\n' ' ')" = "16 18 20 " ]
+then ok; else bad "taxid map with a line of spaces and a lone CR"; fi
+# several spaces or tabs between the fields: NCBI ignores such a line
+# (taxid 0), cblast reads it
+printf 'loc6   16\nloc8 \t 18\n' > tmap_sp.txt
+"$mb" makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_sp.txt -out c_tsp \
+  -title T >/dev/null 2>&1
+if [ "$("$ref/blastdbcmd" -db c_tsp -entry loc6,loc8 -outfmt %T | tr '\n' ' ')" = "16 18 " ]; then ok
+else bad "taxid map with several spaces between the fields"; fi
+printf 'loc6 9606 extra\nloc8 7\n' > tmap_3f.txt
+"$mb" makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_3f.txt -out c_t3f \
+  -title T >/dev/null 2>"e_t3f.err"
+if grep -q "1 line(s) of the taxid map 'tmap_3f.txt' ignored" e_t3f.err; then ok
+else bad "taxid map: a line with three fields is reported"; fi
+printf 'loc6 abc\n' > tmap_b1.txt
+printf 'loc6 2147483648\n' > tmap_b2.txt
+printf '99999999999999999999 5\n' > tmap_b3.txt
+printf 'nothere 5\n' > tmap_none.txt
+refuses tmap_nan   "line 1: taxid 'abc' is not a whole number" \
+        makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_b1.txt -out x5
+refuses tmap_big   "line 1: taxid '2147483648'" \
+        makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_b2.txt -out x6
+refuses tmap_gi    "gi '99999999999999999999' is too large" \
+        makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_b3.txt -out x7
+refuses tmap_ps    "needs -parse_seqids" \
+        makeblastdb -in tmap.fa -dbtype prot -taxid_map tmap_map.txt -out x8
+refuses tmap_both  "cannot be used together" \
+        makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid 5 -taxid_map tmap_map.txt -out x9
+refuses tmap_file  "cannot read the taxid map" \
+        makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map no_such_map.txt -out x10
+"$mb" makeblastdb -in tmap.fa -dbtype prot -parse_seqids -taxid_map tmap_none.txt -out c_tnone \
+  -title T >/dev/null 2>"e_tnone.err"
+if [ $? = 0 ] && grep -q "no sequence matched any of the ids" e_tnone.err; then ok
+else bad "taxid map that matches no sequence: a warning"; fi
+# -input_type blastdb: the ids are always parsed, -parse_seqids not needed
+"$mb" makeblastdb -in c_tsp -input_type blastdb -dbtype prot -taxid_map tmap_map.txt \
+  -out c_tbdb >/dev/null 2>&1
+if [ "$("$ref/blastdbcmd" -db c_tbdb -entry loc8,loc10 -outfmt %T | tr '\n' ' ')" = "18 20 " ]; then ok
+else bad "taxid map with -input_type blastdb and no -parse_seqids"; fi
 
 echo "passed $pass, failed $fail"
 for f in "${failed[@]}"; do echo "  failed: $f"; done

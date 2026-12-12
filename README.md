@@ -54,6 +54,7 @@ The tools take the NCBI options for the supported features:
 
     makeblastdb -in prot.fa -dbtype prot -out mydb [-parse_seqids] [-title T] [-taxid N] [-max_file_sz 1GB]
     makeblastdb -in "db1 db2" -input_type blastdb -dbtype prot -out merged -title M   # from BLAST databases
+    makeblastdb -in prot.fa -dbtype prot -out mydb -parse_seqids -taxid_map taxids.txt  # a taxid per sequence
     blastp  -query q.fa -db mydb -evalue 1e-5 -num_threads 8 > report.txt
     blastp  -query q.fa -db mydb -outfmt "6 std qcovs" -out hits.tsv
     blastn  -query q.fa -db nt -task megablast|dc-megablast|blastn|blastn-short
@@ -86,6 +87,12 @@ for it work unchanged for the supported features.
   first `>` line. Gzip-compressed files are decompressed (recognized by their
   content, not the name); bzip2, xz and zstd files give an error, so
   decompress those first (NCBI's makeblastdb reads `.bz2` and `.zst` too).
+* `makeblastdb -taxid_map FILE` gives each sequence its own taxid, for taxid
+  filtering (`-taxids`, `-taxidlist`): one `ID TAXID` line per id, the ids
+  written as in the deflines or without version (`NP_000001`, `P12345`,
+  `5XY4_A`, a gi number, a local id). Ids are matched as NCBI matches them;
+  a sequence whose ids are not in the map gets taxid 0. It needs
+  `-parse_seqids` for FASTA input, and cannot be combined with `-taxid`.
 * `makeblastdb -in` takes one or more names separated by spaces; a name in
   double quotes may contain spaces (`-in '"/my dir/a.fa" b.fa'`), as in NCBI.
   With no `-title` the title is `-in` as given, quotes included, as in NCBI.
@@ -130,7 +137,9 @@ for it work unchanged for the supported features.
   codes, `-evalue`, `-max_target_seqs`, `-max_hsps`, `-perc_identity`,
   `-qcov_hsp_perc`, `-sum_stats`, `-lcase_masking`, the hit filters `-culling_limit`,
   `-best_hit_overhang`, `-best_hit_score_edge` and `-subject_besthit`, `-num_threads`
-  and `-mt_mode`. With threads,
+  and `-mt_mode`. Each program takes the options NCBI's takes (so not
+  `-sum_stats` in blastp, nor gap costs and gapped X-dropoffs in tblastx, which
+  is ungapped). With threads,
   `-mt_mode 0` (the default) chooses like NCBI BLAST+: a large query file and a
   small database give each thread whole query batches (`-mt_mode 1`), otherwise the
   threads share the database (`-mt_mode 2`).
@@ -153,6 +162,10 @@ for it work unchanged for the supported features.
   (cblast stops with an error).
 * `blastdbcmd`: `-ipg`, `-metadata`, masks (`-mask_sequence_with`, `%m` prints
   `none`), `-list`, ASN.1 output (`%b`, `%d`).
+* `makeblastdb`: masking data (`-mask_data`, `-mask_id`, `-mask_desc`,
+  `-gi_mask`, `-gi_mask_name`; the searches do not use database masks),
+  `-oid_masks`, `-hash_index`, `-metadata_output_prefix` (the `.?js` file),
+  `-logfile`.
 
 ## Accuracy
 
@@ -173,7 +186,7 @@ taxid lists and filtering alias files,
 databases, multi-volume databases, every tabular field, and the pairwise, XML and
 JSON output of every program.
 
-With BLAST+ 2.17.0, 163 of 164 comparisons are byte-identical (the other is the
+With BLAST+ 2.17.0, 170 of 171 comparisons are byte-identical (the other is the
 query splitting difference below). `makeblastdb` output
 is byte-identical to NCBI's for the same `-blastdb_version` apart from the creation
 date: the sequence and header files, the id index files written with `-parse_seqids`
@@ -187,7 +200,7 @@ cblast does not write the `.?js` JSON metadata file, which BLAST does not need.
 `tests/compare_dbcmd.sh` runs 1057 `blastdbcmd` comparisons (info, export, ranges,
 strands, output fields, about 60 id forms on version 4 and 5 databases, multi-volume
 databases, batch files); all are identical, stdout and exit status.
-`tests/compare_lists.sh` runs 771 comparisons of restricted searches and
+`tests/compare_lists.sh` runs 785 comparisons of restricted searches and
 databases (gi, seqid and taxid lists, positive and negative, text and binary;
 filtering alias files, nested and combined with lists and other databases;
 `blastdbcmd -tax_info` and `-taxids`; error cases) on version 4 and 5, protein
@@ -196,17 +209,26 @@ stdout, stderr and the exit status are identical (apart from the path of NCBI's
 source file in exception messages). It also checks that NCBI's programs give
 the same results on cblast-built version 5 databases as on NCBI-built ones, and
 cblast's warning and error for gi entries in a version 5 seqid list (below).
-`tests/compare_input_type.sh` runs 73 comparisons of `makeblastdb -input_type
+`tests/compare_input_type.sh` runs 79 comparisons of `makeblastdb -input_type
 blastdb` (NCBI- and cblast-built version 4 and 5 sources, several at once,
 volumes, `-taxid`, filtering alias files, error cases; quoted `-in` names and
 several FASTA files), each writing version 4 and version 5; the files written are
 the same as NCBI's as described above. In 10 more cases NCBI stops writing
 version 5 because a record has only a gi (below), and cblast writes it.
-`tests/compare_inputs.sh` runs 43 checks of FASTA input edge cases (gzip in
+`tests/compare_inputs.sh` runs 55 checks of FASTA input edge cases (gzip in
 every deflate mode and multi-member, CR and CRLF line ends, comment lines,
 invalid residues in databases, queries and subjects of every program, input
-without a defline, standard input) against NCBI, and of the differences
-listed below.
+without a defline, standard input) and of `makeblastdb -taxid_map` files
+against NCBI, and of the differences listed below.
+`tests/compare_params.sh` runs 547 comparisons of every search option of every
+search program, each with one or two values other than the default, in the
+pairwise and a tabular report (output limits and hit filters, scoring and gap
+costs, matrices, word sizes and thresholds, X-dropoffs, SEG, DUST and masking,
+composition-based statistics, genetic codes, strands, tasks, threads, `-subject`
+and `-subject_loc`, `-out`, gi, seqid and taxid lists); stdout, stderr and the
+exit status are identical. Where both refuse the options (an option the
+program does not have, a combination the search engine rejects) the exit
+status is compared, not the wording of the error.
 
 Known differences:
 
@@ -288,6 +310,16 @@ Known differences:
   `blastdbcmd -entry`/`-entry_batch` does not find some ids written in lower
   case on version 5 databases (`1abc_b1`, `np_9.2`), though it finds them on
   version 4. cblast finds them on both.
+* **`makeblastdb -taxid_map` files.** NCBI reads a line only when exactly one
+  space or tab separates the id from the taxid, ignores other lines without a
+  word (so `ID  9606` with two spaces gives taxid 0), crashes on a line of
+  only spaces, does not end a line at a lone CR, and stops with an internal
+  exception dump on a taxid that is not a number. cblast reads fields
+  separated by any number of spaces and tabs, skips blank lines, ends lines at
+  CR, LF or CRLF, warns about lines without two fields, and names the file and
+  line of a bad number. With `-input_type blastdb` cblast does not need
+  `-parse_seqids` (the ids are always parsed). A map that matches no sequence
+  gives a warning (NCBI prints "Error" and also exits with status 0).
 * **Bare accessions with `-parse_seqids`.** A bare GenBank/EMBL/DDBJ accession such
   as `>AB123456.1` is stored as a local id. NCBI classifies it as `dbj|AB123456.1|`
   using its accession table. RefSeq accessions (`NM_...`, `NP_...`, `NZ_...`, ...)

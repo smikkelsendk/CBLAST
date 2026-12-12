@@ -25,6 +25,10 @@ python3 -I "$here/gen_fasta.py" "$work" || exit 2
 # known limitation: bare GenBank/EMBL/DDBJ accessions (">AB123456.1") are
 # local ids in cblast; NCBI classifies them with its accession table
 awk '/^>/{skip = ($1 == ">AB123456.1")} !skip' "$work/ids_nucl.fa" > "$work/ids_nucl_noacc.fa"
+# -taxid_map: id forms and map lines (tmap*), and the list tests' databases
+cp "$here/data/tmap.fa" "$here/data/tmap_map.txt" "$here/data/lists/mix.fa" \
+   "$here/data/lists/mix_map.txt" "$here/data/lists/nmix.fa" "$here/data/lists/nmix_map.txt" \
+   "$work"/ || exit 2
 # NCBI makeblastdb 2.17.0 aborts on a gi-only record when writing version 5
 for f in ids_prot ids_nucl_noacc; do
   awk '/^>/{skip = ($1 ~ /^>gi\|[0-9]+$/)} !skip' "$work/$f.fa" > "$work/${f}_nogi.fa"
@@ -45,7 +49,10 @@ for ver in 5 4; do
   for spec in "prot_db.fa prot" "nucl_db.fa nucl" "nucl.fa nucl" "prot.fa prot" \
               "ids_prot.fa prot -parse_seqids" "ids_nucl_noacc.fa nucl -parse_seqids" \
               "prot_db.fa prot -taxid 9606" "nucl_db.fa nucl -parse_seqids -max_file_sz 60k" \
-              "ids_prot.fa prot -parse_seqids -taxid 562 -max_file_sz 5k"; do
+              "ids_prot.fa prot -parse_seqids -taxid 562 -max_file_sz 5k" \
+              "tmap.fa prot -parse_seqids -taxid_map $work/tmap_map.txt" \
+              "mix.fa prot -parse_seqids -taxid_map $work/mix_map.txt -max_file_sz 8k" \
+              "nmix.fa nucl -parse_seqids -taxid_map $work/nmix_map.txt"; do
     set -- $spec
     fa=$1 type=$2; shift 2
     if [ $ver = 5 ]; then
@@ -278,6 +285,14 @@ if "$here/compare_inputs.sh" "$ref" "$work" > "$work/inputs.log" 2>&1; then
   ok "input files ($(grep -o 'passed [0-9]*' "$work/inputs.log"))"
 else
   bad "input files ($(grep -o 'failed [0-9]*' "$work/inputs.log"), see $work/inputs.log)"
+fi
+
+# every search option of every search program, with values other than the
+# defaults (counted as one)
+if "$here/compare_params.sh" "$ref" "$work" > "$work/params.log" 2>&1; then
+  ok "search options ($(grep -o 'passed [0-9]*' "$work/params.log"))"
+else
+  bad "search options ($(grep -o 'failed [0-9]*' "$work/params.log"), see $work/params.log)"
 fi
 
 echo

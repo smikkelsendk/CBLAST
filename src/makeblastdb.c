@@ -15,6 +15,7 @@
 #include "blastdb.h"
 #include "dbfilter.h"
 #include "fasta.h"
+#include "idkey.h"
 #include "lmdb_write.h"
 #include "ncbi_random.h"
 #include "seqid.h"
@@ -23,6 +24,8 @@
 #include <algo/blast/core/blast_encoding.h>
 
 #include <ctype.h>
+#include <errno.h>
+#include <limits.h>
 #include <stdlib.h>
 #include <string.h>
 #include <strings.h>
@@ -1019,6 +1022,150 @@ static char* creation_date(void)
 /* deflines                                                            */
 /* ------------------------------------------------------------------ */
 
+/* ------------------------------------------------------------------ */
+/* -taxid_map (CTaxIdSet)                                               */
+/* ------------------------------------------------------------------ */
+
+typedef struct {
+    char* key;
+    int32_t taxid;
+    size_t line;
+} TaxMapEntry;
+
+typedef struct {
+    TaxMapEntry* e; /* sorted by key, one per key (the file's last line) */
+    size_t n;
+    int matched;    /* has a defline found its taxid in the map */
+} TaxMap;
+
+static int cmp_taxmap(const void* a, const void* b)
+{
+    const TaxMapEntry* x = a;
+    const TaxMapEntry* y = b;
+    int c = strcmp(x->key, y->key);
+    if (c) return c;
+    return (x->line > y->line) - (x->line < y->line);
+}
+
+/* "ID TAXID" per line.  NCBI takes only lines with exactly one space or tab
+   between the two fields and ignores the others without a word; cblast
+   takes any run of spaces and tabs, and counts the lines that do not have
+   two fields in a warning. */
+static void taxmap_load(TaxMap* m, const char* path, int is_prot)
+{
+    size_t len;
+    char* text = read_file(path, &len);
+    if (!text) die("cannot read the taxid map '%s'", path);
+    size_t cap = 0, ignored = 0, line = 0;
+    char* p = text;
+    char* end = text + len;
+    while (p < end) {
+        char* e = p;
+        while (e < end && *e != '\n' && *e != '\r') e++;
+        char* next = e;
+        if (next < end && *next == '\r') next++;
+        if (next < end && *next == '\n' && (next == e || *e == '\r')) next++;
+        *e = 0; /* read_file leaves room for a NUL after the data */
+        line++;
+        char* fields[2] = {NULL, NULL};
+        int nf = 0;
+        char* q = p;
+        while (*q) {
+            while (*q == ' ' || *q == '\t' || *q == '\v' || *q == '\f') q++;
+            if (!*q) break;
+            char* f = q;
+            while (*q && *q != ' ' && *q != '\t' && *q != '\v' && *q != '\f') q++;
+            if (nf < 2) fields[nf] = f;
+            nf++;
+            if (*q) *q++ = 0;
+        }
+        p = next;
+        if (nf == 0) continue;
+        if (nf != 2) {
+            ignored++;
+            continue;
+        }
+        errno = 0;
+        char* stop;
+        long long t = strtoll(fields[1], &stop, 10);
+        if (*stop || stop == fields[1] || errno || t < INT32_MIN || t > INT32_MAX)
+            die("%s, line %zu: taxid '%s' is not a whole number from %d to %d", path, line,
+                fields[1], INT32_MIN, INT32_MAX);
+        int bad;
+        char* key = idkey_taxmap(fields[0], is_prot, &bad);
+        if (bad) die("%s, line %zu: gi '%s' is too large", path, line, fields[0]);
+        if (!key) continue; /* an id no defline can have */
+        if (m->n == cap) {
+            cap = cap ? cap * 2 : 256;
+            m->e = xrealloc(m->e, cap * sizeof *m->e);
+        }
+        m->e[m->n++] = (TaxMapEntry){key, (int32_t)t, line};
+    }
+    free(text);
+    if (ignored)
+        warn("%zu line(s) of the taxid map '%s' ignored: not 'ID TAXID'", ignored, path);
+    qsort(m->e, m->n, sizeof *m->e, cmp_taxmap);
+    size_t o = 0;
+    for (size_t i = 0; i < m->n; i++) {
+        if (i + 1 < m->n && !strcmp(m->e[i].key, m->e[i + 1].key)) { /* a later line wins */
+            free(m->e[i].key);
+            continue;
+        }
+        m->e[o++] = m->e[i];
+    }
+    m->n = o;
+}
+
+static const TaxMapEntry* taxmap_find(const TaxMap* m, const char* key)
+{
+    size_t lo = 0, hi = m->n;
+    while (lo < hi) {
+        size_t mid = lo + (hi - lo) / 2;
+        int c = strcmp(m->e[mid].key, key);
+        if (c == 0) return &m->e[mid];
+        if (c < 0) lo = mid + 1;
+        else hi = mid;
+    }
+    return NULL;
+}
+
+/* CTaxIdSet::x_SelectBestTaxid: per defline, the first of its ids found in
+   the map, as it is or cut at its first '.'; 0 if none is */
+static void taxmap_apply(TaxMap* m, DeflineSet* ds)
+{
+    for (int d = 0; d < ds->n; d++) {
+        Defline* l = &ds->lines[d];
+        int64_t found = 0;
+        for (int k = 0; k < l->nids; k++) {
+            char* key = idkey_taxmap_id(&l->ids[k]);
+            const TaxMapEntry* hit = NULL;
+            if (*key) {
+                hit = taxmap_find(m, key);
+                char* dot = strchr(key, '.');
+                if (!hit && dot) {
+                    *dot = 0;
+                    hit = taxmap_find(m, key);
+                }
+            }
+            free(key);
+            if (hit) {
+                found = hit->taxid;
+                m->matched = 1;
+                break;
+            }
+        }
+        l->taxid = found;
+        l->has_taxid = 1;
+    }
+}
+
+static void taxmap_free(TaxMap* m)
+{
+    for (size_t i = 0; i < m->n; i++) free(m->e[i].key);
+    free(m->e);
+    memset(m, 0, sizeof *m);
+}
+
 static void build_deflines(const char* defline, int oid, int is_prot, int parse_seqids,
                            int has_taxid, int64_t taxid, DeflineSet* out)
 {
@@ -1149,14 +1296,17 @@ static void usage(void)
 {
     fprintf(stderr,
             "usage: makeblastdb -in FILE -dbtype nucl|prot [-input_type fasta|blastdb]\n"
-            "                   [-out NAME] [-title TEXT] [-parse_seqids] [-taxid N]\n"
-            "                   [-max_file_sz BYTES] [-randomize]\n"
+            "                   [-out NAME] [-title TEXT] [-parse_seqids]\n"
+            "                   [-taxid N | -taxid_map FILE] [-max_file_sz BYTES] [-randomize]\n"
             "                   [-blastdb_version 5|4]\n"
             "  Builds a BLAST database (format version 5, or 4 with -blastdb_version 4)\n"
             "  from FASTA, or from existing BLAST databases with -input_type blastdb\n"
             "  (-in then names one or more databases, separated by spaces; -randomize\n"
             "  shuffles their sequences).\n"
-            "  -in -  reads FASTA from standard input.\n");
+            "  -in -  reads FASTA from standard input.\n"
+            "  -taxid_map FILE gives each sequence its taxid: lines 'ID TAXID', the ids\n"
+            "  as in the deflines (with or without version); needs -parse_seqids for\n"
+            "  FASTA input.\n");
     exit(1);
 }
 
@@ -1182,7 +1332,7 @@ static uint64_t parse_size(const char* s)
    databases is copied as stored (packed bases and ambiguity data are not
    re-encoded), with its deflines; the ids are always indexed. */
 static void add_from_blastdb(DbWriter* w, BlastDb* db, int has_taxid, int64_t taxid,
-                             int randomize)
+                             TaxMap* map, int randomize)
 {
     int n = 0;
     int* oids = xmalloc(((size_t)db->num_oids + 1) * sizeof *oids);
@@ -1217,10 +1367,14 @@ static void add_from_blastdb(DbWriter* w, BlastDb* db, int has_taxid, int64_t ta
         DeflineSet ds;
         if (blastdb_deflines(db, oid, &ds) != 0 || ds.n == 0)
             die("Error in raw data: no headers provided");
-        for (int k = 0; k < ds.n; k++) { /* CTaxIdSet::FixTaxId (0: not set) */
-            if (has_taxid && taxid != 0) ds.lines[k].taxid = taxid;
-            else if (!ds.lines[k].has_taxid) ds.lines[k].taxid = 0;
-            ds.lines[k].has_taxid = 1;
+        if (map && map->n) {
+            taxmap_apply(map, &ds);
+        } else {
+            for (int k = 0; k < ds.n; k++) { /* CTaxIdSet::FixTaxId (0: not set) */
+                if (has_taxid && taxid != 0) ds.lines[k].taxid = taxid;
+                else if (!ds.lines[k].has_taxid) ds.lines[k].taxid = 0;
+                ds.lines[k].has_taxid = 1;
+            }
         }
         hdr.len = 0;
         defline_set_encode(&ds, &hdr);
@@ -1269,6 +1423,7 @@ int makeblastdb_main(int argc, char** argv)
     const char* input_type = "fasta";
     int parse_seqids = 0, has_taxid = 0, randomize = 0, db_version = 5;
     int64_t taxid = 0;
+    const char* taxid_map = NULL;
     uint64_t max_file = 3000000000ull;
 
     for (int i = 1; i < argc; i++) {
@@ -1282,6 +1437,7 @@ int makeblastdb_main(int argc, char** argv)
         else if (!strcmp(a, "-randomize")) randomize = 1;
         else if (!strcmp(a, "-parse_seqids")) parse_seqids = 1;
         else if (!strcmp(a, "-taxid") && v) { taxid = strtoll(v, NULL, 10); has_taxid = 1; i++; }
+        else if (!strcmp(a, "-taxid_map") && v) { taxid_map = v; i++; }
         else if (!strcmp(a, "-max_file_sz") && v) { max_file = parse_size(v); i++; }
         else if (!strcmp(a, "-blastdb_version") && v) {
             if (!strcmp(v, "4")) db_version = 4;
@@ -1310,6 +1466,11 @@ int makeblastdb_main(int argc, char** argv)
         die("-input_type must be 'fasta', 'blastdb', 'asn1_bin' or 'asn1_txt'");
     if (randomize && !from_db)
         die("Option randomize is only applicable to blastdb input type");
+    if (taxid_map && has_taxid) die("-taxid and -taxid_map cannot be used together");
+    if (taxid_map && !from_db && !parse_seqids)
+        die("-taxid_map needs -parse_seqids (the map's ids are matched with the deflines' ids)");
+    TaxMap map = {0};
+    if (taxid_map) taxmap_load(&map, taxid_map, is_prot);
     char *out_owned = NULL, *in_owned = NULL;
     if (out) out = unquote(out, &out_owned);
     StrList inputs = {0};
@@ -1356,7 +1517,10 @@ int makeblastdb_main(int argc, char** argv)
     vol_open(&w);
 
     if (from_db) {
-        add_from_blastdb(&w, &src, has_taxid, taxid, randomize);
+        add_from_blastdb(&w, &src, has_taxid, taxid, taxid_map ? &map : NULL, randomize);
+        if (map.n && !map.matched)
+            warn("no sequence matched any of the ids in the taxid map '%s'", taxid_map);
+        taxmap_free(&map);
         if (w.total_oids == 0) die("no sequences found in '%s'", in);
         writer_finish(&w);
         g_finished = 1;
@@ -1433,12 +1597,14 @@ int makeblastdb_main(int argc, char** argv)
                has to go to a new one */
             DeflineSet ds;
             build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
+            if (map.n) taxmap_apply(&map, &ds);
             hdr.len = 0;
             defline_set_encode(&ds, &hdr);
             if (!writer_fits(&w, hdr.len, &seq, &amb, &ds)) {
                 writer_next_volume(&w);
                 defline_set_free(&ds);
                 build_deflines(rec.defline, w.noids, is_prot, parse_seqids, has_taxid, taxid, &ds);
+                if (map.n) taxmap_apply(&map, &ds);
                 hdr.len = 0;
                 defline_set_encode(&ds, &hdr);
             }
@@ -1450,6 +1616,9 @@ int makeblastdb_main(int argc, char** argv)
     }
     fasta_record_free(&rec);
     if (w.total_oids == 0) die("no sequences found in '%s'", in);
+    if (map.n && !map.matched)
+        warn("no sequence matched any of the ids in the taxid map '%s'", taxid_map);
+    taxmap_free(&map);
     writer_finish(&w);
     g_finished = 1;
 

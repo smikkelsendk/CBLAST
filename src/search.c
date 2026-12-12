@@ -132,16 +132,16 @@ static const OptSpec kOpts[] = {
     {"mt_mode", 2, O(mt_mode), BN | BP | BX | TN,
      "with -num_threads: 0 auto (default), 1 split by queries, 2 split by database"},
     {"word_size", 2, O(word_size), 0, "word size for the initial seeds"},
-    {"gapopen", 2, O(gapopen), 0, "cost to open a gap"},
-    {"gapextend", 2, O(gapextend), 0, "cost to extend a gap"},
+    {"gapopen", 2, O(gapopen), BN | BP | BX | TN, "cost to open a gap"},
+    {"gapextend", 2, O(gapextend), BN | BP | BX | TN, "cost to extend a gap"},
     {"reward", 2, O(reward), BN, "reward for a nucleotide match"},
     {"penalty", 2, O(penalty), BN, "penalty for a nucleotide mismatch"},
     {"matrix", 1, O(matrix), BP | BX | TN | TX, "scoring matrix (default BLOSUM62)"},
     {"threshold", 3, O(threshold), BP | BX | TN | TX, "minimum word score for the lookup table"},
     {"window_size", 2, O(window_size), 0, "multiple hits window size (0 = single hit)"},
     {"xdrop_ungap", 3, O(xdrop_ungap), 0, "X-dropoff for ungapped extensions (bits)"},
-    {"xdrop_gap", 3, O(xdrop_gap), 0, "X-dropoff for preliminary gapped extensions (bits)"},
-    {"xdrop_gap_final", 3, O(xdrop_gap_final), 0, "X-dropoff for final gapped alignment (bits)"},
+    {"xdrop_gap", 3, O(xdrop_gap), BN | BP | BX | TN, "X-dropoff for preliminary gapped extensions (bits)"},
+    {"xdrop_gap_final", 3, O(xdrop_gap_final), BN | BP | BX | TN, "X-dropoff for final gapped alignment (bits)"},
     {"dust", 1, O(dust), BN, "DUST filtering: 'yes', 'no' or 'level window linker'"},
     {"seg", 1, O(seg), BP | BX | TN | TX, "SEG filtering: 'yes', 'no' or 'window locut hicut'"},
     {"soft_masking", 4, O(soft_masking), 0, "mask only for the lookup table (true/false)"},
@@ -154,7 +154,7 @@ static const OptSpec kOpts[] = {
     {"qcov_hsp_perc", 3, O(qcov_hsp_perc), 0, "minimum percent query coverage per HSP"},
     {"ungapped", 0, O(ungapped), BN | BP | BX | TN, "ungapped alignments only"},
     {"no_greedy", 0, O(no_greedy), BN, "use dynamic programming extension with megablast"},
-    {"sum_stats", 4, O(sum_stats), BP | BX | TN | TX, "use sum statistics (true/false)"},
+    {"sum_stats", 4, O(sum_stats), BX | TN | TX, "use sum statistics (true/false)"},
 };
 
 static void usage(const Args* a)
@@ -1573,8 +1573,10 @@ int blast_main(const char* program, int argc, char** argv)
     {
         Blast_Message* vmsg = NULL;
         if (BLAST_ValidateOptions(o.ptype, o.ext, o.score, o.lut, o.word, o.hit, &vmsg) != 0) {
-            report_message(vmsg, "invalid options");
-            die("invalid search options");
+            /* the reason is the error, whatever severity the core gave it */
+            const char* why = NULL;
+            for (Blast_Message* m = vmsg; m && !why; m = m->next) why = m->message;
+            die("%s", why ? why : "invalid search options");
         }
         Blast_MessageFree(vmsg);
     }
