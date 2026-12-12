@@ -5,21 +5,22 @@ BLAST+ 2.17.0 search engine, and its output (pairwise, XML, tabular and JSON)
 is byte-for-byte identical to NCBI BLAST+'s on the test data, with any number
 of threads.
 
-## Changes in 2.17.0-3
+## Changes in 2.17.0-4
 
-- `makeblastdb` writes version 5 databases by default, as NCBI does, so
-  cblast-built databases can be filtered by taxid (`-taxids`, `-taxidlist`,
-  alias files with `TAXIDLIST`). `-blastdb_version 4` writes version 4, which
-  every BLAST+ version reads. The version 5 files have the same contents as
-  NCBI's (the LMDB files `.pdb`/`.ndb` and `.ptf` are laid out by cblast's own
-  writer, not byte for byte as NCBI's); NCBI's tools read them alike.
-- Fixed on version 5 databases (also NCBI-built ones): an id shared by
-  several sequences (a PDB molecule, say) could be missed in lookups, and a
-  `-seqidlist` entry that is a bare number was taken for a gi (NCBI reads it
-  as a local id).
-- A `-seqidlist` on a version 5 database warns about `gi|N` entries, which a
-  version 5 accession table cannot look up (use `-gilist`), and stops when
-  only such entries are given (NCBI then searches the whole database).
+- `makeblastdb -taxid_map FILE` gives each sequence its own taxid (lines
+  `ID TAXID`), for taxid filtering (`-taxids`, `-taxidlist`). Ids are matched
+  as NCBI matches them, and the databases are byte-identical to NCBI's
+  (version 4 and 5). Unlike NCBI, cblast also reads fields separated by several
+  spaces, does not crash on a line of spaces, and reports bad lines.
+- Each search program takes the options NCBI's takes: blastp no longer accepts
+  `-sum_stats`, nor tblastx (which is ungapped) the gap costs and gapped
+  X-dropoffs, which it ignored. A search the engine rejects reports the reason
+  as the error.
+- Tested: every search option of every search program against NCBI BLAST+
+  (547 comparisons: the same output, or the same refusal of options NCBI
+  does not accept).
+- Benchmark on real data (`bench/`, README "Performance"): makeblastdb 3 to 6
+  times faster than NCBI's, searches 3 to 15% faster, the same output.
 
 See README.md, "Known differences", for where cblast deliberately differs
 from NCBI BLAST+.
@@ -38,7 +39,8 @@ from NCBI BLAST+.
   `-negative_` forms, and alias files with `GILIST`, `SEQIDLIST`, `TAXIDLIST`,
   `OIDLIST` and `FIRST_OID`/`LAST_OID`.
 - `makeblastdb` from FASTA (plain or gzipped) or from BLAST databases
-  (`-input_type blastdb`), writing version 5 (the default) or 4.
+  (`-input_type blastdb`), writing version 5 (the default) or 4, with a
+  taxid per sequence (`-taxid_map`).
 - `blastdbcmd`: `-info`, `-entry`, `-entry_batch`, `-tax_info`,
   `-taxids`/`-taxidlist`, FASTA and `-outfmt` output.
 - Threads (`-num_threads`, `-mt_mode`) without OpenMP or any other dependency.
