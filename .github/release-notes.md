@@ -7,10 +7,19 @@ of threads.
 
 ## Changes in 2.17.0-2
 
+- `makeblastdb` writes version 5 databases by default, as NCBI does, so
+  cblast-built databases can be filtered by taxid (`-taxids`, `-taxidlist`);
+  `-blastdb_version 4` writes version 4. The version 5 files have the same
+  contents as NCBI's (the LMDB files are laid out by cblast's own writer).
+- Fixed: lookups in version 5 accession tables missed ids shared by several
+  sequences in some layouts, and a `-seqidlist` entry that is a bare number
+  was taken for a gi on version 5 databases (NCBI reads it as a local id).
+- A `-seqidlist` on a version 5 database warns about `gi|N` entries, which
+  a version 5 accession table cannot look up (use `-gilist`), and stops when
+  only such entries are given (NCBI then searches the whole database).
 - `makeblastdb -input_type blastdb`: build a database from one or more
   existing ones (version 4 or 5, alias files with their filters), e.g. to merge
-  databases or turn a version 5 database into version 4; with `-randomize`.
-  Byte-identical to NCBI's `-blastdb_version 4` output.
+  databases or convert between version 4 and 5; with `-randomize`.
 - `makeblastdb -in` takes several FASTA files and quoted names, as NCBI does
   (`-in '"/my dir/a.fa" b.fa'`); a quoted `-out` works too.
 - Gzip-compressed FASTA is read by `makeblastdb`, `-query` and `-subject`
@@ -75,6 +84,4 @@ it runs (it is not signed).
 
 Output formats other than 0, 5, 6, 7, 10 and 15 (XML2, SAM, ASN.1, HTML,
 query-anchored); `-remote`; PSI-BLAST and RPS-BLAST; `-query_loc`,
-`-entrez_query`, `-parse_deflines`. `makeblastdb` writes version 4 databases,
-which every BLAST+ version reads; taxid filtering therefore needs a version 5
-database built by NCBI's `makeblastdb`. See README.md.
+`-entrez_query`, `-parse_deflines`. See README.md.

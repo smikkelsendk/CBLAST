@@ -1465,6 +1465,18 @@ static void prepare_sis(const BlastDb* db, DbFilter* f, IdList* l, int v5, const
         else k = idkey_v5(l->sis[i], db->is_prot);
         if (k) f->sis[f->nsis++] = k;
     }
+    /* a version 5 database looks ids up in its accession table, which has
+       no gis: NCBI drops "gi|N" entries without a word, and a list of gis
+       only then searches the whole database.  Say so, and stop when nothing
+       is left to look up. */
+    int dropped = l->nsis - f->nsis;
+    if (v5 && dropped > 0 && f->nsis == 0)
+        db_error("none of the %d entries of the seqid list can be looked up in a version 5 "
+                 "database (gi entries cannot: use -gilist for gis)", dropped);
+    if (v5 && dropped > 0)
+        fprintf(stderr, "Warning: [%s] %d entr%s of the seqid list ignored: a version 5 "
+                        "database has no gis in its accession table (use -gilist for gis)\n",
+                program, dropped, dropped == 1 ? "y" : "ies");
     if (v5 && !l->si_binary && f->nsis == 0)
         fprintf(stderr, "Warning: [%s] Empty seqid list\n", program);
     uniq_str(f->sis, &f->nsis);

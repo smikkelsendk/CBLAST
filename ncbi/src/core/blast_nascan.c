@@ -371,7 +371,7 @@ static Int4 s_BlastSmallNaScanSubject_8_4(const LookupTableWrap * lookup_wrap,
     Int4 total_hits = 0;
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
     Int4 index;
 
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -572,7 +572,7 @@ static Int4 s_BlastSmallNaScanSubject_4_1(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -654,7 +654,7 @@ static Int4 s_BlastSmallNaScanSubject_5_1(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -734,7 +734,7 @@ static Int4 s_BlastSmallNaScanSubject_6_1(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -815,7 +815,7 @@ static Int4 s_BlastSmallNaScanSubject_6_2(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -872,7 +872,7 @@ static Int4 s_BlastSmallNaScanSubject_7_1(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -953,7 +953,7 @@ static Int4 s_BlastSmallNaScanSubject_7_2(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -1011,7 +1011,7 @@ static Int4 s_BlastSmallNaScanSubject_7_3(
     Int2 *backbone = lookup->final_backbone;
     Int2 *overflow = lookup->overflow;
     Int4 index; 
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
 
     max_hits -= lookup->longest_chain;
     ASSERT(lookup_wrap->lut_type == eSmallNaLookupTable);
@@ -1665,7 +1665,7 @@ static Int4 s_MBScanSubject_9_1(const LookupTableWrap* lookup_wrap,
     const Int4 kLutWordLength = 9;
     const Int4 kLutWordMask = (1 << (2 * kLutWordLength)) - 1;
     Int4 index;
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
     Int4 total_hits = 0;
     Uint1* s = subject->sequence + scan_range[0] / COMPRESSION_RATIO;
     
@@ -1741,7 +1741,7 @@ static Int4 s_MBScanSubject_9_2(const LookupTableWrap* lookup_wrap,
     const Int4 kLutWordLength = 9;
     const Int4 kLutWordMask = (1 << (2 * kLutWordLength)) - 1;
     Int4 index;
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
     Int4 total_hits = 0;
     Uint1* s = subject->sequence + scan_range[0] / COMPRESSION_RATIO;
     
@@ -1794,7 +1794,7 @@ static Int4 s_MBScanSubject_10_1(const LookupTableWrap* lookup_wrap,
     const Int4 kLutWordLength = 10;
     const Int4 kLutWordMask = (1 << (2 * kLutWordLength)) - 1;
     Int4 index;
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
     Int4 total_hits = 0;
     Uint1* s = subject->sequence + scan_range[0] / COMPRESSION_RATIO;
     
@@ -1871,7 +1871,7 @@ static Int4 s_MBScanSubject_10_2(const LookupTableWrap* lookup_wrap,
     const Int4 kLutWordLength = 10;
     const Int4 kLutWordMask = (1 << (2 * kLutWordLength)) - 1;
     Int4 index;
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
     Int4 total_hits = 0;
     Uint1* s = subject->sequence + scan_range[0] / COMPRESSION_RATIO;
     
@@ -1924,7 +1924,7 @@ static Int4 s_MBScanSubject_10_3(const LookupTableWrap* lookup_wrap,
     const Int4 kLutWordLength = 10;
     const Int4 kLutWordMask = (1 << (2 * kLutWordLength)) - 1;
     Int4 index;
-    Int4 init_index;
+    Uint4 init_index; /* cblast: unsigned, the shifts overflow Int4 */
     Int4 total_hits = 0;
     Uint1* s = subject->sequence + scan_range[0] / COMPRESSION_RATIO;
     

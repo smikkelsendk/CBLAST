@@ -1,15 +1,21 @@
-/* cblast: makeblastdb -- build an NCBI BLAST database (format version 4)
+/* cblast: makeblastdb -- build an NCBI BLAST database (format version 5,
+ * or 4 with -blastdb_version 4)
  *
- * The files written are byte-for-byte what NCBI's makeblastdb produces for
- * the same input with -blastdb_version 4 (apart from the creation date), so
- * databases are interchangeable between cblast and NCBI BLAST+.
+ * The sequence, header and index files (.psq/.phr/.pin, the gi indexes) and
+ * the version 4 id indexes are byte-for-byte what NCBI's makeblastdb
+ * produces for the same input and version (apart from the creation date),
+ * and so are the version 5 lookup files (.pos/.pot/.pto).  The LMDB files
+ * of version 5 (.pdb and .ptf) hold the same data as NCBI's but are laid
+ * out by cblast's own writer (lmdb_write.c), so their bytes differ.
  * With -parse_seqids (always with -input_type blastdb) the id indexes
- * (.pni/.psi/...) are written too.
+ * (version 4: .pni/.psi/...; version 5: the accession table in .pdb, .pos,
+ * and the gi index .pni) are written too.
  */
 #define _POSIX_C_SOURCE 200809L
 #include "blastdb.h"
 #include "dbfilter.h"
 #include "fasta.h"
+#include "lmdb_write.h"
 #include "ncbi_random.h"
 #include "seqid.h"
 #include "util.h"
@@ -155,6 +161,14 @@ typedef struct {
     int oid;
 } IdOid;
 
+/* a key of the version 5 accession table (CWriteDB_LMDB::x_InsertEntry) */
+typedef struct {
+    uint64_t off; /* in DbWriter.lkeys */
+    uint32_t len;
+    int32_t oid;  /* in the whole database */
+    int save;     /* listed in .pos too (saveToOidList) */
+} LmdbKey;
+
 typedef struct {
     int is_prot;
     char* out;       /* database name */
@@ -184,6 +198,16 @@ typedef struct {
     int total_oids;
     uint64_t total_letters;
     StrList vol_names;
+    int* vol_oids;         /* OIDs per volume */
+    /* version 5: tables of the whole database (OIDs across volumes) */
+    int v5;
+    Buf lkeys;             /* accession table keys, back to back */
+    LmdbKey* lk;           /* in OID order */
+    size_t nlk, lk_cap;
+    int32_t* taxids;       /* the taxids of each OID, in OID order */
+    size_t ntax, tax_cap;
+    uint64_t* tax_end;     /* per OID: the end of its taxids */
+    size_t tax_end_cap;
 } DbWriter;
 
 /* files to delete if makeblastdb exits before finishing */
@@ -411,6 +435,7 @@ static void index_ids(DbWriter* w, const DeflineSet* ds, int oid)
                 push_idoid(&w->gis, &w->ngi, &w->gi_cap, id->num, oid);
                 if (first_gi < 0) first_gi = id->num;
             }
+            if (w->v5) continue; /* no string index: the LMDB accession table */
             seqid_index_keys(id, 0, &keys);
             for (int j = 0; j < keys.n; j++) {
                 rec.len = 0;
@@ -443,6 +468,146 @@ static void free_index_records(DbWriter* w)
     w->nsrec = 0;
 }
 
+/* ------------------------------------------------------------------ */
+/* version 5 tables (CWriteDB_LMDB, CWriteDB_TaxID)                     */
+/* ------------------------------------------------------------------ */
+
+static void lmdb_key_add(DbWriter* w, const char* s, size_t n, int oid, int save)
+{
+    if (n == 0) return; /* LMDB keys are not empty */
+    if (n > LMDB_MAX_KEY)
+        die("sequence id '%.40s...' is longer than the %d bytes a version 5 database "
+            "allows (use -blastdb_version 4)", s, LMDB_MAX_KEY);
+    if (w->nlk == w->lk_cap) {
+        w->lk_cap = w->lk_cap ? w->lk_cap * 2 : 1024;
+        w->lk = xrealloc(w->lk, w->lk_cap * sizeof *w->lk);
+    }
+    LmdbKey* k = &w->lk[w->nlk++];
+    k->off = w->lkeys.len;
+    k->len = (uint32_t)n;
+    k->oid = oid;
+    k->save = save;
+    buf_put(&w->lkeys, s, n);
+}
+
+/* the upper-case form too, if it differs (not listed in .pos) */
+static void lmdb_key_add_upper(DbWriter* w, const char* s, size_t n, int oid)
+{
+    if (n == 0) return;
+    char* u = xstrndup(s, n);
+    for (size_t i = 0; i < n; i++) u[i] = (char)toupper((unsigned char)u[i]);
+    if (memcmp(u, s, n)) lmdb_key_add(w, u, n, oid, 0);
+    free(u);
+}
+
+/* CSeq_id::GetTextseq_Id() is set (PIR and PRF are handled before) */
+static int is_textseq_type(int t)
+{
+    switch (t) {
+    case SID_GENBANK: case SID_EMBL: case SID_DDBJ: case SID_OTHER: case SID_SWISSPROT:
+    case SID_TPG: case SID_TPE: case SID_TPD: case SID_GPIPE: case SID_NAMED_ANNOT_TRACK:
+        return 1;
+    }
+    return 0;
+}
+
+/* CWriteDB_LMDB::x_InsertEntry for every id of the record */
+static void lmdb_index_ids(DbWriter* w, const DeflineSet* ds, int oid)
+{
+    Buf a = {0}, v = {0};
+    for (int d = 0; d < ds->n; d++) {
+        for (int k = 0; k < ds->lines[d].nids; k++) {
+            const SeqId* id = &ds->lines[d].ids[k];
+            a.len = v.len = 0;
+            if (id->type == SID_GI) continue;
+            if (id->type == SID_PIR || id->type == SID_PRF) {
+                seqid_fasta_string(id, &a);
+                lmdb_key_add(w, (char*)a.data, a.len, oid, 1);
+            } else if (id->type == SID_PDB) {
+                /* the molecule (as given and upper case), then "MOL_CHAIN" */
+                const char* mol = id->acc ? id->acc : "";
+                lmdb_key_add(w, mol, strlen(mol), oid, 0);
+                lmdb_key_add_upper(w, mol, strlen(mol), oid);
+                seqid_label_content(id, 1, &a);
+                lmdb_key_add(w, (char*)a.data, a.len, oid, 1);
+            } else if (is_textseq_type(id->type)) {
+                /* the accession, and with its version if it has one */
+                seqid_label_content(id, 0, &a);
+                seqid_label_content(id, 1, &v);
+                if (a.len != v.len || (a.len && memcmp(a.data, v.data, a.len))) {
+                    lmdb_key_add(w, (char*)a.data, a.len, oid, 0);
+                    lmdb_key_add(w, (char*)v.data, v.len, oid, 1);
+                } else {
+                    lmdb_key_add(w, (char*)a.data, a.len, oid, 1);
+                }
+            } else {
+                seqid_label_content(id, 1, &a);
+                lmdb_key_add(w, (char*)a.data, a.len, oid, 1);
+                lmdb_key_add_upper(w, (char*)a.data, a.len, oid);
+            }
+        }
+    }
+    buf_free(&a);
+    buf_free(&v);
+}
+
+static void tax_push(DbWriter* w, int64_t t)
+{
+    if (w->ntax == w->tax_cap) {
+        w->tax_cap = w->tax_cap ? w->tax_cap * 2 : 1024;
+        w->taxids = xrealloc(w->taxids, w->tax_cap * sizeof *w->taxids);
+    }
+    w->taxids[w->ntax++] = (int32_t)t; /* TAX_ID_TO(Int4, ...) */
+}
+
+static int cmp_i32(const void* a, const void* b)
+{
+    int32_t x = *(const int32_t*)a, y = *(const int32_t*)b;
+    return (x > y) - (x < y);
+}
+
+/* sort and drop repeats in taxids[from, ntax) */
+static void tax_unique(DbWriter* w, size_t from)
+{
+    size_t n = w->ntax - from, o = 0;
+    if (n < 2) return;
+    int32_t* t = w->taxids + from;
+    qsort(t, n, sizeof *t, cmp_i32);
+    for (size_t i = 0; i < n; i++)
+        if (!o || t[o - 1] != t[i]) t[o++] = t[i];
+    w->ntax = from + o;
+}
+
+/* the taxids of an OID: the union of its deflines' GetTaxIds() (the taxid
+   and the links, 0 dropped from a set of several), or 0 if there are none */
+static void tax_index(DbWriter* w, const DeflineSet* ds, int oid)
+{
+    size_t start = w->ntax;
+    for (int d = 0; d < ds->n; d++) {
+        const Defline* l = &ds->lines[d];
+        size_t from = w->ntax;
+        if (l->has_taxid) tax_push(w, l->taxid);
+        for (int i = 0; i < l->nlinks; i++) tax_push(w, l->links[i]);
+        tax_unique(w, from);
+        if (w->ntax - from > 1 && w->taxids[from] <= 0) { /* drop a 0 */
+            for (size_t i = from; i < w->ntax; i++) {
+                if (w->taxids[i] != 0) continue;
+                memmove(&w->taxids[i], &w->taxids[i + 1],
+                        (w->ntax - i - 1) * sizeof *w->taxids);
+                w->ntax--;
+                break;
+            }
+        }
+    }
+    tax_unique(w, start);
+    if (w->ntax == start) tax_push(w, 0);
+    if ((size_t)oid >= w->tax_end_cap) {
+        w->tax_end_cap = w->tax_end_cap ? w->tax_end_cap * 2 : 1024;
+        w->tax_end = xrealloc(w->tax_end, w->tax_end_cap * sizeof *w->tax_end);
+    }
+    w->tax_end[oid] = w->ntax;
+}
+
 static void vol_close(DbWriter* w)
 {
     /* final offsets */
@@ -459,10 +624,23 @@ static void vol_close(DbWriter* w)
     if (fclose(w->fhdr) != 0 || fclose(w->fseq) != 0)
         die("error writing database files (disk full?)");
 
+    w->vol_oids = xrealloc(w->vol_oids, (size_t)(w->vol_index + 1) * sizeof *w->vol_oids);
+    w->vol_oids[w->vol_index] = w->noids;
+
     Buf b = {0};
-    buf_put_be32(&b, 4);
+    buf_put_be32(&b, w->v5 ? 5 : 4);
     buf_put_be32(&b, w->is_prot ? 1 : 0);
-    put_string(&b, w->title, 0);
+    if (w->v5) { /* the volume number, the title and the LMDB file's name */
+        buf_put_be32(&b, (uint32_t)w->vol_index);
+        put_string(&b, w->title, 0);
+        const char* base = pf_last_dir_sep(w->out);
+        base = base ? base + 1 : w->out;
+        char* lmdb = with_ext(base, w->is_prot ? "pdb" : "ndb");
+        put_string(&b, lmdb, 0);
+        free(lmdb);
+    } else {
+        put_string(&b, w->title, 0);
+    }
     put_string(&b, w->date, 1);
     buf_put_be32(&b, (uint32_t)w->noids);
     buf_put_le64(&b, w->vol_letters);
@@ -495,10 +673,11 @@ static int writer_fits(const DbWriter* w, size_t hdr_len, const Buf* seq, const 
     if (!(idx_size < w->max_file - 12 && w->hdr_size + hdr_len < w->max_file &&
           w->seq_size + seq_bytes < w->max_file))
         return 0;
-    if (w->index) { /* CWriteDB_IsamIndex::CanFit, 1024 bytes per string key */
+    if (w->index) { /* CWriteDB_IsamIndex::CanFit, 1024 bytes per string key
+                       (version 5 has only the gi index) */
         uint64_t num = 0;
         for (int d = 0; d < ds->n; d++) num += (uint64_t)ds->lines[d].nids;
-        if (!(w->sdata + (num + 1) * 1024 < w->max_file &&
+        if (!((w->v5 || w->sdata + (num + 1) * 1024 < w->max_file) &&
               8 * (uint64_t)w->ngi + (num + 1) * 8 < w->max_file))
             return 0;
     }
@@ -525,6 +704,10 @@ static void writer_add(DbWriter* w, const Buf* hdr, const Buf* seq, const Buf* a
     w->seq_off[w->noids] = (uint32_t)w->seq_size;
     w->amb_off[w->noids] = (uint32_t)(w->seq_size + seq->len);
     if (w->index) index_ids(w, ds, w->noids);
+    if (w->v5) {
+        if (w->index) lmdb_index_ids(w, ds, w->total_oids);
+        tax_index(w, ds, w->total_oids);
+    }
 
     if (fwrite(hdr->data, 1, hdr->len, w->fhdr) != hdr->len ||
         fwrite(seq->data, 1, seq->len, w->fseq) != seq->len ||
@@ -547,6 +730,236 @@ static void rename_ext(const char* from_base, const char* to_base, const char* e
     if (rename(a, b) != 0) die("cannot rename '%s' to '%s'", a, b);
     free(a);
     free(b);
+}
+
+static void put_le32(Buf* b, uint32_t v)
+{
+    unsigned char c[4] = {(unsigned char)v, (unsigned char)(v >> 8), (unsigned char)(v >> 16),
+                          (unsigned char)(v >> 24)};
+    buf_put(b, c, 4);
+}
+
+static const unsigned char* g_lkeys; /* for the comparisons below */
+
+static int cmp_key_bytes(const LmdbKey* x, const LmdbKey* y)
+{
+    size_t n = x->len < y->len ? x->len : y->len;
+    int c = memcmp(g_lkeys + x->off, g_lkeys + y->off, n);
+    if (c) return c;
+    return (x->len > y->len) - (x->len < y->len);
+}
+
+/* LMDB's order: the key's bytes, then the OID's (little-endian) bytes */
+static int cmp_lmdb_key(const void* a, const void* b)
+{
+    const LmdbKey *x = a, *y = b;
+    int c = cmp_key_bytes(x, y);
+    if (c) return c;
+    for (int s = 0; s < 32; s += 8) {
+        int p = (int)(((uint32_t)x->oid >> s) & 0xFF), q = (int)(((uint32_t)y->oid >> s) & 0xFF);
+        if (p != q) return p < q ? -1 : 1;
+    }
+    return 0;
+}
+
+static int cmp_key_index(const void* a, const void* b)
+{
+    return cmp_key_bytes(*(LmdbKey* const*)a, *(LmdbKey* const*)b);
+}
+
+typedef struct {
+    int32_t taxid, oid;
+} TaxOid;
+
+static int cmp_taxoid(const void* a, const void* b)
+{
+    const TaxOid *x = a, *y = b;
+    if (x->taxid != y->taxid) return x->taxid < y->taxid ? -1 : 1;
+    return (x->oid > y->oid) - (x->oid < y->oid);
+}
+
+typedef struct {
+    unsigned char key[4], val[8];
+} TaxOffset;
+
+static int cmp_taxoffset(const void* a, const void* b)
+{
+    return memcmp(((const TaxOffset*)a)->key, ((const TaxOffset*)b)->key, 4);
+}
+
+static void lmdb_file(const char* path, uint64_t mapsize, const LmdbTable* t, int n)
+{
+    char err[512];
+    strlist_add(&g_partial, xstrdup(path));
+    if (lmdb_write(path, mapsize, t, n, err, sizeof err)) die("%s", err);
+}
+
+/* the files of the whole database: <out>.pdb (LMDB: acc2oid, volinfo,
+   volname), .pos (OID -> ids), .pot (OID -> taxids), .pto (taxid -> OIDs)
+   and .ptf (LMDB: taxid2offset, the taxids' places in .pto) */
+static void write_v5_files(DbWriter* w)
+{
+    char m = w->is_prot ? 'p' : 'n';
+    char ext[4] = {m, 0, 0, 0};
+    uint64_t n_oids = (uint64_t)w->total_oids;
+    g_lkeys = w->lkeys.data;
+
+    /* .pos: each OID's listed ids, sorted (x_CreateOidToSeqidsLookupFile).
+       NCBI's list ends at the last OID with an id (and it stops with an
+       error at an OID without one); this one has every OID. */
+    LmdbTable tables[3];
+    int ntables = 0;
+    LmdbPair* acc = NULL;
+    unsigned char* acc_vals = NULL;
+    if (w->nlk) {
+        Buf head = {0}, data = {0};
+        buf_put_le64(&head, n_oids);
+        LmdbKey** ids = xmalloc(w->nlk * sizeof *ids);
+        size_t i = 0;
+        for (uint64_t oid = 0; oid < n_oids; oid++) {
+            size_t n = 0;
+            for (; i < w->nlk && (uint64_t)w->lk[i].oid == oid; i++)
+                if (w->lk[i].save) ids[n++] = &w->lk[i];
+            qsort(ids, n, sizeof *ids, cmp_key_index);
+            for (size_t k = 0; k < n; k++) {
+                if (ids[k]->len >= 0xFF) {
+                    buf_putc(&data, 0xFF);
+                    put_le32(&data, ids[k]->len);
+                } else {
+                    buf_putc(&data, (unsigned char)ids[k]->len);
+                }
+                buf_put(&data, g_lkeys + ids[k]->off, ids[k]->len);
+            }
+            buf_put_le64(&head, data.len);
+        }
+        free(ids);
+        buf_put(&head, data.data, data.len);
+        ext[1] = 'o', ext[2] = 's';
+        write_file(w->out, ext, &head);
+        buf_free(&head);
+        buf_free(&data);
+
+        /* acc2oid: sorted, each (key, OID) once */
+        qsort(w->lk, w->nlk, sizeof *w->lk, cmp_lmdb_key);
+        acc = xmalloc(w->nlk * sizeof *acc);
+        acc_vals = xmalloc(w->nlk * 4);
+        size_t n = 0;
+        for (size_t k = 0; k < w->nlk; k++) {
+            if (n && !cmp_lmdb_key(&w->lk[k - 1], &w->lk[k])) continue;
+            unsigned char* v = acc_vals + 4 * n;
+            uint32_t o = (uint32_t)w->lk[k].oid;
+            v[0] = (unsigned char)o, v[1] = (unsigned char)(o >> 8);
+            v[2] = (unsigned char)(o >> 16), v[3] = (unsigned char)(o >> 24);
+            acc[n].key = g_lkeys + w->lk[k].off;
+            acc[n].klen = w->lk[k].len;
+            acc[n].val = v;
+            acc[n].vlen = 4;
+            n++;
+        }
+        tables[ntables++] = (LmdbTable){"acc2oid", LMDB_DUPSORT | LMDB_DUPFIXED, acc, n};
+    } else {
+        ext[1] = 'o', ext[2] = 's';
+        char* p = with_ext(w->out, ext);
+        remove(p); /* stale */
+        free(p);
+    }
+
+    /* volinfo (OIDs per volume) and volname (the volumes' file names) */
+    int nv = w->vol_names.n;
+    LmdbPair* vinfo = xmalloc((size_t)nv * sizeof *vinfo);
+    LmdbPair* vname = xmalloc((size_t)nv * sizeof *vname);
+    unsigned char* vbytes = xmalloc((size_t)nv * 8);
+    for (int i = 0; i < nv; i++) {
+        unsigned char* k = vbytes + 8 * i;
+        unsigned char* v = k + 4;
+        uint32_t c = (uint32_t)w->vol_oids[i];
+        k[0] = (unsigned char)i, k[1] = (unsigned char)(i >> 8);
+        k[2] = (unsigned char)(i >> 16), k[3] = (unsigned char)(i >> 24);
+        v[0] = (unsigned char)c, v[1] = (unsigned char)(c >> 8);
+        v[2] = (unsigned char)(c >> 16), v[3] = (unsigned char)(c >> 24);
+        const char* nm = nv == 1 ? w->out : w->vol_names.items[i];
+        const char* base = pf_last_dir_sep(nm);
+        base = base ? base + 1 : nm;
+        vinfo[i] = (LmdbPair){k, 4, v, 4};
+        vname[i] = (LmdbPair){k, 4, base, (uint32_t)strlen(base)};
+    }
+    tables[ntables++] = (LmdbTable){"volinfo", LMDB_INTEGERKEY, vinfo, (size_t)nv};
+    tables[ntables++] = (LmdbTable){"volname", LMDB_INTEGERKEY, vname, (size_t)nv};
+    ext[1] = 'd', ext[2] = 'b';
+    char* path = with_ext(w->out, ext);
+    lmdb_file(path, 700000000ull, tables, ntables); /* NCBI's map size */
+    free(path);
+    free(acc);
+    free(acc_vals);
+    free(vinfo);
+    free(vname);
+    free(vbytes);
+
+    /* .pot: per OID the end of its taxids, then the taxids */
+    Buf b = {0};
+    buf_put_le64(&b, n_oids);
+    for (uint64_t oid = 0; oid < n_oids; oid++) buf_put_le64(&b, w->tax_end[oid]);
+    for (size_t i = 0; i < w->ntax; i++) put_le32(&b, (uint32_t)w->taxids[i]);
+    ext[1] = 'o', ext[2] = 't';
+    write_file(w->out, ext, &b);
+
+    /* .pto: per taxid (ascending) the number of OIDs and the OIDs;
+       .ptf: each taxid's offset in .pto */
+    TaxOid* to = xmalloc((w->ntax ? w->ntax : 1) * sizeof *to);
+    size_t nto = 0, i = 0;
+    for (uint64_t oid = 0; oid < n_oids; oid++)
+        for (; i < w->tax_end[oid]; i++) to[nto++] = (TaxOid){w->taxids[i], (int32_t)oid};
+    qsort(to, nto, sizeof *to, cmp_taxoid);
+    TaxOffset* offs = xmalloc((nto ? nto : 1) * sizeof *offs);
+    size_t noffs = 0;
+    b.len = 0;
+    for (size_t s = 0; s < nto;) {
+        size_t e = s, cnt = 0;
+        while (e < nto && to[e].taxid == to[s].taxid) e++;
+        uint64_t off = b.len;
+        size_t at = b.len;
+        put_le32(&b, 0);
+        for (size_t k = s; k < e; k++) {
+            if (k > s && to[k].oid == to[k - 1].oid) continue;
+            put_le32(&b, (uint32_t)to[k].oid);
+            cnt++;
+        }
+        b.data[at] = (unsigned char)cnt, b.data[at + 1] = (unsigned char)(cnt >> 8);
+        b.data[at + 2] = (unsigned char)(cnt >> 16), b.data[at + 3] = (unsigned char)(cnt >> 24);
+        TaxOffset* t = &offs[noffs++];
+        uint32_t tx = (uint32_t)to[s].taxid;
+        for (int k = 0; k < 4; k++) t->key[k] = (unsigned char)(tx >> (8 * k));
+        for (int k = 0; k < 8; k++) t->val[k] = (unsigned char)(off >> (8 * k));
+        s = e;
+    }
+    ext[1] = 't', ext[2] = 'o';
+    write_file(w->out, ext, &b);
+    buf_free(&b);
+    free(to);
+
+    /* the LMDB order of the keys: their (little-endian) bytes */
+    qsort(offs, noffs, sizeof *offs, cmp_taxoffset);
+    LmdbPair* tp = xmalloc((noffs ? noffs : 1) * sizeof *tp);
+    for (size_t k = 0; k < noffs; k++) tp[k] = (LmdbPair){offs[k].key, 4, offs[k].val, 8};
+    LmdbTable tt = {"taxid2offset", LMDB_DUPSORT | LMDB_DUPFIXED, tp, noffs};
+    ext[1] = 't', ext[2] = 'f';
+    path = with_ext(w->out, ext);
+    lmdb_file(path, 300000000ull, &tt, 1);
+    free(path);
+    free(tp);
+    free(offs);
+}
+
+/* the version 5 files of an earlier database of the same name */
+static void remove_v5_files(const DbWriter* w)
+{
+    static const char* kExt[] = {"db", "os", "ot", "to", "tf"};
+    for (int i = 0; i < 5; i++) {
+        char e[4] = {w->is_prot ? 'p' : 'n', kExt[i][0], kExt[i][1], 0};
+        char* p = with_ext(w->out, e);
+        remove(p);
+        free(p);
+    }
 }
 
 static void writer_finish(DbWriter* w)
@@ -580,6 +993,8 @@ static void writer_finish(DbWriter* w)
         if (fclose(f) != 0) die("error writing '%s'", alias);
     }
     free(alias);
+    if (w->v5) write_v5_files(w);
+    else remove_v5_files(w);
 }
 
 /* "Dec 3, 2026  2:25 PM" */
@@ -734,9 +1149,11 @@ static void usage(void)
             "usage: makeblastdb -in FILE -dbtype nucl|prot [-input_type fasta|blastdb]\n"
             "                   [-out NAME] [-title TEXT] [-parse_seqids] [-taxid N]\n"
             "                   [-max_file_sz BYTES] [-randomize]\n"
-            "  Builds a BLAST database (format version 4) from FASTA, or from existing\n"
-            "  BLAST databases with -input_type blastdb (-in then names one or more\n"
-            "  databases, separated by spaces; -randomize shuffles their sequences).\n"
+            "                   [-blastdb_version 5|4]\n"
+            "  Builds a BLAST database (format version 5, or 4 with -blastdb_version 4)\n"
+            "  from FASTA, or from existing BLAST databases with -input_type blastdb\n"
+            "  (-in then names one or more databases, separated by spaces; -randomize\n"
+            "  shuffles their sequences).\n"
             "  -in -  reads FASTA from standard input.\n");
     exit(1);
 }
@@ -848,7 +1265,7 @@ int makeblastdb_main(int argc, char** argv)
 {
     const char *in = NULL, *dbtype = NULL, *out = NULL, *title = NULL;
     const char* input_type = "fasta";
-    int parse_seqids = 0, has_taxid = 0, randomize = 0;
+    int parse_seqids = 0, has_taxid = 0, randomize = 0, db_version = 5;
     int64_t taxid = 0;
     uint64_t max_file = 3000000000ull;
 
@@ -865,8 +1282,9 @@ int makeblastdb_main(int argc, char** argv)
         else if (!strcmp(a, "-taxid") && v) { taxid = strtoll(v, NULL, 10); has_taxid = 1; i++; }
         else if (!strcmp(a, "-max_file_sz") && v) { max_file = parse_size(v); i++; }
         else if (!strcmp(a, "-blastdb_version") && v) {
-            if (strcmp(v, "4") != 0)
-                warn("only BLAST database version 4 is written; ignoring -blastdb_version %s", v);
+            if (!strcmp(v, "4")) db_version = 4;
+            else if (!strcmp(v, "5")) db_version = 5;
+            else die("-blastdb_version must be 4 or 5");
             i++;
         }
         else if (!strcmp(a, "-h") || !strcmp(a, "-help") || !strcmp(a, "--help")) usage();
@@ -932,6 +1350,7 @@ int makeblastdb_main(int argc, char** argv)
     w.date = creation_date();
     w.max_file = max_file;
     w.index = parse_seqids;
+    w.v5 = db_version == 5;
     vol_open(&w);
 
     if (from_db) {
@@ -939,8 +1358,8 @@ int makeblastdb_main(int argc, char** argv)
         if (w.total_oids == 0) die("no sequences found in '%s'", in);
         writer_finish(&w);
         g_finished = 1;
-        printf("Created %s BLAST database '%s' (format version 4)\n",
-               is_prot ? "protein" : "nucleotide", out);
+        printf("Created %s BLAST database '%s' (format version %d)\n",
+               is_prot ? "protein" : "nucleotide", out, db_version);
         printf("  title: %s\n  sequences: %d\n  letters: %llu\n  volumes: %d\n", title,
                w.total_oids, (unsigned long long)w.total_letters, w.vol_names.n);
         blastdb_close(&src);
@@ -1032,8 +1451,8 @@ int makeblastdb_main(int argc, char** argv)
     writer_finish(&w);
     g_finished = 1;
 
-    printf("Created %s BLAST database '%s' (format version 4)\n",
-           is_prot ? "protein" : "nucleotide", out);
+    printf("Created %s BLAST database '%s' (format version %d)\n",
+           is_prot ? "protein" : "nucleotide", out, db_version);
     printf("  title: %s\n  sequences: %d\n  letters: %llu\n  volumes: %d\n", title,
            w.total_oids, (unsigned long long)w.total_letters, w.vol_names.n);
     if (skipped) printf("  skipped %ld empty sequence(s)\n", skipped);
@@ -1048,6 +1467,11 @@ int makeblastdb_main(int argc, char** argv)
     free(w.amb_off);
     free(w.og);
     free(w.srecs);
+    free(w.vol_oids);
+    buf_free(&w.lkeys);
+    free(w.lk);
+    free(w.taxids);
+    free(w.tax_end);
     free(w.gis);
     strlist_free(&w.vol_names);
     free(w.out);

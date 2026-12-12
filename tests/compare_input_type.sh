@@ -1,22 +1,24 @@
 #!/bin/bash
-# Compare cblast makeblastdb -input_type with NCBI BLAST+ (-blastdb_version 4):
-# databases rebuilt from existing ones (-input_type blastdb) from NCBI-built
-# version 4 and 5 and cblast-built sources, several databases at once,
-# volumes, -taxid, alias files that filter, and the error cases.
+# Compare cblast makeblastdb -input_type with NCBI BLAST+, writing version 4
+# and version 5: databases rebuilt from existing ones (-input_type blastdb)
+# from NCBI-built version 4 and 5 and cblast-built sources, several databases
+# at once, volumes, -taxid, alias files that filter, and the error cases.
 #
 # usage: tests/compare_input_type.sh REF_BIN WORKDIR
-# The files written are compared byte for byte (the creation date masked,
-# volume names in alias files normalized); for the error cases the exit
-# status (zero or not) on both sides.
+# The files written are compared byte for byte (the creation date masked),
+# the LMDB files of version 5 by their contents (lmdbdump.py); for the error
+# cases the exit status (zero or not) on both sides.  NCBI makeblastdb 2.17.0
+# aborts writing version 5 when a record has only a gi; those cases count as
+# known differences.
 set -u
 here=$(cd "$(dirname "$0")" && pwd)
 mb=$(cd "$here/.." && pwd)/cblast
 ref=$(cd "$1" && pwd)
 w=$2/input_type
-mkdir -p "$w"
+mkdir -p "$w" "$w/r" "$w/c"
 cp "$here"/data/*.fa "$here"/data/lists/* "$w"/
 cd "$w" || exit 2
-pass=0 fail=0
+pass=0 fail=0 known=0
 failed=()
 
 # --- sources ------------------------------------------------------------
@@ -28,51 +30,65 @@ failed=()
 "$ref/makeblastdb" -in nucl_db.fa -dbtype nucl -out sn5 >/dev/null
 "$ref/makeblastdb" -in mix.fa -dbtype prot -parse_seqids -out lmix -blastdb_version 4 -taxid_map mix_map.txt >/dev/null
 "$ref/makeblastdb" -in nmix.fa -dbtype nucl -parse_seqids -out lnmix -blastdb_version 4 >/dev/null
-"$mb" makeblastdb -in ids_nucl.fa -dbtype nucl -out cns -parse_seqids >/dev/null
-"$mb" makeblastdb -in prot_db.fa -dbtype prot -out cp -taxid 77 >/dev/null
+"$mb" makeblastdb -in ids_nucl.fa -dbtype nucl -out cns -parse_seqids -blastdb_version 4 >/dev/null
+"$mb" makeblastdb -in prot_db.fa -dbtype prot -out cp -taxid 77 -blastdb_version 4 >/dev/null
+"$mb" makeblastdb -in ids_nucl.fa -dbtype nucl -out cns5 -parse_seqids >/dev/null
+"$mb" makeblastdb -in prot_db.fa -dbtype prot -out cp5 -taxid 77 >/dev/null
 
 # --- comparison ---------------------------------------------------------
-same_files() { # REF_BASE CBLAST_BASE
-  python3 -I - "$1" "$2" <<'PY'
-import os, sys
-a, b = sys.argv[1], sys.argv[2]
-def files(base):
-    return sorted(f[len(base):] for f in os.listdir('.')
-                  if f.startswith(base + '.') and not f.endswith('js'))
-def norm(path, base):
+same_files() { # NAME: r/NAME.* and c/NAME.*
+  python3 -I - "$1" "$here/lmdbdump.py" <<'PY'
+import os, subprocess, sys
+n, dump = sys.argv[1], sys.argv[2]
+def files(d):
+    return sorted(f[len(n):] for f in os.listdir(d)
+                  if f.startswith(n + '.') and not f.endswith('js'))
+def norm(path):
+    if path[-2:] in ('db', 'tf'):  # LMDB: the contents
+        return subprocess.run([sys.executable, '-I', dump, path], check=True,
+                              capture_output=True).stdout
     d = open(path, 'rb').read()
     if path[-2:] == 'in':  # mask the creation date
-        tl = int.from_bytes(d[8:12], 'big'); o = 12 + tl
+        o = 12 if d[3] == 5 else 8
+        o += 4 + int.from_bytes(d[o:o + 4], 'big')
+        if d[3] == 5:
+            o += 4 + int.from_bytes(d[o:o + 4], 'big')
         dl = int.from_bytes(d[o:o + 4], 'big'); d = d[:o] + d[o + 4 + dl:]
-    elif path[-2:] == 'al':  # volume names and the creation date
-        d = b'\n'.join(l for l in d.replace(base.encode(), b'DB').split(b'\n')
-                       if not l.startswith(b'# Alias file created'))
+    elif path[-2:] == 'al':  # the creation date
+        d = b'\n'.join(l for l in d.split(b'\n') if not l.startswith(b'# Alias file created'))
     return d
-fa, fb = files(a), files(b)
+fa, fb = files('r'), files('c')
 if fa != fb:
     print("  files differ:", fa, fb); sys.exit(1)
 st = 0
 for s in fa:
-    if norm(a + s, a) != norm(b + s, b):
+    if norm('r/' + n + s) != norm('c/' + n + s):
         print("  differs:", s); st = 1
 sys.exit(st)
 PY
 }
 
-cmp_db() { # NAME ARGS...
+cmp_db() { # NAME ARGS...: version 4 and version 5, the same name on both sides
   local n=$1; shift
-  "$ref/makeblastdb" -blastdb_version 4 -out "r_$n" "$@" >/dev/null 2>"r_$n.err"
-  local rs=$?
-  "$mb" makeblastdb -out "c_$n" "$@" >/dev/null 2>"c_$n.err"
-  local cs=$?
-  if [ $rs = 0 ] && [ $cs = 0 ] && same_files "r_$n" "c_$n"; then
-    pass=$((pass + 1))
-  elif [ $rs != 0 ] && [ $cs != 0 ]; then
-    pass=$((pass + 1))  # both refuse
-  else
-    fail=$((fail + 1)); failed+=("$n"); echo "FAIL $n (exit ncbi $rs, cblast $cs): $*"
-    head -3 "r_$n.err" "c_$n.err"
-  fi
+  for ver in 4 5; do
+    rm -f r/"$n".* c/"$n".*
+    # (in a subshell, so that the shell's report of NCBI's abort stays quiet)
+    local rs
+    rs=$( { "$ref/makeblastdb" -blastdb_version $ver -out "r/$n" "$@" >/dev/null 2>"r/$n.err"
+            echo $?; } 2>/dev/null )
+    "$mb" makeblastdb -blastdb_version $ver -out "c/$n" "$@" >/dev/null 2>"c/$n.err"
+    local cs=$?
+    if [ $rs = 0 ] && [ $cs = 0 ] && same_files "$n"; then
+      pass=$((pass + 1))
+    elif [ $rs != 0 ] && [ $cs != 0 ]; then
+      pass=$((pass + 1))  # both refuse
+    elif [ $ver = 5 ] && [ $cs = 0 ] && grep -q "not in ascending oid order" "r/$n.err"; then
+      known=$((known + 1))  # NCBI aborts on a record with only a gi
+    else
+      fail=$((fail + 1)); failed+=("$n v$ver"); echo "FAIL $n v$ver (exit ncbi $rs, cblast $cs): $*"
+      head -3 "r/$n.err" "c/$n.err"
+    fi
+  done
 }
 
 bdb() { local n=$1 in=$2 t=$3; shift 3; cmp_db "$n" -in "$in" -input_type blastdb -dbtype "$t" "$@"; }
@@ -85,6 +101,8 @@ bdb p5      sp5   prot
 bdb n5      sn5   nucl
 bdb cns     cns   nucl
 bdb cp      cp    prot
+bdb cns5    cns5  nucl
+bdb cp5     cp5   prot
 bdb mix     lmix  prot
 bdb nmix    lnmix nucl
 bdb title   sps4  prot -title "a new title"
@@ -96,6 +114,7 @@ bdb nvols   sn4   nucl -max_file_sz 30k
 bdb volsidx lmix  prot -max_file_sz 5k
 bdb two     "sp4 sps4" prot -title two
 bdb twon    "sn4 cns sn5" nucl -title three
+bdb twon5   "sn5 cns5" nucl -title two
 bdb repeat  "sps4 sps4" prot -title rep
 for a in lgi loid lrng lsi; do bdb "al_$a" "$a" prot; done
 bdb al_lnsi lnsi nucl
@@ -132,6 +151,6 @@ else
   fail=$((fail + 1)); failed+=("randomize"); echo "FAIL randomize"
 fi
 
-echo "passed $pass, failed $fail"
+echo "passed $pass, failed $fail (and $known known: NCBI aborts writing version 5)"
 for f in "${failed[@]}"; do echo "  failed: $f"; done
 [ $fail = 0 ]

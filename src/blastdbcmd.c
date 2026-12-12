@@ -1709,7 +1709,8 @@ char* idkey_simplify(const char* text, int is_prot)
 
 char* idkey_v5(const char* text, int is_prot)
 {
-    if (all_digits(text)) return NULL; /* parsed as a gi */
+    /* parsed without fParse_RawGI: a number is a local id, not a gi */
+    if (all_digits(text)) return xstrdup(text);
     if (!looks_like_fasta_id(text)) return xstrdup(text);
     SeqId* ids = NULL;
     int n = seqid_parse_fasta(text, is_prot, &ids);

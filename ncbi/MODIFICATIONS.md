@@ -41,6 +41,8 @@ two's complement) computed the intended values; the C standard leaves them
 undefined and another compiler need not.
 
 * `blast_nascan.c`, `na_ungapped.c`: `(Uint4)s[0] << 24`.
+* `blast_nascan.c`: `init_index`, into which the scanners shift one byte
+  after another (`init_index << 8 | s[i]`), is `Uint4`.
 * `blast_util.c`: `curr_letter` is `Uint4`.
 
 With these changes the test suite runs clean under AddressSanitizer and

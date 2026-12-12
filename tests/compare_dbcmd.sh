@@ -14,16 +14,10 @@ pass=0 fail=0
 failed=()
 cd "$w" || exit 2
 
-mkdb() { # name fasta type [args]: NCBI-built (v5 unless given) and cblast-built (v4)
+mkdb() { # name fasta type [args]: NCBI-built and cblast-built (version 5 unless given)
   local name=$1 fa=$2 type=$3; shift 3
   "$ref/makeblastdb" -in "$fa" -dbtype "$type" -out "dbc_${name}_ncbi" "$@" >/dev/null 2>&1 || echo "note: NCBI makeblastdb failed for $name $*"
-  local a=() skip=0
-  for x in "$@"; do
-    if [ $skip = 1 ]; then skip=0; continue; fi
-    if [ "$x" = -blastdb_version ]; then skip=1; continue; fi
-    a+=("$x")
-  done
-  "$mb" makeblastdb -in "$fa" -dbtype "$type" -out "dbc_${name}_mb" "${a[@]}" >/dev/null 2>&1 || echo "note: cblast makeblastdb failed for $name"
+  "$mb" makeblastdb -in "$fa" -dbtype "$type" -out "dbc_${name}_mb" "$@" >/dev/null 2>&1 || echo "note: cblast makeblastdb failed for $name"
 }
 mkdb prot  prot_db.fa prot
 mkdb nucl  nucl_db.fa nucl
@@ -36,6 +30,8 @@ awk '/^>/{skip = ($1 == ">gi|777")} !skip' ids_nucl.fa > dbc_ids_nucl_nogi.fa
 mkdb idn5  dbc_ids_nucl_nogi.fa nucl -parse_seqids
 mkdb pv4   nucl_db.fa nucl -parse_seqids -max_file_sz 60k -blastdb_version 4
 mkdb pv5   nucl_db.fa nucl -parse_seqids -max_file_sz 60k
+# cblast writes version 5 with the gi-only record too
+"$mb" makeblastdb -in ids_prot.fa -dbtype prot -parse_seqids -out dbc_idp5_mb >/dev/null 2>&1 || echo "note: cblast makeblastdb failed for idp5"
 
 check() { # name args...  (both programs on the same database)
   local name=$1; shift
@@ -56,7 +52,8 @@ check2() { # name refdb mbdb args...: "-db X" is replaced by refdb / mbdb when g
 }
 
 for db in dbc_prot_ncbi dbc_prot_mb dbc_nucl_ncbi dbc_nucl_mb dbc_vols_ncbi dbc_vols_mb \
-          dbc_tax_ncbi dbc_idp_ncbi dbc_idn4_ncbi dbc_idn5_ncbi; do
+          dbc_tax_ncbi dbc_tax_mb dbc_idp_ncbi dbc_idn4_ncbi dbc_idn5_ncbi dbc_idn5_mb \
+          dbc_idp5_mb; do
   check info  -db $db -info
   check exact -db $db -info -exact_length
   check all   -db $db -entry all
@@ -65,7 +62,7 @@ for db in dbc_prot_ncbi dbc_prot_mb dbc_nucl_ncbi dbc_nucl_mb dbc_vols_ncbi dbc_
   check seq   -db $db -entry all -outfmt '%s' -line_length 7
   check ll    -db $db -entry all -line_length 33 -ctrl_a
 done
-for db in dbc_nucl_ncbi dbc_nucl_mb dbc_idn4_ncbi; do
+for db in dbc_nucl_ncbi dbc_nucl_mb dbc_idn4_ncbi dbc_idn5_mb; do
   check minus  -db $db -entry all -strand minus
   check range  -db $db -entry all -range 5-70
   check rangem -db $db -entry all -range 5-70 -strand minus
@@ -76,6 +73,7 @@ done
 check guess -db dbc_nucl_mb -dbtype guess -info
 check typed -db dbc_prot_mb -dbtype prot -entry all -outfmt '%o %l'
 check multi -db "dbc_prot_ncbi dbc_tax_ncbi" -info
+check multi -db "dbc_prot_mb dbc_tax_mb" -info
 
 ids="myid lcl|myid 123 lcl|123 123456 0123 AAA12345 AAA12345.1 gb|AAA12345.1| gb|AAA12345
 aaa12345.1 AAA12345.2 AAA12346 CAA12345 CAA12345.2 NAME1 emb|CAA12345.2|NAME1 BAA00001
@@ -86,7 +84,8 @@ mydb:abc123 gnl|mydb|42 42 AB123456.1 AB123456 contig_1 weird|thing AAA99999 99 
 P99999 P88888 Y_HUMAN NP_5 NP_5.1 nonexistent"
 printf '%s\n' "myid 2-5" "AAA12345.1 3-" "NP_000001 1-4 minus" "nonexistent" "777" "P88888" > dbc_batch.txt
 for pair in "dbc_idp_ncbi dbc_idp_ncbi" "dbc_idp_mb dbc_idp_mb" "dbc_idn4_ncbi dbc_idn4_ncbi" \
-            "dbc_idn4_mb dbc_idn4_mb" "dbc_idn5_ncbi dbc_idn5_ncbi"; do
+            "dbc_idn4_mb dbc_idn4_mb" "dbc_idn5_ncbi dbc_idn5_ncbi" "dbc_idn5_mb dbc_idn5_mb" \
+            "dbc_idp5_mb dbc_idp5_mb"; do
   set -- $pair
   r=$1 m=$2
   for id in $ids; do
@@ -100,7 +99,7 @@ for pair in "dbc_idp_ncbi dbc_idp_ncbi" "dbc_idp_mb dbc_idp_mb" "dbc_idn4_ncbi d
 done
 
 # ids in multi-volume databases (OIDs across volumes)
-for db in dbc_pv4_ncbi dbc_pv4_mb dbc_pv5_ncbi; do
+for db in dbc_pv4_ncbi dbc_pv4_mb dbc_pv5_ncbi dbc_pv5_mb; do
   check vlist -db $db -entry 'contig0,CONTIG41,lcl|contig79,contig50,nothere' -outfmt '%o %a %l'
   check vtgt  -db $db -entry 'contig63' -target_only
   printf '%s\n' contig79 contig1 "contig40 5-20 minus" > dbc_vbatch.txt

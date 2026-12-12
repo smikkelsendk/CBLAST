@@ -11,7 +11,8 @@ carry a few small changes (speed-ups, threads without OpenMP, the same sort
 order on every platform, a fix for undefined behaviour) that do not change results; see `ncbi/MODIFICATIONS.md`.
 
 On the test data it produces byte-identical pairwise, tabular, XML and JSON output and
-byte-identical database files compared to NCBI BLAST+ 2.17.0 (see "Accuracy").
+database files with the same contents as NCBI BLAST+ 2.17.0's (byte-identical
+apart from the LMDB files of version 5; see "Accuracy").
 
 CBLAST is an independent project. It is not affiliated with or endorsed by the
 NCBI or the National Library of Medicine. BLAST® is a registered trademark of
@@ -72,9 +73,11 @@ option list. Options and defaults are those of NCBI BLAST+, so scripts written
 for it work unchanged for the supported features.
 
 * Databases: reads NCBI version 4 and version 5 databases (including multi-volume
-  databases and `.pal`/`.nal` alias files); writes version 4, which every BLAST+
-  version reads (NCBI's `makeblastdb` writes version 5 by default;
-  `-blastdb_version` is accepted and ignored).
+  databases and `.pal`/`.nal` alias files). `makeblastdb` writes version 5 by
+  default, as NCBI does, which taxid filtering (`-taxids`, `-taxidlist`) needs;
+  `-blastdb_version 4` writes version 4, which every BLAST+ version reads.
+  The LMDB files of version 5 (`.pdb`/`.ndb` accession table, `.ptf` taxid
+  index) are written by a small built-in writer.
 * FASTA input (`makeblastdb -in`, `-query`, `-subject`; `-` or a left-out
   `-query` reads standard input) is read as NCBI reads it: lines may end in
   LF, CRLF or CR; lines starting with `!`, `#` or `;` are comments, as is the
@@ -89,7 +92,7 @@ for it work unchanged for the supported features.
 * `makeblastdb -input_type`: `fasta` (the default) or `blastdb`, which builds a
   database from one or more existing ones (version 4 or 5, alias files with
   their filters applied), for example to merge databases or turn a version 5
-  database into a version 4 one. Sequences are copied as stored, deflines
+  database into a version 4 one (`-blastdb_version 4`) or the other way. Sequences are copied as stored, deflines
   are kept (with `-taxid` replacing their taxids), ids are always indexed and
   the title defaults to the source's; `-randomize` shuffles the sequence order.
   The ASN.1 input types (`asn1_bin`, `asn1_txt`) are not supported, and neither
@@ -166,32 +169,39 @@ non-default tasks, composition-based statistics modes, matrices, masking options
 strands, genetic codes, the hit filters (culling, best hit, subject best hit),
 taxonomy names (a generated taxdb, several taxids per sequence), gi, seqid and
 taxid lists and filtering alias files,
-4 threads in both `-mt_mode` splits, NCBI-built (v5) and cblast-built (v4)
+4 threads in both `-mt_mode` splits, NCBI-built (v5) and cblast-built (v5 and v4)
 databases, multi-volume databases, every tabular field, and the pairwise, XML and
 JSON output of every program.
 
-With BLAST+ 2.17.0, 128 of 129 comparisons are byte-identical (the other is the
+With BLAST+ 2.17.0, 163 of 164 comparisons are byte-identical (the other is the
 query splitting difference below). `makeblastdb` output
-is byte-identical to `makeblastdb -blastdb_version 4` apart from the creation date,
-including the id index files written with `-parse_seqids` (`.?si/.?sd` strings,
-`.?ni/.?nd` gis, `.?og` OID to gi), so NCBI tools can look up ids in cblast
-databases (`blastdbcmd -entry`, `-seqidlist`). cblast does not write the
-`.?js` JSON metadata file, which BLAST does not need.
-`tests/compare_dbcmd.sh` runs 762 `blastdbcmd` comparisons (info, export, ranges,
+is byte-identical to NCBI's for the same `-blastdb_version` apart from the creation
+date: the sequence and header files, the id index files written with `-parse_seqids`
+(version 4: `.?si/.?sd` strings; both: `.?ni/.?nd` gis, `.?og` OID to gi) and the
+version 5 tables `.?os` (OID to ids), `.?ot` (OID to taxids) and `.?to` (taxid to
+OIDs). The version 5 LMDB files (`.?db` accession table and volume list, `.?tf`
+taxid index) hold the same keys and values as NCBI's (compared with
+`tests/lmdbdump.py`) in a different page layout; NCBI's tools read them and find
+the same sequences (`blastdbcmd -entry`, `-taxids`, `-seqidlist`, `-taxidlist`).
+cblast does not write the `.?js` JSON metadata file, which BLAST does not need.
+`tests/compare_dbcmd.sh` runs 1057 `blastdbcmd` comparisons (info, export, ranges,
 strands, output fields, about 60 id forms on version 4 and 5 databases, multi-volume
 databases, batch files); all are identical, stdout and exit status.
-`tests/compare_lists.sh` runs 646 comparisons of restricted searches and
+`tests/compare_lists.sh` runs 771 comparisons of restricted searches and
 databases (gi, seqid and taxid lists, positive and negative, text and binary;
 filtering alias files, nested and combined with lists and other databases;
 `blastdbcmd -tax_info` and `-taxids`; error cases) on version 4 and 5, protein
-and nucleotide, single- and multi-volume databases; stdout, stderr and the exit
-status are identical (apart from the path of NCBI's source file in exception
-messages).
-`tests/compare_input_type.sh` runs 40 comparisons of `makeblastdb -input_type
+and nucleotide, single- and multi-volume databases, NCBI- and cblast-built;
+stdout, stderr and the exit status are identical (apart from the path of NCBI's
+source file in exception messages). It also checks that NCBI's programs give
+the same results on cblast-built version 5 databases as on NCBI-built ones, and
+cblast's warning and error for gi entries in a version 5 seqid list (below).
+`tests/compare_input_type.sh` runs 73 comparisons of `makeblastdb -input_type
 blastdb` (NCBI- and cblast-built version 4 and 5 sources, several at once,
 volumes, `-taxid`, filtering alias files, error cases; quoted `-in` names and
-several FASTA files); the files written are
-byte-identical to NCBI's `-blastdb_version 4` output.
+several FASTA files), each writing version 4 and version 5; the files written are
+the same as NCBI's as described above. In 10 more cases NCBI stops writing
+version 5 because a record has only a gi (below), and cblast writes it.
 `tests/compare_inputs.sh` runs 43 checks of FASTA input edge cases (gzip in
 every deflate mode and multi-member, CR and CRLF line ends, comment lines,
 invalid residues in databases, queries and subjects of every program, input
@@ -263,6 +273,21 @@ Known differences:
   `-out '"/tmp/db"'` makes files whose names contain the quotes and then fails,
   and a name with a space is refused. cblast removes quotes around the whole
   name and accepts spaces (search such a database with `-db '"/my dir/db"'`).
+* **Version 5 databases from `makeblastdb`.** The `.?os` table covers every
+  sequence (NCBI's ends at the last one with an id other than a gi). A record
+  whose only id is a gi (`>gi|123`) is stored; NCBI's makeblastdb 2.17.0 stops
+  with "Input id list not in ascending oid order". An id longer than 511 bytes
+  (the LMDB key limit) is an error in version 5; use `-blastdb_version 4`.
+* **gi entries in a seqid list on a version 5 database.** A version 5
+  accession table has no gis, so NCBI drops `gi|N` entries of a `-seqidlist`
+  without a word, and a list of gis only then searches the whole database.
+  cblast drops them too but warns, pointing to `-gilist`, and stops with an
+  error when no entry is left. On version 4 databases gi entries are looked up,
+  in both.
+* **Lower-case ids on version 5 databases in `blastdbcmd`.** NCBI's
+  `blastdbcmd -entry`/`-entry_batch` does not find some ids written in lower
+  case on version 5 databases (`1abc_b1`, `np_9.2`), though it finds them on
+  version 4. cblast finds them on both.
 * **Bare accessions with `-parse_seqids`.** A bare GenBank/EMBL/DDBJ accession such
   as `>AB123456.1` is stored as a local id. NCBI classifies it as `dbj|AB123456.1|`
   using its accession table. RefSeq accessions (`NM_...`, `NP_...`, `NZ_...`, ...)

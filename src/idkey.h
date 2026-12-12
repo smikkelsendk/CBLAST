@@ -8,7 +8,8 @@
 char* idkey_simplify(const char* text, int is_prot);
 
 /* s_ProcessSeqIDsForV5: CSeq_id::GetSeqIdString(true) of the id, or the
-   FASTA string of a pir/prf id; NULL for a gi (skipped) (malloc'ed) */
+   FASTA string of a pir/prf id; NULL for a gi ("gi|N"; a bare number is a
+   local id) (malloc'ed) */
 char* idkey_v5(const char* text, int is_prot);
 
 #endif

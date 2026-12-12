@@ -7,8 +7,9 @@
 #
 # Every search is run by both programs on the same database and the tabular
 # output (many fields) is compared line by line.  Databases are built by both
-# makeblastdb implementations and compared byte for byte; searches run on the
-# NCBI-built (version 5) and the cblast-built (version 4) databases.
+# makeblastdb implementations, in version 5 and in version 4, and compared
+# (tests/compare_db.sh); searches run on the NCBI-built (version 5) and the
+# cblast-built (version 5 and version 4) databases.
 set -u
 here=$(cd "$(dirname "$0")" && pwd)
 mb=$here/../cblast
@@ -24,6 +25,10 @@ python3 -I "$here/gen_fasta.py" "$work" || exit 2
 # known limitation: bare GenBank/EMBL/DDBJ accessions (">AB123456.1") are
 # local ids in cblast; NCBI classifies them with its accession table
 awk '/^>/{skip = ($1 == ">AB123456.1")} !skip' "$work/ids_nucl.fa" > "$work/ids_nucl_noacc.fa"
+# NCBI makeblastdb 2.17.0 aborts on a gi-only record when writing version 5
+for f in ids_prot ids_nucl_noacc; do
+  awk '/^>/{skip = ($1 ~ /^>gi\|[0-9]+$/)} !skip' "$work/$f.fa" > "$work/${f}_nogi.fa"
+done
 
 ok()   { pass=$((pass+1)); printf 'OK    %s\n' "$1"; }
 # known differences (README, "Known differences"): reported, not failures
@@ -36,26 +41,37 @@ bad()  {
 }
 
 # --- databases --------------------------------------------------------
-for spec in "prot_db.fa prot" "nucl_db.fa nucl" "nucl.fa nucl" "prot.fa prot" \
-            "ids_prot.fa prot -parse_seqids" "ids_nucl_noacc.fa nucl -parse_seqids" \
-            "prot_db.fa prot -taxid 9606" "nucl_db.fa nucl -parse_seqids -max_file_sz 60k"; do
-  set -- $spec
-  fa=$1 type=$2; shift 2
-  if "$here/compare_db.sh" "$ref" "$mb" "$work/$fa" "$type" "$work/dbcmp" "$@" >/dev/null; then
-    ok "makeblastdb $fa $type $*"
-  else
-    bad "makeblastdb $fa $type $*"
-  fi
+for ver in 5 4; do
+  for spec in "prot_db.fa prot" "nucl_db.fa nucl" "nucl.fa nucl" "prot.fa prot" \
+              "ids_prot.fa prot -parse_seqids" "ids_nucl_noacc.fa nucl -parse_seqids" \
+              "prot_db.fa prot -taxid 9606" "nucl_db.fa nucl -parse_seqids -max_file_sz 60k" \
+              "ids_prot.fa prot -parse_seqids -taxid 562 -max_file_sz 5k"; do
+    set -- $spec
+    fa=$1 type=$2; shift 2
+    if [ $ver = 5 ]; then
+      case $fa in ids_*) fa=${fa%.fa}_nogi.fa ;; esac
+    else
+      set -- "$@" -blastdb_version 4
+    fi
+    if "$here/compare_db.sh" "$ref" "$mb" "$work/$fa" "$type" "$work/dbcmp" "$@" >/dev/null; then
+      ok "makeblastdb $fa $type $*"
+    else
+      bad "makeblastdb $fa $type $*"
+    fi
+  done
 done
 
 "$ref/makeblastdb" -in "$work/prot_db.fa" -dbtype prot -out "$work/pdb_ncbi" >/dev/null
 "$ref/makeblastdb" -in "$work/nucl_db.fa" -dbtype nucl -out "$work/ndb_ncbi" >/dev/null
 "$mb" makeblastdb -in "$work/prot_db.fa" -dbtype prot -out "$work/pdb_mb" >/dev/null
 "$mb" makeblastdb -in "$work/nucl_db.fa" -dbtype nucl -out "$work/ndb_mb" >/dev/null
+"$mb" makeblastdb -in "$work/prot_db.fa" -dbtype prot -out "$work/pdb_mb4" -blastdb_version 4 >/dev/null
+"$mb" makeblastdb -in "$work/nucl_db.fa" -dbtype nucl -out "$work/ndb_mb4" -blastdb_version 4 >/dev/null
 
 # multi-volume databases (alias file over volumes), built by each tool
 "$ref/makeblastdb" -in "$work/nucl_db.fa" -dbtype nucl -out "$work/ndbv_ncbi" -max_file_sz 60k >/dev/null
 "$mb" makeblastdb -in "$work/nucl_db.fa" -dbtype nucl -out "$work/ndbv_mb" -max_file_sz 60k >/dev/null
+"$mb" makeblastdb -in "$work/nucl_db.fa" -dbtype nucl -out "$work/ndbv_mb4" -max_file_sz 60k -blastdb_version 4 >/dev/null
 # long queries (NCBI splits queries longer than the chunk size)
 python3 -I - "$work" <<'PY'
 import random, sys
@@ -86,7 +102,7 @@ run() { # name prog db query [args...]
   fi
 }
 
-for db in ncbi mb; do
+for db in ncbi mb mb4; do
   P=pdb_$db N=ndb_$db
   run blastp_$db            blastp  $P prot_q.fa
   run blastp_fast_$db       blastp  $P prot_q.fa -task blastp-fast
@@ -115,6 +131,7 @@ for db in ncbi mb; do
 done
 run megablast_vols_ncbi    blastn  ndbv_ncbi nucl_q.fa
 run megablast_vols_mb      blastn  ndbv_mb   nucl_q.fa
+run megablast_vols_mb4     blastn  ndbv_mb4  nucl_q.fa
 run tblastn_vols_ncbi      tblastn ndbv_ncbi prot_q.fa
 run megablast_long  blastn  ndb_ncbi long_q.fa
 run blastn_long     blastn  ndb_ncbi long_q.fa -task blastn

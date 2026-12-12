@@ -6,8 +6,9 @@
 #
 # usage: tests/compare_lists.sh REF_BIN WORKDIR
 # The databases are built by NCBI makeblastdb (version 5, and version 4
-# where given). Standard output, standard error and the exit status of each
-# command are compared; NCBI's source paths in exception messages are not.
+# where given), and copies of the version 5 ones by cblast makeblastdb.
+# Standard output, standard error and the exit status of each command are
+# compared; NCBI's source paths in exception messages are not.
 set -u
 here=$(cd "$(dirname "$0")" && pwd)
 mb=$(cd "$here/.." && pwd)/cblast
@@ -213,6 +214,71 @@ for d in mix5 a_oid5 a_rng5 "mix5 a_rng5" "mix5 a_r2" "mix5 a_rgi" nmix5 big5 na
   done
 done
 c blastdbcmd -db mix5 -taxids 9606 -outfmt %o
+
+# --- cblast-built version 5 databases ----------------------------------
+# Copies of mix5, nmix5 and big5 made by cblast makeblastdb -input_type
+# blastdb (the deflines with their taxids are kept, the id and taxonomy
+# tables rebuilt): NCBI's programs and cblast read them alike (c), and
+# NCBI's programs find the same in them as in the NCBI-built originals (same)
+for d in mix5 nmix5 big5; do
+  t=prot extra=
+  [ $d = nmix5 ] && t=nucl
+  [ $d = big5 ] && extra="-max_file_sz 400000"
+  "$mb" makeblastdb -in $d -input_type blastdb -dbtype $t -out c$d $extra > /dev/null ||
+    { echo "cblast makeblastdb failed: $d"; exit 2; }
+done
+same() { # program db args...: NCBI's program on db and on its cblast-built copy
+  local prog=$1 db=$2; shift 2
+  n=$((n+1))
+  local o=o/$n
+  "$ref/$prog" -db "$db" "$@" > $o.a 2>&1
+  echo "exit $?" >> $o.a
+  "$ref/$prog" -db "c$db" "$@" > $o.b 2>&1
+  echo "exit $?" >> $o.b
+  # the name, and the creation dates (-info, the pairwise report)
+  sed -i -e "s/c$db/$db/g" -e 's/^Date: [^	]*/Date: (date)/' \
+      -e 's/^    Posted date: .*/    Posted date: (date)/' $o.a $o.b
+  if cmp -s $o.a $o.b; then
+    pass=$((pass+1))
+  else
+    fail=$((fail+1))
+    failed+=("$n: $prog -db $db / c$db $* (NCBI on both)")
+  fi
+}
+for o in "-taxids 9606" "-taxids 9606,562 -no_taxid_expansion" "-taxids 1" \
+         "-negative_taxids 9606 -no_taxid_expansion" "-taxidlist tl.txt -no_taxid_expansion" \
+         "-negative_taxidlist tl.txt -no_taxid_expansion" "-taxids 1 -no_taxid_expansion" \
+         "-seqidlist si2.txt" "-negative_seqidlist si2.txt" "-seqidlist si2.bsl" \
+         "-gilist g1.txt" "-negative_gilist g1.txt"; do
+  for f in 0 "$F"; do
+    c blastp -query q.fa -db cmix5 -evalue 1e10 $o -outfmt "$f"
+    same blastp mix5 -query q.fa -evalue 1e10 $o -outfmt "$f"
+  done
+done
+for o in "-taxids 9606 -no_taxid_expansion" "-negative_taxids 9606 -no_taxid_expansion" \
+         "-seqidlist nsi.txt" "-negative_seqidlist nsi.bsl" "-gilist ng.txt"; do
+  c blastn -query nq.fa -db cnmix5 -evalue 1e5 $o
+  same blastn nmix5 -query nq.fa -evalue 1e5 $o
+  c tblastn -query q.fa -db cnmix5 -evalue 1e5 $o -outfmt "$F"
+done
+for o in "-seqidlist big_si.txt" "-negative_seqidlist big_si.txt" "-taxids 9606" \
+         "-negative_taxids 562 -no_taxid_expansion"; do
+  c blastp -query q.fa -db cbig5 -evalue 1 $o -outfmt 0 -num_threads 4
+  same blastp big5 -query q.fa -evalue 1 $o -outfmt "$F"
+done
+for d in mix5 nmix5 big5; do
+  c blastdbcmd -db c$d -tax_info -outfmt "%T|%S|%n"
+  same blastdbcmd $d -tax_info -outfmt "%T|%S|%n"
+  same blastdbcmd $d -info
+  same blastdbcmd $d -entry all -outfmt "%o %a %g %T %l"
+  for o in "-taxids 9606" "-taxids 9606,562" "-taxids 1" "-taxidlist tl.txt" \
+           "-taxids 10090,3702 -target_only"; do
+    c blastdbcmd -db c$d $o -no_taxid_expansion -outfmt "%o %a %T"
+    same blastdbcmd $d $o -no_taxid_expansion -outfmt "%o %a %T"
+  done
+  BLASTDB=. same blastdbcmd $d -taxids 9606 -outfmt "%o %a %T"
+done
+same blastdbcmd mix5 -entry_batch si2.txt -outfmt "%o %a"
 BLASTDB=sq c blastdbcmd -db mix5 -taxids 1 -outfmt "%o %T"
 BLASTDB=sq c blastdbcmd -db mix5 -taxids 9606 -outfmt "%o %T"
 BLASTDB=sq c blastdbcmd -db mix5 -taxids 1 -outfmt "%o %T" -target_only
@@ -227,6 +293,38 @@ c blastdbcmd -db mix4 -taxids 9606 -no_taxid_expansion
 c blastdbcmd -db mix4 -dbtype prot -taxids 9606 -no_taxid_expansion -target_only
 c blastdbcmd -db mix5 -dbtype prot -taxids 1 -no_taxid_expansion -target_only
 c blastdbcmd -db a_oid5 -taxids 4932 -no_taxid_expansion -outfmt %o
+
+# gi entries in a seqid list on a version 5 database (README, "Known
+# differences"): NCBI drops them silently, and with only gis left searches
+# the whole database; cblast warns, and stops when nothing is left
+sed 's/^/gi|/' g2.txt > si_gi.txt
+cat si_gi.txt si2.txt > si_mixed.txt
+cblast_only() { # expected-exit stderr-pattern program args...
+  local want=$1 pat=$2; shift 2
+  n=$((n+1))
+  local o=o/$n
+  "$mb" "$@" > $o.c.out 2> $o.c.err; local rc=$?
+  if [ $rc = "$want" ] && grep -q "$pat" $o.c.err; then
+    pass=$((pass+1))
+  else
+    fail=$((fail+1))
+    failed+=("$n: $* (cblast only: exit $rc, want $want and /$pat/)")
+  fi
+}
+for o in -seqidlist -negative_seqidlist; do
+  cblast_only 2 "none of the 3 entries" blastp -query q.fa -db mix5 -evalue 1e10 $o si_gi.txt
+  cblast_only 0 "3 entries of the seqid list ignored" \
+              blastp -query q.fa -db mix5 -evalue 1e10 $o si_mixed.txt -outfmt 6
+  # the hits are those of the list without the gis
+  n=$((n+1))
+  "$mb" blastp -query q.fa -db mix5 -evalue 1e10 $o si_mixed.txt -outfmt 6 > o/$n.a 2>/dev/null
+  "$mb" blastp -query q.fa -db mix5 -evalue 1e10 $o si2.txt -outfmt 6 > o/$n.b 2>/dev/null
+  if cmp -s o/$n.a o/$n.b; then pass=$((pass+1)); else
+    fail=$((fail+1)); failed+=("$n: $o si_mixed.txt hits differ from si2.txt"); fi
+done
+# version 4 looks gis up in its string index, as NCBI does
+c blastp -query q.fa -db mix4 -evalue 1e10 -seqidlist si_gi.txt -outfmt 6
+c blastp -query q.fa -db mix4 -evalue 1e10 -negative_seqidlist si_mixed.txt -outfmt 6
 
 echo "passed $pass, failed $fail"
 for f in "${failed[@]}"; do echo "  failed $f"; done

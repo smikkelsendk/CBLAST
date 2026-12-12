@@ -187,8 +187,10 @@ int lmdb_get(const LmdbFile* f, const LmdbDb* db, const void* key, size_t klen,
             if (dsize != 48) return -1;
             return walk_values(f, page(f, db_root(data)), db_pad(data), fn, arg, 0);
         }
-        /* an inline sub-page */
-        return walk_values(f, data, db_pad(db->raw), fn, arg, 0);
+        /* an inline sub-page: its mp_pad holds the value size (the
+           database's md_pad is 0 in the files NCBI writes) */
+        if (dsize < kPageHdr) return -1;
+        return walk_values(f, data, u16(data + 8), fn, arg, 0);
     }
     if (nflags & F_BIGDATA) {
         const unsigned char* ov = page(f, u64(data));

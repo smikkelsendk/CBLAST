@@ -100,12 +100,14 @@ sys.exit(0 if all(norm(a + s) == norm(b + s) for s in files(a)) else 1)
 PY
 }
 
-# makeblastdb: NCBI (-blastdb_version 4) and cblast give the same files
+# makeblastdb: NCBI and cblast give the same files.  Version 4 on both
+# sides: the databases have different names, which version 5 stores in the
+# .pin and .pdb files (the version 5 files: compare_db.sh)
 db() { # NAME ARGS...
   local n=$1; shift
   "$ref/makeblastdb" -blastdb_version 4 -out "r_$n" -title T "$@" >/dev/null 2>&1
   local rs=$?
-  "$mb" makeblastdb -out "c_$n" -title T "$@" >/dev/null 2>/dev/null
+  "$mb" makeblastdb -blastdb_version 4 -out "c_$n" -title T "$@" >/dev/null 2>/dev/null
   local cs=$?
   if [ $rs = 0 ] && [ $cs = 0 ] && same_db "r_$n" "c_$n"; then ok
   elif [ $rs != 0 ] && [ $cs != 0 ]; then ok
@@ -171,10 +173,10 @@ same_out q_gz_in   "blastp -db pdb -outfmt 6 < q.fa.gz"       "blastp -query pro
 same_out subj_gz   "blastp -query prot_q.fa -subject p.fa.gz -outfmt 6" \
                    "blastp -query prot_q.fa -subject prot_db.fa -outfmt 6"
 same_out q_bom     "blastp -query q_bom.fa -db pdb -outfmt 6" "blastp -query prot_q.fa -db pdb -outfmt 6"
-"$mb" makeblastdb -in p_bom.fa -dbtype prot -out c_bom -title T >/dev/null 2>&1
-"$mb" makeblastdb -in prot_db.fa -dbtype prot -out c_plain -title T >/dev/null 2>&1
+"$mb" makeblastdb -in p_bom.fa -dbtype prot -out c_bom -title T -blastdb_version 4 >/dev/null 2>&1
+"$mb" makeblastdb -in prot_db.fa -dbtype prot -out c_plain -title T -blastdb_version 4 >/dev/null 2>&1
 if same_db c_plain c_bom; then ok; else bad "makeblastdb with a byte order mark"; fi
-gzip -c prot_db.fa 2>/dev/null | "$mb" makeblastdb -dbtype prot -out c_stdin_gz -title T >/dev/null 2>&1
+gzip -c prot_db.fa 2>/dev/null | "$mb" makeblastdb -dbtype prot -out c_stdin_gz -title T -blastdb_version 4 >/dev/null 2>&1
 if same_db c_plain c_stdin_gz; then ok; else bad "makeblastdb gzip on standard input"; fi
 refuses trunc   "corrupt or truncated gzip data" makeblastdb -in trunc.fa.gz -dbtype prot -out x1
 refuses corrupt "corrupt or truncated gzip data" makeblastdb -in corrupt.fa.gz -dbtype prot -out x2
