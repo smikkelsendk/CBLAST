@@ -965,6 +965,10 @@ static void remove_v5_files(const DbWriter* w)
 static void writer_finish(DbWriter* w)
 {
     vol_close(w);
+    /* the version 5 files first: if one cannot be written, the volumes still
+       have their temporary names, and all of it is removed (remove_partial) */
+    if (w->v5) write_v5_files(w);
+    else remove_v5_files(w);
     const char* exts_p[] = {"pin", "phr", "psq"};
     const char* exts_n[] = {"nin", "nhr", "nsq"};
     const char** exts = w->is_prot ? exts_p : exts_n;
@@ -993,8 +997,6 @@ static void writer_finish(DbWriter* w)
         if (fclose(f) != 0) die("error writing '%s'", alias);
     }
     free(alias);
-    if (w->v5) write_v5_files(w);
-    else remove_v5_files(w);
 }
 
 /* "Dec 3, 2026  2:25 PM" */
