@@ -546,31 +546,44 @@ void fmt_build_alignment(Formatter* t, const QueryBatch* b, int qidx, const Blas
     int qi = h->query.offset, si = h->subject.offset;
     if (h->gap_info) {
         const GapEditScript* e = h->gap_info;
+        size_t total = 0;
+        for (int k = 0; k < e->size; k++)
+            if (e->num[k] > 0) total += (size_t)e->num[k];
+        buf_reserve(&a->q, total);
+        buf_reserve(&a->s, total);
+        unsigned char *qd = a->q.data, *sd = a->s.data;
+        size_t n = 0;
         for (int k = 0; k < e->size; k++) {
-            for (int r = 0; r < e->num[k]; r++) {
-                switch (e->op_type[k]) {
-                case eGapAlignSub:
-                    buf_putc(&a->q, ql[qi++]);
-                    buf_putc(&a->s, sl[si++ - sbase]);
-                    break;
-                case eGapAlignDel:
-                    buf_putc(&a->q, '-');
-                    buf_putc(&a->s, sl[si++ - sbase]);
-                    break;
-                case eGapAlignIns:
-                    buf_putc(&a->q, ql[qi++]);
-                    buf_putc(&a->s, '-');
-                    break;
-                default: /* out-of-frame ops are not used */
-                    break;
-                }
+            int r = e->num[k];
+            if (r <= 0) continue;
+            switch (e->op_type[k]) {
+            case eGapAlignSub:
+                memcpy(qd + n, ql + qi, (size_t)r);
+                memcpy(sd + n, sl + (si - sbase), (size_t)r);
+                qi += r;
+                si += r;
+                break;
+            case eGapAlignDel:
+                memset(qd + n, '-', (size_t)r);
+                memcpy(sd + n, sl + (si - sbase), (size_t)r);
+                si += r;
+                break;
+            case eGapAlignIns:
+                memcpy(qd + n, ql + qi, (size_t)r);
+                memset(sd + n, '-', (size_t)r);
+                qi += r;
+                break;
+            default: /* out-of-frame ops are not used */
+                continue;
             }
+            n += (size_t)r;
         }
+        a->q.len = a->s.len = n;
     } else {
         int n = h->query.end - h->query.offset;
-        for (int r = 0; r < n; r++) {
-            buf_putc(&a->q, ql[qi++]);
-            buf_putc(&a->s, sl[si++ - sbase]);
+        if (n > 0) {
+            buf_put(&a->q, ql + qi, (size_t)n);
+            buf_put(&a->s, sl + (si - sbase), (size_t)n);
         }
     }
     /* minus-strand blastn: show the query on the plus strand */

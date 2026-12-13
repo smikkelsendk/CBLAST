@@ -43,17 +43,19 @@ static Perfect mk_perfect(uint32_t start, uint32_t stop, uint32_t score, uint32_
 }
 
 /* std::deque<Uint1> limited to MAX_WINDOW entries; index 0 = front */
+/* MAX_WINDOW is a power of two: the ring index is masked, not divided */
 typedef struct {
     uint8_t buf[MAX_WINDOW];
-    int head, size;
+    uint32_t head;
+    int size;
 } Deque;
 
-static uint8_t dq_at(const Deque* d, uint32_t i) { return d->buf[(d->head + (int)i) % MAX_WINDOW]; }
+static uint8_t dq_at(const Deque* d, uint32_t i) { return d->buf[(d->head + i) & (MAX_WINDOW - 1)]; }
 static uint8_t dq_back(const Deque* d) { return dq_at(d, (uint32_t)d->size - 1); }
 static void dq_pop_back(Deque* d) { d->size--; }
 static void dq_push_front(Deque* d, uint8_t t)
 {
-    d->head = (d->head + MAX_WINDOW - 1) % MAX_WINDOW;
+    d->head = (d->head + MAX_WINDOW - 1) & (MAX_WINDOW - 1);
     d->buf[d->head] = t;
     d->size++;
 }

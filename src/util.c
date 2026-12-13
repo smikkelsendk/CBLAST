@@ -80,11 +80,6 @@ void buf_put(Buf* b, const void* p, size_t n)
     b->len += n;
 }
 
-void buf_putc(Buf* b, unsigned char c)
-{
-    buf_reserve(b, 1);
-    b->data[b->len++] = c;
-}
 
 void buf_put_be32(Buf* b, uint32_t v)
 {

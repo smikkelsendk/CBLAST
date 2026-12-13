@@ -702,20 +702,39 @@ void blastdb_nucl_range(const BlastDb* db, int oid, int from, int to, int blastn
         int new_format = (hdr & 0x80000000u) != 0;
         uint32_t count = hdr & 0x7FFFFFFFu;
         if (count > nwords - 1) count = nwords - 1;
-        for (uint32_t i = 1; i < count + 1; i++) {
-            uint32_t w = rd_be32(a + 4 * (size_t)i);
+        /* the runs are in position order (NCBI's s_SeqDBRebuildDNA_NA8 stops
+           at the first run past the range too): the first run that can
+           reach `from` is found by bisection, as a long sequence (a
+           chromosome) has thousands of runs and is fetched a range at a
+           time, once per alignment */
+        uint32_t step = new_format ? 2 : 1, nruns = count / step;
+        uint32_t lo = 0, hi = nruns;
+        while (lo < hi) {
+            uint32_t mid = lo + (hi - lo) / 2;
+            int64_t end;
+            if (new_format) {
+                uint32_t w = rd_be32(a + 4 * (size_t)(1 + 2 * mid));
+                end = (int64_t)rd_be32(a + 4 * (size_t)(2 + 2 * mid)) + ((w >> 16) & 0xFFF) + 1;
+            } else {
+                uint32_t w = rd_be32(a + 4 * (size_t)(1 + mid));
+                end = (int64_t)(w & 0xFFFFFF) + ((w >> 24) & 0xF) + 1;
+            }
+            if (end <= from) lo = mid + 1;
+            else hi = mid;
+        }
+        for (uint32_t k = lo; k < nruns; k++) {
+            uint32_t w = rd_be32(a + 4 * (size_t)(1 + step * k));
             unsigned char ch = (unsigned char)((w >> 28) & 0xF);
             if (blastna) ch = NCBI4NA_TO_BLASTNA[ch];
             int64_t run, p0;
             if (new_format) {
                 run = ((w >> 16) & 0xFFF) + 1;
-                if (i + 1 > count) break;
-                p0 = rd_be32(a + 4 * (size_t)(i + 1));
-                i++;
+                p0 = rd_be32(a + 4 * (size_t)(2 + 2 * k));
             } else {
                 run = ((w >> 24) & 0xF) + 1;
                 p0 = w & 0xFFFFFF;
             }
+            if (p0 >= to) break;
             int64_t b = p0 > from ? p0 : from, e = p0 + run < to ? p0 + run : to;
             for (int64_t j = b; j < e; j++) dst[j - from] = ch;
         }

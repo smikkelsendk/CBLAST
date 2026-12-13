@@ -335,9 +335,9 @@ NCBI's (`bench/prepare.sh` fetches the data, `bench/run.sh` runs it).
 | | NCBI BLAST+ | cblast | memory NCBI / cblast |
 |---|---:|---:|---:|
 | makeblastdb Swiss-Prot (576,073 proteins) | 3.8 s | 0.6 s | 27 / 28 MB |
-| makeblastdb Swiss-Prot -parse_seqids | 4.6 s | 1.0 s | 103 / 225 MB |
-| makeblastdb Swiss-Prot -parse_seqids -taxid_map | 5.4 s | 1.5 s | 151 / 246 MB |
-| makeblastdb Swiss-Prot -parse_seqids, version 4 | 5.2 s | 1.2 s | 198 / 248 MB |
+| makeblastdb Swiss-Prot -parse_seqids | 4.6 s | 1.0 s | 103 / 112 MB |
+| makeblastdb Swiss-Prot -parse_seqids -taxid_map | 5.4 s | 1.4 s | 151 / 133 MB |
+| makeblastdb Swiss-Prot -parse_seqids, version 4 | 5.2 s | 1.0 s | 198 / 114 MB |
 | makeblastdb 12 bacterial genomes (43 Mb) -parse_seqids | 0.6 s | 0.1 s | 37 / 16 MB |
 | makeblastdb human chr21 + chr22 (97 Mb) | 0.9 s | 0.2 s | 230 / 111 MB |
 | start-up (blastp, 1 protein against itself) | 0.5 s | 0.0 s | 23 / 4 MB |
@@ -354,9 +354,8 @@ NCBI's (`bench/prepare.sh` fetches the data, `bench/run.sh` runs it).
 The search engine is NCBI's, so the searches themselves take about as long;
 cblast saves NCBI's start-up (about half a second per run, which dominates
 small searches) and some of the time around the engine: database reading,
-formatting, threads. makeblastdb is 3 to 6 times faster. With `-parse_seqids`
-it holds the id tables in memory to sort them, which takes about twice
-NCBI's memory.
+formatting, threads. makeblastdb is 3 to 6 times faster, in about as much
+memory as NCBI's.
 
 ## License
 

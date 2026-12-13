@@ -1231,8 +1231,12 @@ static void build_deflines(const char* defline, int oid, int is_prot, int parse_
 /* duplicate id detection (-parse_seqids), case-insensitive like NCBI  */
 /* ------------------------------------------------------------------ */
 
+/* The keys lie one after another in one buffer (NUL-terminated), and the
+   hash table holds their offsets plus one (0: empty): a few dozen bytes per
+   id, not an allocation each. */
 typedef struct {
-    char** slots;
+    Buf keys;
+    uint64_t* slots;
     size_t cap, n;
 } IdSet;
 
@@ -1243,15 +1247,16 @@ static uint64_t hash_str(const char* s)
     return h;
 }
 
-/* returns 0 if key was new (takes ownership), 1 if already present */
-static int idset_add(IdSet* set, char* key)
+/* The key at offset `off` of set->keys, just appended: returns 1, and drops
+   it, if the set already holds it; else adds it and returns 0. */
+static int idset_add(IdSet* set, size_t off)
 {
     if ((set->n + 1) * 2 > set->cap) {
         size_t ncap = set->cap ? set->cap * 2 : 1024;
-        char** ns = xcalloc(ncap, sizeof *ns);
+        uint64_t* ns = xcalloc(ncap, sizeof *ns);
         for (size_t i = 0; i < set->cap; i++) {
             if (!set->slots[i]) continue;
-            size_t j = hash_str(set->slots[i]) & (ncap - 1);
+            size_t j = hash_str((char*)set->keys.data + set->slots[i] - 1) & (ncap - 1);
             while (ns[j]) j = (j + 1) & (ncap - 1);
             ns[j] = set->slots[i];
         }
@@ -1259,20 +1264,24 @@ static int idset_add(IdSet* set, char* key)
         set->slots = ns;
         set->cap = ncap;
     }
+    const char* key = (char*)set->keys.data + off;
     size_t j = hash_str(key) & (set->cap - 1);
     while (set->slots[j]) {
-        if (!strcmp(set->slots[j], key)) return 1;
+        if (!strcmp((char*)set->keys.data + set->slots[j] - 1, key)) {
+            set->keys.len = off;
+            return 1;
+        }
         j = (j + 1) & (set->cap - 1);
     }
-    set->slots[j] = key;
+    set->slots[j] = off + 1;
     set->n++;
     return 0;
 }
 
 static void idset_free(IdSet* set)
 {
-    for (size_t i = 0; i < set->cap; i++) free(set->slots[i]);
     free(set->slots);
+    free(set->keys.data);
 }
 
 static void check_duplicates(IdSet* set, const DeflineSet* ds)
@@ -1280,14 +1289,16 @@ static void check_duplicates(IdSet* set, const DeflineSet* ds)
     for (int i = 0; i < ds->n; i++) {
         for (int k = 0; k < ds->lines[i].nids; k++) {
             if (seqid_is_bl_ord_id(&ds->lines[i].ids[k])) continue;
-            Buf b = {0};
-            seqid_fasta_string(&ds->lines[i].ids[k], &b);
-            buf_putc(&b, 0);
-            char* key = (char*)b.data;
+            size_t off = set->keys.len;
+            seqid_fasta_string(&ds->lines[i].ids[k], &set->keys);
+            buf_putc(&set->keys, 0);
+            char* key = (char*)set->keys.data + off;
             for (char* c = key; *c; c++) *c = (char)toupper((unsigned char)*c);
-            if (idset_add(set, key))
+            if (idset_add(set, off)) {
+                key = (char*)set->keys.data + off; /* still there: only len was reset */
                 die("duplicate sequence id '%s' (ids must be unique with "
                     "-parse_seqids)", key);
+            }
         }
     }
 }

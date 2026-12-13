@@ -36,7 +36,12 @@ typedef struct {
 
 void buf_reserve(Buf* b, size_t extra);
 void buf_put(Buf* b, const void* p, size_t n);
-void buf_putc(Buf* b, unsigned char c);
+/* inline: called per letter by the formatters */
+static inline void buf_putc(Buf* b, unsigned char c)
+{
+    if (b->len + 1 > b->cap) buf_reserve(b, 1);
+    b->data[b->len++] = c;
+}
 void buf_put_be32(Buf* b, uint32_t v);
 void buf_put_le64(Buf* b, uint64_t v);
 void buf_free(Buf* b);
