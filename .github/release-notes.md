@@ -5,22 +5,15 @@ BLAST+ 2.17.0 search engine, and its output (pairwise, XML, tabular and JSON)
 is byte-for-byte identical to NCBI BLAST+'s on the test data, with any number
 of threads.
 
-## Changes in 2.17.0-4
+## Changes in 2.17.0-5
 
-- `makeblastdb -taxid_map FILE` gives each sequence its own taxid (lines
-  `ID TAXID`), for taxid filtering (`-taxids`, `-taxidlist`). Ids are matched
-  as NCBI matches them, and the databases are byte-identical to NCBI's
-  (version 4 and 5). Unlike NCBI, cblast also reads fields separated by several
-  spaces, does not crash on a line of spaces, and reports bad lines.
-- Each search program takes the options NCBI's takes: blastp no longer accepts
-  `-sum_stats`, nor tblastx (which is ungapped) the gap costs and gapped
-  X-dropoffs, which it ignored. A search the engine rejects reports the reason
-  as the error.
-- Tested: every search option of every search program against NCBI BLAST+
-  (547 comparisons: the same output, or the same refusal of options NCBI
-  does not accept).
-- Benchmark on real data (`bench/`, README "Performance"): makeblastdb 3 to 6
-  times faster than NCBI's, searches 3 to 15% faster, the same output.
+- `makeblastdb -parse_seqids` needs half the memory: 112 MB instead of 225 MB
+  for UniProtKB/Swiss-Prot (NCBI's: 103 MB), and less than NCBI's with
+  `-taxid_map` or `-blastdb_version 4`.
+- Nucleotide searches against long sequences with many ambiguous bases (such
+  as human chromosomes) fetch the aligned regions faster, and the output is
+  built faster: megablast of human mRNAs against chromosomes 21 and 22 takes
+  about 10% less time. The output is unchanged.
 
 See README.md, "Known differences", for where cblast deliberately differs
 from NCBI BLAST+.
